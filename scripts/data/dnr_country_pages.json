@@ -1,0 +1,242 @@
+{
+ "ARG": {
+  "label": "Argentina",
+  "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/argentina",
+  "bytes": 69277
+ },
+ "AUS": {
+  "label": "Australia",
+  "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/australia",
+  "bytes": 69591
+ },
+ "AUT": {
+  "label": "Austria",
+  "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/austria",
+  "bytes": 69112
+ },
+ "BEL": {
+  "label": "Belgium",
+  "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/belgium",
+  "bytes": 71219
+ },
+ "BRA": {
+  "label": "Brazil",
+  "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/brazil",
+  "bytes": 69249
+ },
+ "BGR": {
+  "label": "Bulgaria",
+  "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/bulgaria",
+  "bytes": 69297
+ },
+ "CAN": {
+  "label": "Canada",
+  "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/canada",
+  "bytes": 70067
+ },
+ "CHL": {
+  "label": "Chile",
+  "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/chile",
+  "bytes": 68893
+ },
+ "COL": {
+  "label": "Colombia",
+  "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/colombia",
+  "bytes": 67922
+ },
+ "HRV": {
+  "label": "Croatia",
+  "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/croatia",
+  "bytes": 68427
+ },
+ "CZE": {
+  "label": "Czech Republic",
+  "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/czech-republic",
+  "bytes": 69247
+ },
+ "DNK": {
+  "label": "Denmark",
+  "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/denmark",
+  "bytes": 70418
+ },
+ "FIN": {
+  "label": "Finland",
+  "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/finland",
+  "bytes": 69108
+ },
+ "FRA": {
+  "label": "France",
+  "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/france",
+  "bytes": 69585
+ },
+ "DEU": {
+  "label": "Germany",
+  "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/germany",
+  "bytes": 70759
+ },
+ "GRC": {
+  "label": "Greece",
+  "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/greece",
+  "bytes": 68896
+ },
+ "HKG": {
+  "label": "Hong Kong",
+  "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/hong-kong",
+  "bytes": 70360
+ },
+ "HUN": {
+  "label": "Hungary",
+  "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/hungary",
+  "bytes": 69916
+ },
+ "IND": {
+  "label": "India",
+  "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/india",
+  "bytes": 69824
+ },
+ "IDN": {
+  "label": "Indonesia",
+  "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/indonesia",
+  "bytes": 69985
+ },
+ "IRL": {
+  "label": "Ireland",
+  "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/ireland",
+  "bytes": 67280
+ },
+ "ITA": {
+  "label": "Italy",
+  "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/italy",
+  "bytes": 69188
+ },
+ "JPN": {
+  "label": "Japan",
+  "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/japan",
+  "bytes": 70409
+ },
+ "KEN": {
+  "label": "Kenya",
+  "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/kenya",
+  "bytes": 67931
+ },
+ "MYS": {
+  "label": "Malaysia",
+  "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/malaysia",
+  "bytes": 69346
+ },
+ "MEX": {
+  "label": "Mexico",
+  "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/mexico",
+  "bytes": 69919
+ },
+ "MAR": {
+  "label": "Morocco",
+  "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/morocco",
+  "bytes": 66526
+ },
+ "NLD": {
+  "label": "Netherlands",
+  "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/netherlands",
+  "bytes": 69759
+ },
+ "NGA": {
+  "label": "Nigeria",
+  "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/nigeria",
+  "bytes": 67427
+ },
+ "NOR": {
+  "label": "Norway",
+  "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/norway",
+  "bytes": 69064
+ },
+ "PER": {
+  "label": "Peru",
+  "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/peru",
+  "bytes": 70326
+ },
+ "PHL": {
+  "label": "Philippines",
+  "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/philippines",
+  "bytes": 69656
+ },
+ "POL": {
+  "label": "Poland",
+  "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/poland",
+  "bytes": 69738
+ },
+ "PRT": {
+  "label": "Portugal",
+  "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/portugal",
+  "bytes": 66983
+ },
+ "ROU": {
+  "label": "Romania",
+  "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/romania",
+  "bytes": 67286
+ },
+ "SRB": {
+  "label": "Serbia",
+  "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/serbia",
+  "bytes": 67238
+ },
+ "SGP": {
+  "label": "Singapore",
+  "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/singapore",
+  "bytes": 69852
+ },
+ "SVK": {
+  "label": "Slovakia",
+  "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/slovakia",
+  "bytes": 67875
+ },
+ "ZAF": {
+  "label": "South Africa",
+  "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/south-africa",
+  "bytes": 66163
+ },
+ "KOR": {
+  "label": "South Korea",
+  "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/south-korea",
+  "bytes": 69919
+ },
+ "ESP": {
+  "label": "Spain",
+  "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/spain",
+  "bytes": 68798
+ },
+ "SWE": {
+  "label": "Sweden",
+  "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/sweden",
+  "bytes": 66055
+ },
+ "CHE": {
+  "label": "Switzerland",
+  "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/switzerland",
+  "bytes": 68549
+ },
+ "TWN": {
+  "label": "Taiwan",
+  "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/taiwan",
+  "bytes": 68961
+ },
+ "THA": {
+  "label": "Thailand",
+  "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/thailand",
+  "bytes": 69300
+ },
+ "TUR": {
+  "label": "Turkey",
+  "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/turkey",
+  "bytes": 67668
+ },
+ "GBR": {
+  "label": "United Kingdom",
+  "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/united-kingdom",
+  "bytes": 69113
+ },
+ "USA": {
+  "label": "United States",
+  "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/united-states",
+  "bytes": 71230
+ }
+}

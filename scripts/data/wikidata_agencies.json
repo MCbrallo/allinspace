@@ -1,0 +1,428 @@
+{
+ "USA": [
+  {
+   "name": "National Aeronautics and Space Administration",
+   "inc": "1958"
+  },
+  {
+   "name": "Space Test Program",
+   "inc": null
+  }
+ ],
+ "FRA": [
+  {
+   "name": "European Space Agency",
+   "inc": "1975"
+  },
+  {
+   "name": "CNES",
+   "inc": "1961"
+  }
+ ],
+ "JPN": [
+  {
+   "name": "Japan Aerospace Exploration Agency",
+   "inc": "2003"
+  },
+  {
+   "name": "National Space Development Agency",
+   "inc": "1969"
+  }
+ ],
+ "RUS": [
+  {
+   "name": "Roscosmos State Corporation",
+   "inc": "1992"
+  },
+  {
+   "name": "Rosaviakosmos",
+   "inc": null
+  }
+ ],
+ "CAN": [
+  {
+   "name": "Canadian Space Agency",
+   "inc": "1989"
+  }
+ ],
+ "IND": [
+  {
+   "name": "Indian Space Research Organisation",
+   "inc": "1969"
+  },
+  {
+   "name": "Department of Space",
+   "inc": "1972"
+  }
+ ],
+ "NOR": [
+  {
+   "name": "Norwegian Space Agency",
+   "inc": "1987"
+  }
+ ],
+ "CZE": [
+  {
+   "name": "Czech Space Office",
+   "inc": "2003"
+  },
+  {
+   "name": "European Union Agency for the Space Programme",
+   "inc": "2004"
+  },
+  {
+   "name": "European Union Agency for the Space Programme",
+   "inc": "2021"
+  }
+ ],
+ "MYS": [
+  {
+   "name": "Malaysian National Space Agency",
+   "inc": "2002"
+  }
+ ],
+ "CHN": [
+  {
+   "name": "China National Space Administration",
+   "inc": "1993"
+  },
+  {
+   "name": "China Academy of Launch Vehicle Technology",
+   "inc": "1957"
+  },
+  {
+   "name": "China Academy of Space Technology",
+   "inc": "1968"
+  },
+  {
+   "name": "China Manned Space Agency",
+   "inc": "1992"
+  },
+  {
+   "name": "China Manned Space Agency",
+   "inc": "1992"
+  }
+ ],
+ "ITA": [
+  {
+   "name": "Italian Space Agency",
+   "inc": "1988"
+  }
+ ],
+ "KOR": [
+  {
+   "name": "Korea Aerospace Research Institute",
+   "inc": "1989"
+  },
+  {
+   "name": "Korea AeroSpace Administration",
+   "inc": "2024"
+  }
+ ],
+ "IRN": [
+  {
+   "name": "Iranian Space Agency",
+   "inc": "2004"
+  }
+ ],
+ "ZAF": [
+  {
+   "name": "South African National Space Agency",
+   "inc": "2010"
+  }
+ ],
+ "AUT": [
+  {
+   "name": "Austrian Space Agency",
+   "inc": "1972"
+  },
+  {
+   "name": "United Nations Office for Outer Space Affairs",
+   "inc": "1958"
+  }
+ ],
+ "PRK": [
+  {
+   "name": "Korean Committee of Space Technology",
+   "inc": "1980"
+  },
+  {
+   "name": "National Aerospace Development Administration",
+   "inc": "2013"
+  }
+ ],
+ "TWN": [
+  {
+   "name": "Taiwan Space Agency",
+   "inc": "1991"
+  }
+ ],
+ "BEL": [
+  {
+   "name": "Royal Belgian Institute for Space Aeronomy",
+   "inc": "1964"
+  }
+ ],
+ "BRA": [
+  {
+   "name": "Brazilian Space Agency",
+   "inc": "1994"
+  }
+ ],
+ "ISR": [
+  {
+   "name": "Israel Space Agency",
+   "inc": "1983"
+  },
+  {
+   "name": "Israel Ministry of Defense Space Directorate",
+   "inc": null
+  }
+ ],
+ "ARG": [
+  {
+   "name": "Comisión Nacional de Actividades Espaciales",
+   "inc": "1991"
+  }
+ ],
+ "GBR": [
+  {
+   "name": "UK Space Agency",
+   "inc": "2010"
+  }
+ ],
+ "UKR": [
+  {
+   "name": "State Space Agency of Ukraine",
+   "inc": "1993"
+  }
+ ],
+ "ECU": [
+  {
+   "name": "Ecuadorian Civilian Space Agency",
+   "inc": "2007"
+  }
+ ],
+ "SWE": [
+  {
+   "name": "Swedish National Space Agency",
+   "inc": "1972"
+  }
+ ],
+ "IDN": [
+  {
+   "name": "National Institute of Aeronautics and Space",
+   "inc": "1964"
+  },
+  {
+   "name": "Aeronautics and Space Research Organization",
+   "inc": null
+  },
+  {
+   "name": "Indonesian Space Agency",
+   "inc": null
+  }
+ ],
+ "NGA": [
+  {
+   "name": "National Space Research and Development Agency",
+   "inc": "1998"
+  },
+  {
+   "name": "National Space Research and Development Agency",
+   "inc": "1999"
+  }
+ ],
+ "KAZ": [
+  {
+   "name": "KazCosmos",
+   "inc": "2007"
+  }
+ ],
+ "AZE": [
+  {
+   "name": "Azerbaijan National Aerospace Agency",
+   "inc": "1992"
+  },
+  {
+   "name": "Azercosmos",
+   "inc": "2010"
+  }
+ ],
+ "DZA": [
+  {
+   "name": "Algerian Space Agency",
+   "inc": "2002"
+  }
+ ],
+ "PAK": [
+  {
+   "name": "Space and Upper Atmosphere Research Commission",
+   "inc": "1961"
+  },
+  {
+   "name": "Space and Upper Atmosphere Research Commission",
+   "inc": "1961"
+  }
+ ],
+ "MEX": [
+  {
+   "name": "Mexican Space Agency",
+   "inc": "2010"
+  }
+ ],
+ "THA": [
+  {
+   "name": "Geo-Informatics and Space Technology Development Agency",
+   "inc": "2000"
+  }
+ ],
+ "ROU": [
+  {
+   "name": "Romanian Space Agency",
+   "inc": "1991"
+  }
+ ],
+ "VEN": [
+  {
+   "name": "Agencia Bolivariana para Actividades Espaciales",
+   "inc": "2005"
+  },
+  {
+   "name": "Agencia Bolivariana para Actividades Espaciales",
+   "inc": "2007"
+  }
+ ],
+ "BOL": [
+  {
+   "name": "Agencia Boliviana Espacial",
+   "inc": "2010"
+  }
+ ],
+ "DEU": [
+  {
+   "name": "Space Telescope European Coordinating Facility",
+   "inc": null
+  }
+ ],
+ "TKM": [
+  {
+   "name": "Turkmenistan National Space Agency",
+   "inc": "2011"
+  }
+ ],
+ "CHE": [
+  {
+   "name": "Swiss Space Office",
+   "inc": null
+  }
+ ],
+ "BLR": [
+  {
+   "name": "Belarus Space Agency",
+   "inc": "2015"
+  }
+ ],
+ "TUR": [
+  {
+   "name": "Turkish Space Agency",
+   "inc": "2018"
+  }
+ ],
+ "POL": [
+  {
+   "name": "Polish Space Agency",
+   "inc": "2014"
+  }
+ ],
+ "ARE": [
+  {
+   "name": "United Arab Emirates Space Agency",
+   "inc": "2014"
+  }
+ ],
+ "SYR": [
+  {
+   "name": "General Organization of Remote Sensing",
+   "inc": "1986"
+  },
+  {
+   "name": "Syrian Space Agency",
+   "inc": "2014"
+  }
+ ],
+ "NZL": [
+  {
+   "name": "New Zealand Space Agency",
+   "inc": "2016"
+  }
+ ],
+ "GRC": [
+  {
+   "name": "Hellenic Space Agency",
+   "inc": "2017"
+  },
+  {
+   "name": "Hellenic Space Center",
+   "inc": "2019"
+  }
+ ],
+ "AUS": [
+  {
+   "name": "Australian Space Agency",
+   "inc": "2018"
+  }
+ ],
+ "LUX": [
+  {
+   "name": "Luxembourg Space Agency",
+   "inc": "2018"
+  }
+ ],
+ "SAU": [
+  {
+   "name": "Saudi Space Commission",
+   "inc": "2018"
+  }
+ ],
+ "PHL": [
+  {
+   "name": "Philippine Space Agency",
+   "inc": "2019"
+  }
+ ],
+ "ESP": [
+  {
+   "name": "Catalan Space Agency",
+   "inc": "2020"
+  },
+  {
+   "name": "Spanish Space Agency",
+   "inc": "2023"
+  }
+ ],
+ "EGY": [
+  {
+   "name": "Egyptian Space Agency",
+   "inc": "2018"
+  }
+ ],
+ "KEN": [
+  {
+   "name": "Kenya Space Agency",
+   "inc": "2017"
+  }
+ ],
+ "SLV": [
+  {
+   "name": "El Salvador Aerospace Institute",
+   "inc": "2012"
+  }
+ ],
+ "MNG": [
+  {
+   "name": "National Remote Sensing Center of Mongolia",
+   "inc": "1991"
+  }
+ ]
+}

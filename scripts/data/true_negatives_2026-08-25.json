@@ -1,0 +1,241 @@
+{
+ "literacy": {
+  "USA": {
+   "state": "never_published",
+   "observations": 0,
+   "latest": null
+  },
+  "GBR": {
+   "state": "never_published",
+   "observations": 0,
+   "latest": null
+  },
+  "FRA": {
+   "state": "never_published",
+   "observations": 0,
+   "latest": null
+  },
+  "DEU": {
+   "state": "never_published",
+   "observations": 0,
+   "latest": null
+  },
+  "JPN": {
+   "state": "never_published",
+   "observations": 0,
+   "latest": null
+  },
+  "AUS": {
+   "state": "never_published",
+   "observations": 0,
+   "latest": null
+  },
+  "CAN": {
+   "state": "never_published",
+   "observations": 0,
+   "latest": null
+  },
+  "SWE": {
+   "state": "never_published",
+   "observations": 0,
+   "latest": null
+  },
+  "GUF": {
+   "state": "not_a_world_bank_economy",
+   "unknownCountry": true,
+   "message": "The provided parameter value is not valid"
+  },
+  "DJI": {
+   "state": "never_published",
+   "observations": 0,
+   "latest": null
+  },
+  "ESH": {
+   "state": "not_a_world_bank_economy",
+   "unknownCountry": true,
+   "message": "The provided parameter value is not valid"
+  },
+  "XSL": {
+   "state": "not_a_world_bank_economy",
+   "unknownCountry": true,
+   "message": "The provided parameter value is not valid"
+  },
+  "BHS": {
+   "state": "never_published",
+   "observations": 0,
+   "latest": null
+  },
+  "DMA": {
+   "state": "never_published",
+   "observations": 0,
+   "latest": null
+  },
+  "KNA": {
+   "state": "never_published",
+   "observations": 0,
+   "latest": null
+  },
+  "LCA": {
+   "state": "never_published",
+   "observations": 0,
+   "latest": null
+  },
+  "NZL": {
+   "state": "never_published",
+   "observations": 0,
+   "latest": null
+  },
+  "HKG": {
+   "state": "never_published",
+   "observations": 0,
+   "latest": null
+  },
+  "FJI": {
+   "state": "never_published",
+   "observations": 0,
+   "latest": null
+  },
+  "FSM": {
+   "state": "never_published",
+   "observations": 0,
+   "latest": null
+  },
+  "PYF": {
+   "state": "never_published",
+   "observations": 0,
+   "latest": null
+  },
+  "CHE": {
+   "state": "never_published",
+   "observations": 0,
+   "latest": null
+  },
+  "NLD": {
+   "state": "never_published",
+   "observations": 0,
+   "latest": null
+  },
+  "BEL": {
+   "state": "never_published",
+   "observations": 0,
+   "latest": null
+  },
+  "AUT": {
+   "state": "never_published",
+   "observations": 0,
+   "latest": null
+  },
+  "IRL": {
+   "state": "never_published",
+   "observations": 0,
+   "latest": null
+  },
+  "NOR": {
+   "state": "never_published",
+   "observations": 0,
+   "latest": null
+  },
+  "ISL": {
+   "state": "never_published",
+   "observations": 0,
+   "latest": null
+  },
+  "DNK": {
+   "state": "never_published",
+   "observations": 0,
+   "latest": null
+  },
+  "FIN": {
+   "state": "never_published",
+   "observations": 0,
+   "latest": null
+  },
+  "CZE": {
+   "state": "never_published",
+   "observations": 0,
+   "latest": null
+  },
+  "LUX": {
+   "state": "never_published",
+   "observations": 0,
+   "latest": null
+  },
+  "SVK": {
+   "state": "never_published",
+   "observations": 0,
+   "latest": null
+  },
+  "AND": {
+   "state": "never_published",
+   "observations": 0,
+   "latest": null
+  },
+  "MCO": {
+   "state": "never_published",
+   "observations": 0,
+   "latest": null
+  },
+  "VAT": {
+   "state": "not_a_world_bank_economy",
+   "unknownCountry": true,
+   "message": "The provided parameter value is not valid"
+  },
+  "LIE": {
+   "state": "never_published",
+   "observations": 0,
+   "latest": null
+  },
+  "GIB": {
+   "state": "never_published",
+   "observations": 0,
+   "latest": null
+  },
+  "GRL": {
+   "state": "never_published",
+   "observations": 0,
+   "latest": null
+  },
+  "ATA": {
+   "state": "not_a_world_bank_economy",
+   "unknownCountry": true,
+   "message": "The provided parameter value is not valid"
+  }
+ },
+ "gdp": {
+  "GUF": {
+   "state": "not_a_world_bank_economy",
+   "unknownCountry": true,
+   "message": "The provided parameter value is not valid"
+  },
+  "ESH": {
+   "state": "not_a_world_bank_economy",
+   "unknownCountry": true,
+   "message": "The provided parameter value is not valid"
+  },
+  "XSL": {
+   "state": "not_a_world_bank_economy",
+   "unknownCountry": true,
+   "message": "The provided parameter value is not valid"
+  },
+  "PRK": {
+   "state": "never_published",
+   "observations": 0,
+   "latest": null
+  },
+  "VAT": {
+   "state": "not_a_world_bank_economy",
+   "unknownCountry": true,
+   "message": "The provided parameter value is not valid"
+  },
+  "GIB": {
+   "state": "never_published",
+   "observations": 0,
+   "latest": null
+  },
+  "ATA": {
+   "state": "not_a_world_bank_economy",
+   "unknownCountry": true,
+   "message": "The provided parameter value is not valid"
+  }
+ }
+}

@@ -1,0 +1,69 @@
+{
+  "generatedAt": "2026-12-10",
+  "total": 208,
+  "note": "Coverage measured at build time by scripts/coverage_ledger.mjs. \"static but honest\": real coverage per metric, never faked.",
+  "metrics": {
+    "space_budget": {
+      "label": "Space budget",
+      "covered": 46,
+      "coveredInDossier": 46,
+      "total": 208,
+      "note": "Curated agency budgets (18) plus OECD GBARD (40) and Wikidata (3). Countries that do not publish a space budget are left honestly empty, never estimated."
+    },
+    "jurisdiction_score": {
+      "label": "Jurisdiction score",
+      "covered": 59,
+      "total": 208,
+      "note": "59 countries have a fully researched jurisdiction profile; a further 131 carry a skeleton tier profile (treaty, tax and FDI only, everything else an explicit gap). Scores are only computed once you set weights."
+    },
+    "ground_stations": {
+      "label": "Ground stations",
+      "covered": 126,
+      "coveredInDossier": 126,
+      "total": 208,
+      "note": "Curated agency and operator rosters completed by SatNOGS and Wikidata sited stations, counted from the resolved index the app itself reads. Lists principal stations, not every antenna; absence means none catalogued. This read 131 until 2026-08-19, when the ledger stopped replicating the merge and started reading its output: the old figure counted every country any raw file mentioned, with no dedupe and no per-country cap, so five of them were never shown to anyone."
+    },
+    "satellites_owner_state": {
+      "label": "Satellites (owner state)",
+      "covered": 86,
+      "total": 208,
+      "note": "93 owner states attributed from GCAT operational payloads (plus live CelesTrak at runtime). Multi-state operators (e.g. ESA) are bucketed separately, not collapsed into a country."
+    },
+    "astronauts": {
+      "label": "Astronauts",
+      "covered": 43,
+      "total": 208,
+      "note": "43 countries have a flown-astronaut roster. The rest have sent no nationals to space and show an honest empty roster."
+    },
+    "launch_sites": {
+      "label": "Launch sites",
+      "covered": 33,
+      "total": 208,
+      "note": "33 countries host a catalogued launch centre. Most countries operate no launch site and show none."
+    },
+    "space_agency": {
+      "label": "Space agency",
+      "covered": 101,
+      "total": 208,
+      "note": "101 countries hold a national body responsible for space, counted from the structured agency_kind field rather than from whether a name string is present. The remainder have none, or one that does not exist yet, and are labelled as such."
+    },
+    "national_strategy": {
+      "label": "National strategy",
+      "covered": 76,
+      "total": 208,
+      "note": "76 countries have a standalone published national space strategy; a further 51 embed it in broader policy. The rest are marked not applicable."
+    },
+    "un_treaty_status": {
+      "label": "UN treaty status",
+      "covered": 208,
+      "total": 208,
+      "note": "Per-country ratification status of the UN space treaties is recorded for all 208 dossier countries, sourced from UNOOSA."
+    },
+    "treaty_signatories": {
+      "label": "Treaty signatories",
+      "covered": 8,
+      "total": 8,
+      "note": "Full signatory lists are populated for 8 of 8 tracked instruments (the 5 UN space treaties from UNOOSA plus the Artemis Accords). The remaining instruments (MTCR, HCoC) carry per-country status in the dossier but no enumerated signatory list yet."
+    }
+  }
+}

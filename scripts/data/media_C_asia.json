@@ -1,0 +1,415 @@
+{
+  "region": "Asia (East / South / Central / SE)",
+  "compiled_from": "Reuters Institute Digital News Report + national broadcasters + BBC Monitoring + ITU DataHub",
+  "compiled_at": "2026-05",
+  "countries": {
+    "CHN": {
+      "public_broadcaster": { "name": "CCTV (China Central Television) / CMG", "reach_pct": null, "url": "https://www.cctv.com/" },
+      "top_newspapers": [
+        { "name": "People's Daily (Renmin Ribao)", "reach_pct": null },
+        { "name": "Reference News (Cankao Xiaoxi)", "reach_pct": null },
+        { "name": "Global Times (Huanqiu Shibao)", "reach_pct": null }
+      ],
+      "dominant_social_platform": "WeChat",
+      "mobile_penetration_pct": 122,
+      "note": "Western platforms are blocked by the Great Firewall; WeChat, Weibo and Douyin are the main domestic news vectors. Reuters Institute does not cover China.",
+      "confidence": "moderate"
+    },
+    "KOR": {
+      "public_broadcaster": { "name": "KBS (Korean Broadcasting System)", "reach_pct": 35, "url": "https://www.kbs.co.kr/" },
+      "top_newspapers": [
+        { "name": "Chosun Ilbo", "reach_pct": 12 },
+        { "name": "JoongAng Ilbo", "reach_pct": 10 },
+        { "name": "Dong-A Ilbo", "reach_pct": 9 }
+      ],
+      "dominant_social_platform": "KakaoTalk + Naver",
+      "mobile_penetration_pct": 141,
+      "note": "Naver dominates as a news portal and KakaoTalk for messaging; Reuters Institute notes very high portal dependence for news in South Korea.",
+      "confidence": "high"
+    },
+    "TWN": {
+      "public_broadcaster": { "name": "PTS (Public Television Service)", "reach_pct": 14, "url": "https://www.pts.org.tw/" },
+      "top_newspapers": [
+        { "name": "Liberty Times (Ziyou Shibao)", "reach_pct": 18 },
+        { "name": "Apple Daily / United Daily News", "reach_pct": 14 },
+        { "name": "China Times", "reach_pct": 10 }
+      ],
+      "dominant_social_platform": "LINE + Facebook",
+      "mobile_penetration_pct": 124,
+      "note": "Reuters Institute reports LINE as the leading messaging app and Facebook as the leading social platform for news in Taiwan.",
+      "confidence": "high"
+    },
+    "HKG": {
+      "public_broadcaster": { "name": "RTHK (Radio Television Hong Kong)", "reach_pct": 22, "url": "https://www.rthk.hk/" },
+      "top_newspapers": [
+        { "name": "Oriental Daily News", "reach_pct": 16 },
+        { "name": "Ming Pao", "reach_pct": 14 },
+        { "name": "South China Morning Post", "reach_pct": 11 }
+      ],
+      "dominant_social_platform": "WhatsApp + Facebook",
+      "mobile_penetration_pct": 320,
+      "note": "Reuters Institute notes WhatsApp leads messaging and Facebook leads social for news; press freedom has contracted sharply since 2020.",
+      "confidence": "high"
+    },
+    "MNG": {
+      "public_broadcaster": { "name": "MNB (Mongolian National Broadcaster)", "reach_pct": null, "url": "https://mnb.mn/" },
+      "top_newspapers": [
+        { "name": "Unuudur", "reach_pct": null },
+        { "name": "Udriin Sonin", "reach_pct": null },
+        { "name": "Zuunii Medee", "reach_pct": null }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 138,
+      "note": "Facebook is the dominant social and news platform per BBC Monitoring; television remains the leading mass medium.",
+      "confidence": "moderate"
+    },
+    "PAK": {
+      "public_broadcaster": { "name": "PTV (Pakistan Television Corporation)", "reach_pct": null, "url": "https://www.ptv.com.pk/" },
+      "top_newspapers": [
+        { "name": "Jang", "reach_pct": null },
+        { "name": "Dawn", "reach_pct": null },
+        { "name": "Express", "reach_pct": null }
+      ],
+      "dominant_social_platform": "WhatsApp + Facebook",
+      "mobile_penetration_pct": 82,
+      "note": "Geo News and ARY dominate the private TV market; X/Twitter has faced repeated blocks since 2024 (BBC Monitoring).",
+      "confidence": "moderate"
+    },
+    "BGD": {
+      "public_broadcaster": { "name": "BTV (Bangladesh Television)", "reach_pct": null, "url": "https://www.btv.gov.bd/" },
+      "top_newspapers": [
+        { "name": "Prothom Alo", "reach_pct": null },
+        { "name": "Bangladesh Pratidin", "reach_pct": null },
+        { "name": "The Daily Star", "reach_pct": null }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 109,
+      "note": "Facebook is the leading social and news platform; the Digital Security Act has been used against journalists (BBC Monitoring).",
+      "confidence": "moderate"
+    },
+    "LKA": {
+      "public_broadcaster": { "name": "SLRC (Sri Lanka Rupavahini Corporation)", "reach_pct": null, "url": "https://www.rupavahini.lk/" },
+      "top_newspapers": [
+        { "name": "Daily Mirror", "reach_pct": null },
+        { "name": "Lankadeepa", "reach_pct": null },
+        { "name": "Daily News", "reach_pct": null }
+      ],
+      "dominant_social_platform": "Facebook + WhatsApp",
+      "mobile_penetration_pct": 132,
+      "note": "Facebook is the leading social platform; the state imposed a national social media block during the 2022 unrest (BBC Monitoring).",
+      "confidence": "moderate"
+    },
+    "NPL": {
+      "public_broadcaster": { "name": "Nepal Television (NTV)", "reach_pct": null, "url": "https://www.nepaltelevision.com.np/" },
+      "top_newspapers": [
+        { "name": "Kantipur", "reach_pct": null },
+        { "name": "Nagarik", "reach_pct": null },
+        { "name": "The Kathmandu Post", "reach_pct": null }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 118,
+      "note": "Facebook dominates social use; TikTok was banned in late 2023 then reinstated in 2024 (BBC Monitoring).",
+      "confidence": "moderate"
+    },
+    "KAZ": {
+      "public_broadcaster": { "name": "Khabar Agency / Qazaqstan TV", "reach_pct": null, "url": "https://khabar.kz/" },
+      "top_newspapers": [
+        { "name": "Egemen Qazaqstan", "reach_pct": null },
+        { "name": "Kazakhstanskaya Pravda", "reach_pct": null },
+        { "name": "Vremya", "reach_pct": null }
+      ],
+      "dominant_social_platform": "WhatsApp + Instagram",
+      "mobile_penetration_pct": 137,
+      "note": "Russian-language media retains a strong footprint; the state owns or controls most major broadcasters (BBC Monitoring).",
+      "confidence": "moderate"
+    },
+    "UZB": {
+      "public_broadcaster": { "name": "NTRC (National TV and Radio Company of Uzbekistan)", "reach_pct": null, "url": "https://mtrk.uz/" },
+      "top_newspapers": [
+        { "name": "Xalq Sozi", "reach_pct": null },
+        { "name": "Pravda Vostoka", "reach_pct": null },
+        { "name": "Narodnoe Slovo", "reach_pct": null }
+      ],
+      "dominant_social_platform": "Telegram",
+      "mobile_penetration_pct": 105,
+      "note": "Telegram is the leading platform for news and chat; broadcast media remains state-controlled despite limited liberalisation since 2017 (BBC Monitoring).",
+      "confidence": "moderate"
+    },
+    "AFG": {
+      "public_broadcaster": { "name": "RTA (Radio Television Afghanistan)", "reach_pct": null, "url": "https://www.rta.org.af/" },
+      "top_newspapers": [
+        { "name": "Hewad", "reach_pct": null },
+        { "name": "Anis", "reach_pct": null },
+        { "name": "Islah", "reach_pct": null }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 56,
+      "note": "Since the 2021 Taliban takeover, RTA broadcasts under Islamic Emirate control and most independent outlets have closed or relocated (BBC Monitoring).",
+      "confidence": "limited"
+    },
+    "BTN": {
+      "public_broadcaster": { "name": "BBS (Bhutan Broadcasting Service)", "reach_pct": null, "url": "https://www.bbs.bt/" },
+      "top_newspapers": [
+        { "name": "Kuensel", "reach_pct": null },
+        { "name": "The Bhutanese", "reach_pct": null },
+        { "name": "Bhutan Times", "reach_pct": null }
+      ],
+      "dominant_social_platform": "Facebook + WeChat",
+      "mobile_penetration_pct": 95,
+      "note": "Kuensel is the national paper of record; television only arrived in 1999 and the print market is very small (BBC Monitoring).",
+      "confidence": "moderate"
+    },
+    "MDV": {
+      "public_broadcaster": { "name": "PSM (Public Service Media)", "reach_pct": null, "url": "https://psm.mv/" },
+      "top_newspapers": [
+        { "name": "Haveeru Daily", "reach_pct": null },
+        { "name": "Miadhu", "reach_pct": null },
+        { "name": "Mihaaru", "reach_pct": null }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 145,
+      "note": "Small media market dominated by online outlets; PSM operates TV Maldives and Voice of Maldives (BBC Monitoring).",
+      "confidence": "moderate"
+    },
+    "PRK": {
+      "public_broadcaster": { "name": "KCTV (Korean Central Television)", "reach_pct": null, "url": "http://www.kcna.kp/" },
+      "top_newspapers": [
+        { "name": "Rodong Sinmun", "reach_pct": null },
+        { "name": "Minju Choson", "reach_pct": null },
+        { "name": "Pyongyang Times", "reach_pct": null }
+      ],
+      "dominant_social_platform": "Kwangmyong (domestic intranet)",
+      "mobile_penetration_pct": 19,
+      "note": "All media is state-controlled; access to the global internet is restricted to a tiny elite, ordinary users have only the Kwangmyong intranet (BBC Monitoring).",
+      "confidence": "limited"
+    },
+    "KGZ": {
+      "public_broadcaster": { "name": "KTRK (Kyrgyz Public Broadcasting Corporation)", "reach_pct": null, "url": "https://www.ktrk.kg/" },
+      "top_newspapers": [
+        { "name": "Vecherniy Bishkek", "reach_pct": null },
+        { "name": "Kyrgyz Tuusu", "reach_pct": null },
+        { "name": "Slovo Kyrgyzstana", "reach_pct": null }
+      ],
+      "dominant_social_platform": "WhatsApp + Instagram",
+      "mobile_penetration_pct": 132,
+      "note": "Kyrgyzstan retains relatively pluralist media for the region though independent outlets such as Kloop and Azattyk have faced pressure (BBC Monitoring).",
+      "confidence": "moderate"
+    },
+    "TJK": {
+      "public_broadcaster": { "name": "Teleradiocom Tajikistan", "reach_pct": null, "url": "https://tv.tj/" },
+      "top_newspapers": [
+        { "name": "Jumhuriyat", "reach_pct": null },
+        { "name": "Sadoi Mardum", "reach_pct": null },
+        { "name": "Asia-Plus", "reach_pct": null }
+      ],
+      "dominant_social_platform": "Odnoklassniki + WhatsApp",
+      "mobile_penetration_pct": 116,
+      "note": "Broadcast media is dominated by the state; access to Facebook, YouTube and independent news sites has been repeatedly restricted (BBC Monitoring).",
+      "confidence": "moderate"
+    },
+    "TKM": {
+      "public_broadcaster": { "name": "Turkmenistan State TV and Radio", "reach_pct": null, "url": "https://tdh.gov.tm/" },
+      "top_newspapers": [
+        { "name": "Neytralny Turkmenistan", "reach_pct": null },
+        { "name": "Turkmenistan", "reach_pct": null },
+        { "name": "Watan", "reach_pct": null }
+      ],
+      "dominant_social_platform": "IMO (state-tolerated)",
+      "mobile_penetration_pct": 159,
+      "note": "One of the world's most closed media environments; VPN use is criminalised and most global platforms are blocked (RSF; BBC Monitoring).",
+      "confidence": "limited"
+    },
+    "GEO": {
+      "public_broadcaster": { "name": "GPB (Georgian Public Broadcaster)", "reach_pct": null, "url": "https://1tv.ge/" },
+      "top_newspapers": [
+        { "name": "Rezonansi", "reach_pct": null },
+        { "name": "Kviris Palitra", "reach_pct": null },
+        { "name": "24 Saati", "reach_pct": null }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 142,
+      "note": "Television remains the dominant news medium; Facebook is the leading social platform per BBC Monitoring.",
+      "confidence": "moderate"
+    },
+    "ARM": {
+      "public_broadcaster": { "name": "Public Television of Armenia (H1)", "reach_pct": null, "url": "https://www.1tv.am/" },
+      "top_newspapers": [
+        { "name": "Haykakan Zhamanak", "reach_pct": null },
+        { "name": "Aravot", "reach_pct": null },
+        { "name": "Hraparak", "reach_pct": null }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 134,
+      "note": "Facebook is the leading social platform and a key channel for political news (BBC Monitoring).",
+      "confidence": "moderate"
+    },
+    "AZE": {
+      "public_broadcaster": { "name": "AzTV / Ictimai TV", "reach_pct": null, "url": "https://aztv.az/" },
+      "top_newspapers": [
+        { "name": "Azerbaycan", "reach_pct": null },
+        { "name": "Khalg Gazeti", "reach_pct": null },
+        { "name": "Yeni Musavat", "reach_pct": null }
+      ],
+      "dominant_social_platform": "Facebook + Instagram",
+      "mobile_penetration_pct": 107,
+      "note": "Most major broadcasters are state-aligned; independent outlets such as Abzas Media have faced prosecutions in 2023-24 (BBC Monitoring).",
+      "confidence": "moderate"
+    },
+    "IDN": {
+      "public_broadcaster": { "name": "TVRI (Televisi Republik Indonesia)", "reach_pct": 8, "url": "https://www.tvri.go.id/" },
+      "top_newspapers": [
+        { "name": "Kompas", "reach_pct": 14 },
+        { "name": "Jawa Pos", "reach_pct": 9 },
+        { "name": "Tribun Network", "reach_pct": 8 }
+      ],
+      "dominant_social_platform": "WhatsApp + Facebook",
+      "mobile_penetration_pct": 128,
+      "note": "Reuters Institute reports WhatsApp as the leading messaging platform for news; private conglomerates dominate TV.",
+      "confidence": "high"
+    },
+    "MYS": {
+      "public_broadcaster": { "name": "RTM (Radio Televisyen Malaysia)", "reach_pct": 18, "url": "https://www.rtm.gov.my/" },
+      "top_newspapers": [
+        { "name": "Harian Metro", "reach_pct": 17 },
+        { "name": "The Star", "reach_pct": 13 },
+        { "name": "Berita Harian", "reach_pct": 11 }
+      ],
+      "dominant_social_platform": "WhatsApp + Facebook",
+      "mobile_penetration_pct": 140,
+      "note": "Reuters Institute reports WhatsApp dominant for messaging and Facebook for social news consumption.",
+      "confidence": "high"
+    },
+    "PHL": {
+      "public_broadcaster": { "name": "PTV (People's Television Network)", "reach_pct": 6, "url": "https://www.ptvnews.ph/" },
+      "top_newspapers": [
+        { "name": "Manila Bulletin", "reach_pct": 12 },
+        { "name": "Philippine Daily Inquirer", "reach_pct": 11 },
+        { "name": "The Philippine Star", "reach_pct": 8 }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 144,
+      "note": "Facebook is effectively the internet for many Filipinos; Free Basics deals make it the dominant news vector. Reuters Institute reports the highest Facebook news-source share globally.",
+      "confidence": "high"
+    },
+    "SGP": {
+      "public_broadcaster": { "name": "Mediacorp", "reach_pct": 38, "url": "https://www.mediacorp.sg/" },
+      "top_newspapers": [
+        { "name": "The Straits Times", "reach_pct": 35 },
+        { "name": "Lianhe Zaobao", "reach_pct": 18 },
+        { "name": "Today (online)", "reach_pct": 14 }
+      ],
+      "dominant_social_platform": "WhatsApp + Facebook",
+      "mobile_penetration_pct": 156,
+      "note": "Reuters Institute notes high reliance on WhatsApp groups and Mediacorp/SPH duopoly dominates news; new POFMA law shapes online speech.",
+      "confidence": "high"
+    },
+    "THA": {
+      "public_broadcaster": { "name": "Thai PBS", "reach_pct": 24, "url": "https://www.thaipbs.or.th/" },
+      "top_newspapers": [
+        { "name": "Thairath", "reach_pct": 22 },
+        { "name": "Khaosod", "reach_pct": 13 },
+        { "name": "Daily News", "reach_pct": 10 }
+      ],
+      "dominant_social_platform": "LINE + Facebook",
+      "mobile_penetration_pct": 168,
+      "note": "Reuters Institute notes LINE is the leading messaging platform and Facebook leads for social news in Thailand.",
+      "confidence": "high"
+    },
+    "VNM": {
+      "public_broadcaster": { "name": "VTV (Vietnam Television)", "reach_pct": null, "url": "https://vtv.vn/" },
+      "top_newspapers": [
+        { "name": "Tuoi Tre", "reach_pct": null },
+        { "name": "Thanh Nien", "reach_pct": null },
+        { "name": "Nhan Dan", "reach_pct": null }
+      ],
+      "dominant_social_platform": "Zalo + Facebook",
+      "mobile_penetration_pct": 134,
+      "note": "Zalo is the leading domestic messenger and Facebook the leading social platform; all media operates under Communist Party oversight (BBC Monitoring).",
+      "confidence": "moderate"
+    },
+    "BRN": {
+      "public_broadcaster": { "name": "RTB (Radio Television Brunei)", "reach_pct": null, "url": "https://www.rtb.gov.bn/" },
+      "top_newspapers": [
+        { "name": "Borneo Bulletin", "reach_pct": null },
+        { "name": "Media Permata", "reach_pct": null },
+        { "name": "The Brunei Times (defunct print, online)", "reach_pct": null }
+      ],
+      "dominant_social_platform": "WhatsApp + Instagram",
+      "mobile_penetration_pct": 129,
+      "note": "Small, government-aligned market; sharia-influenced sedition laws constrain reporting (BBC Monitoring).",
+      "confidence": "moderate"
+    },
+    "KHM": {
+      "public_broadcaster": { "name": "TVK (National Television of Kampuchea)", "reach_pct": null, "url": "https://tvk.gov.kh/" },
+      "top_newspapers": [
+        { "name": "Rasmei Kampuchea", "reach_pct": null },
+        { "name": "Koh Santepheap", "reach_pct": null },
+        { "name": "The Phnom Penh Post", "reach_pct": null }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 117,
+      "note": "Facebook is the dominant news vector; major independent outlets such as Voice of Democracy were forced to close in 2023 (BBC Monitoring).",
+      "confidence": "moderate"
+    },
+    "LAO": {
+      "public_broadcaster": { "name": "LNTV (Lao National Television)", "reach_pct": null, "url": "https://www.lntv.gov.la/" },
+      "top_newspapers": [
+        { "name": "Vientiane Times", "reach_pct": null },
+        { "name": "Pasaxon", "reach_pct": null },
+        { "name": "Lao Phatthana", "reach_pct": null }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 68,
+      "note": "All media operates under Lao People's Revolutionary Party control; Facebook is the main platform for unofficial discussion (BBC Monitoring).",
+      "confidence": "moderate"
+    },
+    "MMR": {
+      "public_broadcaster": { "name": "MRTV (Myanma Radio and Television)", "reach_pct": null, "url": "https://www.mrtv.gov.mm/" },
+      "top_newspapers": [
+        { "name": "Myanma Alinn", "reach_pct": null },
+        { "name": "Kyemon", "reach_pct": null },
+        { "name": "The Global New Light of Myanmar", "reach_pct": null }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 109,
+      "note": "Since the 2021 coup most independent outlets operate in exile or underground; Facebook remains widely used despite restrictions and a 2024 VPN crackdown (BBC Monitoring).",
+      "confidence": "limited"
+    },
+    "TLS": {
+      "public_broadcaster": { "name": "RTTL (Radio e Televisao de Timor-Leste)", "reach_pct": null, "url": "https://www.rttlep.tl/" },
+      "top_newspapers": [
+        { "name": "Timor Post", "reach_pct": null },
+        { "name": "Suara Timor Lorosae", "reach_pct": null },
+        { "name": "Diario Nacional", "reach_pct": null }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 102,
+      "note": "Radio remains the main mass medium given limited TV reach outside Dili; Facebook is the dominant social platform (BBC Monitoring).",
+      "confidence": "moderate"
+    },
+    "JPN": {
+      "public_broadcaster": { "name": "NHK (Nippon Hoso Kyokai)", "reach_pct": 38, "url": "https://www.nhk.or.jp/" },
+      "top_newspapers": [
+        { "name": "Yomiuri Shimbun", "reach_pct": 17 },
+        { "name": "Asahi Shimbun", "reach_pct": 12 },
+        { "name": "Mainichi Shimbun", "reach_pct": 7 }
+      ],
+      "dominant_social_platform": "LINE",
+      "mobile_penetration_pct": 161,
+      "note": "Reuters Institute notes LINE is by far the leading messaging app for news; Yahoo! News portal also dominates aggregation.",
+      "confidence": "high"
+    },
+    "IND": {
+      "public_broadcaster": { "name": "Doordarshan (Prasar Bharati)", "reach_pct": 18, "url": "https://prasarbharati.gov.in/" },
+      "top_newspapers": [
+        { "name": "Dainik Bhaskar", "reach_pct": 16 },
+        { "name": "Dainik Jagran", "reach_pct": 15 },
+        { "name": "The Times of India", "reach_pct": 13 }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 82,
+      "note": "Reuters Institute reports WhatsApp as the single most important news platform; forwarded messages are a primary news vector.",
+      "confidence": "high"
+    }
+  }
+}

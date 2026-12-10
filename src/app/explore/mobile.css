@@ -1,0 +1,1244 @@
+/* ===================================================================
+   The workspace on a phone.
+
+   Everything the mobile layout needs lives in this one file rather than
+   scattered through the fourteen thousand lines of explore.css, so the
+   phone shell can be read, checked and changed as a whole. It is imported
+   AFTER explore.css, which is what lets it re-state a property at equal
+   specificity and win.
+
+   The shape it builds:
+
+       topbar                 fixed, 52px
+       map                    everything between the bars
+       map chrome             sits on the map, above the sheet
+       sheet                  the open window, full bleed, snapped
+       pill dock              the folded windows, in a row
+       tab bar                the six tools, always there
+
+   One idea carries the whole thing: on a desktop the workspace is a
+   surface you arrange, on a phone it is a stack you move through. Nothing
+   floats at a remembered x and y, nothing overlaps anything else, and the
+   way back is always visible.
+
+   ── The zoom caveat, which is load bearing ──────────────────────────
+   globals.css sets `html { zoom: 0.9 }`. Viewport units are resolved in
+   the unzoomed viewport and THEN scaled by the zoom, so `100vw` inside
+   the document paints at 90% of the screen. That is exactly why the
+   earlier `width: 100vw !important` sheet rule rendered 351px wide on a
+   390px phone and left a strip of globe down the right hand side. body
+   already compensates with `calc(100dvh / 0.9)`; the tokens below do the
+   same for both axes so no rule in this file has to remember.
+
+   ── The breakpoint ──────────────────────────────────────────────────
+   Narrow, OR short and not wide. The second clause is for a phone held
+   sideways: about 844 by 390, which sails past a width only breakpoint and
+   then has 390px of height to fit a floating window model that assumes it
+   can park a 600px panel under a top bar. It is bounded by width so a
+   genuinely wide desktop window that happens to be short keeps the layout
+   it was designed for.
+
+   This expression is duplicated in `lib/useCompactShell.ts`, because the
+   component tree and the stylesheet both decide this layout and they must
+   never disagree. Change one, change the other.
+   =================================================================== */
+
+@media (max-width: 767px), (max-height: 450px) and (max-width: 1024px) {
+
+  /* ── Viewport tokens ─────────────────────────────────────────────
+     Declared on :root, not on .ws, because the consent banner renders in
+     the root layout as a sibling of the workspace and still has to know
+     where the tab bar ends. */
+  :root {
+    --zoom: 0.9;
+    /* True screen width and height, in the units this document draws in. */
+    --vw: calc(100vw / 0.9);
+    --vh: calc(100dvh / 0.9);
+    /* The home indicator, likewise corrected. */
+    --sab: calc(env(safe-area-inset-bottom, 0px) / 0.9);
+
+    /* --ws-topbar-h is declared in explore.css, on :root, and is the
+       same 56px here. It used to be 52 in this file and 56 there, and the
+       2D map's top edge was a third number again (a literal 72), which is
+       what painted a dead band of sky under the header. One number. */
+    --ws-tabbar-h: calc(62px + var(--sab));
+    --ws-dock-h: 0px;
+
+    /* The minimum touch target, written in the units this document draws
+       in. Every length in this file is a CSS px inside a document at
+       `zoom: 0.9`, so it paints at nine tenths of its stated size: a
+       button declared 30px tall measured 27px on the glass, under every
+       published minimum. Dividing by the zoom states the intent once and
+       keeps the arithmetic out of the individual rules. */
+    --tap: calc(44px / 0.9);
+
+    /* Where the sheet's bottom edge sits: clear of the tab bar and of the
+       pill dock when there is one. */
+    --ws-sheet-floor: calc(var(--ws-tabbar-h) + var(--ws-dock-h));
+    --ws-sheet-half: calc(var(--vh) * 0.44);
+    --ws-sheet-full: calc(var(--vh) - var(--ws-topbar-h) - var(--ws-sheet-floor) - 8px);
+  }
+
+  /* The dock claims height only when a window is actually folded into it.
+     :has keeps that in CSS so the sheet, the map chrome and the dock never
+     need a shared JS measurement to stay in step. */
+  :root:has(#ws-dock > *) { --ws-dock-h: 46px; }
+
+  /* How much of the screen the open sheet is eating, so the map chrome
+     can sit on top of it rather than behind it. Derived from the same
+     tokens the sheet's own height comes from, which is why this is CSS
+     and not a measured value written from JS: one source of truth, and
+     it can never lag a frame behind the thing it is describing.
+
+     Source order IS the priority here. A taller sheet later in the list
+     overrides a shorter one earlier, so when a country dossier is open
+     over the country list the chrome clears the dossier. */
+  :root { --ws-open-sheet-h: 0px; }
+  :root:has(.ws-fw[data-sheet='peek'])  { --ws-open-sheet-h: 58px; }
+  :root:has(.ws-fw[data-sheet='half'])  { --ws-open-sheet-h: var(--ws-sheet-half); }
+  :root:has(.ws-fw[data-sheet='full'])  { --ws-open-sheet-h: var(--ws-sheet-full); }
+  :root:has(.ws-panel-shell[data-side='right']) { --ws-open-sheet-h: var(--ws-sheet-full); }
+  :root:has(.ws-panel-shell[data-sheet='half']) { --ws-open-sheet-h: var(--ws-sheet-half); }
+
+  /* ── Top bar ─────────────────────────────────────────────────── */
+  .ws-topbar {
+    height: var(--ws-topbar-h);
+    padding: 0 10px;
+  }
+  .ws-topbar-right { gap: 4px; }
+
+  /* ── The six tools, as a tab bar ─────────────────────────────── */
+  .ws-tabbar {
+    position: fixed;
+    left: 0; right: 0; bottom: 0;
+    height: var(--ws-tabbar-h);
+    padding-bottom: var(--sab);
+    /* Above the sheets (22), the dossier (25) and Ask (36), because the
+       way out of a tool must never be underneath the tool. */
+    z-index: 40;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    align-items: stretch;
+    background: var(--glass-2);
+    backdrop-filter: blur(22px) saturate(1.4);
+    -webkit-backdrop-filter: blur(22px) saturate(1.4);
+    border-top: 1px solid var(--line);
+    box-shadow: 0 -6px 24px -18px rgba(38,28,74,0.5);
+  }
+  .ws-tab {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    min-width: 0;
+    padding: 6px 2px 5px;
+    border: 0;
+    background: transparent;
+    color: var(--ink-dim);
+    font-family: var(--sans);
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+    transition: color 160ms ease;
+  }
+  .ws-tab-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px; height: 24px;
+    border-radius: 8px;
+    transition: background 160ms ease, color 160ms ease;
+  }
+  .ws-tab-label {
+    max-width: 100%;
+    font-size: 9.5px;
+    font-weight: 600;
+    letter-spacing: 0.005em;
+    line-height: 1.1;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .ws-tab[data-on] { color: var(--gold); }
+  .ws-tab[data-on] .ws-tab-icon {
+    background: color-mix(in srgb, var(--gold) 13%, transparent);
+  }
+  .ws-tab:focus-visible {
+    outline: 2px solid var(--gold);
+    outline-offset: -3px;
+    border-radius: 8px;
+  }
+
+  /* ── The pill dock ───────────────────────────────────────────── */
+  .ws-dock {
+    position: fixed;
+    left: 0; right: 0;
+    bottom: var(--ws-tabbar-h);
+    z-index: 39;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    padding: 0 10px;
+    height: var(--ws-dock-h);
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none;
+    pointer-events: none;
+  }
+  .ws-dock::-webkit-scrollbar { display: none; }
+  .ws-dock > * { pointer-events: auto; }
+  .ws-dock:empty { display: none; }
+
+  /* A docked pill is a flex item, so every inline left/right/top the
+     desktop component writes for its draggable resting position has to
+     go. Without this the two Briefing pills landed on the same pixel. */
+  .ws-fw-reopener.is-docked {
+    position: static !important;
+    left: auto !important; right: auto !important; top: auto !important;
+    flex: 0 0 auto;
+    max-width: 62%;
+    height: 34px;
+  }
+  .ws-fw-reopener.is-docked .ws-fw-reopener-label {
+    display: inline;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  /* ── Sheets ──────────────────────────────────────────────────────
+     Every floating window docks to the bottom edge, spans the width and
+     takes one of three heights. The component withholds its inline
+     geometry on this breakpoint (see FloatingWindow), so nothing here is
+     fighting an inline style; the !important flags are aimed at the
+     older max-width 600px block in explore.css, which set a 100vw width
+     that the zoom made too narrow. */
+  .ws-fw {
+    position: fixed;
+    left: 0 !important;
+    right: 0 !important;
+    top: auto !important;
+    bottom: var(--ws-sheet-floor) !important;
+    /* width auto with both edges pinned is the only form immune to the
+       zoom, because it never names a viewport unit. */
+    width: auto !important;
+    max-width: none !important;
+    border-radius: 18px 18px 0 0 !important;
+    border-left: 0 !important;
+    border-right: 0 !important;
+    border-bottom: 0 !important;
+    box-shadow: 0 -10px 34px -14px rgba(38,28,74,0.34);
+    animation: ws-sheet-rise 300ms cubic-bezier(0.16,1,0.3,1) both;
+    transition: height 260ms cubic-bezier(0.32,0,0.2,1);
+    /* Opaque, not glass. Sheets stack on a phone (a dossier opens over the
+       list it came from) and glass at 0.84 let the list read straight
+       through the dossier's empty regions, two sets of country names in
+       the same place. It also drops a full-screen backdrop-filter that a
+       phone GPU was repainting behind a scrolling list. */
+    background: var(--panel);
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+  .ws-fw[data-sheet='half'] {
+    height: var(--ws-sheet-half) !important;
+    max-height: var(--ws-sheet-half) !important;
+  }
+  .ws-fw[data-sheet='full'] {
+    height: var(--ws-sheet-full) !important;
+    max-height: var(--ws-sheet-full) !important;
+  }
+  .ws-fw[data-sheet='peek'] {
+    height: auto !important;
+    max-height: none !important;
+  }
+
+  /* The grab handle. Sized as a real target rather than a hairline, and
+     the bar inside it is the part you see. */
+  /* The grab handle. Taller than the bar it draws, because the bar is the
+     thing you see and the button is the thing you hit. */
+  .ws-fw-grip {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 26px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    cursor: grab;
+    touch-action: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .ws-fw-grip-bar {
+    display: block;
+    width: 44px; height: 5px;
+    border-radius: 999px;
+    background: color-mix(in srgb, var(--ink) 24%, transparent);
+  }
+  /* While a pull is live the sheet follows the finger, so it must not also
+     be easing toward a height. Both the sheet and the desktop window use
+     data-dragging for this; the sheet sets it to its own value. */
+  .ws-fw[data-dragging='sheet'] { transition: none !important; }
+  .ws-fw-grip:focus-visible { outline: 2px solid var(--gold); outline-offset: -2px; }
+
+  /* The title bar is no longer a thing you drag sideways, so it stops
+     advertising that it is. */
+  .ws-fw-bar {
+    cursor: default;
+    padding: 2px 10px 8px 14px;
+    touch-action: none;
+  }
+  .ws-fw-bar:active { cursor: default; }
+  .ws-fw-resize,
+  .ws-fw-resize-n, .ws-fw-resize-s, .ws-fw-resize-e, .ws-fw-resize-w,
+  .ws-fw-resize-ne, .ws-fw-resize-nw, .ws-fw-resize-se, .ws-fw-resize-sw {
+    display: none !important;
+  }
+  /* The sheet's controls, made visible.
+     They were a 12px glyph in a muted grey inside a 44px button, which is a
+     correct target you cannot see: closing a full height sheet read as
+     something the layout did not offer. The target keeps its size, the glyph
+     grows, the colour goes to full strength and each one gets a plate so it
+     reads as a control rather than as a mark on the header. */
+  .ws-fw-btn,
+  .ws-atlas-back-btn {
+    width: var(--tap);
+    height: var(--tap);
+    color: var(--ink);
+    background: var(--panel-2);
+    border: 1px solid var(--line-soft);
+    border-radius: 12px;
+  }
+  /* Back is not close. They were the same plate at the same size in the
+     same row, so the reversible action and the destructive one were told
+     apart only by the glyph inside them. Back keeps the round shape the
+     rest of the app now uses for going back, and carries the accent. */
+  .ws-atlas-back-btn {
+    border-radius: 999px;
+    color: var(--gold);
+    border-color: color-mix(in srgb, var(--gold) 30%, transparent);
+    background: color-mix(in srgb, var(--gold) 9%, transparent);
+  }
+  .ws-fw-btn svg,
+  .ws-atlas-back-btn svg { width: 17px; height: 17px; }
+  /* Closing is the one people hunt for, so it says so in its own colour. */
+  .ws-fw-btn-close {
+    color: var(--ink);
+    background: color-mix(in srgb, var(--ink) 7%, transparent);
+    border-color: color-mix(in srgb, var(--ink) 14%, transparent);
+  }
+  .ws-fw-btn-close svg { stroke-width: 2.4; }
+  .ws-fw-actions { gap: 8px; }
+
+  /* Room under the last row so it is not sitting on the sheet's edge. */
+  .ws-fw-body { padding-bottom: 6px; }
+
+  /* The old phone rule pinned the jurisdiction pill to the top right
+     gutter, because that was the only place a floating pill could go
+     without landing on the rail. Pills live in the dock now. */
+  .ws-fw-reopener[data-fw-id='jurisdiction-sim'] {
+    top: auto !important;
+    right: auto !important;
+  }
+
+  /* ── The dossier, as a sheet ─────────────────────────────────────
+     DetailPanel is not a FloatingWindow, it is a PanelShell, but on a
+     phone it has to obey the same geometry or it lands on top of the
+     list it was opened from. It keeps its higher z so it covers that
+     list: opening a country reads as a push, closing it as a pop. */
+  .ws-panel-shell[data-side='right'] {
+    position: fixed;
+    left: 0; right: 0;
+    top: auto;
+    bottom: var(--ws-sheet-floor);
+    /* The drag offset the desktop shell remembers would slide the sheet
+       off the screen edge, and there is nothing to drag it back with. */
+    transform: none !important;
+    width: auto;
+    /* Sized by its content, capped at the full sheet. A fixed full height
+       left a short dossier (a country with no agency, no satellites and no
+       budget on record) with a third of the screen blank between its last
+       card and its footer, which reads as something that failed to load
+       rather than as a country with little to report. A long one still
+       fills the screen and scrolls inside. */
+    height: auto;
+    max-height: var(--ws-sheet-full);
+    z-index: 26;
+    animation: ws-sheet-rise 300ms cubic-bezier(0.16,1,0.3,1) both;
+  }
+  /* The panel inside the shell carries its own `width: min(520px, 100vw
+     - 24px)` from the desktop rules, and a width on the child beats the
+     parent's stretch: the dossier opened as a 329px column with a strip of
+     the list it came from still showing down the right hand side. It gives
+     up its own geometry here and takes the shell's. */
+  /* The grip sits above the panel, so the sheet's surface has to belong to
+     the shell rather than to the panel inside it · otherwise the handle
+     floats on the map with the card starting below it. */
+  .ws-panel-shell[data-side='right'] {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-left: 0;
+    border-right: 0;
+    border-bottom: 0;
+    border-radius: 18px 18px 0 0;
+    overflow: hidden;
+    box-shadow: 0 -10px 34px -14px rgba(38,28,74,0.34);
+  }
+  /* Two open heights, matching the tool sheets exactly. A pull below the
+     lower one closes the dossier rather than folding it · see PanelShell. */
+  .ws-panel-shell[data-side='right'][data-sheet='half'] {
+    max-height: var(--ws-sheet-half);
+  }
+  .ws-panel-shell[data-side='right'][data-dragging='sheet'] {
+    transition: none !important;
+  }
+  .ws-panel-shell[data-side='right'] > .ws-panel {
+    width: auto !important;
+    max-width: none !important;
+    top: auto !important;
+    right: auto !important;
+    left: auto !important;
+    max-height: 100% !important;
+    height: auto;
+    /* The shell above carries the surface now. */
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    /* The shell already rises. Two rise animations on nested boxes read as
+     * a stutter, and this one carries a 150ms delay that showed the sheet
+     * empty first. */
+    animation: none !important;
+  }
+  /* Collapse is a desktop idea. A sheet has a close button and a tab bar
+     underneath it, so folding it to a floating pill only adds a state
+     with no way back that is visible on screen. */
+  .ws-panel-collapse { display: none !important; }
+  /* The action cluster fades in on hover, which a touch screen has no
+     way to trigger, so it was permanently invisible. */
+  .ws-panel-btn {
+    opacity: 1 !important;
+    width: var(--tap);
+    height: var(--tap);
+    color: var(--ink);
+    background: var(--panel-2);
+    border: 1px solid var(--line-soft);
+    border-radius: 12px;
+  }
+  .ws-panel-btn svg { width: 17px; height: 17px; }
+  .ws-panel-close {
+    background: color-mix(in srgb, var(--ink) 7%, transparent);
+    border-color: color-mix(in srgb, var(--ink) 14%, transparent);
+  }
+  .ws-panel-close svg { stroke-width: 2.4; }
+  .ws-panel-actions { top: 6px; right: 6px; gap: 2px; }
+  /* On a sheet the grip owns the first 26px, so the corner cluster starts
+     below it rather than on top of it. The modal has no grip and keeps the
+     tighter offset. */
+  .ws-panel-shell[data-side='right'] .ws-panel-actions { top: 30px; }
+  .ws-panel-head { padding: 14px 108px 12px 16px; }
+
+  /* Reopeners for the dossier keep out of the corner the tab bar owns. */
+  .ws-reopener[data-side='right'] {
+    top: calc(var(--ws-topbar-h) + 8px) !important;
+    bottom: auto !important;
+  }
+
+  /* ── Map chrome ──────────────────────────────────────────────────
+     Anything that floats over the globe has to end above the sheet, not
+     behind it. All of these already anchor to the bottom of the viewport,
+     so they only need a new floor, expressed against the open sheet. */
+  .ws-globe-ctrl {
+    /* Above the sheet, and above whatever map chrome is already parked on
+       the sheet's top edge. Both the picker and the Earth observation
+       legend publish their own height, and calc reads a missing one as
+       zero, so this costs nothing when the map is bare. */
+    bottom: calc(
+      var(--ws-sheet-floor) + var(--ws-open-sheet-h, 0px)
+      + var(--ws-metricpick-h, 0px)
+      + var(--ws-eo-legend-h, 0px)
+      + var(--ws-legend-h, 0px)
+      /* The chrome above it clears the consent banner while that is up,
+         so this has to clear it too or the cluster lands back on the
+         Earth observation strip it was moved off. */
+      + var(--ws-consent-h, 0px)
+      + 16px
+    ) !important;
+    right: 10px;
+    transition: bottom 200ms cubic-bezier(0.32,0,0.2,1);
+  }
+  /* Hidden once the sheet is tall enough that there is no map left to
+     control. Keeping them would only park two dead buttons on the glass. */
+  /* Hidden only while a sheet is at FULL, so pulling one down to half
+     brings the map's controls back with the map.
+     Stated as a narrower condition rather than as a second rule turning
+     them back on: `display: revert` rolls a property back past the author
+     stylesheet entirely, so the zoom cluster returned as a plain block and
+     stacked its three buttons vertically down the side of the globe. */
+  :root:has(.ws-fw[data-sheet='full']) .ws-globe-ctrl,
+  :root:has(.ws-panel-shell[data-sheet='full']) .ws-globe-ctrl { display: none; }
+
+  .ws-spot-chip {
+    top: calc(var(--ws-topbar-h) + 8px);
+    max-width: calc(var(--vw) - 24px);
+  }
+
+  /* ── The Atlas metric picker ─────────────────────────────────────
+     On a desktop it floats at the foot of the map, which is right: it
+     paints the map. On a phone the sheet owns the foot of the screen, so
+     it moves to sit directly on top of the sheet, and it stops printing
+     its legend and its source line through the country list underneath.
+     It is the map's control, so it stays with the map. */
+  .atlas-pick {
+    left: 8px;
+    right: 8px;
+    bottom: calc(var(--ws-sheet-floor) + var(--ws-open-sheet-h, 0px) + 8px);
+    transform: none;
+    width: auto;
+    max-width: none;
+    align-items: stretch;
+    transition: bottom 200ms cubic-bezier(0.32,0,0.2,1);
+  }
+  :root:has(.ws-fw[data-sheet='full']) .atlas-pick,
+  :root:has(.ws-panel-shell[data-sheet='full']) .atlas-pick { display: none; }
+  /* One plate instead of three. The pill, the key and the citation are
+     three separately floating chips on a desktop, which is fine over a
+     wide map; stacked on a phone they cost about a third of the visible
+     globe and read as three unrelated things. Here they become one card:
+     the chips give up their own glass and the container takes it. */
+  .atlas-pick {
+    gap: 0;
+    padding: 8px 10px 9px;
+    border-radius: 14px;
+    background: var(--glass-2);
+    backdrop-filter: blur(18px) saturate(1.3);
+    -webkit-backdrop-filter: blur(18px) saturate(1.3);
+    border: 1px solid var(--line);
+    box-shadow: var(--shadow);
+  }
+  .atlas-pick-pill {
+    width: 100%;
+    /* Left aligned with the chevron pushed to the far edge. space-between
+       spread the metric name, the separator dot and the group name across
+       the whole card and left the dot stranded in open space. */
+    justify-content: flex-start;
+    gap: 6px;
+    background: transparent;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    border: 0;
+    box-shadow: none;
+    padding: 0 2px;
+  }
+  .atlas-pick-chev { margin-left: auto; }
+  .atlas-pick-legend {
+    width: 100%;
+    margin-top: 7px;
+    padding: 7px 2px 0;
+    gap: 10px;
+    background: transparent;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    border: 0;
+    border-top: 1px solid var(--line-soft);
+    border-radius: 0;
+    box-shadow: none;
+    /* Five tiers fit; a metric with longer band names does not, and a key
+       that silently loses its last band is worse than one that scrolls. */
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .atlas-pick-legend::-webkit-scrollbar { display: none; }
+  .atlas-pick-cat { flex: 0 0 auto; }
+  .atlas-pick-source {
+    width: 100%;
+    max-width: none;
+    margin-top: 6px;
+    padding: 0 2px;
+    background: none;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    border: 0;
+    text-align: left;
+    line-height: 1.35;
+  }
+  .atlas-pick-panel {
+    left: 0; right: 0;
+    width: auto;
+    max-width: none;
+    /* Two corrections, both from the panel being full width now.
+
+       It is centred on its pill with translateX(-50%), which is right for a
+       card narrower than the map and wrong for one that already spans it:
+       the panel was shifted half its own width to the left, with the metric
+       groups off the screen edge. Pinning both sides centres it already, and
+       the override has to come through the keyframe because the entrance
+       animation re-states the same translate and an animation outranks a
+       plain declaration.
+
+       And it opens upward from a control that sits just above the sheet, so
+       a fixed 56vh ran off the TOP of the screen. It takes the room that is
+       actually there: the screen, less the top bar, less everything parked
+       at the foot of it. */
+    transform: none;
+    animation-name: atlas-pick-rise-flat;
+    height: auto;
+    max-height: calc(
+      var(--vh) - var(--ws-topbar-h) - var(--ws-sheet-floor)
+      - var(--ws-open-sheet-h, 0px) - var(--ws-metricpick-h, 0px) - 22px
+    );
+  }
+  @keyframes atlas-pick-rise-flat {
+    from { opacity: 0; transform: translateY(8px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  /* Groups above metrics, not beside them. The desktop panel is two columns
+     with the group list fixed at 220px, which on a 374px card left about
+     150px for the metric names: every one of them broke across two lines and
+     its source line truncated to "UNOOSA...". The groups become a row of
+     chips that scrolls sideways and the metrics get the full width. */
+  .atlas-pick-panel {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto minmax(0, 1fr);
+  }
+  .atlas-pick-groups {
+    display: flex;
+    gap: 6px;
+    padding: 8px;
+    border-right: 0;
+    border-bottom: 1px solid var(--line-soft);
+    overflow-x: auto;
+    overflow-y: hidden;
+    scrollbar-width: none;
+  }
+  .atlas-pick-groups::-webkit-scrollbar { display: none; }
+  .atlas-pick-groups > li { flex: 0 0 auto; }
+  .atlas-pick-group {
+    width: auto;
+    gap: 6px;
+    padding: 8px 12px;
+    white-space: nowrap;
+    border: 1px solid var(--line-soft);
+    background: var(--panel);
+  }
+  .atlas-pick-group[data-active='true'] {
+    border-color: color-mix(in srgb, var(--gold) 45%, transparent);
+    background: color-mix(in srgb, var(--gold) 10%, transparent);
+  }
+  .atlas-pick-metrics { padding-bottom: 6px; }
+
+  /* The map's own controls have nothing to offer while the panel is over
+     the map, and both were painting on top of it. */
+  :root:has(.atlas-pick-panel) .ws-globe-ctrl,
+  :root:has(.atlas-pick-panel) .ws-ask { display: none; }
+  /* The reserve the list used to keep for the picker is no longer needed:
+     the picker is above the sheet, not over it. */
+  .ws-atlas-list,
+  .ws-jsim-scroll {
+    padding-bottom: 10px;
+    scroll-padding-bottom: 10px;
+  }
+
+  /* ── Compare, on touch ───────────────────────────────────────────
+     The desktop hint is a line of text because the gesture is a modifier
+     key. On touch it is a mode, so it has to look like something you can
+     press and show whether it is on. */
+  .ws-atlas-pickmode {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    align-self: flex-start;
+    min-height: 32px;
+    padding: 0 12px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: transparent;
+    font-family: var(--sans);
+    font-size: 11.5px;
+    font-weight: 600;
+    color: var(--ink-dim);
+    cursor: pointer;
+  }
+  .ws-atlas-pickmode[data-on] {
+    color: var(--gold);
+    border-color: color-mix(in srgb, var(--gold) 45%, transparent);
+    background: color-mix(in srgb, var(--gold) 10%, transparent);
+  }
+
+  /* ── The paint key ───────────────────────────────────────────────
+     Atlas carries its key inside the metric picker; every other painted
+     tool shows this stack instead. It was bottom centre and absolutely
+     positioned, so on a phone it printed its colour bands straight through
+     the pill dock and the tab bar. Same treatment as the rest of the map
+     chrome: fixed, above the sheet, and out of the way entirely once the
+     sheet is tall enough that there is no map left to key. */
+  .ws-legend-stack {
+    position: fixed;
+    left: 8px;
+    right: 8px;
+    transform: none;
+    align-items: stretch;
+    bottom: calc(var(--ws-sheet-floor) + var(--ws-open-sheet-h, 0px) + 8px);
+    z-index: 21;
+    transition: bottom 200ms cubic-bezier(0.32,0,0.2,1);
+  }
+  /* The chip is a 220px column of six stacked bands on a desktop, tucked
+     into a corner of a wide map. On a phone that column is a quarter of
+     the visible globe. It becomes one full width row instead, matching how
+     the Atlas picker prints its key, and scrolls sideways if a metric has
+     more bands than fit rather than dropping the last one. */
+  .ws-legend-chip {
+    width: 100%;
+    min-width: 0;
+    max-width: none;
+  }
+  .ws-legend-chip-title { margin-bottom: 5px; }
+  .ws-legend-chip-tiers {
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .ws-legend-chip-tiers::-webkit-scrollbar { display: none; }
+  .ws-legend-chip-tiers li { flex: 0 0 auto; gap: 5px; white-space: nowrap; }
+  :root:has(.ws-fw[data-sheet='full']) .ws-legend-stack,
+  :root:has(.ws-panel-shell[data-side='right']) .ws-legend-stack { display: none; }
+
+  /* ── Earth observation legend ────────────────────────────────────
+     Same treatment: it belongs to the map, so it rides above the sheet. */
+  .ws-eo-legend {
+    /* Fixed, not absolute. It is positioned inside the globe wrapper, a
+       subtree that opts out of the page zoom, so a bottom offset written
+       against the viewport was being measured against a box in a different
+       coordinate space: left 8 and right 8 resolved to a card 329px wide on
+       a 390px screen, short by a visible margin down the right hand side.
+       Fixed puts it in the same frame of reference as every other piece of
+       chrome in this file. */
+    position: fixed;
+    z-index: 21;
+    left: 8px;
+    right: 8px;
+    width: auto;
+    max-width: none;
+    /* The consent banner sits at `tab bar + 10px` on a phone, which is
+       this same spot, and it is on top. On a first visit the whole strip
+       was behind it: the layer name, the chevron that opens the picker
+       and the button that clears the overlay. `--ws-consent-h` is
+       published by the banner while it is open and reads as zero once it
+       is answered, so this costs nothing afterwards. */
+    bottom: calc(
+      var(--ws-sheet-floor) + var(--ws-open-sheet-h, 0px)
+      + var(--ws-consent-h, 0px) + 8px
+    );
+    transform: none;
+    /* The cap belongs to the content, not to the strip · see
+       .ws-eo-legend-body below. Nothing here may introduce an overflow
+       value other than visible: the layer picker and the date compare are
+       absolutely positioned ABOVE this box, and a scroll container clips
+       its absolutely positioned descendants. */
+    max-height: none;
+    overflow: visible;
+    /* One column, stated here rather than only in explore.css's 720px
+       block. The strip has ONE in-flow child now (the body), and this
+       file's breakpoint reaches 767px while that block stops at 720: in
+       the 47px between them the strip kept its three desktop columns and
+       its 540px floor, so the whole tool stacked itself into the first
+       column and left the other two empty. The two breakpoints have to
+       agree about this, and the compact shell is the one that decides. */
+    grid-template-columns: 1fr;
+    min-width: 0;
+    row-gap: 0;
+  }
+  /* The scrolling part. `46vh` was measured on the strip itself, which is
+     both the wrong element and the wrong unit: a `vh` inside a document at
+     `zoom: 0.9` paints at nine tenths of the height it names, so the cap
+     landed near 41% of the screen rather than 46%. `--vh` is the corrected
+     one, and it is the token every other height in this file uses. */
+  .ws-eo-legend-body {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+    max-height: calc(var(--vh) * 0.46);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+  /* The cards spaced themselves with a top margin because on a desktop
+     they are grid items on a row of their own. This is a column with a
+     gap, so the margin is a second helping of the same space. */
+  .ws-eo-legend-body > .ws-eo-fire,
+  .ws-eo-legend-body > .ws-eo-analyze { margin-top: 0; }
+  :root:has(.ws-fw[data-sheet='full']) .ws-eo-legend { display: none; }
+
+  /* ── The layer and date picker ───────────────────────────────────
+     Same shape as the Atlas metric picker, for the same reasons. The
+     desktop drawer is two columns with the categories fixed at 212px,
+     which on a 417px card leaves about 190px for layer names that run to
+     "Land surface temperature, night". The categories become a row of
+     chips that scrolls sideways and the layers get the full width.
+
+     Its edges are pinned rather than sized, and the entrance keyframe has
+     to be cancelled with them: the keyframe ends on `translate(-50%, 0)`
+     and is declared `both`, so a filled animation value would outrank a
+     plain `transform: none` and drag the panel half its own width off the
+     left edge. The swipe next to it carries the same note. */
+  .ws-eo-drawer,
+  .ws-eo-swipe {
+    /* Opaque, not glass · the same call the sheets make a few hundred
+       lines up. On a desktop this is a small card over a wide map and the
+       glass is the house look. At this width it spans the screen and
+       holds sixteen rows of small type, and 8% of the Earth printing
+       through a 10px caption is 8% too much. */
+    background: var(--panel);
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+  .ws-eo-drawer {
+    left: 0;
+    right: 0;
+    width: auto;
+    max-width: none;
+    transform: none;
+    animation-name: ws-eo-drawer-rise-flat;
+    /* The room that is actually there: the screen, less the top bar, less
+       the tab bar and any open sheet, less the strip it opens above. */
+    max-height: calc(
+      var(--vh) - var(--ws-topbar-h) - var(--ws-sheet-floor)
+      - var(--ws-open-sheet-h, 0px) - var(--ws-eo-legend-h, 0px)
+      - var(--ws-consent-h, 0px) - 22px
+    );
+  }
+  @keyframes ws-eo-drawer-rise-flat {
+    from { opacity: 0; transform: translateY(8px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+  /* No rail. On a wide panel the categories are a column beside the list
+     and they cost nothing; at this width they were a row of seven chips
+     about 900px long inside a 417px card, so the panel opened cut off at
+     both edges. The sticky headings in the list do the same job in the
+     space there is, and the list scrolls one way instead of two. */
+  .ws-eo-drawer-grid {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: minmax(0, 1fr);
+  }
+  .ws-eo-cats { display: none; }
+  /* Real targets. The layer row is the thing this panel exists to be
+     tapped on, and its three lines already clear 44px; this is the floor
+     for the shortest of them. */
+  .ws-eo-layer { min-height: var(--tap); }
+  .ws-eo-drawer-close,
+  .ws-eo-date-arrow { min-width: var(--tap); min-height: var(--tap); }
+  .ws-eo-date-input { min-height: var(--tap); }
+
+  /* The strip's own controls, measured on a 390px phone: the chevron that
+     opens this panel was 348 by 22, the link to the flat map 348 by 14,
+     Compare 107 by 25, and Clear overlay 31 square. They are the whole
+     control surface of the tool and every one of them was under every
+     published minimum. `--tap` is 44px corrected for the page zoom, which
+     is the only reason a rule here can say 44 and mean it. */
+  .ws-eo-head,
+  .ws-eo-tomap,
+  .ws-eo-compare-toggle { min-height: var(--tap); }
+  .ws-eo-legend-close,
+  .ws-eo-legend-link {
+    min-width: var(--tap);
+    min-height: var(--tap);
+  }
+  /* The head grows, so its rows need to breathe with it rather than
+     leaving the layer name floating in a taller box. */
+  .ws-eo-head { align-items: center; }
+  .ws-eo-compare-toggle { padding-inline: 12px; }
+  /* The map's own controls have nothing to offer while a full width panel
+     is over the map, and both were painting on top of it · the same rule
+     the Atlas picker carries. */
+  :root:has(.ws-eo-drawer) .ws-globe-ctrl,
+  :root:has(.ws-eo-drawer) .ws-ask,
+  :root:has(.ws-eo-swipe) .ws-globe-ctrl,
+  :root:has(.ws-eo-swipe) .ws-ask { display: none; }
+
+  /* The date compare, same treatment: full width, no viewport units, and
+     a stage that cannot grow past the room above the strip. */
+  .ws-eo-swipe {
+    max-height: calc(
+      var(--vh) - var(--ws-topbar-h) - var(--ws-sheet-floor)
+      - var(--ws-open-sheet-h, 0px) - var(--ws-eo-legend-h, 0px)
+      - var(--ws-consent-h, 0px) - 22px
+    );
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+
+  /* ══ Minimum targets ═══════════════════════════════════════════
+     Measured on a 390 by 844 phone, tool by tool, in painted pixels.
+     Every control below came in under every published minimum, and
+     several of them are the primary control of the tool they belong to:
+
+       zoom in / out / recentre        31 square
+       sources, help, settings         32x23, 18 square, 34 square
+       Ask                             36 square
+       sheet grip                      390x23
+       docked pill                     167x31
+       Atlas, pick a metric            356x22
+       Atlas, compare mode             136x29
+       search field (four tools)       323x18
+       country row                     390x40
+       Tracker orbit chips             31x21
+
+     `--tap` is 44px with the page zoom divided out, which is the only
+     reason a rule in this file can say 44 and mean 44 on the glass.
+
+     Two habits produced most of this. A control styled for a mouse was
+     never restated for a finger; and a field inside a padded box was
+     left at its text height, so the box looked like the target and the
+     18px input was the target. Both are fixed by saying the size once,
+     in the units the screen actually uses. */
+
+  /* Map chrome. */
+  .ws-gc-btn { width: var(--tap); height: var(--tap); }
+  /* Ask is sized in its own section below · a later rule at the same
+     specificity wins, so stating it twice would only be a trap. */
+
+  /* Top bar. 56px, so three 44px targets fit with real room either side
+     rather than the 1.5px they had at 52. The help button had no styling
+     at all until it was moved into explore.css · see the note there. */
+  .ws-help,
+  .ws-gear {
+    width: var(--tap);
+    height: var(--tap);
+  }
+  /* Icon only at this width (the label is already hidden), so it is a
+     square target like the two beside it. The 10px of side padding it
+     briefly carried made the cluster 155px wide in a bar with 20px of
+     padding, and the wordmark went underneath it. */
+  .ws-sources-link {
+    width: var(--tap);
+    height: var(--tap);
+    min-width: 0;
+    padding-inline: 0;
+    justify-content: center;
+  }
+
+  /* The sheet grip keeps the height it always had (26px, in the sheet
+     section above). Raising it was the wrong call: it is 390px wide, so
+     its area was never in question, it already clears the 24px minimum,
+     and every pixel of its height is charged to the list underneath it on
+     every sheet in the app. */
+
+  /* The docked pill grows a little; the dock does NOT. --ws-dock-h is
+     what --ws-sheet-floor is built from, so taking it to 56 moved every
+     sheet, every legend and every piece of map chrome up by 10px, and
+     cost each sheet 10px of list, the moment any window was folded away.
+     A 40px pill fits the 46px dock it already had. */
+  .ws-fw-reopener.is-docked { height: calc(40px / 0.9); }
+
+  /* Atlas · the pill that opens the metric picker is the tool's main
+     control and it was 22px tall. */
+  .atlas-pick-pill { min-height: var(--tap); }
+  .ws-atlas-pickmode { min-height: var(--tap); }
+
+  /* The search field, in Atlas, Companies, Jurisdiction and Tracker.
+     The padded box around it was 38px and looked like the target; the
+     input inside it was 18px and WAS the target, so a tap on the box's
+     own padding did nothing. The input fills the box now, which makes
+     the thing you see and the thing you hit the same thing. */
+  .ws-atlas-search {
+    min-height: var(--tap);
+    padding-block: 0;
+  }
+  .ws-atlas-search input {
+    align-self: stretch;
+    min-height: var(--tap);
+  }
+
+  /* A country row is a whole line of the list · it only needed height. */
+  .ws-atlas-row { min-height: var(--tap); }
+
+  /* Briefing · the space weather reading opens the Kp explainer, and it
+     was 88 by 15 inside the ticker. Centred rather than baseline aligned
+     now that it has a height of its own to sit in. */
+  /* `button.brief-strip-weather` is a tag+class selector, so a plain
+     class here loses to it and the reading stayed baseline aligned at the
+     top of its new 44px box while the countdown beside it sat centred.
+     Matched specificity, one property. */
+  button.brief-strip-weather {
+    min-height: calc(36px / 0.9);
+    align-items: center;
+    padding-inline: 8px;
+  }
+
+  /* Tracker · the orbit filters were 21px tall. */
+  .ws-trk-chip { min-width: var(--tap); min-height: var(--tap); padding-inline: 12px; justify-content: center; }
+
+  /* ── Briefing ticker and popover ───────────────────────────────
+     The strip is centred on the viewport and the Ask button now lives in
+     the top right gutter, so the two met: the violet disc sat on the space
+     weather reading. The strip gives up the gutter rather than Ask giving
+     up the only corner nothing else claims. */
+  .brief-strip {
+    /* Fixed for the same reason as the Earth observation legend: it is
+       anchored inside the globe's no-zoom subtree, whose box is not the
+       viewport. */
+    position: fixed;
+    top: calc(var(--ws-topbar-h) + 8px);
+    left: 8px;
+    right: 58px;
+    width: auto;
+    max-width: none;
+    margin-inline: 0;
+    transform: none;
+    /* The strip is declared `height: 36px`, shorter than a touch target,
+       so a 44px reading inside it pushed the Kp figure out through the
+       top of the pill. Taking the strip to 57 fixed that and made a worse
+       problem: a near opaque, nearly full width, mostly empty white band
+       sitting directly under the header, on the tool the app opens on.
+       It grows by four pixels instead, and the reading inside it settles
+       for 36 · a compromise, stated rather than hidden, on a control that
+       is a readout first and a button second. */
+    height: auto;
+    min-height: calc(40px / 0.9);
+  }
+  .brief-pop-anchor {
+    left: 8px; right: 8px;
+    bottom: calc(var(--ws-sheet-floor) + var(--ws-open-sheet-h, 0px) + 8px);
+    transform: none;
+  }
+  .brief-pop { width: auto; max-width: none; }
+
+  /* ── Ask ─────────────────────────────────────────────────────────
+     It was a violet disc anchored bottom left, which on a phone is inside
+     the sheet: it sat over the country list, over the Earth observation
+     buttons and over the tab bar's corner. It moves to the top right
+     gutter, the one strip nothing else claims, and its panel opens as a
+     sheet of its own rather than a dropdown that would run off the
+     bottom of the screen. */
+  .ws-ask {
+    top: calc(var(--ws-topbar-h) + 8px);
+    right: 10px;
+    left: auto;
+    bottom: auto;
+    align-items: flex-end;
+    z-index: 41;
+  }
+  .ws-ask-launch {
+    /* 40px painted 36. --tap is the same intent stated in the units the
+       screen uses. */
+    height: var(--tap);
+    width: var(--tap);
+    padding: 0;
+    justify-content: center;
+    border-radius: 999px;
+  }
+  /* The label is hidden below 720px by an older rule, which left it
+     showing in landscape, where the button is a 40px disc anchored to the
+     right edge: the word ran off the screen. On this shell it is always a
+     disc, so the label always goes. The aria-label carries the name. */
+  .ws-ask-launch-txt { display: none; }
+  /* The panel is a bottom sheet, sized by what is in it and capped at the
+     screen. Fixed to the top instead, the signed out state (a title, a line
+     of explanation and one button) was stretched down two thirds of an empty
+     screen, and the sheet's own header ran under the launcher disc. Docked
+     at the bottom it grows upward as a thread grows, which is also the
+     direction the answers arrive from. */
+  .ws-ask-panel {
+    position: fixed;
+    left: 8px; right: 8px;
+    top: auto;
+    bottom: calc(var(--ws-tabbar-h) + 8px);
+    width: auto;
+    max-width: none;
+    max-height: calc(var(--vh) - var(--ws-topbar-h) - var(--ws-tabbar-h) - 60px);
+    display: flex;
+    flex-direction: column;
+  }
+  .ws-ask-thread { flex: 1 1 auto; min-height: 0; }
+
+  /* ── The guided tour ─────────────────────────────────────────────
+     The tour itself needs no phone layout, because it measures the real
+     elements and places itself against them. Two things do change: the
+     docked callout has to clear the tab bar at the bottom or the topbar at
+     the top depending on which edge it went to, and it can use the whole
+     width now that there is so little of it. */
+  .gt-callout {
+    width: min(340px, calc(var(--vw) - 20px));
+  }
+  .gt-callout-center {
+    width: min(420px, calc(var(--vw) - 20px));
+  }
+  .gt-callout-dock {
+    left: 10px;
+    right: 10px;
+    width: auto;
+    max-width: none;
+    transform: none;
+    bottom: calc(var(--ws-tabbar-h) + 10px);
+    animation-name: gt-dock-rise-flat;
+  }
+  .gt-callout-dock-top {
+    top: calc(var(--ws-topbar-h) + 10px);
+    bottom: auto;
+  }
+  /* The shared keyframe carries the centring translateX the flat dock does
+     not use, and an animation that ends on a different transform than the
+     rule would snap on the last frame. */
+  @keyframes gt-dock-rise-flat {
+    from { opacity: 0; transform: translateY(12px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  /* ── The full dossier, as a full screen document ─────────────────
+     The modal is centred in a 32px inset with a 64px width clamp, which
+     on a 390px screen left a 294px column of a document that is the most
+     detailed thing the product publishes. It takes the screen instead,
+     from under the top bar to the bottom edge: a modal covering the tab
+     bar is correct, because it has its own close and nothing else on the
+     page is reachable while it is open anyway. */
+  .ev-modal-layer {
+    padding: var(--ws-topbar-h) 0 0;
+    align-items: stretch;
+    justify-content: stretch;
+  }
+  .ev-modal-layer .ev-modal-card {
+    /* The card also carries `.ws-panel .ws-detail`, which is an absolutely
+       positioned box at top 18 right 18. The modal rules re-position it to
+       `relative` but leave the offsets, so a full width card was pushed 18px
+       left and 18px up and hung off the screen edge. Harmless at the desktop
+       size, where the card is inset anyway. */
+    top: 0 !important;
+    right: 0 !important;
+    width: 100% !important;
+    max-width: none;
+    max-height: none;
+    height: 100%;
+    border-radius: 18px 18px 0 0;
+    border-left: 0;
+    border-right: 0;
+    border-bottom: 0;
+  }
+  .ev-modal .ev-head { padding: 16px 14px 0; }
+  .ev-modal .ev-body { padding: 10px 14px 24px; }
+  /* The head's own action row has to keep clear of the collapse and close
+     cluster floating in the corner above it, which is wider here than on a
+     desktop because both buttons are sized as touch targets. The desktop
+     reserve of 52px was measured against 27px buttons. */
+  .ev-modal .ev-head-actions { margin-right: calc(2 * var(--tap) + 12px); }
+  /* The tab strip is wider than the screen and has to say so. */
+  .ev-modal .ev-tabs {
+    overflow-x: auto;
+    scrollbar-width: none;
+    -webkit-mask-image: linear-gradient(to right, #000 92%, transparent);
+    mask-image: linear-gradient(to right, #000 92%, transparent);
+  }
+  .ev-modal .ev-tabs::-webkit-scrollbar { display: none; }
+  .ev-modal .ev-tab { flex: 0 0 auto; }
+  .ev-modal .ev-export-btn { min-width: var(--tap); min-height: var(--tap); }
+
+  /* Ask steps aside for a full height sheet.
+     It sits in the top right gutter, which is where a full sheet puts its
+     own close and expand buttons: the violet disc landed on them. Rather
+     than move it somewhere it would cover the sheet's content instead, it
+     goes while the map it answers about is not on screen. Every answer it
+     gives lights countries on the globe, so with the globe covered the
+     button is offering something the reader could not see. Closing the
+     sheet brings it straight back. */
+  :root:has(.ws-fw[data-sheet='full']) .ws-ask,
+  :root:has(.ws-panel-shell[data-sheet='full']) .ws-ask,
+  :root:has(.ev-modal-layer) .ws-ask { display: none; }
+
+  /* ── Consent ─────────────────────────────────────────────────────
+     Clear of the tab bar, and full bleed so the two buttons are real
+     targets rather than a centred card with the tab bar behind it. */
+  .ws-consent-mobile-shift {
+    bottom: calc(var(--ws-tabbar-h) + 10px) !important;
+    width: calc(var(--vw) - 16px) !important;
+  }
+}
+
+/* ===================================================================
+   A phone held sideways.
+
+   The compact shell already applies, but the proportions do not survive
+   the rotation: about 390px of height, of which the top bar and the tab
+   bar take a quarter before anything is drawn. At the portrait numbers
+   the Atlas picker's three rows left a 28px strip of globe, and the two
+   corner controls, Ask and the zoom cluster, were both pushed into the
+   same top right corner and landed on each other.
+
+   So landscape keeps the structure and changes the amounts: the map
+   chrome shrinks to the one row that is a control rather than a caption,
+   and the two corner clusters take a corner each.
+   =================================================================== */
+@media (max-height: 450px) and (max-width: 1024px) {
+  /* The key and the citation are reading matter, and there is no room to
+     read here. The metric name and its picker stay, because that is the
+     control; both of the rows that go are still in the sheet's own
+     content and in the dossier, so nothing is only here. */
+  .atlas-pick-legend,
+  .atlas-pick-source { display: none; }
+
+  /* One corner each. The zoom cluster crosses to the left so it stops
+     sharing the top right gutter with Ask. */
+  .ws-globe-ctrl {
+    left: 10px;
+    right: auto;
+  }
+
+  /* A legend that can grow to nearly half the screen leaves nothing to
+     look at. Its content scrolls instead · the cap goes on the body, not
+     on the strip, which has to stay unclipped for the layer picker and
+     the date compare anchored above it. */
+  .ws-eo-legend-body { max-height: calc(var(--vh) * 0.4); }
+
+  /* The layer picker and the date compare stop opening ABOVE the strip
+     and open OVER it, which is the same move the Atlas picker makes on
+     this breakpoint and for the same reason: sideways there is about
+     125px between the top of the strip and the top bar, and the panel's
+     own head, category chips and date row already exceed it. The layer
+     list · the one thing the panel exists to show · was getting zero
+     pixels and the chips were being cut off mid-row.
+
+     Taking the strip's room back is not a loss. While you are choosing a
+     layer, the strip is describing the layer you are leaving. */
+  .ws-eo-drawer,
+  .ws-eo-swipe {
+    bottom: 0;
+    max-height: calc(
+      var(--vh) - var(--ws-topbar-h) - var(--ws-sheet-floor)
+      - var(--ws-open-sheet-h, 0px) - var(--ws-consent-h, 0px) - 30px
+    );
+  }
+
+  /* Ask opens against the full height it has, which is not much. */
+  .ws-ask-panel { top: calc(var(--ws-topbar-h) + 6px); bottom: calc(var(--ws-tabbar-h) + 6px); }
+
+  /* The metric picker's panel opens upward from a control near the foot of
+     the screen, and sideways there is about 70px above it. It came out 48px
+     tall: the row of group chips, and no room at all for the metrics the
+     panel exists to list. It stops growing out of its pill here and becomes
+     an overlay across the whole area between the two bars. */
+  .atlas-pick-panel {
+    position: fixed;
+    left: 8px;
+    right: 8px;
+    top: calc(var(--ws-topbar-h) + 8px);
+    bottom: calc(var(--ws-tabbar-h) + 8px);
+    height: auto;
+    max-height: none;
+  }
+}
+
+/* Sheets rise, they do not fade in from a corner. Declared outside the
+   media query so the keyframe is available wherever it is referenced. */
+@keyframes ws-sheet-rise {
+  from { transform: translateY(100%); }
+  to   { transform: translateY(0); }
+}
+@media (max-width: 767px) and (prefers-reduced-motion: reduce),
+       (max-height: 450px) and (max-width: 1024px) and (prefers-reduced-motion: reduce) {
+  .ws-fw,
+  .ws-panel-shell[data-side='right'] { animation: none; transition: none; }
+  .ws-globe-ctrl, .atlas-pick, .ws-eo-legend { transition: none; }
+}

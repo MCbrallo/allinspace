@@ -1,0 +1,567 @@
+{
+  "region": "Africa",
+  "compiled_from": "Minority Rights Group International (https://minorityrights.org/country/) + national census references",
+  "compiled_at": "2026-05",
+  "countries": {
+    "ZAF": {
+      "indigenous": {
+        "status": "present",
+        "note": "Khoi and San peoples (including Khomani, Nama, Griqua and !Xun/Khwe) recognised by IWGIA and the African Commission's Working Group as indigenous; the South African government acknowledged Khoi-San traditional leadership in the 2019 TKLB Act."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Black African ~81%, Coloured ~9%, White ~8%, Indian/Asian ~3% (Stats SA 2022 Census); 11 official languages with Zulu and Xhosa largest; MRG flags Coloured, Indian and white Afrikaner communities as salient."
+      }
+    },
+    "NGA": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Nigeria does not recognise any group as indigenous under ILO 169 / UN DRIP; the African Commission considers Ogoni and other Niger Delta minorities in indigenous-rights terms but the federal government treats all ethnic groups as equally indigenous."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Over 250 ethnic groups; Hausa-Fulani, Yoruba and Igbo together ~60%; MRG highlights Ogoni, Ijaw and other Niger Delta minorities, plus Middle Belt Christian groups and northern Christian minorities (MRG 2024; CIA Factbook 2023)."
+      }
+    },
+    "KEN": {
+      "indigenous": {
+        "status": "present",
+        "note": "Maasai, Samburu, Turkana, Endorois, Ogiek and other pastoralist / hunter-gatherer groups recognised as indigenous by IWGIA and the African Commission's Working Group."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "More than 40 ethnic groups; Kikuyu (~17%), Luhya (~14%), Kalenjin (~13%), Luo (~10%), Kamba (~10%); large Somali, Asian and European minorities (Kenya Census 2019)."
+      }
+    },
+    "BWA": {
+      "indigenous": {
+        "status": "present",
+        "note": "San (Basarwa) and Bakgalagadi recognised internationally as indigenous; the government does not formally recognise any group as indigenous and the 1961-2002 Central Kalahari Game Reserve evictions are flagged by MRG."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Tswana ~79%, Kalanga ~11%, San/Basarwa ~3%, Kgalagadi and others; MRG highlights non-Tswana groups whose languages lack official recognition (MRG 2024)."
+      }
+    },
+    "ETH": {
+      "indigenous": {
+        "status": "present",
+        "note": "Pastoralist and hunter-gatherer groups including the Afar, Somali, Mursi, Hamer, Karo, Nyangatom and Anuak recognised by IWGIA and the African Commission; Ethiopia has not ratified ILO 169."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Oromo ~35%, Amhara ~27%, Somali ~6%, Tigray ~6%, Sidama ~4%; MRG highlights Tigrayans, Anuak, Gambella minorities and ethnic Somalis (Ethiopia Census 2007; CSA projections)."
+      }
+    },
+    "EGY": {
+      "indigenous": {
+        "status": "present",
+        "note": "Nubians of southern Egypt and Berber (Amazigh) of Siwa recognised by MRG as indigenous; the 2014 Constitution acknowledges Nubian return rights (Art. 236) but implementation remains contested."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Arab Egyptian majority; MRG highlights Coptic Christians (~10%, contested), Nubians, Bedouin (Sinai and Western Desert), Amazigh of Siwa, Dom and Bahai (MRG 2024)."
+      }
+    },
+    "DZA": {
+      "indigenous": {
+        "status": "present",
+        "note": "Amazigh (Berber) peoples including Kabyle, Chaoui, Mozabite and Tuareg recognised by MRG and IWGIA as indigenous; Tamazight became an official language in the 2016 constitutional revision."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Arab-Berber majority; Amazigh estimated 25-30% of population, Kabyle the largest sub-group; small Sub-Saharan migrant communities and historic Jewish presence largely emigrated (MRG 2024)."
+      }
+    },
+    "MAR": {
+      "indigenous": {
+        "status": "present",
+        "note": "Amazigh (Berber) recognised by MRG and IWGIA as indigenous; Morocco's 2011 Constitution recognised Tamazight as an official language alongside Arabic, with implementing law passed in 2019."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Arab-Berber majority with Amazigh estimated 35-40% (Tarifit, Tamazight, Tachelhit speakers); Sahrawi in Western Sahara, small Jewish community and Sub-Saharan migrants flagged by MRG (MRG 2024)."
+      }
+    },
+    "GHA": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Ghana does not recognise any group as indigenous under ILO 169 / UN DRIP and all ethnic groups are treated as equally indigenous; no group is listed by the African Commission's Working Group for Ghana."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Akan ~46%, Mole-Dagbani ~17%, Ewe ~14%, Ga-Dangme ~7%, Gurma ~6%, Guan ~4% (Ghana Census 2021); MRG flags northern Muslim groups and Konkomba-Dagomba tensions."
+      }
+    },
+    "TZA": {
+      "indigenous": {
+        "status": "present",
+        "note": "Hadzabe and Akie hunter-gatherers, plus Maasai, Barabaig and other pastoralists recognised by IWGIA and the African Commission as indigenous; Tanzania does not domestically recognise indigenous status."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Over 120 ethnic groups, none dominant; Sukuma largest at ~16%; MRG highlights Maasai, Barabaig, Hadzabe, Asian minority and Zanzibari Arabs (MRG 2024; Tanzania Census 2022)."
+      }
+    },
+    "UGA": {
+      "indigenous": {
+        "status": "present",
+        "note": "Batwa (pygmy), Benet, Ik and Karamojong pastoralists recognised by IWGIA and the African Commission as indigenous; Uganda's 1995 Constitution lists 65 'indigenous communities' but in a citizenship sense rather than ILO 169 sense."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Baganda ~16%, Banyankole ~10%, Basoga ~8%, Bakiga ~7%, Iteso ~7%, Acholi, Karamojong and many others (Uganda Census 2014); MRG highlights Acholi, Karamojong and Batwa."
+      }
+    },
+    "RWA": {
+      "indigenous": {
+        "status": "present",
+        "note": "Batwa (Twa) pygmy people recognised by IWGIA and the African Commission as indigenous; the Rwandan government rejects ethnic identification post-1994 and refers to them as 'historically marginalised people'."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Official policy is non-recognition of Hutu/Tutsi/Twa ethnic categories since 1994; historically Hutu ~84%, Tutsi ~15%, Twa ~1%; MRG flags Batwa marginalisation (MRG 2024)."
+      }
+    },
+    "DJI": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Djibouti does not recognise any group as indigenous under ILO 169 / UN DRIP; the African Commission's Working Group does not list specific Djiboutian indigenous peoples."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Somali (Issa) ~60%, Afar ~35%, plus Arab, French and Ethiopian residents; MRG highlights Afar marginalisation relative to the Issa-dominated state (MRG 2024)."
+      }
+    },
+    "SDN": {
+      "indigenous": {
+        "status": "present",
+        "note": "Beja of the Red Sea hills and Nuba of South Kordofan recognised by MRG and IWGIA in indigenous terms; Sudan does not formally recognise indigenous status."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Arab ~70%, Fur, Beja, Nuba, Fallata and others; MRG highlights Darfuri (Fur, Masalit, Zaghawa), Nuba, Beja and Nubians; 2023-24 conflict has displaced millions (MRG 2024)."
+      }
+    },
+    "SOM": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Somalia does not recognise any group as indigenous under ILO 169 / UN DRIP; the population is overwhelmingly ethnic Somali and the African Commission's Working Group does not list specific Somali indigenous peoples."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Somali ~85% (Darod, Hawiye, Isaaq, Dir, Rahanweyn clans); MRG highlights Bantu (Jareer), Bajuni, Benadiri/Reer Hamar, Eyle, Yibir and other 'caste' minorities (MRG 2024)."
+      }
+    },
+    "SSD": {
+      "indigenous": {
+        "status": "present",
+        "note": "Pastoralist and hunter-gatherer groups recognised by IWGIA and the African Commission, including the Toposa, Didinga, Boya and Murle; South Sudan has not ratified ILO 169."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Dinka ~36%, Nuer ~16%, Shilluk, Azande, Bari, Murle and others among 60+ groups; MRG flags inter-ethnic conflict and Equatorian minorities (MRG 2024)."
+      }
+    },
+    "ERI": {
+      "indigenous": {
+        "status": "present",
+        "note": "Afar, Kunama, Nara and Hedareb pastoralists/agro-pastoralists recognised by IWGIA and the African Commission as indigenous; Eritrea has not ratified ILO 169."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Tigrinya ~50%, Tigre ~30%, Saho, Kunama, Rashaida, Bilen, Afar, Nara, Hedareb (nine recognised nationalities); MRG highlights Kunama, Afar and Jeberti (MRG 2024)."
+      }
+    },
+    "BDI": {
+      "indigenous": {
+        "status": "present",
+        "note": "Batwa (Twa) pygmy people recognised by IWGIA and the African Commission as indigenous; the Burundian Constitution reserves seats for the Twa in the National Assembly and Senate."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Hutu ~85%, Tutsi ~14%, Twa ~1%; the Arusha Accords and 2005 Constitution mandate ethnic quotas in government and security forces; MRG flags Twa marginalisation (MRG 2024)."
+      }
+    },
+    "MOZ": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Mozambique does not recognise any group as indigenous under ILO 169 / UN DRIP; the African Commission's Working Group does not list specific Mozambican indigenous peoples."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Makhuwa ~26%, Tsonga ~23%, Lomwe ~12%, Sena ~9%, Shona, Chuwabo and others; MRG highlights northern Muslim communities and the Cabo Delgado insurgency context (MRG 2024)."
+      }
+    },
+    "ZWE": {
+      "indigenous": {
+        "status": "present",
+        "note": "Tshwa San of western Zimbabwe recognised by IWGIA and the African Commission as indigenous; the 2013 Constitution lists 16 official languages including Khoisan and Tshwao but no group is formally designated indigenous."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Shona ~70%, Ndebele ~20%, with Tonga, Venda, Kalanga, Nambya, Shangaan, Sotho minorities; MRG highlights Ndebele, Tonga, white Zimbabwean and Tshwa San communities (MRG 2024)."
+      }
+    },
+    "ZMB": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Zambia does not recognise any group as indigenous under ILO 169 / UN DRIP; the African Commission's Working Group does not list specific Zambian indigenous peoples, treating all 70+ Bantu groups as autochthonous."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Over 70 ethnic groups; Bemba ~21%, Tonga ~14%, Chewa ~7%, Lozi ~6%, Nsenga ~5%, Tumbuka ~4%; MRG highlights Lozi (Barotseland) and Asian minorities (Zambia Census 2010)."
+      }
+    },
+    "SWZ": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Eswatini does not recognise any group as indigenous under ILO 169 / UN DRIP; the African Commission's Working Group does not list specific Eswatini indigenous peoples."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Swazi ~84%, Zulu ~10%, Tsonga, Afrikaner and other minorities; MRG notes the country's ethnic homogeneity but flags political marginalisation under absolute monarchy rather than ethnic minority issues (MRG 2024)."
+      }
+    },
+    "LSO": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Lesotho does not recognise any group as indigenous under ILO 169 / UN DRIP; the African Commission's Working Group does not list specific Basotho indigenous peoples and the population is largely ethnically homogeneous."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Basotho ~99%, with small Zulu, Xhosa, European and Asian minorities; MRG does not maintain a separate Lesotho profile beyond noting general ethnic homogeneity (CIA Factbook 2023)."
+      }
+    },
+    "MDG": {
+      "indigenous": {
+        "status": "present",
+        "note": "Mikea (forest-dwelling hunter-gatherers) and Vezo (semi-nomadic coastal fishers) recognised by IWGIA in indigenous-rights terms; Madagascar has not ratified ILO 169 and does not domestically recognise indigenous status."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "18 officially recognised Malagasy ethnic groups including Merina, Betsimisaraka, Betsileo, Tsimihety, Sakalava, Antaisaka; MRG highlights coastal cotier vs. highland Merina dynamics and Comorian and Indo-Pakistani minorities (MRG 2024)."
+      }
+    },
+    "MWI": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Malawi does not recognise any group as indigenous under ILO 169 / UN DRIP; the African Commission's Working Group does not list specific Malawian indigenous peoples."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Chewa ~35%, Lomwe ~19%, Yao ~13%, Ngoni ~12%, Tumbuka ~9%, Sena, Tonga and others (Malawi Census 2018); MRG highlights Asian minority and northern Tumbuka/Tonga political dynamics."
+      }
+    },
+    "COM": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Comoros does not recognise any group as indigenous under ILO 169 / UN DRIP; the African Commission's Working Group does not list specific Comorian indigenous peoples."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Population is a Bantu-Arab-Malagasy mix forming the Comorian ethnicity; inter-island (Grande Comore, Anjouan, Moheli) tensions are the main internal cleavage rather than ethnic minorities; MRG does not maintain a Comoros profile (CIA Factbook 2023)."
+      }
+    },
+    "SYC": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Seychelles has no indigenous population: the islands were uninhabited until French colonisation in 1770 and the Seychellois Creole population descends from settlers, slaves and indentured workers."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Predominantly mixed-African/European/Asian Creole; small Indian, Chinese, British and French minorities; no major ethnic-minority issues flagged by MRG (CIA Factbook 2023)."
+      }
+    },
+    "CMR": {
+      "indigenous": {
+        "status": "present",
+        "note": "Baka, Bakola/Bagyeli and Bedzang pygmies plus Mbororo Fulani pastoralists recognised by IWGIA and the African Commission as indigenous; Cameroon recognises these groups domestically as 'marginal populations'."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Over 250 ethnic groups; Bamileke-Bamum ~24%, Beti/Bassa ~22%, Fulani ~15%, northern Kirdi groups; MRG highlights Anglophone minority (~20%) and the ongoing Anglophone crisis (MRG 2024)."
+      }
+    },
+    "CAF": {
+      "indigenous": {
+        "status": "present",
+        "note": "Aka and Mbororo Fulani recognised by IWGIA and the African Commission as indigenous; the Central African Republic became the first African state to ratify ILO 169 in 2010."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Baya ~33%, Banda ~27%, Mandjia ~13%, Sara ~10%, Mboum ~7%, Mbaka, Yakoma; MRG highlights Muslim minorities (~10-15%) and inter-religious conflict since 2013 (MRG 2024)."
+      }
+    },
+    "TCD": {
+      "indigenous": {
+        "status": "present",
+        "note": "Mbororo Fulani and Toubou pastoralists recognised by IWGIA and the African Commission as indigenous; Chad has not ratified ILO 169."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Over 200 ethnic groups; Sara ~28%, Arab ~12%, Mayo-Kebbi ~12%, Kanem-Bornou ~9%, Ouaddai ~9%, Toubou; MRG highlights the north-south Muslim-Christian divide and Sara, Toubou and Arab dynamics (MRG 2024)."
+      }
+    },
+    "COG": {
+      "indigenous": {
+        "status": "present",
+        "note": "Aka, Mbendjele, Mikaya, Twa, Babongo and other 'pygmy' peoples recognised by IWGIA and the African Commission; Congo passed Law 5-2011 on 'autochthonous populations' rights, the first such law in Africa."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Kongo ~40%, Teke ~17%, Mboshi ~12%, Sangha ~6%, plus indigenous forest peoples ~2%; MRG flags regional/ethnic tensions in Pool region and Mboshi-Kongo political cleavages (MRG 2024)."
+      }
+    },
+    "COD": {
+      "indigenous": {
+        "status": "present",
+        "note": "Batwa, Bambuti, Bacwa and other 'pygmy' peoples (collectively ~600,000) recognised by IWGIA and the African Commission; DRC passed a law on the promotion and protection of indigenous Pygmy peoples in 2022."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Over 200 ethnic groups; Bantu (Mongo, Luba, Kongo) ~80%, plus Sudanic, Nilotic and pygmy peoples; MRG highlights Banyamulenge Tutsi, Hema-Lendu, Hutu refugees and Batwa (MRG 2024)."
+      }
+    },
+    "GNQ": {
+      "indigenous": {
+        "status": "present",
+        "note": "Bubi of Bioko Island and Annobonese recognised by MRG as having indigenous-rights claims relative to the Fang-dominated mainland state; Equatorial Guinea has not ratified ILO 169."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Fang ~80% (mainland), Bubi ~15% (Bioko), Ndowe, Annobonese, Bisio; MRG highlights Bubi marginalisation and the Annobonese (MRG 2024)."
+      }
+    },
+    "GAB": {
+      "indigenous": {
+        "status": "present",
+        "note": "Baka, Babongo, Bakoya, Baghame, Barimba, Akoa and Akoula 'pygmy' peoples recognised by IWGIA and the African Commission as indigenous; Gabon has not ratified ILO 169."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Fang ~32%, Punu ~17%, Nzebi ~12%, Obamba ~9%, Myene ~5%, plus indigenous forest peoples ~1%; MRG flags pygmy marginalisation and Fang political dominance (MRG 2024)."
+      }
+    },
+    "STP": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Sao Tome and Principe has no indigenous population: the islands were uninhabited until Portuguese colonisation in the 1470s and the population descends from settlers, slaves and contract workers."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Mestico, Angolares (descendants of Angolan slaves), Forros, Servicais (contract workers from Cape Verde, Mozambique and Angola), Tongas and small European minority; MRG does not maintain a separate profile (CIA Factbook 2023)."
+      }
+    },
+    "LBY": {
+      "indigenous": {
+        "status": "present",
+        "note": "Amazigh (Berber), Tuareg and Toubou recognised by MRG and IWGIA as indigenous; the 2011 Constitutional Declaration recognised Amazigh, Tuareg and Toubou linguistic and cultural rights but implementation has stalled amid civil conflict."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Arab-Berber majority, with Amazigh ~10%, Tuareg in south-west and Toubou in south-east; large Sub-Saharan migrant population and historic Italian/Greek/Maltese communities largely departed (MRG 2024)."
+      }
+    },
+    "ESH": {
+      "indigenous": {
+        "status": "present",
+        "note": "Sahrawi recognised by MRG as an indigenous/contested people of Western Sahara; Morocco administers most of the territory and considers Sahrawi as Moroccan citizens, while the Polisario Front and UN treat Western Sahara as a non-self-governing territory pending self-determination."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Sahrawi (Hassaniya Arabic-speaking) population, with substantial Moroccan settler population since 1975 annexation; MRG documents the political and human-rights dimension of Sahrawi minority status under Moroccan administration (MRG 2024)."
+      }
+    },
+    "BEN": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Benin does not recognise any group as indigenous under ILO 169 / UN DRIP; the African Commission's Working Group does not list specific Beninese indigenous peoples."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Fon ~38%, Adja ~15%, Yoruba ~12%, Bariba ~10%, Fulani ~9%, Ottamari, Yoa-Lokpa, Dendi (Benin Census 2013); MRG highlights northern Muslim-southern Christian dynamics and Fulani pastoralist marginalisation."
+      }
+    },
+    "BFA": {
+      "indigenous": {
+        "status": "present",
+        "note": "Tuareg, Fulani (Peulh) and Bella pastoralists in the north recognised by IWGIA and the African Commission as indigenous; Burkina Faso has not ratified ILO 169."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Mossi ~52%, Fulani ~8%, Gurma ~7%, Bobo ~5%, Gurunsi ~5%, Senufo ~5%, Bissa, Lobi, Tuareg; MRG highlights Fulani and Tuareg in the context of jihadist violence and ethnic stigmatisation (MRG 2024)."
+      }
+    },
+    "CPV": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Cape Verde has no indigenous population: the islands were uninhabited until Portuguese settlement in the 1460s and the Cape Verdean Creole population descends from European settlers and West African slaves."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Creole (mestico) majority ~71%, African ~28%, European ~1%; MRG does not maintain a Cape Verde profile and the country is considered ethnically homogeneous (CIA Factbook 2023)."
+      }
+    },
+    "CIV": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Cote d'Ivoire does not recognise any group as indigenous under ILO 169 / UN DRIP; the African Commission's Working Group does not list specific Ivorian indigenous peoples."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Akan ~28%, Voltaique/Gur ~16%, Northern Mande ~15%, Krou ~11%, Southern Mande ~10%; MRG highlights the politicised 'Ivoirite' debate, northern Muslim Dioula and Burkinabe-origin communities (MRG 2024)."
+      }
+    },
+    "GMB": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "The Gambia does not recognise any group as indigenous under ILO 169 / UN DRIP; the African Commission's Working Group does not list specific Gambian indigenous peoples."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Mandinka ~34%, Fulani ~22%, Wolof ~13%, Jola ~11%, Serahuli ~7%, Serer, Aku Creole; MRG does not maintain a standalone Gambia profile (Gambia Census 2013; CIA Factbook 2023)."
+      }
+    },
+    "GIN": {
+      "indigenous": {
+        "status": "present",
+        "note": "Fulani (Peulh) pastoralists of the Fouta Djallon recognised by IWGIA and the African Commission in indigenous-rights terms; Guinea has not ratified ILO 169."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Fulani ~33%, Malinke ~29%, Susu ~21%, plus Kissi, Kpelle, Toma and forest peoples; MRG highlights Fulani political exclusion since 1958 and the Forestiere region's ethno-religious dynamics (MRG 2024)."
+      }
+    },
+    "GNB": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Guinea-Bissau does not recognise any group as indigenous under ILO 169 / UN DRIP; the African Commission's Working Group does not list specific Bissau-Guinean indigenous peoples."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Fulani ~28%, Balanta ~22%, Mandinga ~13%, Papel ~9%, Manjaco ~8%, Beafada, Mancanha; MRG flags Balanta-Fulani political competition and Cape Verdean Creole urban elite (CIA Factbook 2023)."
+      }
+    },
+    "LBR": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Liberia does not recognise any group as indigenous under ILO 169 / UN DRIP; the African Commission's Working Group does not list specific Liberian indigenous peoples."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "16 indigenous African groups ~95% (Kpelle ~20%, Bassa ~13%, Grebo ~10%, Gio ~8%, Mano ~8%, Kru, Lorma, Kissi); Americo-Liberians and Congo People ~2.5%; MRG highlights Americo-Liberian/indigenous cleavage and Mandingo/Muslim minorities (MRG 2024)."
+      }
+    },
+    "MLI": {
+      "indigenous": {
+        "status": "present",
+        "note": "Tuareg, Fulani (Peulh) and Songhai pastoralists/agro-pastoralists in the north recognised by IWGIA and the African Commission as indigenous; Mali has not ratified ILO 169."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Bambara ~33%, Fulani ~13%, Sarakole/Soninke ~10%, Senufo ~10%, Dogon ~9%, Malinke ~9%, Songhai ~7%, Tuareg ~2%; MRG highlights Tuareg autonomy demands and Fulani-Dogon conflict in central Mali (MRG 2024)."
+      }
+    },
+    "MRT": {
+      "indigenous": {
+        "status": "present",
+        "note": "Imraguen fishermen and pastoralist groups recognised by IWGIA in indigenous-rights terms; Mauritania has not ratified ILO 169 and does not domestically recognise indigenous status."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Bidhan (white Moors, Arab-Berber) ~30%, Haratin (black Moors / former slaves) ~40%, Afro-Mauritanians (Halpulaar, Soninke, Wolof, Bambara) ~30%; MRG highlights Haratin slavery legacy and Afro-Mauritanian marginalisation (MRG 2024)."
+      }
+    },
+    "NER": {
+      "indigenous": {
+        "status": "present",
+        "note": "Tuareg, Fulani (Peulh), Toubou and other pastoralists recognised by IWGIA and the African Commission as indigenous; Niger has not ratified ILO 169."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Hausa ~53%, Zarma-Songhai ~21%, Tuareg ~11%, Fulani ~7%, Kanuri ~6%, Toubou, Arabs; MRG highlights Tuareg insurgency legacy and Fulani stigmatisation in jihadist context (MRG 2024)."
+      }
+    },
+    "SEN": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Senegal does not recognise any group as indigenous under ILO 169 / UN DRIP; the African Commission's Working Group does not list specific Senegalese indigenous peoples."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Wolof ~39%, Fulani/Peulh ~27%, Serer ~15%, Mandinka ~5%, Jola ~5%, Soninke ~1%; MRG highlights the Casamance Jola and the long-running low-level Casamance separatist conflict (MRG 2024)."
+      }
+    },
+    "SLE": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Sierra Leone does not recognise any group as indigenous under ILO 169 / UN DRIP; the African Commission's Working Group does not list specific Sierra Leonean indigenous peoples."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Temne ~35%, Mende ~31%, Limba ~8%, Kono ~5%, Krio ~1.2%, Fulani, Mandingo, Sherbro (Sierra Leone Census 2015); MRG highlights Krio (descendants of freed slaves) and Mandingo Muslim minorities (MRG 2024)."
+      }
+    },
+    "TGO": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Togo does not recognise any group as indigenous under ILO 169 / UN DRIP; the African Commission's Working Group does not list specific Togolese indigenous peoples."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Around 40 ethnic groups; Adja-Ewe ~42%, Kabye-Tem ~26%, Para-Gourma/Akan ~17%, Akposso-Akebou ~4%; MRG highlights southern Ewe political marginalisation under Kabye-dominated regime (MRG 2024)."
+      }
+    },
+    "TUN": {
+      "indigenous": {
+        "status": "present",
+        "note": "Amazigh (Berber) recognised by MRG and IWGIA as indigenous; Tunisia has not constitutionally recognised Amazigh as official language (unlike Morocco and Algeria) and MRG flags ongoing demands for cultural recognition."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Arab-Berber majority; Amazigh estimated ~1% (largely assimilated, concentrated in Jerba and southern villages); small Jewish community on Djerba and Sub-Saharan migrants; MRG covers Amazigh and Jewish minorities (MRG 2024)."
+      }
+    },
+    "MUS": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Mauritius has no indigenous population: the island was uninhabited until Dutch settlement in 1638 and the population descends from European settlers, African slaves, Indian indentured workers and Chinese traders."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Indo-Mauritian ~68%, Creole ~27%, Sino-Mauritian ~3%, Franco-Mauritian ~2%; MRG highlights Creole (Afro-Mauritian) socio-economic marginalisation (le malaise creole) and Chagossian displaced community (MRG 2024)."
+      }
+    },
+    "NAM": {
+      "indigenous": {
+        "status": "present",
+        "note": "San (Khoekhoegowab, Ju|'hoansi, Hai||om, Khwe, !Kung, Naro), Nama, Himba, Topnaar and Ovatue recognised by IWGIA and the African Commission as indigenous; Namibia has a Division of Marginalised Communities in the Office of the Vice-President addressing San and Ovatjimba."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Ovambo ~50%, Kavango ~9%, Herero ~7%, Damara ~7%, Nama ~5%, Caprivian ~4%, San ~3%, Baster, Tswana, white ~6%, coloured ~6.5%; MRG highlights San, Himba and Herero (MRG 2024)."
+      }
+    },
+    "AGO": {
+      "indigenous": {
+        "status": "present",
+        "note": "San (!Kung and Kwepe) of southern Angola and Himba/Kuvale pastoralists recognised by IWGIA and the African Commission in indigenous-rights terms; Angola has not ratified ILO 169."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Ovimbundu ~37%, Kimbundu ~25%, Bakongo ~13%, Mestico ~2%, European ~1%, plus Lunda-Chokwe, Nyaneka-Humbe, Ovambo, Ganguela and San; MRG highlights Bakongo, Cabindans and San (MRG 2024)."
+      }
+    },
+    "XSL": {
+      "indigenous": {
+        "status": "present",
+        "note": "Sahrawi recognised by MRG and IWGIA as the indigenous people of Western Sahara (Sahrawi Arab Democratic Republic territory); Hassaniya Arabic-speaking Bedouin descent, claimed by the SADR/Polisario as the self-determination subject under UN Resolution 1514."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Sahrawi population is treated as a minority under Moroccan administration of Western Sahara and as a refugee population in Tindouf camps in Algeria (~170,000 per UNHCR); MRG covers Sahrawi rights primarily under the Morocco profile (MRG 2024)."
+      }
+    }
+  }
+}

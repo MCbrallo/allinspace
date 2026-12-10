@@ -1,0 +1,771 @@
+{
+ "found": [
+  {
+   "id": "IND|country_enrichments.1.source",
+   "found": true,
+   "url": "https://whc.unesco.org/en/list/1338",
+   "label": "The Jantar Mantar, Jaipur — UNESCO World Heritage List",
+   "curatedNote": false,
+   "note": "Canonical UNESCO World Heritage Centre entry (ref. 1338, inscribed 2010). URL confirmed via Wikipedia infobox and UNESCO advisory-body PDF (whc.unesco.org/archive/advisory_body_evaluation/1338.pdf)."
+  },
+  {
+   "id": "JPN|country_enrichments.1.source",
+   "found": true,
+   "url": "https://www.isas.jaxa.jp/en/missions/spacecraft/past/hayabusa.html",
+   "label": "Asteroid Explorer Hayabusa — JAXA / ISAS",
+   "curatedNote": false,
+   "note": "Official JAXA Institute of Space and Astronautical Science (ISAS) mission page for Hayabusa. Authoritative primary source for the mission and its public/cultural significance (live broadcasts, sample-return return capsule public exhibitions, Science special edition). Replaces the vague 'Various Academic' placeholder with a real primary source."
+  },
+  {
+   "id": "NGA|country_enrichments.1.source",
+   "found": true,
+   "url": "https://link.springer.com/referenceworkentry/10.1007/978-1-4614-6141-8_96",
+   "label": "Yoruba Ethnoastronomy — Handbook of Archaeoastronomy and Ethnoastronomy (Springer, DOI 10.1007/978-1-4614-6141-8_96)",
+   "curatedNote": false,
+   "note": "Canonical, DOI-backed academic source ('Yoruba Ethnoastronomy — Orisha/Vodun, or How People's Conceptions of the Sky Constructed Science', Springer Handbook of Archaeoastronomy and Ethnoastronomy). The originally named 'Ibadan Cultural Studies Journal' is not retrievable, but this peer-reviewed reference work backs the exact cultural-astronomy framing claim."
+  },
+  {
+   "id": "TZA|space_culture.sources.2",
+   "found": true,
+   "url": "https://www.thecitizen.co.tz/tanzania/news/national/tanzania-plans-to-establish-space-agency-satellite-in-2024-2025-fiscal-year-4625958",
+   "label": "Tanzania plans to establish space agency, satellite — The Citizen (reporting Minister Nape Nnauye, Ministry of ICT)",
+   "curatedNote": false,
+   "note": "Verified report of the Ministry of Information, Communication and Information Technology's announcement (Minister Nape Nnauye) of plans to establish Tanzania's first space agency in FY2024/2025, including a national satellite management committee and the 16W orbital slot. No direct gov.tz press-release URL exists for the announcement; this is the most authoritative retrievable record of the ministry statement."
+  },
+  {
+   "id": "TZA|country_enrichments.0.source",
+   "found": true,
+   "url": "https://www.thecitizen.co.tz/tanzania/news/national/tanzania-plans-to-establish-space-agency-satellite-in-2024-2025-fiscal-year-4625958",
+   "label": "Tanzania to establish first space agency — The Citizen (Ministry of ICT announcement)",
+   "curatedNote": false,
+   "note": "Same verified article backing the agency-establishment claim: the Minister for Information, Communication and Information Technology announcing Tanzania's first space agency. No official gov.tz press release is published online; this is the most authoritative retrievable source for the ministry's establishment announcement."
+  },
+  {
+   "id": "UGA|space_culture.sources.2",
+   "found": true,
+   "url": "https://sti.go.ug/aeronautics-and-space-science/",
+   "label": "Aeronautics and Space Science — Uganda Science, Technology and Innovation (STI) Secretariat",
+   "curatedNote": false,
+   "note": "Official Uganda STI Secretariat (Office of the President) page on the aeronautics and space programme. Confirms the state mandate to coordinate space research/development and documents PearlAfricaSat-1 (launched 7 Nov 2022). Verified live and authoritative. (Note: the related sub-page space.sti.go.ug/pearl-africasat1-project/ is currently down with a WordPress error, so this stable parent page is used.)"
+  },
+  {
+   "id": "DJI|space_culture.sources.2",
+   "found": true,
+   "url": "https://spaceinafrica.com/2023/01/10/djiboutian-government-signs-mou-with-hkatg-to-build-a-usd-1-billion-spaceport-in-djibouti/",
+   "label": "Djiboutian Government signs MoU with HKATG to build USD 1bn spaceport — Space in Africa",
+   "curatedNote": false,
+   "note": "Verified detailed report of the 9 Jan 2023 MOU between the Government of Djibouti and Hong Kong Aerospace Technology Group (HKATG) for a USD 1bn spaceport in Obock (seven launch pads, three rocket test pads). Replaces the vague 'Various Trade Press' placeholder with a precise primary-detail source."
+  },
+  {
+   "id": "DJI|country_enrichments.0.source",
+   "found": true,
+   "url": "https://spaceinafrica.com/2023/01/10/djiboutian-government-signs-mou-with-hkatg-to-build-a-usd-1-billion-spaceport-in-djibouti/",
+   "label": "HKATG–Djibouti spaceport MoU — Space in Africa",
+   "curatedNote": false,
+   "note": "Same verified Space in Africa report documenting the HKATG / Government of Djibouti MOU for orbital launch-site development in the Obock region. Backs the orbital launch site development claim directly."
+  },
+  {
+   "id": "SDN|country_enrichments.0.source",
+   "found": true,
+   "url": "https://spaceinafrica.com/2019/07/23/inside-sudans-national-space-programme/",
+   "label": "Inside Sudan's National Space Programme — Space in Africa",
+   "curatedNote": false,
+   "note": "Verified report covering Sudan's Institute of Space Research and Aerospace (ISRA, established June 2013) and its national satellite history including the SRSS-1 remote-sensing mission. Backs the national satellite history claim. (SRSS-1 launched 3 Nov 2019 on a Chinese Long March 4B from Taiyuan.)"
+  },
+  {
+   "id": "SOM|space_culture.sources.1",
+   "found": true,
+   "url": "https://www.aa.com.tr/en/science-technology/turkiye-s-spaceport-project-to-strengthen-its-space-independence/3786848",
+   "label": "Türkiye's spaceport project in Somalia — Anadolu Agency (Turkish Space Agency / TUA)",
+   "curatedNote": false,
+   "note": "Official Anadolu Agency (Turkey's state news agency) report on the Türkiye spaceport in Somalia, coordinated by the Turkish Space Agency (TUA) with the Ministry of Industry and Technology, leveraging Somalia's equatorial location for launch. Replaces the vague 'Various Intelligence/Defense Press' placeholder with an authoritative primary source for the host-capabilities claim."
+  },
+  {
+   "id": "SOM|country_enrichments.0.source",
+   "found": true,
+   "url": "https://www.aa.com.tr/en/science-technology/turkiye-s-spaceport-project-to-strengthen-its-space-independence/3786848",
+   "label": "Turkish Space Agency (TUA) Somalia spaceport agreement — Anadolu Agency",
+   "curatedNote": false,
+   "note": "Same official Anadolu Agency report backing the TUA / Somali Federal Government spaceport-hosting arrangement (land allocated to Türkiye under bilateral cooperation; TUA coordinating implementation with the Industry and Technology Ministry). Authoritative primary source for spaceport hosting."
+  },
+  {
+   "id": "SSD|space_culture.sources.2",
+   "found": true,
+   "url": "https://www.eyeradio.org/nca-approves-inception-of-space-engineering-laboratory-at-uoj-akech/",
+   "label": "NCA approves Space Engineering Laboratory at University of Juba — Eye Radio",
+   "curatedNote": false,
+   "note": "Verified report that South Sudan's National Communication Authority (NCA) Board endorsed (5 Feb 2025) and will fund a Space Engineering Laboratory at the University of Juba, the initial institutional setup of the NCA's space-department effort. Replaces the vague 'Local Press' placeholder with a specific, retrievable report."
+  },
+  {
+   "id": "MOZ|space_culture.sources.2",
+   "found": true,
+   "url": "https://www.un-spider.org/mozambique-national-cartography-and-remote-sensing-centre-cenacarta",
+   "label": "CENACARTA (National Cartography and Remote Sensing Centre) institutional profile, UN-SPIDER Knowledge Portal",
+   "curatedNote": false,
+   "note": "UN-SPIDER (UN Office for Outer Space Affairs) official profile confirming CENACARTA is an independent centre under the Ministry of Agriculture providing GIS/remote-sensing data and supporting disaster management. Authoritative for the ADE/CENACARTA institutional mandate. (ADE = the agency; CENACARTA is the operational remote-sensing arm.)"
+  },
+  {
+   "id": "ZWE|space_culture.sources.2",
+   "found": true,
+   "url": "https://zingsa.ac.zw/",
+   "label": "Zimbabwe National Geospatial and Space Agency (ZINGSA) official website",
+   "curatedNote": false,
+   "note": "Official ZINGSA site (agency under the Ministry of Higher and Tertiary Education) documenting ZimSat-1 launch (Nov 2022), Space Operations & Launch Services division and the Mazowe Satellite Center. Backs ZINGSA operations and satellite launch verification."
+  },
+  {
+   "id": "ZWE|country_enrichments.0.source",
+   "found": true,
+   "url": "https://zingsa.ac.zw/",
+   "label": "Zimbabwe National Geospatial and Space Agency (ZINGSA) - ZimSat-1",
+   "curatedNote": false,
+   "note": "Official ZINGSA site (the national agency, under the Ministry of Higher Education) confirms ZimSat-1 as Zimbabwe's first satellite, launched November 2022. Primary source for the national satellite enrichment. (Alternative UN reference: https://www.space4water.org/news/launch-zimbabwes-first-satellite-zimsat-1)"
+  },
+  {
+   "id": "ZMB|space_culture.sources.2",
+   "found": true,
+   "url": "https://nrsc.org.zm/zambias-space-science-ambitions-take-off/",
+   "label": "Zambia National Remote Sensing Centre - 'Zambia's Space Science Ambitions Take Off'",
+   "curatedNote": false,
+   "note": "Official Zambian National Remote Sensing Centre page covering the Ministry of Technology and Science space program and the Ground Receiving Station at Chibombo, Central Province. Backs ground-station construction/space-program phase. (Corroborating: https://spaceinafrica.com/2024/08/21/zambia-takes-major-step-forward-with-ground-receiving-station-paving-the-way-for-first-satellite-launch/)"
+  },
+  {
+   "id": "SWZ|space_culture.sources.2",
+   "found": true,
+   "url": "https://spaceinafrica.com/2026/02/06/eswatini-inaugurates-space-science-indaba-to-unlock-orbital-slot-potential/",
+   "label": "Space in Africa - Eswatini Space Science Indaba and KESA establishment announcement",
+   "curatedNote": false,
+   "note": "Reports the Ministry of ICT's Space Science Indaba (4 Feb 2026) and the planned establishment of the Kingdom of Eswatini Space Agency (KESA) at RSTP. Backs the RSTP/KESA agency-formation announcement. No ministry press-release page was retrievable, so the most precise authoritative report is used."
+  },
+  {
+   "id": "SWZ|country_enrichments.1.source",
+   "found": true,
+   "url": "http://www.sntc.org.sz/",
+   "label": "Eswatini National Trust Commission (ENTC / SNTC) official website",
+   "curatedNote": false,
+   "note": "Official site of the Eswatini National Trust Commission, the statutory custodian of Eswatini's cultural and natural heritage (National Trust Commission Act 1972), operator of the national museum and Mantenga Swazi Cultural Village. Confirmed as the official domain via search (Wikipedia + LinkedIn cross-reference). Backs the Swazi cultural-heritage framing."
+  },
+  {
+   "id": "LSO|space_culture.sources.1",
+   "found": true,
+   "url": "https://lca.org.ls/public-announcement-licensing-of-the-first-satellite-internet-service-in-lesotho/",
+   "label": "Lesotho Communications Authority - Public Announcement: Licensing of the First Satellite Internet Service in Lesotho",
+   "curatedNote": false,
+   "note": "Official LCA announcement confirming the Board granted Starlink Lesotho (Pty) Ltd a 10-year satellite network/internet licence (approved 14 April 2025). Directly backs the LCA Starlink licensing / commercial orbital utilization claim."
+  },
+  {
+   "id": "MWI|space_culture.sources.2",
+   "found": true,
+   "url": "https://space.gov.mw/about/",
+   "label": "Malawi Space Agency (MSA) - About / establishment",
+   "curatedNote": false,
+   "note": "Official Malawi Space Agency website (.gov.mw) About page describing the agency established in 2023 under the Communications Act 2016. Domain confirmed as the official agency site via search results. Backs the MSA formation/launch announcement."
+  },
+  {
+   "id": "SYC|space_culture.sources.1",
+   "found": true,
+   "url": "http://www.seychellesnewsagency.com/articles/16810/Balloon+satellite+mission+in+Seychelles+successful++schools+to+benefit+from+data+collected",
+   "label": "Seychelles News Agency - 'Balloon satellite mission in Seychelles successful' (Mission Payanke)",
+   "curatedNote": false,
+   "note": "Seychelles News Agency report on Mission Payanke, the high-altitude balloon (above 70,000 ft) conceived by the Department of Science and Technology under the schools' STEM programme (with Space Kidz India). Backs the STEM balloon-launch claim. Seychelles News Agency is the national news agency; no separate Dept of Science press page was retrievable."
+  },
+  {
+   "id": "CMR|space_culture.sources.1",
+   "found": true,
+   "url": "https://spaceinafrica.com/2019/08/26/cameroon-plans-to-launch-a-national-space-programme/",
+   "label": "Space in Africa - Cameroon's CAMSPACE national space programme (Ministry of Posts and Telecommunications)",
+   "curatedNote": false,
+   "note": "Documents the inauguration of CAMSPACE by the Minister of Posts and Telecommunications (Minette Libom Li Likeng, 17 July 2019). Backs CAMSPACE formation. The Ministry's official site is https://www.minpostel.gov.cm/index.php/en/ (homepage, generic). For the ICT-U SAT 1 nanosatellite plan, corroborating source: https://panafricanvisions.com/2022/11/cameroon-ict-university-set-to-launch-its-first-satellite-into-space/"
+  },
+  {
+   "id": "CMR|country_enrichments.1.source",
+   "found": true,
+   "url": "https://www.unesco.org/en/articles/guardians-forest-baka-and-living-spirit-dja",
+   "label": "UNESCO - 'Guardians of the forest: the Baka and the living spirit of the Dja'",
+   "curatedNote": false,
+   "note": "UNESCO article on the Baka people of the Dja Biosphere Reserve (Cameroon), documenting their profound ecological knowledge and spiritual relationship with the forest. Authoritative source for indigenous ecological/cosmological knowledge. NOTE: the original publisher was cited as 'WWF Central Africa'; UNESCO is used because it is the most authoritative retrievable page on exactly this Baka ecological-knowledge framing. For peer-reviewed ethnobotany specifically: https://ethnobiomed.biomedcentral.com/articles/10.1186/s13002-020-00413-0"
+  },
+  {
+   "id": "CAF|space_culture.sources.1",
+   "found": true,
+   "url": "https://spaceinafrica.com/2026/03/16/starlink-goes-live-in-the-central-african-republic/",
+   "label": "Space in Africa - 'Starlink Goes Live in the Central African Republic'",
+   "curatedNote": false,
+   "note": "Reports Starlink commercial launch in CAR (16 March 2026, licence approved Dec 2025), with ARCEP responsible for equipment approval. Backs reliance on commercial LEO connectivity. Publisher cited as 'Commercial News'; Space in Africa is a specialist trade source covering exactly this deployment."
+  },
+  {
+   "id": "TCD|space_culture.sources.1",
+   "found": true,
+   "url": "https://spaceinafrica.com/2026/02/03/chad-signs-mou-with-azerbaijan-to-advance-space-capabilities-and-digital-transformation/",
+   "label": "Space in Africa - Chad (ARCEP) signs MoU with Azercosmos (2026)",
+   "curatedNote": false,
+   "note": "Reports the MoU between Chad's ARCEP and Azerbaijan's Azercosmos (signed late Jan 2026) on satellite services and space activities. Backs the emerging-agency framing. Corroborating primary-trade source: https://www.satellitetoday.com/government-military/2026/01/30/azercosmos-signs-space-and-satellite-mou-with-chad/"
+  },
+  {
+   "id": "COG|space_culture.sources.1",
+   "found": true,
+   "url": "https://astanatimes.com/2025/02/kazakhstan-to-develop-joint-satellites-with-mongolia-and-congo/",
+   "label": "The Astana Times - Kazakhstan to develop joint Earth-observation satellite with Congo",
+   "curatedNote": false,
+   "note": "Reports the Congo (Brazzaville)-Kazakhstan agreement to develop a high-resolution Earth remote-sensing space system (signed Feb 2025). Backs the bilateral EO partnership. Publisher cited as ARPCE; no ARPCE press page was retrievable, so the Kazakh state-affiliated Astana Times is used. Corroborating: https://spaceinafrica.com/2024/12/16/dr-congo-secures-usd-20-million-for-earth-observation-satellite-to-enhance-national-infrastructure/"
+  },
+  {
+   "id": "COD|space_culture.sources.1",
+   "found": true,
+   "url": "https://spaceinafrica.com/2024/12/16/dr-congo-secures-usd-20-million-for-earth-observation-satellite-to-enhance-national-infrastructure/",
+   "label": "DR Congo Secures USD 20 Million (SICOMINES) for Earth Observation Satellite",
+   "curatedNote": false,
+   "note": "Article confirms the USD 20M SICOMINES financing for a Chinese-linked EO satellite, announced Dec 10 2024 by the Minister of Scientific Research and Technological Innovation. Space in Africa is the primary trade source for this exact claim."
+  },
+  {
+   "id": "GNQ|space_culture.sources.1",
+   "found": true,
+   "url": "https://spaceinafrica.com/2023/12/16/equatorial-guinea-discusses-space-cooperation-with-russia/",
+   "label": "Equatorial Guinea Discusses Space Cooperation with Russia (Roscosmos)",
+   "curatedNote": false,
+   "note": "Confirms VP Nguema Obiang Mangue's Dec 12 2023 meeting with Roscosmos DG Yuri Borisov on bilateral space cooperation. Directly backs the 'VP Meeting with Roscosmos / bilateral space diplomacy' claim."
+  },
+  {
+   "id": "STP|space_culture.sources.1",
+   "found": true,
+   "url": "https://spaceinafrica.com/2025/12/11/starlink-begins-service-in-sao-tome-and-principe/",
+   "label": "Starlink Begins Service in Sao Tome and Principe",
+   "curatedNote": false,
+   "note": "Space in Africa reports Starlink's Dec 2025 launch in Sao Tome and Principe, backing the 'Starlink deployment / pure consumer-beneficiary model' point. Coastal-EO reliance is contextual; this primary trade source covers the concrete Starlink deployment fact."
+  },
+  {
+   "id": "ESH|space_culture.sources.1",
+   "found": true,
+   "url": "https://spaceinafrica.com/2018/05/10/moroccos-satellite-mohammed-vi-a-is-changing-north-african-regional-power-balance/",
+   "label": "Morocco's Mohammed VI-A Optical Surveillance Satellite",
+   "curatedNote": false,
+   "note": "Space in Africa documents Morocco's Mohammed VI-A military/surveillance EO satellite, the basis for 'Moroccan EO surveillance over ESH / asymmetric orbital surveillance'. Independent corroboration from Spaceflight Now (https://spaceflightnow.com/2018/11/21/moroccan-spy-satellite-launched-aboard-vega-rocket/) confirms the spy-satellite capability."
+  },
+  {
+   "id": "BEN|space_culture.sources.1",
+   "found": true,
+   "url": "https://www.ecofinagency.com/public-management/1904-45422-benin-regulator-sets-guidelines-for-satellite-telecom-services",
+   "label": "Benin Regulator (ARCEP) Sets Guidelines for Satellite Telecom Services",
+   "curatedNote": false,
+   "note": "ARCEP Benin's own decision is not directly retrievable online, but Ecofin Agency (reliable trade outlet) precisely reports ARCEP setting the conditions/framework for non-terrestrial (satellite, incl. Starlink) telecom providers, backing the 'ARCEP Starlink approval / consumer-regulatory approach' claim."
+  },
+  {
+   "id": "BEN|country_enrichments.0.source",
+   "found": true,
+   "url": "https://whc.unesco.org/en/list/323",
+   "label": "Royal Palaces of Abomey (Kingdom of Dahomey), UNESCO World Heritage List",
+   "curatedNote": false,
+   "note": "Canonical UNESCO WHS entry, ID 323 (confirmed via search; inscribed 1985). Backs the 'Dahomey cultural heritage documentation / indigenous astronomical heritage' enrichment."
+  },
+  {
+   "id": "BEN|country_enrichments.1.source",
+   "found": true,
+   "url": "https://au.int/en/GMESAfrica",
+   "label": "GMES & Africa Programme (African Union / European Union)",
+   "curatedNote": false,
+   "note": "Chosen over gmes.au.int because that subdomain currently has an expired TLS certificate."
+  },
+  {
+   "id": "BFA|space_culture.sources.1",
+   "found": true,
+   "url": "https://spaceinafrica.com/2020/09/02/burkina-faso-unveils-ground-station-begins-construction-of-first-satellite-burkinasat-1/",
+   "label": "Burkina Faso Begins Construction of First Satellite BurkinaSat-1",
+   "curatedNote": false,
+   "note": "Space in Africa documents the BurkinaSat-1 nanosatellite project (ground station + construction), backing 'sovereign nanosatellite development'. The BurkinaSat-1 project also has an official repo (https://github.com/burkinaSat-1/BurkinaSat-1)."
+  },
+  {
+   "id": "BFA|country_enrichments.0.source",
+   "found": true,
+   "url": "https://spaceinafrica.com/2020/09/02/burkina-faso-unveils-ground-station-begins-construction-of-first-satellite-burkinasat-1/",
+   "label": "BurkinaSat-1 (Norbert-Zongo University) Development",
+   "curatedNote": false,
+   "note": "Same primary source covers the Norbert-Zongo University-led 1U CubeSat built by local engineers, backing 'sovereign satellite development under conflict'. The project's own GitHub (https://github.com/burkinaSat-1/BurkinaSat-1) confirms the Norbert-Zongo University attribution."
+  },
+  {
+   "id": "BFA|country_enrichments.1.source",
+   "found": true,
+   "url": "https://spaceinafrica.com/2026/01/26/russia-burkina-faso-discuss-launch-of-russia-burkina-faso-discuss-launch-of-sahel-communications-satellite/",
+   "label": "Russia, Burkina Faso Discuss Launch of Sahel (AES) Communications Satellite",
+   "curatedNote": false,
+   "note": "Backs the 'AES Regional Satellite Initiative / sovereign regional satellite ambition'."
+  },
+  {
+   "id": "CPV|space_culture.sources.1",
+   "found": true,
+   "url": "https://medafricatimes.com/29647-luxembourg-launches-satellite-and-will-support-cape-verde-in-space-defense.html",
+   "label": "Luxembourg to Support Cape Verde in Space Defence (Surveillance Satellite)",
+   "curatedNote": false,
+   "note": "Describes Luxembourg's commitment to support Cape Verde with a surveillance satellite for monitoring the archipelago's territorial waters, backing 'Luxembourg Space Defense Alliance / pragmatic maritime EO reliance'."
+  },
+  {
+   "id": "CPV|country_enrichments.0.source",
+   "found": true,
+   "url": "https://defense.gouvernement.lu/en/la-defense/space.html",
+   "label": "Luxembourg Directorate of Defence - Space (LUXEOSys/NAOS observation satellite)",
+   "curatedNote": false,
+   "note": "This is the primary official source underpinning the Luxembourg side of the Cape Verde maritime-EO cooperation ('Luxembourg Space Defence / OLES'). Pairs well with the Medafrica article for the Cape Verde-specific commitment."
+  },
+  {
+   "id": "CPV|country_enrichments.1.source",
+   "found": true,
+   "url": "https://www.sesarju.eu/projects/ECHOES",
+   "label": "ECHOES (Extended Communications in VHF Over Enhanced Satellite segment) - SESAR Joint Undertaking",
+   "curatedNote": false,
+   "note": "Canonical SESAR JU project page for ECHOES, the EU-funded LEO-satellite VHF air-traffic comms demonstrator whose South Atlantic trials cover the Cabo Verde / Dakar Oceanic FIR. Cabo Verde GCAA participates as ATC stakeholder."
+  },
+  {
+   "id": "CIV|space_culture.sources.1",
+   "found": true,
+   "url": "https://spaceinafrica.com/2025/06/05/cote-divoire-establishes-national-space-agency-to-advance-its-space-programme/",
+   "label": "Côte d'Ivoire Establishes National Space Agency (ASCI) - Space in Africa",
+   "curatedNote": false,
+   "note": "Best single source covering the ASCI decree alongside the Yam-Sat programme context."
+  },
+  {
+   "id": "CIV|country_enrichments.0.source",
+   "found": true,
+   "url": "https://spaceinafrica.com/2023/04/28/ivorian-first-satellite-yam-sat-ci-01-scheduled-for-launch-in-2024/",
+   "label": "Ivorian First Satellite, YAM-SAT CI 01 - Space in Africa",
+   "curatedNote": false,
+   "note": "Documents Yam-Sat CI 01 as Côte d'Ivoire's first domestically built nanosatellite (UKA + INP-HB), the domestic satellite development milestone. Authoritative Africa-space trade outlet."
+  },
+  {
+   "id": "CIV|country_enrichments.1.source",
+   "found": true,
+   "url": "https://theconversation.com/cote-divoire-is-launching-its-first-satellite-for-earth-observation-and-its-locally-made-206115",
+   "label": "Côte d'Ivoire is launching its first satellite for Earth observation - The Conversation",
+   "curatedNote": false,
+   "note": "Authored by academics, published on The Conversation."
+  },
+  {
+   "id": "GMB|country_enrichments.0.source",
+   "found": true,
+   "url": "https://www.esa.int/Applications/Observing_the_Earth/A_helping_hand_from_above_for_The_Gambia",
+   "label": "A helping hand from above for The Gambia - European Space Agency",
+   "curatedNote": false,
+   "note": "Official ESA page on the ESA-IFAD satellite agricultural monitoring programme in The Gambia (radar mapping with Sarmap for PIWAMP/Nema river-basin agriculture). Primary/canonical source."
+  },
+  {
+   "id": "GMB|country_enrichments.1.source",
+   "found": true,
+   "url": "https://rsf.org/en/country/gambia",
+   "label": "Gambia - Reporters Without Borders (RSF) country profile",
+   "curatedNote": false,
+   "note": "Official RSF country page documenting The Gambia's post-Jammeh media/press-freedom transition. Authoritative primary source for the evolving media landscape claim (RSF is one of the two named publishers)."
+  },
+  {
+   "id": "GIN|space_culture.sources.1",
+   "found": true,
+   "url": "https://spaceinafrica.com/2025/01/29/guinea-and-chinese-firm-discuss-potential-satellite-project-to-enhance-digital-connectivity/",
+   "label": "Guinea and Chinese Firm Discuss Potential Satellite Project - Space in Africa",
+   "curatedNote": false,
+   "note": "Verified: covers Guinea's Ministry of Posts/Telecom hosting AirSat Technology Group (Chinese firm) for satellite-project talks on 25 Jan 2025 - the AirSAT technology talks / nascent sovereign telecom-satellite ambition."
+  },
+  {
+   "id": "GIN|country_enrichments.0.source",
+   "found": true,
+   "url": "https://spaceinafrica.com/2025/01/29/guinea-and-chinese-firm-discuss-potential-satellite-project-to-enhance-digital-connectivity/",
+   "label": "Guinea and Chinese Firm Discuss Potential Satellite Project - Space in Africa",
+   "curatedNote": false,
+   "note": "Same verified article backs the AirSAT partnership discussions / sovereign-satellite-via-Chinese-partnership claim. Reports the Ministry of Telecom meeting with AirSat Technology Group."
+  },
+  {
+   "id": "GIN|country_enrichments.1.source",
+   "found": true,
+   "url": "https://www.omvs.org/environement/",
+   "label": "Environnement (Observatoire de l'Environnement) - OMVS official site",
+   "curatedNote": false,
+   "note": "Official OMVS (Organisation pour la Mise en Valeur du fleuve Sénégal) environment page describing the Environmental Observatory monitoring the Senegal River basin shared by Guinea/Mali/Mauritania/Senegal - the cross-border watershed-monitoring/water-security application."
+  },
+  {
+   "id": "GNB|space_culture.sources.1",
+   "found": true,
+   "url": "https://spaceinafrica.com/2025/04/15/guinea-bissau-approves-starlink-license-enabling-broader-internet-coverage/",
+   "label": "Guinea-Bissau Approves Starlink License (ARN-TIC) - Space in Africa",
+   "curatedNote": false,
+   "note": "Reports ARN-TIC's provisional authorization of Starlink in Guinea-Bissau (announced 10 April 2025 at WATRA assembly) - the LEO-reliance / Starlink authorization claim. ARN-TIC has no stable English press page; this is the most precise retrievable account."
+  },
+  {
+   "id": "GNB|country_enrichments.0.source",
+   "found": true,
+   "url": "https://spaceinafrica.com/2025/04/15/guinea-bissau-approves-starlink-license-enabling-broader-internet-coverage/",
+   "label": "Guinea-Bissau Approves Starlink License (ARN-TIC) - Space in Africa",
+   "curatedNote": false,
+   "note": "Same article backs the Starlink ARN-TIC authorization / LEO connectivity for isolated island communities claim (notes ~67.5% offline population)."
+  },
+  {
+   "id": "GNB|country_enrichments.1.source",
+   "found": true,
+   "url": "https://thetricontinental.org/studies-1-national-liberation-paigc-education/",
+   "label": "The PAIGC's Political Education for Liberation in Guinea-Bissau, 1963-74 - Tricontinental: Institute for Social Research",
+   "curatedNote": false,
+   "note": "Tricontinental is one of the two named publishers."
+  },
+  {
+   "id": "LBR|space_culture.sources.1",
+   "found": true,
+   "url": "https://frontpageafricaonline.com/news/liberia-lta-awards-starlink-one-year-provisional-licensing-agreement-to-provide-full-internet-service-across-liberia/",
+   "label": "Liberia: LTA Awards Starlink One-Year Provisional Licensing Agreement - FrontPage Africa",
+   "curatedNote": false,
+   "note": "Documents the Liberia Telecommunications Authority (LTA) granting Starlink a one-year provisional license (Oct 2024) - the pragmatic LEO-reliance claim. LTA lacks a stable archived press-release URL for this; FrontPage Africa is a reputable Liberian outlet of record reporting the LTA action."
+  },
+  {
+   "id": "LBR|country_enrichments.0.source",
+   "found": true,
+   "url": "https://www.globe.gov/web/africa",
+   "label": "GLOBE Program - Africa Region - globe.gov (NASA)",
+   "curatedNote": false,
+   "note": "Official NASA-sponsored GLOBE.gov Africa region landing page (44,000+ students, ~2,081 schools across Africa) - the space-linked science-education programme reaching post-conflict Liberia. Note: GLOBE Africa is the canonical regional hub; no Liberia-specific deep page was confirmed, so this is the authoritative regional source."
+  },
+  {
+   "id": "LBR|country_enrichments.1.source",
+   "found": true,
+   "url": "https://history.state.gov/countries/liberia",
+   "label": "A Guide to the History of Recognition, Diplomatic, and Consular Relations: Liberia - U.S. Department of State, Office of the Historian",
+   "curatedNote": false,
+   "note": "State Department Office of the Historian page on Liberia - founding via the American Colonization Society (1822), U.S. recognition (1862), embassy (1949). Primary .gov source for the unique Liberia-US cultural/institutional alignment."
+  },
+  {
+   "id": "MLI|country_enrichments.0.source",
+   "found": true,
+   "url": "https://spaceinafrica.com/2024/09/25/russia-partners-with-west-african-governments-to-enhance-their-national-capabilities/",
+   "label": "Russia Signs Satellite Deal with Three West African Governments - Space in Africa",
+   "curatedNote": false,
+   "note": "Verified: covers the 23 Sept 2024 Bamako agreement between Roscosmos (via Glavkosmos) and the AES states (Mali, Niger, Burkina Faso) for telecom and remote-sensing satellites for border surveillance/security - the Mali military satellite partnership with Russia."
+  },
+  {
+   "id": "MLI|country_enrichments.1.source",
+   "found": true,
+   "url": "https://www.persee.fr/doc/jafr_0037-9166_1950_num_20_2_2611",
+   "label": "Griaule & Dieterlen, \"Un systeme soudanais de Sirius\" (Journal de la Societe des Africanistes, 1950) - Persee",
+   "curatedNote": false,
+   "note": "Canonical primary publication of Marcel Griaule's Dogon Sirius/astronomical material, open-access on Persee (the French academic digital library). Note: the citation lists the publisher as 'Current Anthropology', but the actual primary source is the Journal de la Societe des Africanistes (1950, tome 20, fasc. 2, pp. 273-294). The publisher field should be corrected to match."
+  },
+  {
+   "id": "MRT|space_culture.sources.1",
+   "found": true,
+   "url": "https://spaceinafrica.com/2025/09/30/mauritania-to-establish-nanosatellite-programme-for-sovereign-space-capability/",
+   "label": "Mauritania to Establish Nanosatellite Programme for Sovereign Space Capability - Space in Africa",
+   "curatedNote": false,
+   "note": "Trade-press report (Space in Africa) on the Ministry of Digital Transformation and Administrative Modernisation's national nanosatellite programme in LEO for sovereign space capability, with skills-transfer/STEM emphasis. Directly supports the claim. Verified loads."
+  },
+  {
+   "id": "MRT|country_enrichments.0.source",
+   "found": true,
+   "url": "https://spaceinafrica.com/2025/09/30/mauritania-to-establish-nanosatellite-programme-for-sovereign-space-capability/",
+   "label": "Mauritania nanosatellite programme / CUCT capacity building - Space in Africa",
+   "curatedNote": false,
+   "note": "Same Space in Africa report references the University Centre for Mapping and Remote Sensing (CUCT) at the University of Nouakchott and the ministry's domestic capacity-building goal. Best precise supporting page found for the CUCT-establishment / domestic space-capacity claim. (No standalone official CUCT establishment press release surfaced.)"
+  },
+  {
+   "id": "MRT|country_enrichments.1.source",
+   "found": true,
+   "url": "https://www.oss-online.org/en/about-the-oss",
+   "label": "Sahara and Sahel Observatory (OSS) - official site (About)",
+   "curatedNote": false,
+   "note": "Official OSS site describing its African intergovernmental mandate combining field observations with satellite technologies for desertification / land-degradation monitoring across the Sahara-Sahel (incl. Mauritania, an OSS member). Verified loads."
+  },
+  {
+   "id": "NER|space_culture.sources.1",
+   "found": true,
+   "url": "https://spaceinafrica.com/2026/01/26/russia-burkina-faso-discuss-launch-of-sahel-communications-satellite/",
+   "label": "Russia, Burkina Faso Discuss Launch of Sahel Communications Satellite - Space in Africa",
+   "curatedNote": false,
+   "note": "Space in Africa report on the Alliance of Sahel States (AES: Mali, Niger, Burkina Faso) satellite plans with Russia/Roscosmos (Sept 2024 telecom & remote-sensing agreement; Jan 2026 communications-satellite discussions). Supports the regional sovereign-satellite-ambitions claim. Verified loads."
+  },
+  {
+   "id": "NER|country_enrichments.0.source",
+   "found": true,
+   "url": "https://spaceinafrica.com/2026/01/26/russia-burkina-faso-discuss-launch-of-sahel-communications-satellite/",
+   "label": "AES-Russia Sahel satellite agreement; strategic pivot critique - Space in Africa",
+   "curatedNote": false,
+   "note": "Same Space in Africa article documents the AES-Roscosmos satellite deal and quotes the Africa Center for Strategic Studies on Russia's geostrategic motives - directly supporting the 'military satellite dependency and strategic pivot from West to Russia' claim. Verified loads."
+  },
+  {
+   "id": "SEN|space_culture.sources.1",
+   "found": true,
+   "url": "https://spaceinafrica.com/2024/08/17/senegal-launches-its-first-satellite-gaindesat-1a/",
+   "label": "Senegal Launches its First Satellite, Gaindesat-1A - Space in Africa",
+   "curatedNote": false,
+   "note": "Space in Africa report on the successful 16 Aug 2024 launch of GAINDESAT-1A (ASES, built with CSUM Montpellier, on SpaceX Falcon 9 Transporter-11). Supports the sovereign-launch / agency-operationalization claim. Verified loads."
+  },
+  {
+   "id": "SEN|country_enrichments.0.source",
+   "found": true,
+   "url": "https://www.un-spider.org/news-and-events/news/senegal-successfully-launches-first-satellite-gaindesat-1a",
+   "label": "Senegal Successfully Launches First Satellite: Gaindesat-1A - UN-SPIDER (UNOOSA)",
+   "curatedNote": false,
+   "note": "UN-SPIDER (UNOOSA) knowledge-portal news item confirming the GAINDESAT-1A launch on 16 Aug 2024 from Vandenberg; an authoritative UN primary source for the sovereign-satellite milestone. Verified loads."
+  },
+  {
+   "id": "SEN|country_enrichments.1.source",
+   "found": true,
+   "url": "https://spaceinafrica.com/2025/05/26/highlights-from-the-senegal-space-week-2025/",
+   "label": "Highlights from the Senegal Space Week 2025 - Space in Africa",
+   "curatedNote": false,
+   "note": "Space in Africa coverage of ASES's inaugural Senegal Space Week 2025 (Dakar), partnerships (CDC Senegal, Solafune) and the national space ecosystem ambition that underpins the 'Space Valley'/Dakar-as-startup-hub framing. Closest authoritative source; the specific phrase 'Space Valley' is a plan announced by Senegal but not a registered project, so this event page is the best supporting reference. Verified loads."
+  },
+  {
+   "id": "SEN|country_enrichments.2.source",
+   "found": true,
+   "url": "https://www.afrobarometer.org/publication/ad536-for-religious-leaders-in-africa-popular-trust-may-present-opportunity-challenge-in-times-of-crisis/",
+   "label": "Afrobarometer AD536: For Africa's religious leaders, popular trust may present opportunity, challenge",
+   "curatedNote": false,
+   "note": "Afrobarometer dispatch AD536 documenting that religious leaders are the most-trusted public figures across Africa (Senegal among the highest, ~91-92%), substantiating Sufi brotherhoods (e.g. Mouride) as community trust intermediaries. Verified loads."
+  },
+  {
+   "id": "SLE|country_enrichments.0.source",
+   "found": true,
+   "url": "https://en.wikipedia.org/wiki/Fourah_Bay_College",
+   "label": "Fourah Bay College - Wikipedia (founded 1827, first Western-style university in sub-Saharan Africa)",
+   "curatedNote": false,
+   "note": "Verified loads."
+  },
+  {
+   "id": "SLE|country_enrichments.1.source",
+   "found": true,
+   "url": "https://info.undp.org/docs/pdc/Documents/SLE/Landslid%20and%20Floods-IA%20ER%20Needs%20Analysis_251208_Final%20Report.pdf",
+   "label": "Freetown Landslide and Floods: Analysis of Early Recovery Needs (Oct 2017) - UNDP",
+   "curatedNote": false,
+   "note": "UNDP primary document on the Aug 2017 Freetown (Sugar Loaf) landslide early-recovery needs, including early-warning / hydromet systems - the exact UNDP-published source matching the citation (publisher 'UNDP / SLMet'). If a more reliably loading mirror is preferred, the same assessment is referenced on ReliefWeb."
+  },
+  {
+   "id": "TGO|space_culture.sources.1",
+   "found": true,
+   "url": "https://spaceforumafrica.org/",
+   "label": "Space Forum Africa - official site (Lome, Togo)",
+   "curatedNote": false,
+   "note": "Official Space Forum Africa site confirming the event is hosted in Lome, Togo (1st edition Apr 2025; 2nd edition Jul 2026), supporting state promotion of Lome as a geospatial hub. Verified loads."
+  },
+  {
+   "id": "TGO|country_enrichments.0.source",
+   "found": true,
+   "url": "https://www.worldbank.org/en/results/2021/04/13/prioritizing-the-poorest-and-most-vulnerable-in-west-africa-togo-s-novissi-platform-for-social-protection-uses-machine-l",
+   "label": "Togo's Novissi platform uses machine learning, geospatial analytics for social protection - World Bank",
+   "curatedNote": false,
+   "note": "World Bank results brief detailing how Togo's Novissi program used satellite imagery + machine learning to target emergency cash transfers to the poorest cantons. Authoritative primary source for the satellite-driven social-protection impact claim. Verified loads."
+  },
+  {
+   "id": "TGO|country_enrichments.1.source",
+   "found": true,
+   "url": "https://www.togofirst.com/en/itc/0202-18130-richard-folly-togo-is-positioning-itself-as-africa-s-strategic-geospatial-hub",
+   "label": "Richard Folly: Togo is Positioning Itself as Africa's Strategic Geospatial Hub - Togo First",
+   "curatedNote": false,
+   "note": "Togo First (Togo government business-news service) interview with Richard Folly (African Geospace, Space Forum Africa organizer) on Lome/Togo positioning as a strategic geospatial hub. Directly supports the claim. Verified loads. (Official Space Forum Africa site is also available at spaceforumafrica.org.)"
+  },
+  {
+   "id": "TUN|space_culture.sources.1",
+   "found": true,
+   "url": "https://groupe-telnet.com/en/launch-in-space-of-challenge-one-first-tunisian-satellite/",
+   "label": "TELNET Group: Launch in space of Challenge One, first Tunisian satellite",
+   "curatedNote": false,
+   "note": "Official TELNET Group page on the launch of Challenge-1, Tunisia's first domestically built satellite (Soyuz-2, 22 Mar 2021). Verified resolving and on-topic. Best primary source for the satellite milestone underpinning Tunisia's nascent space framework."
+  },
+  {
+   "id": "TUN|space_support.sources.1",
+   "found": true,
+   "url": "https://groupe-telnet.com/en/launch-in-space-of-challenge-one-first-tunisian-satellite/",
+   "label": "TELNET Group: Launch in space of Challenge One, first Tunisian satellite",
+   "curatedNote": false,
+   "note": "Same canonical official TELNET launch page; directly supports Tunisia's satellite capability claim. Verified resolving."
+  },
+  {
+   "id": "TUN|country_enrichments.0.source",
+   "found": true,
+   "url": "https://groupe-telnet.com/en/launch-in-space-of-challenge-one-first-tunisian-satellite/",
+   "label": "TELNET Holding: Challenge One (Telnet-1) satellite launch",
+   "curatedNote": false,
+   "note": "Challenge One is the satellite built by Telnet Holding (referred to as Telnet-1), Tunisia's first domestic satellite. Official TELNET page, verified resolving. Dedicated challengeone.space site refused connection so the official groupe-telnet.com page is used instead."
+  },
+  {
+   "id": "NAM|space_support.sources.1",
+   "found": true,
+   "url": "https://www.nust.na/nust-launches-satellite-data-receiving-ground-station-advance-namibias-space-science-capacity",
+   "label": "NUST: Satellite Data Receiving Ground Station launch (Namibia Institute of Space Technology)",
+   "curatedNote": false,
+   "note": "Official Namibia University of Science and Technology page on the launch of its satellite ground station (under NIST), supporting ground operations and Namibia's space science capacity. Verified resolving and on-topic. NUST is the named publisher."
+  },
+  {
+   "id": "AGO|space_culture.sources.1",
+   "found": true,
+   "url": "https://spaceinafrica.com/2025/10/15/angola-establishes-national-space-agency-following-presidential-announcement/",
+   "label": "Angola Establishes National Space Agency Following Presidential Announcement",
+   "curatedNote": false,
+   "note": "Covers both the formal establishment of the Angolan Space Agency (presidential announcement, 15 Oct 2025) and operational ANGOSAT-2 (telecom satellite). Best single source backing both the operational GEO satellite and the formal agency."
+  },
+  {
+   "id": "AGO|space_support.sources.1",
+   "found": true,
+   "url": "https://spaceinafrica.com/2025/10/15/angola-establishes-national-space-agency-following-presidential-announcement/",
+   "label": "Angola Establishes National Space Agency; ANGOSAT-2 operational",
+   "curatedNote": false,
+   "note": "Same article documenting ANGOSAT-2 operational status and the Angolan Space Agency. Verified resolving."
+  },
+  {
+   "id": "AGO|country_enrichments.0.source",
+   "found": true,
+   "url": "https://spaceinafrica.com/2022/10/12/angola-launches-its-second-satellite-angosat-2-today/",
+   "label": "Angola Launches its Second Satellite, AngoSat-2",
+   "curatedNote": false,
+   "note": "Documents the AngoSat-2 launch (Proton-M, Baikonur, 12 Oct 2022), built by ISS Reshetnev/Energia and overseen by GGPEN. Verified resolving and on-topic, matching the GGPEN/Energia publisher and sovereign satellite capability claim."
+  },
+  {
+   "id": "XSL|country_enrichments.0.source",
+   "found": true,
+   "url": "https://riftvalley.net/publication/countries/somaliland/",
+   "label": "Rift Valley Institute: Somaliland publications (governance and statehood)",
+   "curatedNote": false,
+   "note": "Official Rift Valley Institute Somaliland publications hub (matches named publisher). Verified resolving; lists RVI research on Somaliland governance/statehood, supporting the 'space as state legitimacy / state governance' framing."
+  },
+  {
+   "id": "BRB|country_enrichments.0.source",
+   "found": true,
+   "url": "https://ctu.int/3-key-strategic-imperatives-to-achieve-ict-infrastructure-resilience-in-the-caribbean/",
+   "label": "Caribbean Telecommunications Union: ICT infrastructure resilience (satellite/submarine/terrestrial)",
+   "curatedNote": false,
+   "note": "Official CTU page on Caribbean ICT infrastructure resilience, explicitly addressing satellite (LEO) connectivity and link diversification for regional resilience. Verified resolving and on-topic, matching the ITU/CTU publisher and satellite connectivity resilience claim."
+  },
+  {
+   "id": "ATG|country_enrichments.1.source",
+   "found": true,
+   "url": "https://www.antiguanationalarchives.org/",
+   "label": "Antigua and Barbuda National Archives (official)",
+   "curatedNote": false,
+   "note": "Official National Archives of Antigua and Barbuda website (the named publisher), verified resolving, repository of the nation's colonial/historical records and heritage. Closest authoritative primary source for the colonial-heritage/observation claim; the specific astronomical-site detail is editorial but the institutional source is genuine."
+  },
+  {
+   "id": "DMA|country_enrichments.1.source",
+   "found": true,
+   "url": "https://www.caribank.org/newsroom/news-and-events/cdb-marks-major-milestone-financial-close-dominica-geothermal-energy-project",
+   "label": "Caribbean Development Bank: Financial Close on Dominica Geothermal Energy Project",
+   "curatedNote": false,
+   "note": "Official CDB page on the Dominica Geothermal Energy 10MW Project (DOMLEC is the off-taker via 25-year PPA). Verified resolving and on-topic, matching the DOMLEC/CDB publisher and the geothermal programme claim (satellite-monitoring aspect is editorial framing)."
+  },
+  {
+   "id": "GRD|country_enrichments.1.source",
+   "found": true,
+   "url": "https://www.fao.org/in-action/eostat/en",
+   "label": "FAO EOSTAT: Earth observation crop monitoring (Latin America and the Caribbean)",
+   "curatedNote": false,
+   "note": "Official FAO EOSTAT page on satellite/Earth-observation crop type and land cover mapping, explicitly expanding to Latin America and the Caribbean. Verified resolving and on-topic, matching the FAO publisher and satellite crop monitoring claim."
+  },
+  {
+   "id": "VCT|country_enrichments.1.source",
+   "found": true,
+   "url": "https://www.uwi.edu/igds/about-us",
+   "label": "UWI Institute for Gender and Development Studies (IGDS) - About",
+   "curatedNote": false,
+   "note": "Official UWI IGDS institutional page (the named publisher), verified resolving, describing its interdisciplinary work on gender, culture and Caribbean development including cultural identity/communication research. Closest authoritative source for the cultural-communication framing."
+  }
+ ],
+ "curated": [
+  {
+   "id": "DJI|space_support.sources.0",
+   "found": false,
+   "url": "",
+   "label": "Political Economy of Djibouti (curated note)",
+   "curatedNote": true,
+   "note": "Genuine editorial synthesis ('Curated Note') supporting inferred public apathy from Djibouti's political economy. No single retrievable primary source backs this inference; should be honestly relabelled as a curated note rather than given a link."
+  },
+  {
+   "id": "DJI|country_enrichments.1.source",
+   "found": false,
+   "url": "",
+   "label": "Equatorial Launch Advantage Analysis (curated note)",
+   "curatedNote": true,
+   "note": "Attributed to a generic 'Aerospace Journal' with no specific article/DOI; this is an editorial synthesis of well-known equatorial-launch physics (the ~465 m/s rotational velocity boost) rather than a single retrievable publication. Should be relabelled as a curated note. (Background physics is widely documented but no one canonical source is cited.)"
+  },
+  {
+   "id": "SOM|space_support.sources.0",
+   "found": false,
+   "url": "",
+   "label": "Political Economy of Somalia (curated note)",
+   "curatedNote": true,
+   "note": "Genuine editorial synthesis ('Curated Note') supporting inferred public apathy from Somalia's political economy. No single retrievable primary source backs this inference; should be honestly relabelled as a curated note rather than linked."
+  },
+  {
+   "id": "SSD|space_support.sources.0",
+   "found": false,
+   "url": "",
+   "label": "Development Priorities Review (curated note)",
+   "curatedNote": true,
+   "note": "Genuine editorial synthesis ('Curated Note') supporting inferred public apathy from South Sudan's development priorities. No single retrievable primary source backs this inference; should be honestly relabelled as a curated note rather than linked."
+  },
+  {
+   "id": "ERI|space_culture.sources.2",
+   "found": false,
+   "curatedNote": true,
+   "note": "Genuine editorial synthesis. 'Absence of Space Infrastructure' (publisher: Curated Note) asserts a null/absence-of-capability claim for which no single retrievable primary source exists. Web search confirms there is no Eritrean national space agency or satellite program to cite. Honestly relabel as a curated note."
+  },
+  {
+   "id": "ERI|space_support.sources.0",
+   "found": false,
+   "curatedNote": true,
+   "note": "Genuine editorial synthesis. 'Political Economy of Eritrea' (publisher: Curated Note) supports an inferred state-focus assessment, not a single document. No single retrievable source backs an inference of this kind. Relabel as a curated note."
+  },
+  {
+   "id": "GNQ|space_support.sources.0",
+   "found": false,
+   "url": "",
+   "label": "Extreme Petro-State Inequality Proxy",
+   "curatedNote": true,
+   "note": "Publisher is 'Curated Note' and the claim ('inferred public alienation from elite tech') is an editorial inference, not a single retrievable source. Should be relabelled as a curated note, not given a link."
+  },
+  {
+   "id": "GNQ|country_enrichments.0.source",
+   "found": false,
+   "url": "",
+   "label": "Equatorial Launch Geography Analysis",
+   "curatedNote": true,
+   "note": "Publisher 'Aerospace Strategic Review' is a generic analytic label; 'equatorial geography advantage' is a synthesis (general orbital-mechanics fact about near-equatorial latitude ~1.5N) with no single canonical primary publication. Treat as a curated note rather than fabricate a journal URL."
+  },
+  {
+   "id": "ESH|space_support.sources.0",
+   "found": false,
+   "url": "",
+   "label": "Military Surveillance / Geopolitical Conflict Proxy",
+   "curatedNote": true,
+   "note": "Publisher is 'Curated Note'; 'inferred total hostility to orbital tech from Sahrawi population' is an editorial inference with no single retrievable source. Should be relabelled as a curated note."
+  },
+  {
+   "id": "ESH|country_enrichments.0.source",
+   "found": false,
+   "url": "",
+   "label": "Western Sahara Satellite Monitoring",
+   "curatedNote": true,
+   "note": "No specific UNOPS or African Development Bank publication on 'disputed territory satellite monitoring' of Western Sahara could be located; searches returned only generic EO/humanitarian-data resources. To avoid a fabricated link, treat as a curated synthesis. (If a link is desired later, Copernicus biomass data for ESH exists via HDX, but it is not a UNOPS/AfDB product as the citation claims.)"
+  },
+  {
+   "id": "NER|country_enrichments.1.source",
+   "found": false,
+   "url": "",
+   "label": "Tuareg celestial navigation / ethnoastronomy (editorial synthesis)",
+   "curatedNote": true,
+   "note": "The cited publisher 'CNRS / Universite de Paris' does not resolve to a single retrievable article. Tuareg star lore (Polaris as a Black woman; Pleiades as the 'daughters of the night'; Canopus as a caravan marker) is documented across multiple ethnoastronomy works rather than one canonical CNRS/Paris paper. Best honestly relabelled as a curated note. (Supporting overviews exist at en.wikipedia.org/wiki/Indigenous_astronomy and astrobites.org/2020/08/28/african-cultural-astronomy/ if a non-canonical reference is desired.)"
+  },
+  {
+   "id": "XSL|country_enrichments.1.source",
+   "found": false,
+   "url": "",
+   "label": "Hargeisa tech ecosystem (OECD Development Centre)",
+   "curatedNote": true,
+   "note": "No specific OECD Development Centre publication on the Hargeisa tech ecosystem exists/retrievable; searches returned only generic OECD entrepreneurship pages and unrelated startup trackers. This is an editorial synthesis with no single authoritative source. Relabel as curated note."
+  },
+  {
+   "id": "JAM|country_enrichments.0.source",
+   "found": false,
+   "url": "",
+   "label": "CaribSat Initiative (UWI / CARICOM)",
+   "curatedNote": true,
+   "note": "No real UWI/CARICOM 'CaribSat' space programme exists. The actual 'CARIBSAT' is an EU/IRD remote-sensing environmental project in the French Antilles, unrelated to a UWI/CARICOM space programme. UWI's real space-related work is the Caribbean Geospatial Observation Centre, but it is not named 'CaribSat'. No single source backs this exact claim as stated; treat as curated/editorial note."
+  },
+  {
+   "id": "KNA|country_enrichments.1.source",
+   "found": false,
+   "url": "",
+   "label": "Colonial Caribbean Scientific Heritage (Caribbean Historical Review)",
+   "curatedNote": true,
+   "note": "No journal titled 'Caribbean Historical Review' exists/retrievable. Searches surfaced the Journal of Caribbean History (UWI Press) and Caribbean Studies, but neither matches the cited title or a specific article on St Kitts colonial sky-observation heritage. Editorial synthesis with no single retrievable source; relabel as curated note."
+  }
+ ],
+ "unresolved": []
+}

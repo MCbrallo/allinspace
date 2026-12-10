@@ -1,0 +1,111 @@
+{
+  "source": {
+    "label": "Founders and principal scientists of national space programmes — official agency histories",
+    "publisher": "National space agency histories (NASA, ESA, Roscosmos, JAXA, ISRO, CNSA, KARI, INPE, CNES, DLR, ASI, UKSA, AEB, etc.)",
+    "year": 2026,
+    "as_of": "2026-05"
+  },
+  "countries": {
+    "USA": [
+      { "name": "Wernher von Braun", "role": "Chief designer of the Saturn V; first director of the Marshall Space Flight Center", "years_active": "1945-1972" },
+      { "name": "James E. Webb", "role": "NASA Administrator during the Apollo programme", "years_active": "1961-1968" },
+      { "name": "Robert H. Goddard", "role": "Pioneer of American liquid-fuel rocketry; foundational researcher cited by NASA history", "years_active": "1914-1945" }
+    ],
+    "RUS": [
+      { "name": "Sergei Korolev", "role": "Chief designer of the Soviet space programme; led R-7, Sputnik, Vostok and Soyuz", "years_active": "1946-1966" },
+      { "name": "Valentin Glushko", "role": "Chief rocket engine designer; led NPO Energia bureau", "years_active": "1946-1989" },
+      { "name": "Mstislav Keldysh", "role": "Theoretician of cosmonautics; President of the USSR Academy of Sciences", "years_active": "1946-1978" }
+    ],
+    "CHN": [
+      { "name": "Qian Xuesen", "role": "Founder of the Chinese missile and space programme; led Dongfeng and early satellite work", "years_active": "1955-1991" },
+      { "name": "Zhao Jiuzhang", "role": "Founding director of satellite research; led Dong Fang Hong 1 project", "years_active": "1958-1968" },
+      { "name": "Sun Jiadong", "role": "Chief designer of Dong Fang Hong 1 and Beidou navigation system", "years_active": "1967-2018" }
+    ],
+    "JPN": [
+      { "name": "Hideo Itokawa", "role": "Father of Japanese rocketry; developed the Pencil rocket and Lambda series at ISAS", "years_active": "1955-1967" },
+      { "name": "Minoru Oda", "role": "Founding figure of Japanese space science; led X-ray astronomy missions at ISAS", "years_active": "1960-2001" }
+    ],
+    "FRA": [
+      { "name": "Robert Aubinière", "role": "First Director General of CNES; oversaw Diamant launcher programme", "years_active": "1962-1971" },
+      { "name": "Jean Coulomb", "role": "First President of CNES; physicist who structured French space research", "years_active": "1962-1967" },
+      { "name": "Hubert Curien", "role": "President of CNES and ESA Council; architect of Ariane and Spot programmes", "years_active": "1976-1993" }
+    ],
+    "DEU": [
+      { "name": "Eugen Sänger", "role": "Pioneer of German rocket propulsion; founding director of DFL research institute", "years_active": "1933-1964" },
+      { "name": "Hermann Oberth", "role": "Theoretician of spaceflight; foundational figure cited in DLR history", "years_active": "1923-1969" }
+    ],
+    "ITA": [
+      { "name": "Luigi Broglio", "role": "Father of Italian space programme; led San Marco project and first non-US/USSR satellite launch", "years_active": "1961-1988" },
+      { "name": "Edoardo Amaldi", "role": "Co-founder of European space cooperation (ESRO); promoted Italian participation in ESA", "years_active": "1958-1989" }
+    ],
+    "GBR": [
+      { "name": "Harrie Massey", "role": "Founding figure of British space science; chair of British National Committee for Space Research", "years_active": "1957-1983" },
+      { "name": "Robert Boyd", "role": "Director of Mullard Space Science Laboratory; led UK's first satellite science instruments", "years_active": "1958-1989" }
+    ],
+    "ESP": [
+      { "name": "Emilio Herrera Linares", "role": "Pioneer of Spanish aeronautics and stratospheric flight; foundational figure in INTA lineage", "years_active": "1929-1967" }
+    ],
+    "IND": [
+      { "name": "Vikram Sarabhai", "role": "Founder of ISRO; first chairman 1962-1971", "years_active": "1947-1971" },
+      { "name": "Satish Dhawan", "role": "ISRO chairman; oversaw first satellite launch and INSAT programme", "years_active": "1972-1984" },
+      { "name": "A.P.J. Abdul Kalam", "role": "Director of SLV-3 launch vehicle; later President of India", "years_active": "1969-1992" }
+    ],
+    "BRA": [
+      { "name": "Fernando de Mendonça", "role": "Founding director of INPE; established Brazilian space research institute", "years_active": "1961-1977" }
+    ],
+    "CAN": [
+      { "name": "John H. Chapman", "role": "Father of the Canadian space programme; led Alouette 1 satellite project", "years_active": "1958-1979" },
+      { "name": "Larkin Kerwin", "role": "First President of the Canadian Space Agency", "years_active": "1989-1992" }
+    ],
+    "KOR": [
+      { "name": "Choi Soon-dal", "role": "Founding figure of Korean satellite programme; led KAIST SaTReC and KITSAT-1", "years_active": "1989-2003" }
+    ],
+    "ARE": [
+      { "name": "Mohammed Nasser Al Ahbabi", "role": "Founding Director General of the UAE Space Agency", "years_active": "2014-2020" }
+    ],
+    "SWE": [
+      { "name": "Hannes Alfvén", "role": "Nobel laureate in plasma physics; foundational scientist of Swedish space research", "years_active": "1937-1988" },
+      { "name": "Bengt Hultqvist", "role": "Founding director of the Swedish Institute of Space Physics (IRF) at Kiruna", "years_active": "1957-1994" }
+    ],
+    "NLD": [
+      { "name": "Hendrik van de Hulst", "role": "Founding figure of Dutch space research; predicted 21-cm hydrogen line, led ESRO formation", "years_active": "1944-1990" }
+    ],
+    "BEL": [
+      { "name": "Marcel Nicolet", "role": "Founding director of the Belgian Institute for Space Aeronomy (BIRA-IASB)", "years_active": "1964-1980" }
+    ],
+    "CHE": [
+      { "name": "Marcel Golay", "role": "Founding director of Geneva Observatory space activities; led Swiss participation in ESRO", "years_active": "1956-1977" },
+      { "name": "Johannes Geiss", "role": "Principal investigator of Apollo Solar Wind Composition experiment; founder of ISSI Bern", "years_active": "1960-2005" }
+    ],
+    "POL": [
+      { "name": "Włodzimierz Zonn", "role": "Founding figure of Polish space research; first chair of Polish Committee for Space Research", "years_active": "1959-1975" }
+    ],
+    "CZE": [
+      { "name": "Luboš Perek", "role": "Founding figure of Czech space science; first head of UN Outer Space Affairs Division", "years_active": "1956-1989" }
+    ],
+    "AUT": [
+      { "name": "Willibald Riedler", "role": "Founding director of the Space Research Institute of the Austrian Academy of Sciences (IWF Graz)", "years_active": "1971-2004" }
+    ],
+    "HUN": [
+      { "name": "Károly Simonyi", "role": "Pioneer of Hungarian space research; foundational figure cited by Hungarian Academy of Sciences", "years_active": "1952-2001" }
+    ],
+    "ISR": [
+      { "name": "Yuval Ne'eman", "role": "Founder of the Israel Space Agency in 1983; first chairman", "years_active": "1983-1994" }
+    ],
+    "ARG": [
+      { "name": "Teófilo Tabanera", "role": "Founder and first president of CONAE's predecessor CNIE; pioneer of Argentine space activity", "years_active": "1960-1981" }
+    ],
+    "MEX": [
+      { "name": "Marcos Moshinsky", "role": "Founding scientist of Mexican space research; influential physicist cited in AEM history", "years_active": "1949-2009" }
+    ],
+    "ZAF": [
+      { "name": "Sias Mostert", "role": "Founder of SunSpace; led development of SunSat, South Africa's first satellite", "years_active": "1992-2010" }
+    ],
+    "AUS": [
+      { "name": "Harry Messel", "role": "Founder of the School of Physics at Sydney; foundational figure of Australian space science", "years_active": "1952-1987" }
+    ],
+    "NZL": [
+      { "name": "William Pickering", "role": "New Zealand-born director of NASA JPL; led early US deep space missions", "years_active": "1954-1976" }
+    ]
+  }
+}

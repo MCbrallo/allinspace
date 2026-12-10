@@ -1,0 +1,747 @@
+{
+  "region": "Europe + Middle East",
+  "compiled_from": "Reuters Institute Digital News Report 2024/2025 + national broadcasters + ITU mobile data",
+  "compiled_at": "2026-05",
+  "countries": {
+    "GBR": {
+      "public_broadcaster": { "name": "BBC (British Broadcasting Corporation)", "reach_pct": 47, "url": "https://www.bbc.co.uk/" },
+      "top_newspapers": [
+        { "name": "BBC News online", "reach_pct": 47 },
+        { "name": "The Guardian", "reach_pct": 12 },
+        { "name": "Daily Mail / MailOnline", "reach_pct": 14 }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 119,
+      "note": "BBC remains the UK's most trusted and most-used news brand per Reuters Institute. Press is highly partisan and London-centred; Facebook leads social-news use though TikTok rises fast among under-25s.",
+      "confidence": "high"
+    },
+    "FRA": {
+      "public_broadcaster": { "name": "France Télévisions / Radio France", "reach_pct": 30, "url": "https://www.francetelevisions.fr/" },
+      "top_newspapers": [
+        { "name": "Le Monde", "reach_pct": 14 },
+        { "name": "Le Figaro", "reach_pct": 11 },
+        { "name": "Ouest-France", "reach_pct": 10 }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 112,
+      "note": "France Télévisions and Radio France anchor public service media; the press is split between Paris national titles and strong regional dailies led by Ouest-France in circulation.",
+      "confidence": "high"
+    },
+    "DEU": {
+      "public_broadcaster": { "name": "ARD / ZDF (Public broadcasting consortium)", "reach_pct": 49, "url": "https://www.ard.de/" },
+      "top_newspapers": [
+        { "name": "Bild", "reach_pct": 16 },
+        { "name": "Der Spiegel online", "reach_pct": 15 },
+        { "name": "Süddeutsche Zeitung", "reach_pct": 9 }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 128,
+      "note": "ARD and ZDF together form one of Europe's strongest public broadcasting systems funded by the Rundfunkbeitrag. WhatsApp is the leading channel for news sharing per Reuters Institute.",
+      "confidence": "high"
+    },
+    "RUS": {
+      "public_broadcaster": { "name": "VGTRK (All-Russia State Television and Radio Broadcasting Company)", "reach_pct": 35, "url": "https://vgtrk.ru/" },
+      "top_newspapers": [
+        { "name": "RIA Novosti", "reach_pct": 16 },
+        { "name": "Komsomolskaya Pravda", "reach_pct": 12 },
+        { "name": "Lenta.ru", "reach_pct": 11 }
+      ],
+      "dominant_social_platform": "Telegram",
+      "mobile_penetration_pct": 169,
+      "note": "Media is dominated by state-aligned outlets; independent press has been heavily restricted since 2022. Telegram has become the principal channel for news distribution after VK and Yandex.",
+      "confidence": "moderate"
+    },
+    "ESP": {
+      "public_broadcaster": { "name": "RTVE (Radio Televisión Española)", "reach_pct": 28, "url": "https://www.rtve.es/" },
+      "top_newspapers": [
+        { "name": "El País", "reach_pct": 17 },
+        { "name": "20minutos", "reach_pct": 14 },
+        { "name": "El Mundo", "reach_pct": 11 }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 121,
+      "note": "Spanish media is highly centralised in Madrid; WhatsApp dominates messaging-driven news distribution and El País is the reference broadsheet for science coverage.",
+      "confidence": "high"
+    },
+    "ITA": {
+      "public_broadcaster": { "name": "RAI (Radiotelevisione Italiana)", "reach_pct": 36, "url": "https://www.rai.it/" },
+      "top_newspapers": [
+        { "name": "Corriere della Sera", "reach_pct": 16 },
+        { "name": "La Repubblica", "reach_pct": 14 },
+        { "name": "La Stampa", "reach_pct": 8 }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 116,
+      "note": "RAI dominates linear TV news but its political board governance is contested. Corriere and Repubblica are the two main reference dailies; WhatsApp leads news sharing.",
+      "confidence": "high"
+    },
+    "SWE": {
+      "public_broadcaster": { "name": "SVT (Sveriges Television) / Sveriges Radio", "reach_pct": 65, "url": "https://www.svt.se/" },
+      "top_newspapers": [
+        { "name": "Aftonbladet", "reach_pct": 41 },
+        { "name": "Expressen", "reach_pct": 23 },
+        { "name": "Dagens Nyheter", "reach_pct": 16 }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 125,
+      "note": "Sweden has one of Europe's highest public broadcaster reach figures; Aftonbladet is the dominant online tabloid. Trust in news is among the highest in the EU.",
+      "confidence": "high"
+    },
+    "POL": {
+      "public_broadcaster": { "name": "TVP (Telewizja Polska) / Polskie Radio", "reach_pct": 27, "url": "https://www.tvp.pl/" },
+      "top_newspapers": [
+        { "name": "Onet.pl", "reach_pct": 39 },
+        { "name": "WP.pl (Wirtualna Polska)", "reach_pct": 32 },
+        { "name": "Gazeta Wyborcza", "reach_pct": 14 }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 137,
+      "note": "Online portals Onet and WP dominate news use far more than legacy print. TVP underwent a major editorial reset in 2024 after a government change.",
+      "confidence": "high"
+    },
+    "PRT": {
+      "public_broadcaster": { "name": "RTP (Rádio e Televisão de Portugal)", "reach_pct": 35, "url": "https://www.rtp.pt/" },
+      "top_newspapers": [
+        { "name": "Correio da Manhã / CMTV", "reach_pct": 30 },
+        { "name": "Público", "reach_pct": 15 },
+        { "name": "Jornal de Notícias", "reach_pct": 18 }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 121,
+      "note": "Portuguese audiences combine private TV (SIC, TVI) with RTP and tabloid Correio da Manhã. WhatsApp is the leading messenger for news sharing.",
+      "confidence": "high"
+    },
+    "CHE": {
+      "public_broadcaster": { "name": "SRG SSR (Swiss Broadcasting Corporation)", "reach_pct": 45, "url": "https://www.srgssr.ch/" },
+      "top_newspapers": [
+        { "name": "20 Minuten / 20 minutes", "reach_pct": 41 },
+        { "name": "Blick", "reach_pct": 23 },
+        { "name": "Neue Zürcher Zeitung", "reach_pct": 14 }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 127,
+      "note": "SRG SSR operates in German, French, Italian and Romansh. Free commuter daily 20 Minuten leads online reach; NZZ is the reference quality broadsheet.",
+      "confidence": "high"
+    },
+    "NLD": {
+      "public_broadcaster": { "name": "NPO (Nederlandse Publieke Omroep)", "reach_pct": 41, "url": "https://www.npo.nl/" },
+      "top_newspapers": [
+        { "name": "NU.nl", "reach_pct": 41 },
+        { "name": "De Telegraaf", "reach_pct": 21 },
+        { "name": "AD (Algemeen Dagblad)", "reach_pct": 18 }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 128,
+      "note": "Dutch public broadcasting NPO is a pluralist association system. NU.nl is the leading online news brand; trust in news is among Europe's highest.",
+      "confidence": "high"
+    },
+    "BEL": {
+      "public_broadcaster": { "name": "VRT (Flemish) / RTBF (French-speaking)", "reach_pct": 42, "url": "https://www.vrt.be/" },
+      "top_newspapers": [
+        { "name": "Het Laatste Nieuws / HLN.be", "reach_pct": 32 },
+        { "name": "Het Nieuwsblad", "reach_pct": 18 },
+        { "name": "Le Soir", "reach_pct": 11 }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 100,
+      "note": "Belgian media is split linguistically: VRT/HLN dominate in Flanders, RTBF/Le Soir in Wallonia. Facebook leads social-news use across both communities.",
+      "confidence": "high"
+    },
+    "AUT": {
+      "public_broadcaster": { "name": "ORF (Österreichischer Rundfunk)", "reach_pct": 53, "url": "https://www.orf.at/" },
+      "top_newspapers": [
+        { "name": "Krone (Kronen Zeitung)", "reach_pct": 26 },
+        { "name": "Der Standard", "reach_pct": 18 },
+        { "name": "Heute", "reach_pct": 17 }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 117,
+      "note": "ORF dominates Austrian news consumption; Kronen Zeitung remains the highest-circulation paid daily in the German-speaking world by per-capita reach.",
+      "confidence": "high"
+    },
+    "IRL": {
+      "public_broadcaster": { "name": "RTÉ (Raidió Teilifís Éireann)", "reach_pct": 51, "url": "https://www.rte.ie/" },
+      "top_newspapers": [
+        { "name": "Irish Independent", "reach_pct": 22 },
+        { "name": "The Irish Times", "reach_pct": 21 },
+        { "name": "Irish Examiner", "reach_pct": 10 }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 105,
+      "note": "RTÉ remains the dominant news source despite governance controversies in 2023-24. Irish Independent and Irish Times lead online quality news.",
+      "confidence": "high"
+    },
+    "NOR": {
+      "public_broadcaster": { "name": "NRK (Norsk rikskringkasting)", "reach_pct": 66, "url": "https://www.nrk.no/" },
+      "top_newspapers": [
+        { "name": "VG (Verdens Gang)", "reach_pct": 53 },
+        { "name": "Dagbladet", "reach_pct": 23 },
+        { "name": "Aftenposten", "reach_pct": 21 }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 108,
+      "note": "Norway has the highest combined trust and reach in European news; NRK and VG together cover the great majority of weekly news users.",
+      "confidence": "high"
+    },
+    "ISL": {
+      "public_broadcaster": { "name": "RÚV (Ríkisútvarpið)", "reach_pct": 71, "url": "https://www.ruv.is/" },
+      "top_newspapers": [
+        { "name": "Vísir / Stöð 2 / Bylgjan (Sýn)", "reach_pct": 47 },
+        { "name": "Morgunblaðið / mbl.is", "reach_pct": 45 },
+        { "name": "DV / dv.is", "reach_pct": 15 }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 119,
+      "note": "RÚV reaches the great majority of Icelanders weekly; the small market is dominated by RÚV, Morgunblaðið and Vísir/Sýn portals.",
+      "confidence": "high"
+    },
+    "DNK": {
+      "public_broadcaster": { "name": "DR (Danmarks Radio)", "reach_pct": 60, "url": "https://www.dr.dk/" },
+      "top_newspapers": [
+        { "name": "Ekstra Bladet", "reach_pct": 27 },
+        { "name": "BT", "reach_pct": 19 },
+        { "name": "Politiken", "reach_pct": 16 }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 124,
+      "note": "DR dominates Danish news; TV 2 (semi-public) is the main competitor. Ekstra Bladet leads tabloid online reach, Politiken leads quality broadsheets.",
+      "confidence": "high"
+    },
+    "FIN": {
+      "public_broadcaster": { "name": "Yle (Yleisradio)", "reach_pct": 79, "url": "https://yle.fi/" },
+      "top_newspapers": [
+        { "name": "Iltalehti", "reach_pct": 50 },
+        { "name": "Ilta-Sanomat", "reach_pct": 45 },
+        { "name": "Helsingin Sanomat", "reach_pct": 30 }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 132,
+      "note": "Yle records the highest public-broadcaster reach in the Reuters Institute survey. Helsingin Sanomat is the dominant quality broadsheet; the two iltapäivälehdet lead tabloid use.",
+      "confidence": "high"
+    },
+    "CZE": {
+      "public_broadcaster": { "name": "Česká televize / Český rozhlas", "reach_pct": 41, "url": "https://www.ceskatelevize.cz/" },
+      "top_newspapers": [
+        { "name": "Seznam Zprávy", "reach_pct": 41 },
+        { "name": "iDNES.cz", "reach_pct": 32 },
+        { "name": "Novinky.cz", "reach_pct": 32 }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 127,
+      "note": "Online news portals dominate the Czech market; Seznam Zprávy has become the leading news brand. Public broadcaster ČT maintains strong TV reach.",
+      "confidence": "high"
+    },
+    "ROU": {
+      "public_broadcaster": { "name": "TVR (Televiziunea Română) / Radio România", "reach_pct": 19, "url": "https://www.tvr.ro/" },
+      "top_newspapers": [
+        { "name": "Pro TV (stirileprotv.ro)", "reach_pct": 38 },
+        { "name": "Antena 3 / Antena 1", "reach_pct": 27 },
+        { "name": "Adevărul", "reach_pct": 14 }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 116,
+      "note": "Private TV brands lead Romanian online news; TVR has low reach by Western European standards. Facebook is the dominant social platform for news.",
+      "confidence": "high"
+    },
+    "GRC": {
+      "public_broadcaster": { "name": "ERT (Hellenic Broadcasting Corporation)", "reach_pct": 27, "url": "https://www.ert.gr/" },
+      "top_newspapers": [
+        { "name": "Protothema", "reach_pct": 33 },
+        { "name": "newsbomb.gr", "reach_pct": 26 },
+        { "name": "Kathimerini", "reach_pct": 18 }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 110,
+      "note": "Greek news market is fragmented and politicised; trust scores are among Europe's lowest. Protothema and Kathimerini lead online news; Facebook dominates social distribution.",
+      "confidence": "high"
+    },
+    "LUX": {
+      "public_broadcaster": { "name": "100,7 (Radio) / RTL Lëtzebuerg (private but de facto national)", "reach_pct": 60, "url": "https://www.100komma7.lu/" },
+      "top_newspapers": [
+        { "name": "Luxemburger Wort / wort.lu", "reach_pct": 45 },
+        { "name": "L'essentiel", "reach_pct": 40 },
+        { "name": "Tageblatt", "reach_pct": 14 }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 137,
+      "note": "Public radio 100,7 is the only state broadcaster; RTL Lëtzebuerg fills the national TV role privately. Luxemburger Wort is the leading paper.",
+      "confidence": "high"
+    },
+    "HUN": {
+      "public_broadcaster": { "name": "MTVA / Duna Media (M1, Kossuth Rádió)", "reach_pct": 24, "url": "https://mediaklikk.hu/" },
+      "top_newspapers": [
+        { "name": "Index.hu", "reach_pct": 31 },
+        { "name": "Telex.hu", "reach_pct": 28 },
+        { "name": "24.hu", "reach_pct": 22 }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 109,
+      "note": "Hungarian public service media is widely seen as government-aligned; Telex.hu emerged after the 2020 Index editorial breakup. Facebook dominates social news.",
+      "confidence": "high"
+    },
+    "SVK": {
+      "public_broadcaster": { "name": "STVR (Slovenská televízia a rozhlas, formerly RTVS)", "reach_pct": 36, "url": "https://www.stvr.sk/" },
+      "top_newspapers": [
+        { "name": "Aktuality.sk", "reach_pct": 35 },
+        { "name": "SME / sme.sk", "reach_pct": 26 },
+        { "name": "Denník N", "reach_pct": 16 }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 128,
+      "note": "Public broadcaster was restructured into STVR in 2024 under the Fico government, with concerns over editorial independence. Aktuality and SME lead online news.",
+      "confidence": "high"
+    },
+    "SVN": {
+      "public_broadcaster": { "name": "RTV Slovenija", "reach_pct": 50, "url": "https://www.rtvslo.si/" },
+      "top_newspapers": [
+        { "name": "24ur.com (POP TV)", "reach_pct": 64 },
+        { "name": "Delo", "reach_pct": 18 },
+        { "name": "Slovenske novice", "reach_pct": 17 }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 122,
+      "note": "Slovenia's RTV SLO had its 2022 governance law overhauled to depoliticise the supervisory body. 24ur.com (commercial POP TV) leads online news reach.",
+      "confidence": "high"
+    },
+    "HRV": {
+      "public_broadcaster": { "name": "HRT (Hrvatska radiotelevizija)", "reach_pct": 41, "url": "https://www.hrt.hr/" },
+      "top_newspapers": [
+        { "name": "24sata", "reach_pct": 42 },
+        { "name": "Index.hr", "reach_pct": 38 },
+        { "name": "Večernji list", "reach_pct": 23 }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 110,
+      "note": "HRT remains the dominant linear broadcaster; 24sata is the highest-reach online news brand. Trust in news is below the EU average.",
+      "confidence": "high"
+    },
+    "EST": {
+      "public_broadcaster": { "name": "ERR (Eesti Rahvusringhääling)", "reach_pct": 60, "url": "https://www.err.ee/" },
+      "top_newspapers": [
+        { "name": "Delfi / delfi.ee", "reach_pct": 64 },
+        { "name": "Postimees", "reach_pct": 52 },
+        { "name": "Õhtuleht", "reach_pct": 35 }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 144,
+      "note": "ERR has very high reach; Delfi and Postimees online portals dominate the market. Estonia has the highest digital news engagement in the Baltics.",
+      "confidence": "high"
+    },
+    "LVA": {
+      "public_broadcaster": { "name": "LSM / LTV / Latvijas Radio", "reach_pct": 48, "url": "https://www.lsm.lv/" },
+      "top_newspapers": [
+        { "name": "Delfi.lv", "reach_pct": 51 },
+        { "name": "TVNET", "reach_pct": 32 },
+        { "name": "Diena", "reach_pct": 15 }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 119,
+      "note": "Latvian and Russian-language audiences use distinct media ecosystems; Delfi.lv leads in Latvian. Public LSM unified TV and radio brands in 2020-22.",
+      "confidence": "high"
+    },
+    "LTU": {
+      "public_broadcaster": { "name": "LRT (Lietuvos radijas ir televizija)", "reach_pct": 49, "url": "https://www.lrt.lt/" },
+      "top_newspapers": [
+        { "name": "Delfi.lt", "reach_pct": 60 },
+        { "name": "15min.lt", "reach_pct": 41 },
+        { "name": "Lrytas.lt", "reach_pct": 35 }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 162,
+      "note": "Lithuania has very high mobile penetration and digital news use; Delfi.lt is the leading single brand. LRT records strong public-service reach.",
+      "confidence": "high"
+    },
+    "BGR": {
+      "public_broadcaster": { "name": "BNT (Bulgarian National Television) / BNR", "reach_pct": 23, "url": "https://bnt.bg/" },
+      "top_newspapers": [
+        { "name": "bTV (btvnovinite.bg)", "reach_pct": 41 },
+        { "name": "Nova TV (nova.bg)", "reach_pct": 30 },
+        { "name": "Dnevnik / Capital", "reach_pct": 13 }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 110,
+      "note": "Bulgarian news consumption is led by commercial TV portals bTV and Nova; press is weakened. Trust in news is among the lowest in the EU.",
+      "confidence": "high"
+    },
+    "MLT": {
+      "public_broadcaster": { "name": "PBS (Public Broadcasting Services) / TVM", "reach_pct": 45, "url": "https://tvmnews.mt/" },
+      "top_newspapers": [
+        { "name": "Times of Malta", "reach_pct": 60 },
+        { "name": "Malta Today", "reach_pct": 30 },
+        { "name": "The Malta Independent", "reach_pct": 20 }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 132,
+      "note": "Times of Malta is the dominant news brand. Maltese politics shapes media affiliations; PBS/TVM is the national broadcaster.",
+      "confidence": "moderate"
+    },
+    "CYP": {
+      "public_broadcaster": { "name": "CyBC / RIK (Cyprus Broadcasting Corporation)", "reach_pct": 35, "url": "https://www.cybc.com.cy/" },
+      "top_newspapers": [
+        { "name": "Politis (politis.com.cy)", "reach_pct": 25 },
+        { "name": "Philenews (Phileleftheros)", "reach_pct": 28 },
+        { "name": "Sigmalive", "reach_pct": 30 }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 138,
+      "note": "Greek-Cypriot media market is small and concentrated; commercial Sigma and Phileleftheros are the dominant brands. Northern Cyprus uses Turkish-language outlets.",
+      "confidence": "moderate"
+    },
+    "SRB": {
+      "public_broadcaster": { "name": "RTS (Radio Television of Serbia)", "reach_pct": 50, "url": "https://www.rts.rs/" },
+      "top_newspapers": [
+        { "name": "Blic / blic.rs", "reach_pct": 39 },
+        { "name": "Kurir", "reach_pct": 30 },
+        { "name": "B92.net", "reach_pct": 28 }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 134,
+      "note": "RTS remains the most-watched broadcaster but is widely seen as government-aligned. Tabloids Blic and Kurir lead the print/online market.",
+      "confidence": "high"
+    },
+    "BIH": {
+      "public_broadcaster": { "name": "BHRT (Radio and Television of Bosnia and Herzegovina)", "url": "https://bhrt.ba/" },
+      "top_newspapers": [
+        { "name": "Klix.ba" },
+        { "name": "Avaz (dnevniavaz.ba)" },
+        { "name": "Nezavisne novine" }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 109,
+      "note": "Media is split along entity lines: BHRT is the state-level broadcaster, with FTV (Federation) and RTRS (Republika Srpska) entity broadcasters. Klix.ba is the leading online news portal.",
+      "confidence": "moderate"
+    },
+    "MNE": {
+      "public_broadcaster": { "name": "RTCG (Radio i Televizija Crne Gore)", "url": "https://www.rtcg.me/" },
+      "top_newspapers": [
+        { "name": "Vijesti (vijesti.me)" },
+        { "name": "Pobjeda" },
+        { "name": "Dan" }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 184,
+      "note": "Vijesti is the most-read independent daily; RTCG governance was reformed post-2020 but remains contested. Mobile penetration is very high due to tourism SIMs.",
+      "confidence": "moderate"
+    },
+    "MKD": {
+      "public_broadcaster": { "name": "MRT (Macedonian Radio Television)", "url": "https://mrt.com.mk/" },
+      "top_newspapers": [
+        { "name": "Sloboden Pečat" },
+        { "name": "Nova Makedonija" },
+        { "name": "Telma / Kanal 5" }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 96,
+      "note": "MRT is the public broadcaster; the print sector has shrunk significantly and online portals lead the market. Albanian-language MTV2 serves the minority community.",
+      "confidence": "moderate"
+    },
+    "ALB": {
+      "public_broadcaster": { "name": "RTSH (Radio Televizioni Shqiptar)", "url": "https://rtsh.al/" },
+      "top_newspapers": [
+        { "name": "Top Channel" },
+        { "name": "Panorama" },
+        { "name": "Shqiptarja.com" }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 95,
+      "note": "Private Top Channel and Klan TV dominate viewership; RTSH has lower reach. Press circulation is small and online dominates information access.",
+      "confidence": "moderate"
+    },
+    "TUR": {
+      "public_broadcaster": { "name": "TRT (Türkiye Radyo ve Televizyon Kurumu)", "reach_pct": 33, "url": "https://www.trt.net.tr/" },
+      "top_newspapers": [
+        { "name": "Hürriyet", "reach_pct": 18 },
+        { "name": "Sözcü", "reach_pct": 17 },
+        { "name": "Sabah", "reach_pct": 14 }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 110,
+      "note": "Turkish media is highly polarised between pro-government (Sabah, A Haber) and opposition (Sözcü, Halk TV) outlets. WhatsApp and YouTube lead non-traditional news distribution.",
+      "confidence": "high"
+    },
+    "UKR": {
+      "public_broadcaster": { "name": "Suspilne (UA:PBC, National Public Broadcasting Company)", "url": "https://suspilne.media/" },
+      "top_newspapers": [
+        { "name": "Ukrainska Pravda" },
+        { "name": "TSN.ua (1+1)" },
+        { "name": "Liga.net" }
+      ],
+      "dominant_social_platform": "Telegram",
+      "mobile_penetration_pct": 130,
+      "note": "Since 2022 most national TV operates under the United News telethon. Telegram is the principal real-time news channel for Ukrainians during wartime.",
+      "confidence": "moderate"
+    },
+    "BLR": {
+      "public_broadcaster": { "name": "Belteleradiokompaniya (BTRC)", "url": "https://www.tvr.by/" },
+      "top_newspapers": [
+        { "name": "SB.by (Belarus Segodnya)" },
+        { "name": "Onliner.by" },
+        { "name": "Nasha Niva (in exile)" }
+      ],
+      "dominant_social_platform": "Telegram",
+      "mobile_penetration_pct": 124,
+      "note": "Independent media has been banned or exiled since 2020; state outlets dominate domestically while opposition Telegram channels reach audiences from abroad.",
+      "confidence": "limited"
+    },
+    "MDA": {
+      "public_broadcaster": { "name": "TRM (Teleradio-Moldova)", "url": "https://trm.md/" },
+      "top_newspapers": [
+        { "name": "Unimedia" },
+        { "name": "Point.md" },
+        { "name": "Ziarul de Gardă" }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 90,
+      "note": "Moldovan media is split between Romanian and Russian-language outlets; several pro-Russian channels were suspended in 2022-23. Ziarul de Gardă leads investigative journalism.",
+      "confidence": "moderate"
+    },
+    "AND": {
+      "public_broadcaster": { "name": "RTVA (Ràdio i Televisió d'Andorra)", "url": "https://www.rtva.ad/" },
+      "top_newspapers": [
+        { "name": "Diari d'Andorra" },
+        { "name": "El Periòdic d'Andorra" },
+        { "name": "Bondia" }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 105,
+      "note": "Micro-state with a small Catalan-language media market dominated by RTVA and two daily newspapers; Spanish and French media are widely consumed cross-border.",
+      "confidence": "limited"
+    },
+    "MCO": {
+      "public_broadcaster": { "name": "Monaco Info (state TV) / Radio Monaco", "url": "https://www.monacoinfo.com/" },
+      "top_newspapers": [
+        { "name": "Monaco-Matin (Nice-Matin group)" },
+        { "name": "Journal de Monaco (official gazette)" },
+        { "name": "Monaco Hebdo" }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 88,
+      "note": "Monaco's domestic media is minimal; French national media and Monaco-Matin dominate news. Journal de Monaco is the official gazette of the principality.",
+      "confidence": "limited"
+    },
+    "SMR": {
+      "public_broadcaster": { "name": "San Marino RTV", "url": "https://www.sanmarinortv.sm/" },
+      "top_newspapers": [
+        { "name": "L'Informazione di San Marino" },
+        { "name": "San Marino Fixing" },
+        { "name": "La Tribuna Sammarinese" }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 119,
+      "note": "San Marino RTV is jointly owned with Italian RAI. Italian national media dominate consumption in this enclave; domestic press is small.",
+      "confidence": "limited"
+    },
+    "VAT": {
+      "public_broadcaster": { "name": "Vatican Media (Vatican News / Vatican Radio)", "url": "https://www.vaticannews.va/" },
+      "top_newspapers": [
+        { "name": "L'Osservatore Romano" }
+      ],
+      "dominant_social_platform": "X",
+      "mobile_penetration_pct": null,
+      "note": "Holy See operates Vatican News, Vatican Radio and L'Osservatore Romano. The Pope's @Pontifex accounts on X reach tens of millions across nine languages.",
+      "confidence": "limited"
+    },
+    "XKX": {
+      "public_broadcaster": { "name": "RTK (Radio Television of Kosovo)", "url": "https://www.rtklive.com/" },
+      "top_newspapers": [
+        { "name": "Koha Ditore / koha.net" },
+        { "name": "Gazeta Express" },
+        { "name": "Telegrafi" }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 105,
+      "note": "RTK serves majority Albanian and Serbian-language channels (RTK2). Koha and Telegrafi are the leading online news portals. Not in ITU dataset; figure estimated from regulator ARKEP.",
+      "confidence": "limited"
+    },
+    "LIE": {
+      "public_broadcaster": { "name": "Radio Liechtenstein (1FLR)", "url": "https://www.radio.li/" },
+      "top_newspapers": [
+        { "name": "Liechtensteiner Vaterland" },
+        { "name": "Liechtensteiner Volksblatt (ceased 2023)" }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 119,
+      "note": "Tiny media market: parliament voted in 2024 to dissolve state radio funding. Swiss and Austrian media are widely consumed; Vaterland is now the sole national daily.",
+      "confidence": "limited"
+    },
+    "GIB": {
+      "public_broadcaster": { "name": "GBC (Gibraltar Broadcasting Corporation)", "url": "https://www.gbc.gi/" },
+      "top_newspapers": [
+        { "name": "Gibraltar Chronicle" },
+        { "name": "Panorama" }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 117,
+      "note": "British Overseas Territory; GBC provides public TV and radio. Gibraltar Chronicle is one of the world's oldest continuously published English-language dailies.",
+      "confidence": "limited"
+    },
+    "ARE": {
+      "public_broadcaster": { "name": "Dubai Media Inc. / Abu Dhabi Media (state media groups)", "url": "https://www.admedia.ae/" },
+      "top_newspapers": [
+        { "name": "Gulf News" },
+        { "name": "Khaleej Times" },
+        { "name": "The National" }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 199,
+      "note": "UAE media is state-aligned; The National (Abu Dhabi) and Gulf News (Dubai) lead English readership. Mobile penetration is among the world's highest due to large expat workforce.",
+      "confidence": "moderate"
+    },
+    "SAU": {
+      "public_broadcaster": { "name": "SBA (Saudi Broadcasting Authority) / Al Saudiya", "reach_pct": 22, "url": "https://www.sba.sa/" },
+      "top_newspapers": [
+        { "name": "Sabq.org", "reach_pct": 26 },
+        { "name": "Al Arabiya", "reach_pct": 38 },
+        { "name": "Okaz" }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 126,
+      "note": "Saudi media is dominated by state-aligned outlets including MBC, Al Arabiya and Asharq. WhatsApp, Snapchat and TikTok are heavily used; press freedom is restricted.",
+      "confidence": "moderate"
+    },
+    "ISR": {
+      "public_broadcaster": { "name": "Kan (Israeli Public Broadcasting Corporation)", "reach_pct": 21, "url": "https://www.kan.org.il/" },
+      "top_newspapers": [
+        { "name": "Ynet (Yedioth Ahronoth)", "reach_pct": 56 },
+        { "name": "Walla News", "reach_pct": 38 },
+        { "name": "Haaretz", "reach_pct": 16 }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 138,
+      "note": "Ynet is the leading online news site; Channel 12 (Keshet) and Channel 13 lead TV news. WhatsApp dominates news sharing; the government has repeatedly attempted to defund Kan.",
+      "confidence": "high"
+    },
+    "QAT": {
+      "public_broadcaster": { "name": "Qatar Media Corporation (QMC) / Al Jazeera Media Network", "url": "https://www.qatartv.net/" },
+      "top_newspapers": [
+        { "name": "Gulf Times" },
+        { "name": "The Peninsula" },
+        { "name": "Al Sharq" }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 138,
+      "note": "Al Jazeera is the dominant pan-Arab broadcaster, funded by the state of Qatar. Domestic press is small and aligned with state interests.",
+      "confidence": "moderate"
+    },
+    "JOR": {
+      "public_broadcaster": { "name": "Jordan Radio and Television Corporation (JRTV)", "url": "https://www.jrtv.jo/" },
+      "top_newspapers": [
+        { "name": "Al Ghad" },
+        { "name": "Al Rai" },
+        { "name": "Jordan Times" }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 67,
+      "note": "JRTV is state-run; the press operates under press and publications and cybercrime laws that restrict reporting on the monarchy. WhatsApp leads news sharing.",
+      "confidence": "moderate"
+    },
+    "LBN": {
+      "public_broadcaster": { "name": "Télé Liban", "url": "https://www.teleliban.com.lb/" },
+      "top_newspapers": [
+        { "name": "An-Nahar" },
+        { "name": "L'Orient-Le Jour" },
+        { "name": "Al-Akhbar" }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 60,
+      "note": "Lebanese media is sectarian and politically affiliated (MTV, LBCI, OTV, Al Manar, Al Jadeed). Télé Liban is weakened; print press has shrunk amid economic collapse.",
+      "confidence": "moderate"
+    },
+    "IRQ": {
+      "public_broadcaster": { "name": "Iraqi Media Network (IMN) / Al Iraqiya", "url": "https://imn.iq/" },
+      "top_newspapers": [
+        { "name": "Al Sabaah" },
+        { "name": "Al Mada" },
+        { "name": "Azzaman" }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 86,
+      "note": "IMN operates Al Iraqiya; the Kurdistan Region has separate broadcasters (Rudaw, Kurdistan24). Facebook leads social-news use; press freedom is constrained.",
+      "confidence": "limited"
+    },
+    "IRN": {
+      "public_broadcaster": { "name": "IRIB (Islamic Republic of Iran Broadcasting)", "url": "https://www.irib.ir/" },
+      "top_newspapers": [
+        { "name": "Hamshahri" },
+        { "name": "Etemad" },
+        { "name": "Kayhan" }
+      ],
+      "dominant_social_platform": "Telegram",
+      "mobile_penetration_pct": 152,
+      "note": "IRIB is the sole legal broadcaster, under the Supreme Leader. Most popular platforms (Telegram, Instagram, X) are formally blocked but widely used via VPN; BBC Persian and Iran International are major exile outlets.",
+      "confidence": "moderate"
+    },
+    "BHR": {
+      "public_broadcaster": { "name": "Bahrain Radio and Television Corporation (BRTC)", "url": "https://www.bahrainmedia.bh/" },
+      "top_newspapers": [
+        { "name": "Akhbar Al Khaleej" },
+        { "name": "Al Ayam" },
+        { "name": "Gulf Daily News" }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 102,
+      "note": "BRTC is state-run; opposition press has been closed since 2017 (Al Wasat shutdown). Government-aligned dailies dominate the market.",
+      "confidence": "limited"
+    },
+    "KWT": {
+      "public_broadcaster": { "name": "Kuwait Television (KTV) / Kuwait Radio", "url": "https://www.media.gov.kw/" },
+      "top_newspapers": [
+        { "name": "Al Qabas" },
+        { "name": "Al Rai" },
+        { "name": "Kuwait Times" }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 173,
+      "note": "Kuwait's print press is historically among the freest in the Gulf, though self-censorship on the ruling family is strong. KTV is state-operated.",
+      "confidence": "moderate"
+    },
+    "OMN": {
+      "public_broadcaster": { "name": "Oman TV / Oman Radio (Ministry of Information)", "url": "https://www.omantv.om/" },
+      "top_newspapers": [
+        { "name": "Times of Oman" },
+        { "name": "Oman Daily Observer" },
+        { "name": "Al Watan" }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 138,
+      "note": "Oman TV is run by the Ministry of Information; print outlets are limited in number and operate under strict press laws. WhatsApp leads everyday communication and news sharing.",
+      "confidence": "limited"
+    },
+    "PSE": {
+      "public_broadcaster": { "name": "PBC (Palestine Broadcasting Corporation)", "url": "https://www.pbc.ps/" },
+      "top_newspapers": [
+        { "name": "Al-Quds" },
+        { "name": "Al-Ayyam" },
+        { "name": "Al-Hayat Al-Jadida" }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 84,
+      "note": "PBC is operated by the Palestinian Authority; Hamas operated Al-Aqsa in Gaza prior to 2023. Al-Quds is the largest-circulation Arabic daily in the Territories.",
+      "confidence": "limited"
+    },
+    "YEM": {
+      "public_broadcaster": { "name": "Yemen TV (contested between Aden government and Houthi authorities)", "url": "https://www.yementv.ye/" },
+      "top_newspapers": [
+        { "name": "Al Thawra" },
+        { "name": "Al Ayyam" },
+        { "name": "26 September" }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 56,
+      "note": "Media is split between authorities in Aden, Sanaa (Houthi-controlled) and southern factions; press freedom is severely restricted and many journalists are detained.",
+      "confidence": "limited"
+    },
+    "SYR": {
+      "public_broadcaster": { "name": "General Organisation of Radio and TV (ORTAS) / Syria TV (post-2024 transition)", "url": "https://www.ortas.sy/" },
+      "top_newspapers": [
+        { "name": "Al-Watan" },
+        { "name": "Tishreen" },
+        { "name": "Al-Thawra" }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 51,
+      "note": "After the December 2024 political transition, state broadcasting is undergoing reorganisation. Most independent Syrian outlets continue to operate from exile (Syria TV, Enab Baladi).",
+      "confidence": "limited"
+    }
+  }
+}

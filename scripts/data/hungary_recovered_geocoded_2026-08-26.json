@@ -1,0 +1,43 @@
+{
+ "geocodedAt": "2026-08-26",
+ "controls": {
+  "good": {
+   "state": "ok",
+   "lat": 47.4908674,
+   "lon": 18.9532915,
+   "display": "DM CREATIVE INNOVATION, 29-33, Konkoly-Thege Miklós út, Csillebérc, XII. kerület, Budapest, Közép-Magyarország, 1121, Magyarország"
+  },
+  "bad": {
+   "state": "none"
+  }
+ },
+ "points": [
+  {
+   "name": "MATMOD Ltd.",
+   "q": "Kandó Kálmán utca 5, 3534 Miskolc, Hungary",
+   "city": "Miskolc",
+   "state": "ok",
+   "lat": 48.0976342,
+   "lon": 20.7046233,
+   "display": "5, Kandó Kálmán utca, Kilián, Miskolc, Miskolci járás, Borsod-Abaúj-Zemplén vármegye, Észak-Magyarország, Alföld és Észak, 3534, Magyarország"
+  },
+  {
+   "name": "InnoStudio Inc.",
+   "q": "Záhony utca 7, 1031 Budapest, Hungary",
+   "city": "Budapest",
+   "state": "ok",
+   "lat": 47.562957,
+   "lon": 19.0541941,
+   "display": "IBS Nemzetközi Üzleti Főiskola, 7, Záhony utca, Graphisoft Park, Aquincum, III. kerület, Budapest, Közép-Magyarország, 1031, Magyarország"
+  },
+  {
+   "name": "GeoData Services Ltd.",
+   "q": "Wesselényi utca 16, 1077 Budapest, Hungary",
+   "city": "Budapest",
+   "state": "ok",
+   "lat": 47.4973857,
+   "lon": 19.0616059,
+   "display": "16, Wesselényi utca, Erzsébetváros, VII. kerület, Budapest, Közép-Magyarország, 1077, Magyarország"
+  }
+ ]
+}

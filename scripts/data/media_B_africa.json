@@ -1,0 +1,646 @@
+{
+  "region": "Africa",
+  "compiled_from": "Reuters Institute Digital News Report + national broadcasters + Afrobarometer + GeoPoll + ITU",
+  "compiled_at": "2026-05",
+  "countries": {
+    "ZAF": {
+      "public_broadcaster": { "name": "SABC (South African Broadcasting Corporation)", "reach_pct": 47, "url": "https://www.sabc.co.za/" },
+      "top_newspapers": [
+        { "name": "News24", "reach_pct": 38 },
+        { "name": "Daily Maverick", "reach_pct": 17 },
+        { "name": "Sunday Times" }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 168,
+      "note": "South Africa is covered by the Reuters Institute Digital News Report; WhatsApp leads for news sharing while News24 dominates online news.",
+      "confidence": "high"
+    },
+    "NGA": {
+      "public_broadcaster": { "name": "NTA (Nigerian Television Authority)", "reach_pct": 30, "url": "https://www.nta.ng/" },
+      "top_newspapers": [
+        { "name": "Premium Times", "reach_pct": 14 },
+        { "name": "ThisDay", "reach_pct": 12 },
+        { "name": "The Punch" }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 95,
+      "note": "Nigeria is covered by the Reuters Institute report; mobile-first audiences rely on WhatsApp and Facebook, with strong online newspapers.",
+      "confidence": "high"
+    },
+    "KEN": {
+      "public_broadcaster": { "name": "KBC (Kenya Broadcasting Corporation)", "reach_pct": 18, "url": "https://www.kbc.co.ke/" },
+      "top_newspapers": [
+        { "name": "Daily Nation", "reach_pct": 26 },
+        { "name": "The Standard", "reach_pct": 14 },
+        { "name": "The Star" }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 122,
+      "note": "Kenya is one of the few African countries in the Reuters Institute report; WhatsApp drives news sharing across mobile networks dominated by Safaricom.",
+      "confidence": "high"
+    },
+    "EGY": {
+      "public_broadcaster": { "name": "ERTU (Egyptian Radio and Television Union)", "reach_pct": 35, "url": "https://www.ertu.org/" },
+      "top_newspapers": [
+        { "name": "Al-Ahram", "reach_pct": 18 },
+        { "name": "Youm7", "reach_pct": 16 },
+        { "name": "Al-Masry Al-Youm" }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 96,
+      "note": "Egypt is covered by the Reuters Institute report; Facebook leads social news consumption alongside heavy use of state-aligned television.",
+      "confidence": "high"
+    },
+    "MAR": {
+      "public_broadcaster": { "name": "SNRT (Societe Nationale de Radiodiffusion et de Television)", "reach_pct": 33, "url": "https://www.snrt.ma/" },
+      "top_newspapers": [
+        { "name": "Hespress", "reach_pct": 28 },
+        { "name": "Le Matin", "reach_pct": 9 },
+        { "name": "Al-Massae" }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 138,
+      "note": "Morocco is covered by the Reuters Institute report; Hespress dominates online news and Facebook is the leading social platform.",
+      "confidence": "high"
+    },
+    "BWA": {
+      "public_broadcaster": { "name": "Btv (Botswana Television)", "url": "https://www.btv.gov.bw/" },
+      "top_newspapers": [
+        { "name": "Mmegi" },
+        { "name": "The Botswana Gazette" },
+        { "name": "Daily News" }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 174,
+      "note": "Botswana has a small but stable media sector; the state Daily News and private Mmegi are leading print outlets.",
+      "confidence": "moderate"
+    },
+    "ETH": {
+      "public_broadcaster": { "name": "EBC (Ethiopian Broadcasting Corporation)", "url": "https://www.ebc.et/" },
+      "top_newspapers": [
+        { "name": "Addis Zemen" },
+        { "name": "The Reporter" },
+        { "name": "Addis Standard" }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 57,
+      "note": "Ethiopian state broadcaster EBC leads television; Facebook is the dominant social platform despite intermittent restrictions.",
+      "confidence": "moderate"
+    },
+    "DZA": {
+      "public_broadcaster": { "name": "EPTV (Entreprise Publique de Television, formerly ENTV)", "url": "https://www.entv.dz/" },
+      "top_newspapers": [
+        { "name": "El Khabar" },
+        { "name": "Echorouk El Yawmi" },
+        { "name": "Liberte" }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 109,
+      "note": "Algeria's media landscape is dominated by state television EPTV and Arabic dailies El Khabar and Echorouk.",
+      "confidence": "moderate"
+    },
+    "GHA": {
+      "public_broadcaster": { "name": "GBC (Ghana Broadcasting Corporation)", "url": "https://www.gbcghana.com/" },
+      "top_newspapers": [
+        { "name": "Daily Graphic" },
+        { "name": "Ghanaian Times" },
+        { "name": "Joy News" }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 130,
+      "note": "Ghana has a vibrant media sector; Daily Graphic and Joy News lead, with WhatsApp and Facebook driving news sharing.",
+      "confidence": "moderate"
+    },
+    "TZA": {
+      "public_broadcaster": { "name": "TBC (Tanzania Broadcasting Corporation)", "url": "https://www.tbc.go.tz/" },
+      "top_newspapers": [
+        { "name": "Daily News" },
+        { "name": "Mwananchi" },
+        { "name": "The Citizen" }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 91,
+      "note": "Tanzania's state TBC competes with private outlets; Swahili-language Mwananchi has the widest print reach.",
+      "confidence": "moderate"
+    },
+    "UGA": {
+      "public_broadcaster": { "name": "UBC (Uganda Broadcasting Corporation)", "url": "https://www.ubc.go.ug/" },
+      "top_newspapers": [
+        { "name": "Daily Monitor" },
+        { "name": "New Vision" },
+        { "name": "The Observer" }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 70,
+      "note": "Uganda has a competitive press; New Vision is state-owned while Daily Monitor is the leading independent paper.",
+      "confidence": "moderate"
+    },
+    "RWA": {
+      "public_broadcaster": { "name": "RBA (Rwanda Broadcasting Agency)", "url": "https://www.rba.co.rw/" },
+      "top_newspapers": [
+        { "name": "The New Times" },
+        { "name": "Igihe" }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 86,
+      "note": "Rwanda's media is closely aligned with government messaging; The New Times leads English-language print.",
+      "confidence": "moderate"
+    },
+    "DJI": {
+      "public_broadcaster": { "name": "RTD (Radiodiffusion-Television de Djibouti)", "url": "https://www.rtd.dj/" },
+      "top_newspapers": [
+        { "name": "La Nation" }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 45,
+      "note": "Djibouti has a small media market dominated by state outlets RTD and La Nation.",
+      "confidence": "limited"
+    },
+    "SDN": {
+      "public_broadcaster": { "name": "Sudan TV (Sudan National Broadcasting Corporation)", "url": "https://sudantv.sd/" },
+      "top_newspapers": [
+        { "name": "Al-Sudani" },
+        { "name": "Al-Intibaha" }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 75,
+      "note": "Sudan's media has been disrupted by ongoing conflict since 2023; many outlets operate from exile.",
+      "confidence": "limited"
+    },
+    "SOM": {
+      "public_broadcaster": { "name": "SNTV (Somali National Television)", "url": "https://sntv.so/" },
+      "top_newspapers": [
+        { "name": "Hiiraan Online" },
+        { "name": "Garowe Online" }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 51,
+      "note": "Somalia's media is fragmented across regions; online diaspora outlets like Hiiraan Online have strong reach.",
+      "confidence": "limited"
+    },
+    "SSD": {
+      "public_broadcaster": { "name": "SSBC (South Sudan Broadcasting Corporation)", "url": "https://ssbc.sd/" },
+      "top_newspapers": [
+        { "name": "Juba Monitor" },
+        { "name": "The Dawn" }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 27,
+      "note": "South Sudan has very limited media infrastructure; radio remains the primary news source.",
+      "confidence": "limited"
+    },
+    "ERI": {
+      "public_broadcaster": { "name": "Eri-TV (Eritrean Television)", "url": "https://shabait.com/" },
+      "top_newspapers": [
+        { "name": "Hadas Eritrea" }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 30,
+      "note": "Eritrea has one of the most restricted media environments globally; only state outlets operate.",
+      "confidence": "limited"
+    },
+    "BDI": {
+      "public_broadcaster": { "name": "RTNB (Radio-Television Nationale du Burundi)", "url": "https://www.rtnb.bi/" },
+      "top_newspapers": [
+        { "name": "Le Renouveau" },
+        { "name": "Iwacu" }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 60,
+      "note": "Burundi's press operates under restrictions; Iwacu is the main independent outlet.",
+      "confidence": "limited"
+    },
+    "MOZ": {
+      "public_broadcaster": { "name": "TVM (Televisao de Mocambique)", "url": "https://www.tvm.co.mz/" },
+      "top_newspapers": [
+        { "name": "Noticias" },
+        { "name": "O Pais" },
+        { "name": "Savana" }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 49,
+      "note": "Mozambique's state TVM dominates television; Portuguese-language Noticias is the leading daily.",
+      "confidence": "moderate"
+    },
+    "ZWE": {
+      "public_broadcaster": { "name": "ZBC (Zimbabwe Broadcasting Corporation)", "url": "https://www.zbc.co.zw/" },
+      "top_newspapers": [
+        { "name": "The Herald" },
+        { "name": "NewsDay" },
+        { "name": "Zimbabwe Independent" }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 89,
+      "note": "Zimbabwe's state Herald and ZBC dominate official media; independent outlets like NewsDay face pressure.",
+      "confidence": "limited"
+    },
+    "ZMB": {
+      "public_broadcaster": { "name": "ZNBC (Zambia National Broadcasting Corporation)", "url": "https://www.znbc.co.zm/" },
+      "top_newspapers": [
+        { "name": "Times of Zambia" },
+        { "name": "Zambia Daily Mail" },
+        { "name": "News Diggers" }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 104,
+      "note": "Zambia's state ZNBC dominates broadcast; private News Diggers has expanded online readership.",
+      "confidence": "moderate"
+    },
+    "SWZ": {
+      "public_broadcaster": { "name": "ESBC (Eswatini Broadcasting and Information Services)", "url": "https://www.gov.sz/" },
+      "top_newspapers": [
+        { "name": "Times of Eswatini" },
+        { "name": "Eswatini Observer" }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 100,
+      "note": "Eswatini's small media sector is dominated by the royal-aligned Observer and the private Times.",
+      "confidence": "limited"
+    },
+    "LSO": {
+      "public_broadcaster": { "name": "LNBS (Lesotho National Broadcasting Service)", "url": "https://www.gov.ls/" },
+      "top_newspapers": [
+        { "name": "Lesotho Times" },
+        { "name": "Public Eye" }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 88,
+      "note": "Lesotho has a small private press sector; Lesotho Times leads independent reporting.",
+      "confidence": "limited"
+    },
+    "MDG": {
+      "public_broadcaster": { "name": "TVM (Television Malagasy)", "url": "https://www.tvm.mg/" },
+      "top_newspapers": [
+        { "name": "Midi Madagasikara" },
+        { "name": "L'Express de Madagascar" }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 53,
+      "note": "Madagascar's state TVM and ORTM lead broadcast; French and Malagasy dailies serve urban readers.",
+      "confidence": "moderate"
+    },
+    "MWI": {
+      "public_broadcaster": { "name": "MBC (Malawi Broadcasting Corporation)", "url": "https://www.mbc.mw/" },
+      "top_newspapers": [
+        { "name": "The Nation" },
+        { "name": "Daily Times" }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 55,
+      "note": "Malawi's MBC dominates broadcast; The Nation and Daily Times are the leading independent papers.",
+      "confidence": "moderate"
+    },
+    "COM": {
+      "public_broadcaster": { "name": "ORTC (Office de Radio et Television des Comores)", "url": "https://www.ortc.km/" },
+      "top_newspapers": [
+        { "name": "Al-Watwan" }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 66,
+      "note": "Comoros has a very small media market; state ORTC and Al-Watwan are the main outlets.",
+      "confidence": "limited"
+    },
+    "SYC": {
+      "public_broadcaster": { "name": "SBC (Seychelles Broadcasting Corporation)", "url": "https://www.sbc.sc/" },
+      "top_newspapers": [
+        { "name": "Seychelles Nation" },
+        { "name": "Today in Seychelles" }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 199,
+      "note": "Seychelles has very high mobile penetration; SBC and Seychelles Nation lead the small national media.",
+      "confidence": "moderate"
+    },
+    "CMR": {
+      "public_broadcaster": { "name": "CRTV (Cameroon Radio Television)", "url": "https://www.crtv.cm/" },
+      "top_newspapers": [
+        { "name": "Cameroon Tribune" },
+        { "name": "Le Jour" },
+        { "name": "Mutations" }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 88,
+      "note": "Cameroon's CRTV broadcasts in French and English; Cameroon Tribune is the state daily.",
+      "confidence": "moderate"
+    },
+    "CAF": {
+      "public_broadcaster": { "name": "TVCA (Television Centrafricaine)", "url": "https://www.radiocentrafrique.org/" },
+      "top_newspapers": [
+        { "name": "Le Citoyen" },
+        { "name": "Le Confident" }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 36,
+      "note": "Central African Republic has minimal media infrastructure; conflict has limited press reach.",
+      "confidence": "limited"
+    },
+    "TCD": {
+      "public_broadcaster": { "name": "ONRTV (Office National de Radio et Television du Tchad)", "url": "https://www.ortc.td/" },
+      "top_newspapers": [
+        { "name": "Le Progres" },
+        { "name": "N'Djamena Hebdo" }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 52,
+      "note": "Chad's state ONRTV dominates broadcast in a constrained press environment.",
+      "confidence": "limited"
+    },
+    "COG": {
+      "public_broadcaster": { "name": "Tele Congo (Radio Television Congolaise)", "url": "https://www.telecongo.cg/" },
+      "top_newspapers": [
+        { "name": "Les Depeches de Brazzaville" },
+        { "name": "La Semaine Africaine" }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 99,
+      "note": "Republic of Congo's state Tele Congo dominates; Les Depeches de Brazzaville is the main daily.",
+      "confidence": "limited"
+    },
+    "COD": {
+      "public_broadcaster": { "name": "RTNC (Radio-Television Nationale Congolaise)", "url": "https://www.rtnc.cd/" },
+      "top_newspapers": [
+        { "name": "Le Potentiel" },
+        { "name": "Le Phare" },
+        { "name": "Forum des As" }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 49,
+      "note": "DRC's vast territory limits broadcast reach; Radio Okapi and RTNC have the widest audience.",
+      "confidence": "moderate"
+    },
+    "GNQ": {
+      "public_broadcaster": { "name": "TVGE (Television de Guinea Ecuatorial)", "url": "https://www.rtvge.com/" },
+      "top_newspapers": [
+        { "name": "Ebano" },
+        { "name": "La Gaceta de Guinea Ecuatorial" }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 47,
+      "note": "Equatorial Guinea's media is tightly state-controlled; TVGE is the dominant outlet.",
+      "confidence": "limited"
+    },
+    "GAB": {
+      "public_broadcaster": { "name": "RTG (Radio Television Gabonaise)", "url": "https://www.gabontelevisions.com/" },
+      "top_newspapers": [
+        { "name": "L'Union" },
+        { "name": "Gabon Review" }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 138,
+      "note": "Gabon's state RTG dominates broadcast; daily L'Union is the main print outlet.",
+      "confidence": "moderate"
+    },
+    "STP": {
+      "public_broadcaster": { "name": "TVS (Televisao Santomense)", "url": "https://www.tvs.st/" },
+      "top_newspapers": [
+        { "name": "Tela Non" },
+        { "name": "Jornal Tropical" }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 78,
+      "note": "Sao Tome and Principe has a small media sector with state TVS and a handful of online papers.",
+      "confidence": "limited"
+    },
+    "LBY": {
+      "public_broadcaster": { "name": "LJBC (Libya National Channel / Al-Wataniya)", "url": "https://www.wataniya.ly/" },
+      "top_newspapers": [
+        { "name": "Libya Herald" },
+        { "name": "Al-Wasat" }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 124,
+      "note": "Libya's media remains divided between governments in Tripoli and the east; Facebook is the dominant platform.",
+      "confidence": "limited"
+    },
+    "ESH": {
+      "public_broadcaster": { "name": "RASD TV (Sahrawi Republic Television)", "url": "https://www.spsrasd.info/" },
+      "top_newspapers": [
+        { "name": "Sahara Press Service" }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 60,
+      "note": "Western Sahara's media is divided between Moroccan-administered outlets and the Polisario's SPS / RASD TV.",
+      "confidence": "limited"
+    },
+    "BEN": {
+      "public_broadcaster": { "name": "ORTB (Office de Radiodiffusion et Television du Benin)", "url": "https://www.ortb.bj/" },
+      "top_newspapers": [
+        { "name": "La Nation" },
+        { "name": "Le Matinal" }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 96,
+      "note": "Benin's state ORTB dominates broadcast; La Nation is the state-owned daily.",
+      "confidence": "moderate"
+    },
+    "BFA": {
+      "public_broadcaster": { "name": "RTB (Radiodiffusion Television du Burkina)", "url": "https://www.rtb.bf/" },
+      "top_newspapers": [
+        { "name": "Sidwaya" },
+        { "name": "Le Pays" },
+        { "name": "L'Observateur Paalga" }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 122,
+      "note": "Burkina Faso's RTB and Sidwaya are state-owned; press freedom has tightened since the 2022 coups.",
+      "confidence": "moderate"
+    },
+    "CPV": {
+      "public_broadcaster": { "name": "RTC (Radio e Televisao de Cabo Verde)", "url": "https://www.rtc.cv/" },
+      "top_newspapers": [
+        { "name": "A Semana" },
+        { "name": "Expresso das Ilhas" }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 117,
+      "note": "Cape Verde has a relatively free press; RTC dominates broadcast across the archipelago.",
+      "confidence": "moderate"
+    },
+    "CIV": {
+      "public_broadcaster": { "name": "RTI (Radiodiffusion-Television Ivoirienne)", "url": "https://www.rti.ci/" },
+      "top_newspapers": [
+        { "name": "Fraternite Matin" },
+        { "name": "Le Patriote" },
+        { "name": "Soir Info" }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 162,
+      "note": "Cote d'Ivoire's RTI dominates broadcast; Fraternite Matin is the state daily.",
+      "confidence": "moderate"
+    },
+    "GMB": {
+      "public_broadcaster": { "name": "GRTS (Gambia Radio and Television Services)", "url": "https://www.grts.gm/" },
+      "top_newspapers": [
+        { "name": "The Standard" },
+        { "name": "The Point" },
+        { "name": "Foroyaa" }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 122,
+      "note": "Gambia's media opened up after 2017; GRTS dominates broadcast while private papers have expanded.",
+      "confidence": "moderate"
+    },
+    "GIN": {
+      "public_broadcaster": { "name": "RTG (Radiodiffusion Television Guineenne)", "url": "https://www.rtg.gov.gn/" },
+      "top_newspapers": [
+        { "name": "Horoya" },
+        { "name": "Le Lynx" }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 119,
+      "note": "Guinea's state RTG dominates; press freedom has tightened since the 2021 coup.",
+      "confidence": "limited"
+    },
+    "GNB": {
+      "public_broadcaster": { "name": "TGB (Televisao da Guine-Bissau)", "url": "https://www.rtp.pt/" },
+      "top_newspapers": [
+        { "name": "No Pintcha" },
+        { "name": "Diario de Bissau" }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 86,
+      "note": "Guinea-Bissau has a small media sector; RTP Africa rebroadcasts widely alongside state TGB.",
+      "confidence": "limited"
+    },
+    "LBR": {
+      "public_broadcaster": { "name": "LBS (Liberia Broadcasting System)", "url": "https://www.lbsliberia.com/" },
+      "top_newspapers": [
+        { "name": "Daily Observer" },
+        { "name": "FrontPage Africa" },
+        { "name": "The Inquirer" }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 50,
+      "note": "Liberia's FrontPage Africa leads independent reporting; LBS is the state broadcaster.",
+      "confidence": "moderate"
+    },
+    "MLI": {
+      "public_broadcaster": { "name": "ORTM (Office de Radiodiffusion Television du Mali)", "url": "https://www.ortm.ml/" },
+      "top_newspapers": [
+        { "name": "L'Essor" },
+        { "name": "Le Republicain" },
+        { "name": "Mali Tribune" }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 119,
+      "note": "Mali's ORTM dominates broadcast; press freedom has eroded since the 2020-2021 coups.",
+      "confidence": "limited"
+    },
+    "MRT": {
+      "public_broadcaster": { "name": "TVM (Television de Mauritanie)", "url": "https://www.tvm.mr/" },
+      "top_newspapers": [
+        { "name": "Horizons" },
+        { "name": "Le Calame" }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 134,
+      "note": "Mauritania's state TVM dominates Arabic and French broadcasting; private outlets are mostly online.",
+      "confidence": "moderate"
+    },
+    "NER": {
+      "public_broadcaster": { "name": "ORTN (Office de Radiodiffusion et Television du Niger)", "url": "https://www.ortn.ne/" },
+      "top_newspapers": [
+        { "name": "Le Sahel" },
+        { "name": "L'Evenement" }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 56,
+      "note": "Niger's state ORTN dominates broadcast; press conditions have tightened after the 2023 coup.",
+      "confidence": "limited"
+    },
+    "SEN": {
+      "public_broadcaster": { "name": "RTS (Radiodiffusion Television Senegalaise)", "url": "https://www.rts.sn/" },
+      "top_newspapers": [
+        { "name": "Le Soleil" },
+        { "name": "Walf Quotidien" },
+        { "name": "L'Observateur" }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 117,
+      "note": "Senegal has one of West Africa's most vibrant press sectors; RTS is the state broadcaster.",
+      "confidence": "moderate"
+    },
+    "SLE": {
+      "public_broadcaster": { "name": "SLBC (Sierra Leone Broadcasting Corporation)", "url": "https://www.slbc.sl/" },
+      "top_newspapers": [
+        { "name": "Awoko" },
+        { "name": "Concord Times" },
+        { "name": "Standard Times" }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 99,
+      "note": "Sierra Leone's SLBC anchors public broadcasting; private papers like Awoko lead online reach.",
+      "confidence": "moderate"
+    },
+    "TGO": {
+      "public_broadcaster": { "name": "TVT (Television Togolaise)", "url": "https://www.republicoftogo.com/" },
+      "top_newspapers": [
+        { "name": "Togo-Presse" },
+        { "name": "Liberte" }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 79,
+      "note": "Togo's state TVT and Togo-Presse dominate; the private press operates under restrictions.",
+      "confidence": "limited"
+    },
+    "TUN": {
+      "public_broadcaster": { "name": "Wataniya (Tunisian National Television)", "url": "https://www.watania.tn/" },
+      "top_newspapers": [
+        { "name": "La Presse de Tunisie" },
+        { "name": "Assabah" },
+        { "name": "Business News" }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 144,
+      "note": "Tunisia's Wataniya leads broadcast; Facebook is the dominant social platform for news.",
+      "confidence": "moderate"
+    },
+    "MUS": {
+      "public_broadcaster": { "name": "MBC (Mauritius Broadcasting Corporation)", "url": "https://www.mbcradio.tv/" },
+      "top_newspapers": [
+        { "name": "L'Express" },
+        { "name": "Le Mauricien" },
+        { "name": "Le Defi Quotidien" }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 154,
+      "note": "Mauritius has a competitive press; L'Express and Le Mauricien lead French-language readership.",
+      "confidence": "moderate"
+    },
+    "NAM": {
+      "public_broadcaster": { "name": "NBC (Namibian Broadcasting Corporation)", "url": "https://www.nbc.na/" },
+      "top_newspapers": [
+        { "name": "The Namibian" },
+        { "name": "New Era" },
+        { "name": "Allgemeine Zeitung" }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 116,
+      "note": "Namibia has a strong press freedom record; The Namibian leads independent reporting.",
+      "confidence": "moderate"
+    },
+    "AGO": {
+      "public_broadcaster": { "name": "TPA (Televisao Publica de Angola)", "url": "https://www.tpa.ao/" },
+      "top_newspapers": [
+        { "name": "Jornal de Angola" },
+        { "name": "Novo Jornal" },
+        { "name": "Expansao" }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 45,
+      "note": "Angola's TPA and Jornal de Angola dominate state media; private press has expanded since 2017.",
+      "confidence": "moderate"
+    },
+    "XSL": {
+      "public_broadcaster": { "name": "Somaliland National TV (SLNTV)", "url": "https://www.slntv.com/" },
+      "top_newspapers": [
+        { "name": "Geeska Afrika" },
+        { "name": "Somaliland Sun" }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 45,
+      "note": "Somaliland operates its own broadcaster SLNTV and private papers despite unrecognized status.",
+      "confidence": "limited"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "RUS": {
+    "iso3": "RUS",
+    "agency": "Roscosmos State Corporation",
+    "agencyQid": "Q190795",
+    "budgetUsd": 1697300000,
+    "currency": "RUB",
+    "originalAmount": 154300000000,
+    "year": 2021,
+    "wikidataQid": "Q190795"
+  },
+  "USA": {
+    "iso3": "USA",
+    "agency": "National Aeronautics and Space Administration",
+    "agencyQid": "Q23548",
+    "budgetUsd": 25400000000,
+    "currency": "USD",
+    "originalAmount": 25400000000,
+    "year": 2023,
+    "wikidataQid": "Q23548"
+  },
+  "FRA": {
+    "iso3": "FRA",
+    "agency": "European Space Agency",
+    "agencyQid": "Q42262",
+    "budgetUsd": 7722000000,
+    "currency": "EUR",
+    "originalAmount": 7150000000,
+    "year": 2022,
+    "wikidataQid": "Q42262"
+  }
+}

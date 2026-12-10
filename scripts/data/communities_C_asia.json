@@ -1,0 +1,327 @@
+{
+  "region": "Asia",
+  "compiled_from": "Minority Rights Group International (https://minorityrights.org/country/) + national census references",
+  "compiled_at": "2026-05",
+  "countries": {
+    "CHN": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "The Chinese government does not use the 'indigenous peoples' framework and has not signed ILO 169; it officially recognises 55 'minority nationalities' (shaoshu minzu) rather than indigenous peoples (MRG)."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "55 officially recognised minority nationalities form about 8.9% of the population per the 2020 census; largest groups include Zhuang (~19.6M), Hui (~11.4M), Manchu (~10.4M), Uyghur (~11.8M), Miao, Yi, Tujia, Tibetan and Mongol (National Bureau of Statistics 2020)."
+      }
+    },
+    "KOR": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "South Korea has no constitutionally recognised indigenous peoples and is not party to ILO 169; the state has historically promoted an ethnically homogeneous national identity (MRG)."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Largest groups are ethnic Chinese (Hwagyo) and a fast-growing foreign-born population (~4.9% of residents in 2023), including Korean-Chinese (Joseonjok), Vietnamese, and other marriage-migrants; the Jeju islanders retain a distinct identity (MRG; KOSIS 2023)."
+      }
+    },
+    "TWN": {
+      "indigenous": {
+        "status": "present",
+        "note": "16 officially recognised indigenous peoples (Amis, Atayal, Paiwan, Bunun, Puyuma, Rukai, Tsou, Saisiyat, Yami/Tao, Thao, Kavalan, Truku, Sakizaya, Sediq, Hla'alua, Kanakanavu) totalling about 583,000 people, ~2.5% of the population (Council of Indigenous Peoples, 2023)."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Han Taiwanese majority subdivides into Hoklo/Minnan (~70%), Hakka (~14%) and mainlanders/Waishengren (~14%); growing community of Southeast Asian marriage migrants and migrant workers (MRG; Ministry of Interior 2022)."
+      }
+    },
+    "HKG": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Hong Kong has no recognised indigenous peoples in the ILO 169 sense; 'indigenous inhabitants' under the Basic Law refers to pre-1898 New Territories villagers, a legal land-rights category rather than an ethnic indigenous status (MRG)."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Ethnic minorities are ~8.4% of the population per the 2021 census: Filipinos (2.7%), Indonesians (1.9%), South Asians (Indian, Pakistani, Nepali ~1.1%) and Whites; Cantonese-speaking Han are the majority (Census and Statistics Department 2021)."
+      }
+    },
+    "MNG": {
+      "indigenous": {
+        "status": "present",
+        "note": "Reindeer-herding Dukha (Tsaatan) and other small Turkic groups in the north are recognised by IWGIA as indigenous; Mongolia voted for UNDRIP but has not ratified ILO 169 (IWGIA Yearbook)."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Khalkh Mongols form about 83% of the population; Kazakhs are the largest minority (~3.8%) concentrated in Bayan-Olgii, alongside Dorvod, Bayad, Buryat, Zakhchin and Uriankhai (National Statistics Office 2020 census)."
+      }
+    },
+    "PAK": {
+      "indigenous": {
+        "status": "present",
+        "note": "Pakistan has not ratified ILO 169 and does not formally recognise 'indigenous peoples', but IWGIA lists the Kalasha of Chitral and various tribal groups of the former FATA/KP and Balochistan (Baloch, Brahui) as indigenous (IWGIA Yearbook)."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Punjabis (~44%), Pashtuns (~15%), Sindhis (~14%), Saraikis (~8%), Muhajirs (~7%) and Baloch (~3.6%); religious minorities include Hindus (~1.6%), Christians (~1.6%), Ahmadis and Sikhs (Pakistan Bureau of Statistics 2023 census; MRG)."
+      }
+    },
+    "BGD": {
+      "indigenous": {
+        "status": "present",
+        "note": "Approximately 1.6-3 million indigenous people ('Adivasi') in about 45-54 groups, notably the Jumma peoples of the Chittagong Hill Tracts (Chakma, Marma, Tripura, Mro, Tanchangya) and plains groups (Santal, Garo, Khasi); the government officially uses 'small ethnic groups' rather than 'indigenous' (MRG; IWGIA)."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Bengali Muslims ~91% of the population; Hindus form the largest religious minority (~7.9%), Buddhists (~0.6%) and Christians (~0.3%); Urdu-speaking Biharis remain a recognised linguistic minority (Bangladesh Bureau of Statistics 2022 census)."
+      }
+    },
+    "LKA": {
+      "indigenous": {
+        "status": "present",
+        "note": "The Vedda (Wanniyala-Aetto) are the recognised indigenous people of Sri Lanka, numbering only a few thousand, concentrated in Uva and Eastern provinces (MRG; IWGIA)."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Sinhalese ~74.9%, Sri Lankan Tamils ~11.2%, Sri Lankan Moors (Muslims) ~9.3%, Indian Tamils ~4.1%, plus Burghers and Malays (Department of Census and Statistics 2012; MRG)."
+      }
+    },
+    "NPL": {
+      "indigenous": {
+        "status": "present",
+        "note": "59 officially recognised Adivasi Janajati groups totalling about 35-37% of the population, including Magar, Tharu, Tamang, Newar, Rai, Gurung, Limbu and Sherpa (National Foundation for Development of Indigenous Nationalities; 2021 census)."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Khas-Arya (Chhetri ~16.5%, Bahun ~11.3%) are dominant; Madhesi groups of the Terai (Yadav, Tharu and others ~20%), Dalits (~13.4%) and Muslims (~4.4%) are major non-Janajati minorities (Nepal Central Bureau of Statistics 2021)."
+      }
+    },
+    "KAZ": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Kazakhstan has not ratified ILO 169 and does not recognise indigenous peoples in that framework; ethnic Kazakhs are treated as the titular nation rather than as an indigenous minority (MRG)."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Kazakhs ~70.4%, Russians ~15.5%, Uzbeks ~3.2%, Ukrainians, Uyghurs, Tatars, Germans and Koreans (Goryeoin); religious minorities include Russian Orthodox and small Jewish communities (Bureau of National Statistics 2021 census)."
+      }
+    },
+    "UZB": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Uzbekistan has not ratified ILO 169 and does not recognise indigenous peoples; the Karakalpaks are constitutionally recognised as a titular nation of an autonomous republic rather than as an indigenous people (MRG)."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Uzbeks ~83.8%, Tajiks (~4.8%, likely undercounted), Kazakhs (~2.5%), Karakalpaks (~2.2%), Russians (~2.1%), Kyrgyz, Turkmen, Tatars and Koreans (State Committee on Statistics 2021; MRG)."
+      }
+    },
+    "AFG": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Afghanistan has not ratified ILO 169 and does not use the 'indigenous peoples' framework; all major ethnic groups are treated as constituent peoples of the state (MRG)."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "No recent reliable census, but estimates give Pashtuns ~40%, Tajiks ~25%, Hazaras ~10-19%, Uzbeks ~6-9%, plus Aimaq, Turkmen, Baloch, Nuristani and Pashai; Shia (especially Hazara), Sikh, Hindu and Baha'i communities form religious minorities (MRG; CIA Factbook 2023)."
+      }
+    },
+    "BTN": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Bhutan has not ratified ILO 169 and does not recognise indigenous peoples as a distinct legal category; the state classifies its population by linguistic groups within a unitary national identity (MRG)."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Ngalop (Drukpa) of the west ~50%, Sharchop of the east ~35%, and Lhotshampa (Nepali-speaking, mostly Hindu) of the south; about 100,000 Lhotshampa were expelled to refugee camps in Nepal in the 1990s (MRG; National Statistics Bureau)."
+      }
+    },
+    "MDV": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "The Maldives has not ratified ILO 169 and recognises no indigenous peoples; the population is treated as a single Dhivehi nation (MRG)."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Population is ethnically and linguistically near-homogeneous Dhivehi; the constitution restricts citizenship to Sunni Muslims, so non-Muslim residents are foreign nationals (mainly Bangladeshi, Indian and Sri Lankan migrant workers) (MRG; National Bureau of Statistics 2022)."
+      }
+    },
+    "PRK": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "North Korea has not ratified ILO 169 and recognises no indigenous peoples; the state ideology asserts ethnic homogeneity of the Korean people (MRG)."
+      },
+      "minorities": {
+        "status": "gap",
+        "note": "The DPRK publishes no usable ethnic-minority data; a small ethnic Chinese (Hwagyo) community is reported and a tiny Japanese-descended population, but no census disaggregation is available (MRG)."
+      }
+    },
+    "KGZ": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Kyrgyzstan has not ratified ILO 169 and does not recognise indigenous peoples; ethnic Kyrgyz are the titular nation rather than an indigenous group in the ILO sense (MRG)."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Kyrgyz ~73.8%, Uzbeks ~14.8% (concentrated in the south), Russians ~5.1%, Dungans, Uyghurs, Tajiks, Kazakhs, Tatars and Germans (National Statistical Committee 2022; MRG)."
+      }
+    },
+    "TJK": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Tajikistan has not ratified ILO 169 and does not recognise indigenous peoples; the Pamiri peoples of Gorno-Badakhshan, although linguistically and religiously distinct, are officially classified as Tajiks (MRG)."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Tajiks ~84.3%, Uzbeks ~13.8%, Kyrgyz ~0.8%, Russians ~0.5%; Pamiri peoples (Shughni, Wakhi, Yazgulami, Ishkashimi, Rushani) of Gorno-Badakhshan are Ismaili Muslims and speak distinct Eastern Iranian languages (Agency on Statistics 2020; MRG)."
+      }
+    },
+    "TKM": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Turkmenistan has not ratified ILO 169 and does not recognise indigenous peoples; ethnic Turkmen are the titular nation (MRG)."
+      },
+      "minorities": {
+        "status": "gap",
+        "note": "The government has not released disaggregated census ethnicity data since 1995; older estimates put Turkmen at ~85%, Uzbeks ~5%, Russians ~4%, with Baloch, Kazakhs and Armenians, but no reliable current figures exist (MRG)."
+      }
+    },
+    "GEO": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Georgia has not ratified ILO 169 and does not use the indigenous-peoples framework; ethnic Georgians are the titular nation and minority groups are addressed under the Framework Convention on National Minorities (MRG)."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Georgians ~86.8%, Azerbaijanis ~6.3%, Armenians ~4.5%, plus Russians, Ossetians, Yazidis, Greeks, Kists and Abkhaz; Abkhazia and South Ossetia are de facto outside Tbilisi's control (National Statistics Office Geostat 2014 census; MRG)."
+      }
+    },
+    "ARM": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Armenia has not ratified ILO 169 and does not recognise indigenous peoples; ethnic Armenians are the titular nation (MRG)."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Armenia is highly homogeneous: Armenians ~98.1%, Yezidis ~1.2% (the largest minority, with distinct religion and language), Russians ~0.4%, plus Assyrians, Kurds and Greeks (Statistical Committee 2011 census; MRG)."
+      }
+    },
+    "AZE": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Azerbaijan has not ratified ILO 169 and does not use the indigenous-peoples framework; ethnic Azerbaijanis are the titular nation (MRG)."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Azerbaijanis ~91.6%, Lezgins ~2.0%, Armenians ~1.3% (largely de facto in former Nagorno-Karabakh until 2023), Russians ~1.3%, Talysh ~1.3%, plus Avars, Tats, Kurds and Tsakhurs (State Statistical Committee 2019; MRG)."
+      }
+    },
+    "IDN": {
+      "indigenous": {
+        "status": "present",
+        "note": "Estimates by AMAN (Indigenous Peoples' Alliance of the Archipelago) put 'masyarakat adat' (customary/indigenous communities) at 50-70 million across more than 1,300 ethnic groups; the state partially recognises them through Constitutional Court Decision 35/2012 on customary forests (AMAN; IWGIA)."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Javanese ~40.1%, Sundanese ~15.5%, Batak ~3.6%, Madurese, Betawi, Minangkabau, Buginese, Malay, Bantenese and hundreds of others; religious minorities include Christians (~10.6%), Hindus (~1.7%), Buddhists and Confucians (BPS 2010 census; MRG)."
+      }
+    },
+    "MYS": {
+      "indigenous": {
+        "status": "present",
+        "note": "Orang Asli of Peninsular Malaysia (~210,000 across Semang, Senoi and Proto-Malay groups) and the Orang Asal/Anak Negeri of Sabah and Sarawak (Iban, Bidayuh, Kadazan-Dusun, Murut, Melanau and others) total about 13.8% of the national population; collectively recognised in the Federal Constitution (JAKOA; Department of Statistics)."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Bumiputera (Malays and indigenous) ~69.4%, Chinese ~22.6%, Indians ~6.6% (mainly Tamil); religious minorities include Buddhists, Hindus, Christians and Sikhs (Department of Statistics 2020 census; MRG)."
+      }
+    },
+    "PHL": {
+      "indigenous": {
+        "status": "present",
+        "note": "Approximately 14-17 million indigenous people across 110+ ethnolinguistic groups (Igorot of the Cordillera, Lumad of Mindanao, Mangyan of Mindoro, Aeta/Agta/Dumagat, Palawan groups), legally recognised under the Indigenous Peoples' Rights Act (IPRA, 1997) and represented by the NCIP."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Largest ethnolinguistic groups are Tagalog (~24.4%), Bisaya/Cebuano (~11.4%), Hiligaynon (~8.4%), Ilocano (~8.8%), Bikol and Waray; Muslim Filipinos (Bangsamoro: Maranao, Maguindanao, Tausug and others) form about 6% of the population, mainly in BARMM (Philippine Statistics Authority 2020)."
+      }
+    },
+    "SGP": {
+      "indigenous": {
+        "status": "present",
+        "note": "Malays are constitutionally recognised in Article 152 of the Constitution as the indigenous people of Singapore, with the state required to safeguard their interests; the once-resident Orang Laut have effectively disappeared as a distinct community (Constitution of Singapore; MRG)."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Chinese ~74.3%, Malays ~13.5%, Indians ~9.0% (mainly Tamil) and Others ~3.2% (including Eurasians); managed under the official CMIO (Chinese-Malay-Indian-Other) framework (Department of Statistics 2020 census)."
+      }
+    },
+    "THA": {
+      "indigenous": {
+        "status": "present",
+        "note": "About 6 million 'hill tribe' / 'chao khao' peoples and other indigenous groups, including Karen, Hmong, Akha, Lahu, Lisu, Mien, Mlabri, Moken/Urak Lawoi (sea peoples) and Malay-Muslims of the deep south; Thailand voted for UNDRIP but has not ratified ILO 169 and officially refers to 'ethnic groups' rather than 'indigenous peoples' (IWGIA; MRG)."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Thai ~75-85%, Chinese-Thai ~12-14%, Malay Muslims ~3% (concentrated in Pattani, Yala, Narathiwat), Khmer, Mon, Lao Isan-speakers and Vietnamese; significant stateless populations in the north (National Statistical Office; MRG)."
+      }
+    },
+    "VNM": {
+      "indigenous": {
+        "status": "present",
+        "note": "Vietnam recognises 53 ethnic minorities (~14.7 million, ~14.7% of the population), many of which IWGIA classifies as indigenous, including the Montagnard/Degar groups of the Central Highlands (Jarai, Ede, Bahnar, Koho) and northern uplands peoples (Hmong, Tay, Thai, Muong, Dao); the state uses 'ethnic minorities' rather than 'indigenous peoples' (IWGIA; General Statistics Office 2019)."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Kinh (Viet) majority ~85.3%; largest minorities are Tay (~1.9%), Thai (~1.8%), Muong (~1.5%), Khmer Krom (~1.4%), Hmong (~1.4%), Nung, Hoa (ethnic Chinese), Dao and Jarai (General Statistics Office 2019 census; MRG)."
+      }
+    },
+    "BRN": {
+      "indigenous": {
+        "status": "present",
+        "note": "The constitution recognises seven 'puak jati' (indigenous Malay groups): Brunei Malay, Kedayan, Tutong, Belait, Bisaya, Dusun and Murut; these together with other native groups form the 'Bumiputera' category (Constitution of Brunei; MRG)."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Malays ~67%, Chinese ~10% (many stateless 'permanent residents'), other indigenous ~6%, plus a large expatriate workforce; Iban and other Dayak groups are present in small numbers (Department of Economic Planning and Statistics 2021)."
+      }
+    },
+    "KHM": {
+      "indigenous": {
+        "status": "present",
+        "note": "About 24 indigenous groups totalling ~200,000-400,000 people (~1.2-2.5% of the population), collectively known as Khmer Loeu, including Tampuan, Jarai, Kreung, Brao, Phnong/Bunong, Kuy and Stieng, mostly in north-eastern provinces (Ratanakiri, Mondulkiri); recognised under the 2001 Land Law (IWGIA; MRG)."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Khmer ~95.4%; minorities include Cham (Muslim, ~1.5-2%), ethnic Vietnamese (~0.5%, often stateless), ethnic Chinese, Lao and Khmer Krom returnees (National Institute of Statistics 2019 census; MRG)."
+      }
+    },
+    "LAO": {
+      "indigenous": {
+        "status": "present",
+        "note": "Laos officially recognises 49 ethnic groups; the non-Lao Loum highland and upland peoples (Lao Theung and Lao Sung, including Khmu, Hmong, Mien, Akha, Brao, Katang) make up about half of the population and are classified by IWGIA as indigenous, though the state uses 'ethnic groups' (IWGIA; Lao Statistics Bureau)."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Lao (Lao Loum) ~53%, Khmu ~11%, Hmong ~9%, plus Phouthay, Tai, Makong, Katang, Lue and Akha; ethnic Vietnamese and Chinese form smaller urban minorities (Lao Statistics Bureau 2015 census; MRG)."
+      }
+    },
+    "MMR": {
+      "indigenous": {
+        "status": "present",
+        "note": "Myanmar officially recognises 135 'national races' (taingyintha), many of which IWGIA treats as indigenous, including Karen/Kayin, Karenni/Kayah, Shan, Mon, Chin, Kachin, Rakhine and numerous smaller hill peoples; the Rohingya are notably excluded from this list (IWGIA; MRG)."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Bamar ~68%, Shan ~9%, Karen ~7%, Rakhine ~3.5%, Chin, Mon, Kachin and Kayah each 2-4%; the Rohingya (Muslim, ~1 million pre-2017) are stateless under the 1982 Citizenship Law; ethnic Chinese and Indians form urban minorities (MRG; CIA Factbook)."
+      }
+    },
+    "TLS": {
+      "indigenous": {
+        "status": "present",
+        "note": "Almost the entire population is composed of indigenous Austronesian and Papuan peoples; IWGIA notes Timor-Leste includes indigenous communities across its 30-plus ethnolinguistic groups, though the state does not single out 'indigenous peoples' as a separate legal category (IWGIA)."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "About 30 ethnolinguistic groups; largest are Tetum, Mambai, Makasae, Bunak, Kemak, Fataluku and Baikenu; small Chinese and mestizo communities; Tetum and Portuguese are official languages (MRG; General Directorate of Statistics 2015 census)."
+      }
+    }
+  }
+}

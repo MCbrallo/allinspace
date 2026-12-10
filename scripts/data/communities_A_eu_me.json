@@ -1,0 +1,627 @@
+{
+  "region": "Europe + Middle East",
+  "compiled_from": "Minority Rights Group International (https://minorityrights.org/country/) + national census references",
+  "compiled_at": "2026-05",
+  "countries": {
+    "GBR": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "The UK has no constitutionally recognised indigenous population in the ILO 169 / UN DRIP sense. The state acknowledges national identities (English, Scottish, Welsh, Northern Irish) but not indigenous peoples."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Substantial ethnic minorities per ONS 2021 census: Asian/Asian British (~9.3%), Black British (~4.0%), Mixed (~2.9%), plus Irish Travellers and Gypsy/Roma recognised as distinct ethnic groups (MRG)."
+      }
+    },
+    "FRA": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "France formally states there are no minorities or indigenous peoples in metropolitan France under its constitutional principle of equality (declaration to UN Human Rights Committee)."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Despite no official recognition, MRG documents Bretons, Corsicans, Basques, Alsatians, Catalans, Occitans, Roma/Travellers and large North African/Sub-Saharan African origin populations. INSEE does not collect ethnic statistics."
+      }
+    },
+    "DEU": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Germany has no constitutionally recognised indigenous population in the ILO 169 / UN DRIP sense. The Sorbs are classified as a national minority, not indigenous."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Four officially recognised national minorities (Federal Ministry of the Interior): Danes (~50k), Sorbs (~60k), Frisians, and German Sinti and Roma (~70k). Large Turkish-origin and other migrant communities per Destatis."
+      }
+    },
+    "RUS": {
+      "indigenous": {
+        "status": "present",
+        "note": "Russia officially recognises 47 Indigenous Small-Numbered Peoples, of which 40 are Indigenous Peoples of the North, Siberia and the Far East (per Federal List, Decree 255), including Nenets, Khanty, Evenks, Chukchi, Sami, Nivkh and others."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Over 190 ethnic groups per 2021 Rosstat census; major minorities include Tatars (~3.7%), Chechens, Bashkirs, Chuvash, Ukrainians, Armenians, plus the indigenous peoples listed above."
+      }
+    },
+    "ESP": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Spain has no constitutionally recognised indigenous population in the ILO 169 / UN DRIP sense. The 1978 Constitution recognises nationalities and regions, not indigenous peoples."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Catalans, Basques, Galicians (regional nationalities with co-official languages), Roma/Gitanos (~750k, MRG), plus large Latin American, Moroccan and Romanian immigrant communities per INE."
+      }
+    },
+    "ITA": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Italy has no constitutionally recognised indigenous population in the ILO 169 / UN DRIP sense. Article 6 of the Constitution protects linguistic minorities, not indigenous peoples."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Law 482/1999 recognises 12 historical linguistic minorities: German (South Tyrol ~350k), Slovene, French, Friulian, Ladin, Sardinian (~1m speakers), Albanian (Arbereshe), Greek (Griko), Catalan, Occitan, Franco-Provencal, Croatian; plus Roma/Sinti (MRG)."
+      }
+    },
+    "SWE": {
+      "indigenous": {
+        "status": "present",
+        "note": "The Sami are recognised as Sweden's indigenous people (constitutional recognition since 2011), with an estimated 20,000-35,000 in Sweden and their own Sametinget (Sami Parliament)."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Five officially recognised national minorities (since 2000): Sami, Swedish Finns (~400-700k), Tornedalians (~50k), Roma (~50-100k) and Jews (~20-25k), per sweden.se / Lansstyrelsen."
+      }
+    },
+    "POL": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Poland has no constitutionally recognised indigenous population in the ILO 169 / UN DRIP sense. Domestic law distinguishes national and ethnic minorities, not indigenous peoples."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Per 2021 GUS census: Silesians (~586k self-declared), Kashubians (~177k, recognised as ethnic group with regional language), Germans (~132k), Belarusians (~47k), plus Ukrainians, Roma, Lemkos and others."
+      }
+    },
+    "PRT": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Portugal formally maintains it has no national minorities (Framework Convention reporting). No constitutionally recognised indigenous population in the ILO 169 / UN DRIP sense."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Roma/ciganos (~40-60k, MRG) acknowledged de facto under the Framework Convention; Mirandese-speaking community (~15k) recognised linguistically (Law 7/99); large Brazilian, Cape Verdean and PALOP-origin communities per INE."
+      }
+    },
+    "CHE": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Switzerland has no constitutionally recognised indigenous population in the ILO 169 / UN DRIP sense. The Federal Constitution recognises four national languages and cantons."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Four national language communities per OFS 2020: German-speakers (~62.3%), French (~22.8%), Italian (~8.0%), Romansh (~0.5%). Yenish/Sinti and Jews recognised as national minorities under the Framework Convention."
+      }
+    },
+    "NLD": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "The Netherlands has no constitutionally recognised indigenous population in the ILO 169 / UN DRIP sense. Frisians are recognised as a national minority, not as indigenous."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Frisians recognised under Framework Convention (Frisian official in Friesland, ~500k speakers). Per CBS 2022: Turkish origin (~2.4%), Moroccan origin (~2.4%), Surinamese (~2.0%), Indonesian (~2.0%) populations."
+      }
+    },
+    "BEL": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Belgium has no constitutionally recognised indigenous population in the ILO 169 / UN DRIP sense. The Constitution recognises three linguistic communities, not indigenous peoples."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Three constitutionally recognised linguistic communities: Flemish (Dutch-speaking, ~58%), French (~40%), and German-speaking (~76k, Eupen-Sankt Vith). Belgium has not ratified the Framework Convention. Large Moroccan, Turkish and Congolese-origin communities."
+      }
+    },
+    "AUT": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Austria has no constitutionally recognised indigenous population in the ILO 169 / UN DRIP sense. Recognised groups have status of 'autochthonous ethnic groups' (Volksgruppen), not indigenous."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Six recognised Volksgruppen under the 1976 Ethnic Group Act: Burgenland Croats (~19k), Carinthian Slovenes (~13k), Hungarians (~26k), Czechs, Slovaks, and Roma (~20-30k, recognised 1993)."
+      }
+    },
+    "IRL": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Ireland has no constitutionally recognised indigenous population in the ILO 169 / UN DRIP sense. Irish Travellers were recognised as an ethnic minority in 2017 but not as indigenous, though MRG notes they are 'indigenous to Ireland' culturally."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Irish Travellers recognised as a distinct ethnic minority since 2017 (~32k, 0.7%, CSO 2016 census). Growing Polish, Lithuanian, Romanian, Nigerian, Indian and Brazilian origin communities per CSO 2022 census."
+      }
+    },
+    "NOR": {
+      "indigenous": {
+        "status": "present",
+        "note": "The Sami are constitutionally recognised as Norway's indigenous people (Article 108) and Norway ratified ILO 169 in 1990. Estimated 50,000-65,000 Sami in Norway with the Sami Parliament (Samediggi)."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Five officially recognised national minorities (since 1999): Kvens/Norwegian Finns, Jews, Roma, Forest Finns, and Romani/Tater, per the Ministry of Local Government and Modernisation."
+      }
+    },
+    "ISL": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Iceland has no constitutionally recognised indigenous population in the ILO 169 / UN DRIP sense. The population is overwhelmingly of Norse and Gaelic descent."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Per Statistics Iceland (Hagstofa), about 17-19% of residents are foreign citizens, the largest groups being Polish, Lithuanian, Romanian, Filipino and Ukrainian. No traditional national minorities recognised."
+      }
+    },
+    "DNK": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Within mainland Denmark there is no recognised indigenous population in the ILO 169 sense; the Inuit of Greenland (separate ISO GRL) are recognised as indigenous and Denmark ratified ILO 169 on their behalf."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "German minority of North Schleswig (~15-20k) is the only recognised national minority under the Framework Convention. Faroese and Greenlandic Danes have devolved status. Growing Turkish, Polish and Syrian origin communities per Statistics Denmark."
+      }
+    },
+    "FIN": {
+      "indigenous": {
+        "status": "present",
+        "note": "The Sami are the only indigenous people in the EU, constitutionally recognised in Finland (Section 17 and 121) with the Sami Parliament. Estimated 6,000-10,000 Sami in Finland."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Recognised traditional minorities per Statistics Finland: Swedish-speaking Finns (~290k, ~5.2%, with Swedish as second national language), Roma (~11k), Tatars (~700), Jews, and 'Old Russians'. Large recent Russian, Estonian, Iraqi and Somali origin populations."
+      }
+    },
+    "CZE": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Czechia has no constitutionally recognised indigenous population in the ILO 169 / UN DRIP sense; recognised groups are 'national minorities' under the Minorities Act."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "14 officially recognised national minorities per the Government Council for National Minorities: Slovaks (~3%), Polish, German, Roma (~21k declared 2021 census, est. ~250k), Vietnamese (~63k), Ukrainians, plus others (CZSO 2021)."
+      }
+    },
+    "ROU": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Romania has no constitutionally recognised indigenous population in the ILO 169 / UN DRIP sense. The Constitution (Art. 6) protects national minorities."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Per 2021 INS census: Hungarians (6.0%, ~1.0m, including Szekely subgroup), Roma (3.4% declared, est. 4-10%), Ukrainians, Germans, Turks, Lipovans (Russian Old Believers), Tatars and 16 other recognised minorities each with reserved parliamentary seats."
+      }
+    },
+    "GRC": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Greece has no constitutionally recognised indigenous population in the ILO 169 / UN DRIP sense and does not recognise national or ethnic minorities, only a religious 'Muslim minority' per the 1923 Treaty of Lausanne."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Officially only the Muslim minority of Thrace (~100-120k, comprising Turks ~50%, Pomaks ~35%, Roma ~15%, per MRG). Greece does not recognise Macedonian, Aromanian, Arvanite or Roma outside Thrace as ethnic minorities."
+      }
+    },
+    "LUX": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Luxembourg has no constitutionally recognised indigenous population in the ILO 169 / UN DRIP sense and has not ratified the Framework Convention as it considers it has no national minorities."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Per STATEC 2024: 47.3% of residents are foreign nationals; largest groups Portuguese (~14.5%), French (~7.6%), Italians, Belgians and Germans. Trilingual society (Luxembourgish, French, German)."
+      }
+    },
+    "HUN": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Hungary has no constitutionally recognised indigenous population in the ILO 169 / UN DRIP sense. The Fundamental Law recognises 'nationalities' (national minorities) instead."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "13 officially recognised national minorities per the Nationalities Act and 2022 KSH census: Roma (~210k declared, est. 600-800k), Germans (~143k), Slovaks, Romanians, Croats, Serbs, Slovenes, Ukrainians, Ruthenians, Poles, Bulgarians, Greeks, Armenians."
+      }
+    },
+    "SVK": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Slovakia has no constitutionally recognised indigenous population in the ILO 169 / UN DRIP sense. The Constitution protects national minorities and ethnic groups."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Per 2021 SO SR census: Hungarians (7.75%, ~422k), Roma (1.23% declared, est. 7-11%), Czechs, Rusyns (~0.71%), Ukrainians, Germans and other recognised minorities."
+      }
+    },
+    "SVN": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Slovenia has no constitutionally recognised indigenous population in the ILO 169 / UN DRIP sense. The Constitution recognises 'autochthonous' national communities."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Two constitutionally recognised autochthonous national communities (Article 64): Italian and Hungarian, each with guaranteed parliamentary seat. Roma community has special status (Article 65). Substantial unrecognised ex-Yugoslav minorities."
+      }
+    },
+    "HRV": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Croatia has no constitutionally recognised indigenous population in the ILO 169 / UN DRIP sense. The Constitution recognises 22 national minorities."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Per 2021 DZS census: Serbs (3.20%), Bosniaks, Italians (0.36%), Albanians, Roma, Hungarians (0.27%), Czechs and others. 22 constitutionally recognised national minorities with reserved parliamentary seats."
+      }
+    },
+    "EST": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Estonia has no constitutionally recognised indigenous population in the ILO 169 / UN DRIP sense. Setos and Vorus are recognised as cultural/linguistic groups within the Estonian nation, not indigenous."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Per 2021 Statistics Estonia census: minorities account for ~27.4% of population including Russians (~22.5%, ~315k), Ukrainians (~4.1%), Belarusians, Finns, plus stateless persons (a legacy of Soviet-era residents)."
+      }
+    },
+    "LVA": {
+      "indigenous": {
+        "status": "present",
+        "note": "Livonians are recognised as Latvia's indigenous people under the State Language Law and the Law on Free Development of National and Ethnic Groups; only a few hundred remain with a handful of native speakers."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Per 2021 CSB census: Russians (~24.5%), Belarusians (~3.4%), Ukrainians (~2.3%), Poles (~2.1%), Lithuanians and others. Large 'non-citizens' (alieni) legacy population."
+      }
+    },
+    "LTU": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Lithuania has no constitutionally recognised indigenous population in the ILO 169 / UN DRIP sense."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Per 2021 Statistics Lithuania census: Poles (~6.5%, ~183k, largest minority, concentrated in Vilnius region), Russians (~5.0%, ~141k), Belarusians (~1.0%), Ukrainians, Jews, Tatars and Karaims."
+      }
+    },
+    "BGR": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Bulgaria has no constitutionally recognised indigenous population in the ILO 169 / UN DRIP sense. The Constitution refers to 'citizens whose mother tongue is not Bulgarian' rather than minorities."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Per 2021 NSI census: Turks (8.4%, ~508k), Roma (4.4% declared, ~267k, est. higher), plus Pomaks (Muslim Bulgarians, ~160-240k per MRG, not officially counted as distinct ethnicity), Armenians, Jews, Vlachs."
+      }
+    },
+    "MLT": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Malta has no constitutionally recognised indigenous population in the ILO 169 / UN DRIP sense and has not ratified the Framework Convention."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Per 2021 NSO census: Maltese ~77.8%; foreign-born minority (~22%) dominated by British, Italian, Filipino, Indian and other EU nationals. No traditional ethnic minorities recognised."
+      }
+    },
+    "CYP": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Cyprus has no constitutionally recognised indigenous population in the ILO 169 / UN DRIP sense. The 1960 Constitution recognises two main 'communities' (Greek and Turkish Cypriot)."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Per Republic of Cyprus statistics and MRG: Turkish Cypriots (~18%, mostly in occupied north), and three constitutionally recognised religious groups: Maronites (~5k), Armenians (~2.6k), and Latins (Roman Catholics, ~900); plus Roma (~600)."
+      }
+    },
+    "SRB": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Serbia has no constitutionally recognised indigenous population in the ILO 169 / UN DRIP sense. The Constitution recognises national minorities."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Per 2022 SORS census: Hungarians (2.77%, ~184k, mainly in Vojvodina), Bosniaks (2.31%, Sandzak), Roma (1.99% declared, est. higher), Albanians (0.93%), Slovaks, Vlachs, Romanians, Croats, Bulgarians and others."
+      }
+    },
+    "BIH": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Bosnia and Herzegovina has no constitutionally recognised indigenous population in the ILO 169 / UN DRIP sense. The Constitution recognises three 'constituent peoples'."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Per 2013 BHAS census: three constituent peoples - Bosniaks (50.1%), Serbs (30.8%), Croats (15.5%) - plus 17 recognised national minorities (~2.7%) including Roma, Jews, Albanians, Montenegrins, Ukrainians."
+      }
+    },
+    "MNE": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Montenegro has no constitutionally recognised indigenous population in the ILO 169 / UN DRIP sense. The Constitution recognises minority national communities."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Per 2023 MONSTAT census: Serbs (32.93%), Bosniaks (9.45%), Albanians (4.97%), Muslims (1.63%), Roma, Croats, plus Russians (2.06%); Montenegrins are 41.12%."
+      }
+    },
+    "MKD": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "North Macedonia has no constitutionally recognised indigenous population in the ILO 169 / UN DRIP sense. The Constitution lists 'parts of the people' (ethnic communities)."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Per 2021 State Statistical Office census: Albanians (24.30%), Turks (3.86%), Roma (2.53%), Serbs (1.30%), Bosniaks (0.87%), and Vlachs - all named in the constitutional preamble."
+      }
+    },
+    "ALB": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Albania has no constitutionally recognised indigenous population in the ILO 169 / UN DRIP sense. The 2017 Law on National Minorities recognises nine national minorities."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Per 2023 INSTAT census: Greeks (~0.98%, ~23k), Roma, Egyptians (Balkan Egyptians), Aromanians/Vlachs, Macedonians, Montenegrins, Serbs, Bosniaks, Bulgarians - all recognised under the 2017 Law on Protection of National Minorities."
+      }
+    },
+    "TUR": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Turkey has no constitutionally recognised indigenous population in the ILO 169 / UN DRIP sense and officially recognises only non-Muslim religious minorities (Armenians, Greeks, Jews) per the 1923 Treaty of Lausanne."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Kurds (~15-20%, MRG) are the largest unrecognised ethnic group. Alevis (~10-25%, religious community), Armenians (~40-50k), Greeks, Jews, Assyrians, Laz, Circassians, Roma and others per MRG."
+      }
+    },
+    "UKR": {
+      "indigenous": {
+        "status": "present",
+        "note": "The 2021 Law on Indigenous Peoples of Ukraine recognises three indigenous peoples of Crimea: Crimean Tatars (~248k, 2001 census), Krymchaks, and Karaites."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Per 2001 State Statistics Service census (most recent): Russians (17.3%), Belarusians, Moldovans/Romanians (1.1%), Bulgarians (0.4%), Hungarians (0.3%), Poles, Roma, Jews and others. Ukraine has not held a census since 2001."
+      }
+    },
+    "BLR": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Belarus has no constitutionally recognised indigenous population in the ILO 169 / UN DRIP sense."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Per 2019 Belstat census: Russians (~7.5%), Poles (~3.1%, concentrated in Grodno Oblast), Ukrainians (~1.7%), plus Jews, Lithuanians, Tatars and others; 156 nationalities recorded."
+      }
+    },
+    "MDA": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Moldova has no constitutionally recognised indigenous population in the ILO 169 / UN DRIP sense. Gagauz have territorial autonomy (ATU Gagauzia) but are categorised as a national minority, not indigenous."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Per 2014 BNS census (excludes Transnistria): Ukrainians (6.6%), Gagauz (4.6%, with autonomous territorial unit), Russians (4.1%), Bulgarians (1.9%), Roma (0.3%). Romanians/Moldovans together ~82%."
+      }
+    },
+    "AND": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Andorra has no constitutionally recognised indigenous population in the ILO 169 / UN DRIP sense."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Per Departament d'Estadistica: Andorran nationals only ~32% of residents; large Spanish (~34%), Portuguese (~10%) and French (~6%) communities. Catalan is the sole official language."
+      }
+    },
+    "MCO": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Monaco has no constitutionally recognised indigenous population in the ILO 169 / UN DRIP sense."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Per IMSEE: Monegasque nationals only ~16% of residents; the majority are French (~47%), Italian (~16%) and other foreign nationals. Monaco has not ratified the Framework Convention."
+      }
+    },
+    "SMR": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "San Marino has no constitutionally recognised indigenous population in the ILO 169 / UN DRIP sense."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Per Ufficio di Statistica: Sammarinese ~84%, Italians ~14% of resident population, plus small communities from Romania, Ukraine and elsewhere. No traditional national minorities recognised."
+      }
+    },
+    "VAT": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Vatican City has no indigenous population; it is a sovereign ecclesiastical state."
+      },
+      "minorities": {
+        "status": "not_applicable",
+        "note": "Vatican City has no permanent civilian population in the conventional sense; its ~800 residents are clergy, Swiss Guards and Holy See staff. No minority framework applies."
+      }
+    },
+    "XKX": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Kosovo has no constitutionally recognised indigenous population in the ILO 169 / UN DRIP sense. The Constitution and Ahtisaari Plan refer to 'communities'."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Per Kosovo Agency of Statistics 2024 census: Serbs (2.3%), Bosniaks (1.7%), Turks (1.2%), Ashkali (~1%), Egyptians, Roma, Gorani - all constitutionally recognised communities with reserved Assembly seats."
+      }
+    },
+    "LIE": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Liechtenstein has no constitutionally recognised indigenous population in the ILO 169 / UN DRIP sense."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Per Amt fur Statistik 2021: Liechtensteiners ~65.6%, Swiss ~9.6%, Austrians ~5.8%, Germans ~4.5%, Italians ~3.1%. The Walser community (~8%, Triesenberg) speaks a distinct Alemannic German dialect (MRG)."
+      }
+    },
+    "GIB": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Gibraltar has no constitutionally recognised indigenous population in the ILO 169 / UN DRIP sense; it is a British Overseas Territory."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Per Government of Gibraltar statistics: Gibraltarians (~79%, ethnically mixed Genoese/Andalusian/Maltese/British/Portuguese/Jewish/Moroccan heritage), other British (~13%), Moroccans (~1.6%), Spanish (~2.1%)."
+      }
+    },
+    "ARE": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "The UAE has no constitutionally recognised indigenous population in the ILO 169 / UN DRIP sense. Emirati citizens are the national population; the state has not ratified ILO 169."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Per FCSC: Emiratis are only ~11-12% of the ~11m population; expatriates form the majority - South Asians ~68% (Indians, Pakistanis, Bangladeshis), Filipinos, Iranians, Egyptians, other Arabs. Religious composition: Sunni majority, Shia ~7%."
+      }
+    },
+    "SAU": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Saudi Arabia has no constitutionally recognised indigenous population in the ILO 169 / UN DRIP sense; ILO 169 is not ratified. Bedouin are considered part of the Arab national identity rather than a separate indigenous people, per MRG."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Per MRG: Shia Muslims (~10-15%, mainly Eastern Province, including Twelvers and Ismailis), Afro-Saudis, plus ~38% non-citizen population (Indians, Pakistanis, Bangladeshis, Filipinos, Egyptians, Yemenis). Huwaitat Bedouin tribe (~20k) faces land displacement."
+      }
+    },
+    "ISR": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Israel has not ratified ILO 169 and does not formally recognise any group as indigenous in the UN DRIP sense. Bedouin and Palestinian Arab citizens are categorised as ethnic/religious minorities; some advocate for indigenous status for Bedouin and/or Jews."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Per CBS 2022: Arab citizens (~21%, including Muslims ~18%, Christians ~2%, Druze ~1.6%, plus Bedouin), Circassians (~4-5k). Excludes residents of West Bank/Gaza (see PSE)."
+      }
+    },
+    "QAT": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Qatar has no constitutionally recognised indigenous population in the ILO 169 / UN DRIP sense; ILO 169 is not ratified."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Per Planning and Statistics Authority: Qatari citizens are only ~10-12% of the ~3m population; expatriates dominate (Indians, Nepalis, Bangladeshis, Filipinos, Egyptians). Qatari society includes Sunni majority, Shia minority, and ethnic Persian (Ajam) and Baloch communities."
+      }
+    },
+    "JOR": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Jordan has no constitutionally recognised indigenous population in the ILO 169 / UN DRIP sense; Bedouin are considered part of the Arab national identity rather than a separate indigenous people, per MRG."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Per MRG: Palestinians (~50% of population, including ~2.2m registered refugees per UNRWA), Circassians and Chechens (~60k combined, with 3 reserved parliament seats), Christians (~3-4%, with 12 reserved seats), plus Iraqi and Syrian refugees."
+      }
+    },
+    "LBN": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Lebanon has no constitutionally recognised indigenous population in the ILO 169 / UN DRIP sense; the political system is built around 18 recognised religious sects."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Per Statistics Lebanon: 18 officially recognised religious communities. Muslim ~69% (Sunni ~31%, Shia ~32%, Druze ~5.5%, Alawite/Ismaili ~0.6%); Christian ~30% (Maronite largest); plus Armenians (Apostolic and Catholic), Syriac, Assyrian, Chaldean, Coptic, Jews. No official census since 1932."
+      }
+    },
+    "IRQ": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Iraq has no constitutionally recognised indigenous population in the ILO 169 / UN DRIP sense; the 2005 Constitution refers to 'components' and protects minorities, with Kurds having federal region status."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Per MRG: Kurds (~15-20%, autonomous Kurdistan Region), Turkmen (~3-13%), Assyrians/Chaldeans/Syriacs (~150k Christians, sharply declined), Yazidis, Shabak, Sabean-Mandaeans, Kaka'i, Faili Kurds, Armenians, Roma, Afro-Iraqis. 9 reserved Council of Representatives seats for minorities."
+      }
+    },
+    "IRN": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Iran has no constitutionally recognised indigenous population in the ILO 169 / UN DRIP sense; the Constitution recognises ethnic and religious diversity but designates Twelver Shia Islam as the official religion."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Per MRG (state has not collected ethnic data since 1976): Azeris (~16%), Kurds (~10%), Lurs (~6%), Arabs (~2%), Baluchis (~2%), Turkmens, plus religious minorities Sunnis, Bahai (unrecognised, persecuted), Christians (Armenian, Assyrian), Jews, Zoroastrians."
+      }
+    },
+    "BHR": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Bahrain has no constitutionally recognised indigenous population in the ILO 169 / UN DRIP sense; ILO 169 is not ratified."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Per MRG: Shia majority (~60-70%) ruled by Sunni Al Khalifa family; ethnic Persian (Ajam) Shia community; Baharna (indigenous Shia Arabs); Afro-Bahrainis; plus large expatriate workforce (Indians, Bangladeshis, Pakistanis, Filipinos); stateless Bidoon (2-5k families)."
+      }
+    },
+    "KWT": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Kuwait has no constitutionally recognised indigenous population in the ILO 169 / UN DRIP sense; ILO 169 is not ratified."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Per MRG and PACI: Kuwaiti nationals ~30% of population; Bidoon stateless minority (~100k+, mostly Shia tribal origin); Shia Muslims (~30%, including ethnic Persian Ajam); plus large expatriate communities (Indians, Egyptians, Bangladeshis, Filipinos, Syrians)."
+      }
+    },
+    "OMN": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Oman has no constitutionally recognised indigenous population in the ILO 169 / UN DRIP sense; ILO 169 is not ratified."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Per MRG: Ibadi Muslims are the majority/state denomination (uniquely in the Muslim world); Sunni and Shia minorities; ethnic minorities include Baluchis (significant community), Lawatiya, Zanzibari Omanis (Swahili-speaking, returnees from East Africa), Jibbalis/Mehri (South Arabian language speakers in Dhofar)."
+      }
+    },
+    "PSE": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "The State of Palestine has no constitutionally recognised indigenous population in the ILO 169 / UN DRIP sense, although Palestinians themselves claim indigenous status to the land."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Per PCBS 2017 census and MRG: Christians (~1%, ~47k, concentrated in Bethlehem, Ramallah, Jerusalem; multiple denominations); Samaritans (~400 in West Bank near Nablus); plus Bedouin communities. Overwhelmingly Sunni Muslim Arab majority."
+      }
+    },
+    "YEM": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Yemen has no constitutionally recognised indigenous population in the ILO 169 / UN DRIP sense; ILO 169 is not ratified."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Per MRG: Akhdam/Muhamasheen (Afro-Yemeni 'marginalised ones', estimated up to 10% of population, ~500k-3.5m); Ismaili Muslims (~70-195k); Zaidi Shia (large minority of north); near-extinct Yemeni Jewish community; plus Bahais and small Christian minority."
+      }
+    },
+    "SYR": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Syria has no constitutionally recognised indigenous population in the ILO 169 / UN DRIP sense; ILO 169 is not ratified."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Per MRG (no religious/ethnic census since 1960): Kurds (~10-15%), Alawites (~10-15%), Christians (~5-10%, declined sharply), Druze (~3%), Ismailis, Twelver Shia, Turkmen, Circassians, Armenians, Assyrians, Yazidis. Religion/ethnicity has not been officially counted since 1960."
+      }
+    }
+  }
+}

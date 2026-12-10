@@ -1,0 +1,177 @@
+{
+  "dossier": {
+    "sectionSourceObjs": 6209,
+    "sectionWithUrl": 6195,
+    "sectionNoUrl": [
+      {
+        "iso": "DJI",
+        "sec": "space_support",
+        "label": "Political Economy of Djibouti"
+      },
+      {
+        "iso": "DJI",
+        "sec": "country_enrichments",
+        "label": "Equatorial Launch Advantage Analysis"
+      },
+      {
+        "iso": "SOM",
+        "sec": "space_support",
+        "label": "Political Economy of Somalia"
+      },
+      {
+        "iso": "SSD",
+        "sec": "space_support",
+        "label": "Development Priorities Review"
+      },
+      {
+        "iso": "ERI",
+        "sec": "space_culture",
+        "label": "Absence of Space Infrastructure"
+      },
+      {
+        "iso": "ERI",
+        "sec": "space_support",
+        "label": "Political Economy of Eritrea"
+      },
+      {
+        "iso": "GNQ",
+        "sec": "space_support",
+        "label": "Extreme Petro-State Inequality Proxy"
+      },
+      {
+        "iso": "GNQ",
+        "sec": "country_enrichments",
+        "label": "Equatorial Launch Geography Analysis"
+      },
+      {
+        "iso": "ESH",
+        "sec": "space_support",
+        "label": "Military Surveillance / Geopolitical Conflict Proxy"
+      },
+      {
+        "iso": "ESH",
+        "sec": "country_enrichments",
+        "label": "Western Sahara Satellite Monitoring"
+      },
+      {
+        "iso": "NER",
+        "sec": "country_enrichments",
+        "label": "Tuareg Celestial Navigation"
+      },
+      {
+        "iso": "XSL",
+        "sec": "country_enrichments",
+        "label": "Hargeisa Tech Ecosystem"
+      },
+      {
+        "iso": "JAM",
+        "sec": "country_enrichments",
+        "label": "CaribSat Initiative"
+      },
+      {
+        "iso": "KNA",
+        "sec": "country_enrichments",
+        "label": "Colonial Caribbean Scientific Heritage"
+      }
+    ],
+    "aggBareStrings": 0,
+    "aggLinked": 4993,
+    "aggMissing": 0,
+    "countriesWithBareAgg": []
+  },
+  "jurisdiction": {
+    "files": 12,
+    "cellSources": 2269,
+    "cellWithUrl": 2269,
+    "cellNoUrl": 0,
+    "gaps": 403,
+    "notApplicable": 27,
+    "noUrlSamples": []
+  },
+  "operational": [
+    {
+      "file": "satellites.gcat.json",
+      "records": 26444,
+      "hasMeta": false,
+      "provenanceKind": "file-level (GCAT, no per-record url)"
+    },
+    {
+      "file": "satellites.wikidata.json",
+      "records": 7371,
+      "hasMeta": false,
+      "provenanceKind": "qid-derivable (wikidataQid/wikipediaUrl)"
+    },
+    {
+      "file": "launches.gcat.json",
+      "records": 7300,
+      "hasMeta": false,
+      "provenanceKind": "file-level (GCAT)"
+    },
+    {
+      "file": "spaceports.wikidata.json",
+      "records": 107,
+      "hasMeta": false,
+      "provenanceKind": "qid-derivable"
+    },
+    {
+      "file": "launchVehicles.wikidata.json",
+      "records": 60,
+      "hasMeta": false,
+      "provenanceKind": "qid-derivable"
+    },
+    {
+      "file": "companies.wikidata.json",
+      "records": 1085,
+      "hasMeta": false,
+      "provenanceKind": "per-record provenance"
+    },
+    {
+      "file": "groundStations.curated.json",
+      "records": 2,
+      "hasMeta": false,
+      "provenanceKind": "per-record source"
+    },
+    {
+      "file": "groundStations.satnogs.json",
+      "records": 2,
+      "hasMeta": false,
+      "provenanceKind": "wrapper meta"
+    },
+    {
+      "file": "groundStations.wikidata.json",
+      "records": 2,
+      "hasMeta": false,
+      "provenanceKind": "qid-derivable"
+    },
+    {
+      "file": "budgets.oecd.json",
+      "records": 40,
+      "hasMeta": false,
+      "provenanceKind": "file-level source string"
+    },
+    {
+      "file": "budgets.wikidata.json",
+      "records": 3,
+      "hasMeta": false,
+      "provenanceKind": "qid-derivable"
+    },
+    {
+      "file": "treaties.wikidata.json",
+      "records": 8,
+      "hasMeta": false,
+      "provenanceKind": "per-signatory source"
+    },
+    {
+      "file": "genderGap.worldbank.json",
+      "records": 226,
+      "hasMeta": false,
+      "provenanceKind": "file-level (World Bank)"
+    },
+    {
+      "file": "sat_counts_by_country.json",
+      "records": 93,
+      "hasMeta": false,
+      "provenanceKind": "derived from GCAT"
+    }
+  ]
+}

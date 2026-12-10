@@ -1,0 +1,480 @@
+/* ── Country dossier page · scoped tokens + layout ─────────────────────
+   Server-rendered, crawlable /country/[iso3]. Token-based so dark mode
+   comes for free; follows the /sources editorial idiom (serif entity
+   names, eyebrows, italic source lines). No client JS. */
+
+.ctry-page {
+    /* Light tokens (default theme) */
+    --c-bg: #F8F7F5;
+    --c-panel: #FFFFFF;
+    --c-panel-2: #FAFAF8;
+    --c-line: #E4E2DC;
+    --c-line-soft: #EFEDE8;
+    --c-ink: #1E293B;
+    --c-ink-dim: #475569;
+    /* Raised from #94A1B5. That value rendered the SOURCE
+     * CITATIONS at 2.44:1 to 2.62:1 against both grounds, far below the 4.5:1
+     * minimum, and the citation line is the provenance layer: the one part of
+     * a dossier that must be readable for the platform's promise to mean
+     * anything. #646F84 measures 5.06:1 on #FFFFFF and 4.73:1 on the #F8F7F5
+     * hero ground. */
+    --c-ink-faint: #646F84;
+    --c-accent: #5B45B0;
+    --c-accent-soft: #EBE9E3;
+    --c-good: #1E9E5A;
+    --c-warn: #B8860B;
+    --c-bad: #C2410C;
+
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow-y: auto;
+    background: var(--c-bg);
+    color: var(--c-ink);
+    font-family: var(--font-sans, system-ui, sans-serif);
+}
+
+/* Dark mode · token overrides only */
+html[data-theme='dark'] .ctry-page {
+    --c-bg: #0E1118;
+    --c-panel: #171B25;
+    --c-panel-2: #1C2130;
+    --c-line: #2A3142;
+    --c-line-soft: #232838;
+    --c-ink: #E7EAF0;
+    --c-ink-dim: #AEB6C7;
+    /* Dark counterpart of the light fix · #6E7689 was too dark against the
+     * dark panel for the same citation line. */
+    --c-ink-faint: #9AA3B5;
+    --c-accent: #9D7FFF;
+    --c-accent-soft: #232036;
+    --c-good: #3FBE7C;
+    --c-warn: #D8A12A;
+    --c-bad: #E2693F;
+}
+
+/* ── Hero ──────────────────────────────────────────────────────────── */
+
+.ctry-hero {
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: 56px 32px 28px;
+}
+.ctry-nav { margin-bottom: 22px; font-size: 12px; color: var(--c-ink-faint); }
+/* The two breadcrumb siblings that are NOT the way back keep this
+   plain treatment; the one that is takes the shared `.a-back` idiom and
+   the palette mapping at the foot of this file. */
+.ctry-nav a:not(.a-back) {
+    font-weight: 600;
+    text-decoration: none;
+    color: var(--c-ink-dim);
+}
+.ctry-nav a:not(.a-back):hover { color: var(--c-ink); }
+
+.ctry-kicker {
+    margin: 0 0 10px;
+    font-size: 10.5px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    color: var(--c-ink-faint);
+}
+.ctry-title {
+    margin: 0 0 6px;
+    font-family: var(--font-serif, Georgia, serif);
+    font-weight: 500;
+    font-size: clamp(40px, 7vw, 60px);
+    line-height: 1.02;
+    letter-spacing: -0.01em;
+    color: var(--c-ink);
+}
+.ctry-tier {
+    margin: 0 0 18px;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--c-accent);
+}
+.ctry-lead {
+    margin: 0 0 24px;
+    max-width: 680px;
+    font-size: 15px;
+    line-height: 1.65;
+    color: var(--c-ink-dim);
+}
+
+/* ── CTA ───────────────────────────────────────────────────────────── */
+
+.ctry-cta {
+    display: inline-block;
+    padding: 12px 20px;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    color: #FFFFFF;
+    background: var(--c-accent);
+    border-radius: 9px;
+    transition: transform 0.16s cubic-bezier(0.16, 1, 0.3, 1), filter 0.16s;
+}
+.ctry-cta:hover { transform: translateY(-1px); filter: brightness(1.06); }
+html[data-theme='dark'] .ctry-cta { color: #11131A; }
+
+/* ── Fact grid ─────────────────────────────────────────────────────── */
+
+.ctry-grid {
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: 12px 32px 8px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 14px;
+}
+.ctry-fact {
+    padding: 18px 20px;
+    background: var(--c-panel);
+    border: 1px solid var(--c-line);
+    border-radius: 11px;
+}
+.ctry-fact-body { margin-top: 8px; }
+
+.ctry-eyebrow {
+    margin: 0;
+    /* See .ctry-src · 10px under the global 0.9 zoom is about 9px effective. */
+    font-size: 12px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    color: var(--c-ink-faint);
+}
+
+.ctry-value-serif {
+    margin: 0 0 4px;
+    font-family: var(--font-serif, Georgia, serif);
+    font-weight: 500;
+    font-size: 26px;
+    line-height: 1.15;
+    color: var(--c-ink);
+}
+.ctry-value-serif a { color: var(--c-ink); text-decoration: none; }
+.ctry-value-serif a:hover { color: var(--c-accent); text-decoration: underline; }
+
+.ctry-value-num {
+    margin: 0 0 4px;
+    font-size: 30px;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    line-height: 1;
+    color: var(--c-ink);
+}
+.ctry-sub {
+    margin: 2px 0 0;
+    font-size: 12.5px;
+    color: var(--c-ink-dim);
+}
+
+/* ── Honest empties + source lines ─────────────────────────────────── */
+
+.ctry-empty {
+    margin: 0;
+    font-size: 13px;
+    font-style: italic;
+    color: var(--c-ink-faint);
+}
+.ctry-src {
+    margin: 8px 0 0;
+    /* 10px italic was the smallest text on the page, and the app renders
+     * inside html { zoom: 0.9 }, so it landed at about 9px effective. Raised
+     * with the contrast fix: a citation nobody can read is not a citation. */
+    font-size: 12px;
+    font-style: italic;
+    color: var(--c-ink-faint);
+    line-height: 1.5;
+}
+.ctry-src a { color: var(--c-ink-faint); text-decoration: underline; }
+.ctry-src a:hover { color: var(--c-ink-dim); }
+
+/* ── Blocks (tables, lists) ────────────────────────────────────────── */
+
+.ctry-block {
+    max-width: 1040px;
+    margin: 14px auto 0;
+    padding: 20px 24px;
+    background: var(--c-panel);
+    border: 1px solid var(--c-line);
+    border-radius: 11px;
+}
+.ctry-block:first-of-type { margin-top: 22px; }
+
+.ctry-table {
+    width: 100%;
+    margin-top: 12px;
+    border-collapse: collapse;
+    font-size: 13.5px;
+}
+.ctry-table th {
+    text-align: left;
+    padding: 8px 10px;
+    font-size: 10px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--c-ink-faint);
+    border-bottom: 1px solid var(--c-line);
+}
+.ctry-table td {
+    padding: 9px 10px;
+    color: var(--c-ink-dim);
+    border-bottom: 1px solid var(--c-line-soft);
+}
+.ctry-table tr:last-child td { border-bottom: none; }
+.ctry-table tr[data-status='ratified'] td:last-child { color: var(--c-good); font-weight: 600; }
+.ctry-table tr[data-status='signed_only'] td:last-child { color: var(--c-warn); font-weight: 600; }
+.ctry-table tr[data-status='no'] td:last-child { color: var(--c-ink-faint); }
+.ctry-year { color: var(--c-ink-faint); font-variant-numeric: tabular-nums; }
+
+.ctry-list {
+    list-style: none;
+    margin: 12px 0 0;
+    padding: 0;
+}
+.ctry-list li {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding: 11px 0;
+    border-bottom: 1px solid var(--c-line-soft);
+}
+.ctry-list li:last-child { border-bottom: none; }
+.ctry-list-name { font-size: 14.5px; font-weight: 600; color: var(--c-ink); }
+.ctry-list-meta { font-size: 12px; color: var(--c-ink-dim); }
+
+.ctry-milestones {
+    list-style: none;
+    margin: 12px 0 0;
+    padding: 0;
+}
+.ctry-milestones li {
+    display: flex;
+    align-items: baseline;
+    gap: 14px;
+    padding: 7px 0;
+    font-size: 14px;
+    color: var(--c-ink-dim);
+}
+.ctry-milestone-year {
+    min-width: 52px;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    color: var(--c-accent);
+}
+
+.ctry-chips {
+    list-style: none;
+    margin: 12px 0 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+.ctry-chips li {
+    padding: 6px 12px;
+    font-size: 12.5px;
+    color: var(--c-ink-dim);
+    background: var(--c-panel-2);
+    border: 1px solid var(--c-line);
+    border-radius: 999px;
+}
+
+/* ── Footer ────────────────────────────────────────────────────────── */
+
+.ctry-foot {
+    max-width: 1040px;
+    margin: 24px auto 0;
+    padding: 24px 32px 56px;
+}
+.ctry-cta-foot { margin-bottom: 20px; }
+.ctry-foot-note {
+    margin: 0 0 12px;
+    max-width: 680px;
+    font-size: 12.5px;
+    line-height: 1.6;
+    color: var(--c-ink-faint);
+}
+.ctry-foot-note a { color: var(--c-ink-dim); }
+.ctry-foot-links { font-size: 12px; }
+.ctry-foot-links a { color: var(--c-ink-dim); text-decoration: none; }
+.ctry-foot-links a:hover { color: var(--c-ink); }
+
+/* ── Mobile ────────────────────────────────────────────────────────── */
+
+@media (max-width: 640px) {
+    .ctry-hero { padding: 32px 18px 18px; }
+    .ctry-grid { padding: 8px 18px; grid-template-columns: 1fr; }
+    .ctry-block { padding: 16px 18px; border-radius: 11px; }
+    .ctry-foot { padding: 20px 18px 48px; }
+}
+
+/* ── Country dossier index (/country) ──────────────────────────────────
+   Added 2026-08-18 with the index page itself. The 208 dossiers had no
+   inbound link anywhere on the site, so they were orphans: in the sitemap
+   but unreachable by following the site. This is their hub. Tokens only,
+   so dark mode inherits from the block at the top of this file. */
+.ctry-head {
+    margin: 0 0 40px;
+}
+.ctry-lede {
+    margin: 14px 0 0;
+    max-width: 62ch;
+    font-size: 15px;
+    line-height: 1.65;
+    color: var(--c-ink-dim);
+}
+.ctry-index-region {
+    margin: 0 0 34px;
+}
+.ctry-index-region-name {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    margin: 0 0 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--c-line);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--c-ink-faint);
+}
+.ctry-index-count {
+    font-variant-numeric: tabular-nums;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    color: var(--c-ink-faint);
+}
+.ctry-index-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    /* Dense multi column so 208 entries stay one scan rather than one scroll. */
+    columns: 4 190px;
+    column-gap: 26px;
+}
+.ctry-index-list li {
+    break-inside: avoid;
+    margin: 0 0 4px;
+}
+.ctry-index-list a {
+    display: block;
+    padding: 4px 6px;
+    margin-left: -6px;
+    border-radius: 5px;
+    font-size: 14px;
+    line-height: 1.45;
+    color: var(--c-ink);
+    text-decoration: none;
+    transition: background 130ms ease, color 130ms ease;
+}
+.ctry-index-list a:hover {
+    background: var(--c-panel-2);
+    color: var(--c-accent, #7C5CE6);
+}
+.ctry-index-list a:focus-visible {
+    outline: 2px solid var(--c-accent, #7C5CE6);
+    outline-offset: 2px;
+}
+.ctry-index-foot {
+    margin: 44px 0 0;
+    padding-top: 18px;
+    border-top: 1px solid var(--c-line);
+    font-size: 14px;
+    line-height: 1.7;
+    color: var(--c-ink-dim);
+}
+
+/* The three ladder facts under the capability tier.
+   The rung is a judgement by this platform; these are the country's own
+   record, so a reader who disagrees with the label can still see what it
+   rests on. Without them "Leading space power" reads as a claim about
+   capability, and several countries hold that rung on institutional weight
+   while launching nothing. Added 2026-08-19. */
+.ctry-tier-evidence {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    margin: 6px 0 10px;
+    font-size: 12.5px;
+    line-height: 1.5;
+    color: var(--c-ink-dim);
+}
+.ctry-tier-evidence b {
+    font-weight: 650;
+    color: var(--c-ink);
+}
+
+/* Nearby dossiers · the other countries in the same UN sub-region.
+   Useful for a reader comparing neighbours, and the reason the 208 pages
+   now form a link graph instead of 208 islands. Added 2026-08-19. */
+.ctry-related {
+    margin: 0 0 20px;
+    padding-top: 18px;
+    border-top: 1px solid var(--c-line-soft);
+}
+.ctry-related-h {
+    margin: 0 0 8px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    color: var(--c-ink-faint, var(--c-ink-dim));
+}
+.ctry-related-list {
+    margin: 0;
+    font-size: 13.5px;
+    line-height: 1.9;
+    color: var(--c-ink-dim);
+}
+.ctry-related-list a {
+    color: var(--c-ink);
+    text-decoration: none;
+    border-bottom: 1px solid var(--c-line);
+}
+.ctry-related-list a:hover { border-bottom-color: currentColor; }
+
+/* A qualifier under a figure · says what the number is counted from when a
+   different surface of the same product shows a different one. Added
+   2026-08-19 for the satellite count, where the crawlable page reads a dated
+   GCAT snapshot and the workspace reads live CelesTrak. */
+.ctry-qualifier {
+    margin: 4px 0 0;
+    max-width: 46ch;
+    font-size: 11.5px;
+    line-height: 1.5;
+    color: var(--c-ink-dim);
+}
+
+/* A strategy whose coverage period has ended. Nine dossiers presented an
+   expired document as the country's current strategy; this says so before
+   the reader relies on it. Amber rather than red: the document is real and
+   still useful history, it is just no longer in force. Added 2026-08-20. */
+.ctry-expired {
+    margin: 6px 0 0;
+    padding: 7px 10px;
+    max-width: 60ch;
+    border-left: 3px solid #C08A2E;
+    background: rgba(192, 138, 46, 0.07);
+    border-radius: 0 6px 6px 0;
+    font-size: 12.5px;
+    line-height: 1.55;
+    color: var(--c-ink-dim);
+}
+.ctry-expired b { color: var(--c-ink); font-weight: 650; }
+.ctry-expired a { color: var(--c-ink); }
+
+/* The shared back idiom (globals.css), in this page's palette. The other
+   two links in the breadcrumb are siblings, not exits, so they keep the
+   plain treatment above. */
+.ctry-back.a-back {
+    --back-ink: var(--c-ink-dim);
+    --back-ink-strong: var(--c-ink);
+    --back-line: var(--c-line);
+    --back-plate: var(--c-panel);
+    --back-accent: var(--c-accent);
+}

@@ -1,0 +1,601 @@
+{
+ "_meta": {
+  "what": "Hungarian space entities with space-dedicated FTE, total staff and space revenue.",
+  "source": "Hungarian Space Kaleidoscope 2023/2024",
+  "publisher": "Hungarian Astronautical Society (MANT), with the Department of Space Activities, Ministry of Foreign Affairs and Trade",
+  "announcement": "https://space.uni-nke.hu/hirek/2024/02/13/hungarian-space-kaleidoscope-20232024",
+  "pdfNote": "The English PDF at mant.hu/kiadvanyok/HungarianSpaceKaleidoscope2023.pdf returned 404 on 2026-08-26 and mant.hu answered 466 to every request including a deliberately impossible one, which is a block on the client rather than evidence about the file. The announcement page resolves and names publisher and date.",
+  "dataDate": "2023",
+  "transcribedBy": "platform owner, supplied as a spreadsheet 2026-08-26",
+  "fxRateHufToEur": 0.00275,
+  "classification": "kind is assigned by this platform from the entity name, not by the publication. It is recorded here so the industry subtotal can be checked.",
+  "sourceSheetAgrees": true
+ },
+ "entities": [
+  {
+   "name": "Hungaro DigiTel Plc.",
+   "kind": "company",
+   "fteSpace": 39.0,
+   "staffTotal": 41.0,
+   "spaceRevenueHufM": 4821.0,
+   "totalRevenueHufM": 6233.0,
+   "spaceRevenueEurM": 13.2577
+  },
+  {
+   "name": "REMRED Space Technologies Ltd.",
+   "kind": "company",
+   "fteSpace": 73.0,
+   "staffTotal": 73.0,
+   "spaceRevenueHufM": 740.0,
+   "totalRevenueHufM": 740.0,
+   "spaceRevenueEurM": 2.035
+  },
+  {
+   "name": "ADMatis Ltd.",
+   "kind": "company",
+   "fteSpace": 31.0,
+   "staffTotal": 38.0,
+   "spaceRevenueHufM": 642.0,
+   "totalRevenueHufM": 661.0,
+   "spaceRevenueEurM": 1.7655
+  },
+  {
+   "name": "Airbus DS Geo Hungary Ltd.",
+   "kind": "company",
+   "fteSpace": 45.0,
+   "staffTotal": 45.0,
+   "spaceRevenueHufM": 590.0,
+   "totalRevenueHufM": 590.0,
+   "spaceRevenueEurM": 1.6225
+  },
+  {
+   "name": "C3S Electronics Development LLC.",
+   "kind": "company",
+   "fteSpace": 44.0,
+   "staffTotal": 44.0,
+   "spaceRevenueHufM": 404.0,
+   "totalRevenueHufM": 425.0,
+   "spaceRevenueEurM": 1.111
+  },
+  {
+   "name": "COSIMA Ltd.",
+   "kind": "company",
+   "fteSpace": 6.0,
+   "staffTotal": 6.0,
+   "spaceRevenueHufM": 390.0,
+   "totalRevenueHufM": 390.0,
+   "spaceRevenueEurM": 1.0725
+  },
+  {
+   "name": "Ulyssys Ltd.",
+   "kind": "company",
+   "fteSpace": 20.0,
+   "staffTotal": 300.0,
+   "spaceRevenueHufM": 300.0,
+   "totalRevenueHufM": 6000.0,
+   "spaceRevenueEurM": 0.825
+  },
+  {
+   "name": "GeoData Services Ltd.",
+   "kind": "company",
+   "fteSpace": 5.0,
+   "staffTotal": 20.0,
+   "spaceRevenueHufM": 170.0,
+   "totalRevenueHufM": 426.0,
+   "spaceRevenueEurM": 0.4675
+  },
+  {
+   "name": "Envirosense Hungary Ltd.",
+   "kind": "company",
+   "fteSpace": 5.0,
+   "staffTotal": 31.0,
+   "spaceRevenueHufM": 152.0,
+   "totalRevenueHufM": 501.0,
+   "spaceRevenueEurM": 0.418
+  },
+  {
+   "name": "Econ Engineering Kft.",
+   "kind": "company",
+   "fteSpace": 6.0,
+   "staffTotal": 102.0,
+   "spaceRevenueHufM": 150.0,
+   "totalRevenueHufM": 3000.0,
+   "spaceRevenueEurM": 0.4125
+  },
+  {
+   "name": "Infobex IT and Service Provider Ltd.",
+   "kind": "company",
+   "fteSpace": 4.0,
+   "staffTotal": 55.0,
+   "spaceRevenueHufM": 140.0,
+   "totalRevenueHufM": 1564.0,
+   "spaceRevenueEurM": 0.385
+  },
+  {
+   "name": "GeoIQ Imaging Ltd.",
+   "kind": "company",
+   "fteSpace": 1.0,
+   "staffTotal": 3.0,
+   "spaceRevenueHufM": 105.0,
+   "totalRevenueHufM": 105.0,
+   "spaceRevenueEurM": 0.2888
+  },
+  {
+   "name": "SGF Technology Associated Co. Ltd.",
+   "kind": "company",
+   "fteSpace": 5.0,
+   "staffTotal": 5.0,
+   "spaceRevenueHufM": 68.0,
+   "totalRevenueHufM": 68.0,
+   "spaceRevenueEurM": 0.187
+  },
+  {
+   "name": "SAGAX Ltd.",
+   "kind": "company",
+   "fteSpace": 6.0,
+   "staffTotal": 10.0,
+   "spaceRevenueHufM": 65.0,
+   "totalRevenueHufM": 291.0,
+   "spaceRevenueEurM": 0.1787
+  },
+  {
+   "name": "BHE Bonn Hungary Electronics Ltd.",
+   "kind": "company",
+   "fteSpace": 9.0,
+   "staffTotal": 121.0,
+   "spaceRevenueHufM": 64.0,
+   "totalRevenueHufM": 3383.0,
+   "spaceRevenueEurM": 0.176
+  },
+  {
+   "name": "Aedus Space Ltd.",
+   "kind": "company",
+   "fteSpace": 8.0,
+   "staffTotal": 14.0,
+   "spaceRevenueHufM": 59.0,
+   "totalRevenueHufM": 186.0,
+   "spaceRevenueEurM": 0.1622
+  },
+  {
+   "name": "INM Partner Ltd.",
+   "kind": "company",
+   "fteSpace": 8.0,
+   "staffTotal": 14.0,
+   "spaceRevenueHufM": 58.0,
+   "totalRevenueHufM": 211.0,
+   "spaceRevenueEurM": 0.1595
+  },
+  {
+   "name": "Goodwill-Trade Ltd.",
+   "kind": "company",
+   "fteSpace": 9.0,
+   "staffTotal": 18.0,
+   "spaceRevenueHufM": 55.0,
+   "totalRevenueHufM": 393.0,
+   "spaceRevenueEurM": 0.1512
+  },
+  {
+   "name": "GATE Consulting Innovation Education and Service Public Nonprofit Ltd.",
+   "kind": "non-profit",
+   "fteSpace": 5.0,
+   "staffTotal": 13.0,
+   "spaceRevenueHufM": 42.0,
+   "totalRevenueHufM": 129.0,
+   "spaceRevenueEurM": 0.1155
+  },
+  {
+   "name": "PCB Design Ltd.",
+   "kind": "company",
+   "fteSpace": 9.0,
+   "staffTotal": 30.0,
+   "spaceRevenueHufM": 32.0,
+   "totalRevenueHufM": 719.0,
+   "spaceRevenueEurM": 0.088
+  },
+  {
+   "name": "Puli Space Technologies Ltd.",
+   "kind": "company",
+   "fteSpace": 4.0,
+   "staffTotal": 4.0,
+   "spaceRevenueHufM": 30.0,
+   "totalRevenueHufM": 33.0,
+   "spaceRevenueEurM": 0.0825
+  },
+  {
+   "name": "InnoStudio Inc.",
+   "kind": "company",
+   "fteSpace": 2.0,
+   "staffTotal": 5.0,
+   "spaceRevenueHufM": 27.0,
+   "totalRevenueHufM": 103.0,
+   "spaceRevenueEurM": 0.0742
+  },
+  {
+   "name": "Geo-Sentinel Research, Service and Consulting Ltd.",
+   "kind": "company",
+   "fteSpace": 2.0,
+   "staffTotal": 2.0,
+   "spaceRevenueHufM": 24.0,
+   "totalRevenueHufM": 24.0,
+   "spaceRevenueEurM": 0.066
+  },
+  {
+   "name": "Datakart Ltd.",
+   "kind": "company",
+   "fteSpace": 1.0,
+   "staffTotal": 3.0,
+   "spaceRevenueHufM": 20.0,
+   "totalRevenueHufM": 135.0,
+   "spaceRevenueEurM": 0.055
+  },
+  {
+   "name": "Isotoptech Inc.",
+   "kind": "company",
+   "fteSpace": 6.0,
+   "staffTotal": 45.0,
+   "spaceRevenueHufM": 20.0,
+   "totalRevenueHufM": 568.0,
+   "spaceRevenueEurM": 0.055
+  },
+  {
+   "name": "CropOM-Hungary Ltd.",
+   "kind": "company",
+   "fteSpace": 3.0,
+   "staffTotal": 3.0,
+   "spaceRevenueHufM": 10.0,
+   "totalRevenueHufM": 10.0,
+   "spaceRevenueEurM": 0.0275
+  },
+  {
+   "name": "MATMOD Ltd.",
+   "kind": "company",
+   "fteSpace": 2.0,
+   "staffTotal": 4.0,
+   "spaceRevenueHufM": 6.0,
+   "totalRevenueHufM": 59.0,
+   "spaceRevenueEurM": 0.0165
+  },
+  {
+   "name": "Technoplast Group Ltd.",
+   "kind": "company",
+   "fteSpace": 3.0,
+   "staffTotal": 48.0,
+   "spaceRevenueHufM": 6.0,
+   "totalRevenueHufM": 556.0,
+   "spaceRevenueEurM": 0.0165
+  },
+  {
+   "name": "Astrotech Ltd.",
+   "kind": "company",
+   "fteSpace": 3.0,
+   "staffTotal": 5.0,
+   "spaceRevenueHufM": 5.0,
+   "totalRevenueHufM": 86.0,
+   "spaceRevenueEurM": 0.0137
+  },
+  {
+   "name": "Julius-Globe Ltd.",
+   "kind": "company",
+   "fteSpace": 2.0,
+   "staffTotal": 43.0,
+   "spaceRevenueHufM": 5.0,
+   "totalRevenueHufM": 1780.0,
+   "spaceRevenueEurM": 0.0137
+  },
+  {
+   "name": "BL-Electronics Ltd.",
+   "kind": "company",
+   "fteSpace": 2.0,
+   "staffTotal": 2.0,
+   "spaceRevenueHufM": 4.0,
+   "totalRevenueHufM": 5.0,
+   "spaceRevenueEurM": 0.011
+  },
+  {
+   "name": "H-ION Research, Development and Innovation Ltd.",
+   "kind": "company",
+   "fteSpace": 1.0,
+   "staffTotal": 2.0,
+   "spaceRevenueHufM": 3.0,
+   "totalRevenueHufM": 37.0,
+   "spaceRevenueEurM": 0.0083
+  },
+  {
+   "name": "Innobay Hungary Ltd.",
+   "kind": "company",
+   "fteSpace": 1.0,
+   "staffTotal": 2.0,
+   "spaceRevenueHufM": 3.0,
+   "totalRevenueHufM": 37.0,
+   "spaceRevenueEurM": 0.0083
+  },
+  {
+   "name": "Space Apps Ltd.",
+   "kind": "company",
+   "fteSpace": 1.0,
+   "staffTotal": 1.0,
+   "spaceRevenueHufM": 1.0,
+   "totalRevenueHufM": 10.0,
+   "spaceRevenueEurM": 0.0027
+  },
+  {
+   "name": "Hungarian Astronomical Non-Profit Ltd. (MCSN)",
+   "kind": "non-profit",
+   "fteSpace": 0.0,
+   "staffTotal": 6.0,
+   "spaceRevenueHufM": 0.0,
+   "totalRevenueHufM": 61.0,
+   "spaceRevenueEurM": 0.0
+  },
+  {
+   "name": "Budapest University of Technology and Economics (BME)",
+   "kind": "university or public research",
+   "fteSpace": 75.0,
+   "staffTotal": 2680.0,
+   "spaceRevenueHufM": null,
+   "totalRevenueHufM": null,
+   "spaceRevenueEurM": null
+  },
+  {
+   "name": "BME Faculty of Civil Engineering",
+   "kind": "university or public research",
+   "fteSpace": 8.0,
+   "staffTotal": 30.0,
+   "spaceRevenueHufM": null,
+   "totalRevenueHufM": null,
+   "spaceRevenueEurM": null
+  },
+  {
+   "name": "BME Department of Mechatronics, Optics and Mechanical Engineering Informatics",
+   "kind": "university or public research",
+   "fteSpace": 5.0,
+   "staffTotal": 50.0,
+   "spaceRevenueHufM": null,
+   "totalRevenueHufM": null,
+   "spaceRevenueEurM": null
+  },
+  {
+   "name": "BME Department of Broadband Infocommunications and Electromagnetic Theory",
+   "kind": "university or public research",
+   "fteSpace": 18.0,
+   "staffTotal": 47.0,
+   "spaceRevenueHufM": null,
+   "totalRevenueHufM": null,
+   "spaceRevenueEurM": null
+  },
+  {
+   "name": "Design Terminal Public-Benefit Nonprofit Ltd.",
+   "kind": "non-profit",
+   "fteSpace": 5.0,
+   "staffTotal": 34.0,
+   "spaceRevenueHufM": null,
+   "totalRevenueHufM": null,
+   "spaceRevenueEurM": null
+  },
+  {
+   "name": "UD-SPACE – University of Debrecen Space Research Program",
+   "kind": "university or public research",
+   "fteSpace": 110.0,
+   "staffTotal": 9000.0,
+   "spaceRevenueHufM": null,
+   "totalRevenueHufM": null,
+   "spaceRevenueEurM": null
+  },
+  {
+   "name": "EKCE Research Group of Planetology and Satellite Earth Observation",
+   "kind": "university or public research",
+   "fteSpace": 3.0,
+   "staffTotal": 9.0,
+   "spaceRevenueHufM": null,
+   "totalRevenueHufM": null,
+   "spaceRevenueEurM": null
+  },
+  {
+   "name": "ELTE Department of Astronomy",
+   "kind": "university or public research",
+   "fteSpace": 10.0,
+   "staffTotal": 11.0,
+   "spaceRevenueHufM": null,
+   "totalRevenueHufM": null,
+   "spaceRevenueEurM": null
+  },
+  {
+   "name": "ELTE Space Research Group, Department of Geophysics and Space Science",
+   "kind": "university or public research",
+   "fteSpace": 11.0,
+   "staffTotal": 12.0,
+   "spaceRevenueHufM": null,
+   "totalRevenueHufM": null,
+   "spaceRevenueEurM": null
+  },
+  {
+   "name": "HUN-REN Institute for Nuclear Research (ATOMKI)",
+   "kind": "university or public research",
+   "fteSpace": 6.0,
+   "staffTotal": 219.0,
+   "spaceRevenueHufM": null,
+   "totalRevenueHufM": null,
+   "spaceRevenueEurM": null
+  },
+  {
+   "name": "HUN-REN CSFK Institute for Geological and Geochemical Research",
+   "kind": "university or public research",
+   "fteSpace": 4.0,
+   "staffTotal": 28.0,
+   "spaceRevenueHufM": null,
+   "totalRevenueHufM": null,
+   "spaceRevenueEurM": null
+  },
+  {
+   "name": "HUN-REN CSFK Konkoly Observatory",
+   "kind": "university or public research",
+   "fteSpace": 40.0,
+   "staffTotal": 100.0,
+   "spaceRevenueHufM": null,
+   "totalRevenueHufM": null,
+   "spaceRevenueEurM": null
+  },
+  {
+   "name": "HUN-REN Centre for Energy Research – Space Research Department",
+   "kind": "university or public research",
+   "fteSpace": 7.0,
+   "staffTotal": 7.0,
+   "spaceRevenueHufM": null,
+   "totalRevenueHufM": null,
+   "spaceRevenueEurM": null
+  },
+  {
+   "name": "HUN-REN Centre for Energy Research – Space Technology Team",
+   "kind": "university or public research",
+   "fteSpace": 9.0,
+   "staffTotal": 400.0,
+   "spaceRevenueHufM": null,
+   "totalRevenueHufM": null,
+   "spaceRevenueEurM": null
+  },
+  {
+   "name": "HUN-REN Institute of Earth Physics and Space Science",
+   "kind": "university or public research",
+   "fteSpace": 14.0,
+   "staffTotal": 64.0,
+   "spaceRevenueHufM": null,
+   "totalRevenueHufM": null,
+   "spaceRevenueEurM": null
+  },
+  {
+   "name": "HUN-REN Research Centre for Natural Sciences – Institute for Particle and Nuclear Physics",
+   "kind": "university or public research",
+   "fteSpace": 6.0,
+   "staffTotal": 492.0,
+   "spaceRevenueHufM": null,
+   "totalRevenueHufM": null,
+   "spaceRevenueEurM": null
+  },
+  {
+   "name": "HUN-REN Wigner Research Centre for Physics – Institute for Particle and Nuclear Physics",
+   "kind": "university or public research",
+   "fteSpace": 14.0,
+   "staffTotal": 171.0,
+   "spaceRevenueHufM": null,
+   "totalRevenueHufM": null,
+   "spaceRevenueEurM": null
+  },
+  {
+   "name": "HUN-REN Wigner Research Centre for Physics – Institute for Solid State Physics and Optics",
+   "kind": "university or public research",
+   "fteSpace": 5.0,
+   "staffTotal": 169.0,
+   "spaceRevenueHufM": null,
+   "totalRevenueHufM": null,
+   "spaceRevenueEurM": null
+  },
+  {
+   "name": "HUN-REN–BME Morphodynamics Research Group",
+   "kind": "university or public research",
+   "fteSpace": 3.0,
+   "staffTotal": 6.0,
+   "spaceRevenueHufM": null,
+   "totalRevenueHufM": null,
+   "spaceRevenueEurM": null
+  },
+  {
+   "name": "Lechner Knowledge Centre Non-Profit Ltd. – Earth Observation Operations Centre",
+   "kind": "non-profit",
+   "fteSpace": 34.0,
+   "staffTotal": 34.0,
+   "spaceRevenueHufM": null,
+   "totalRevenueHufM": null,
+   "spaceRevenueEurM": null
+  },
+  {
+   "name": "Lechner Knowledge Centre Non-Profit Ltd. – Satellite Geodetic Observatory",
+   "kind": "non-profit",
+   "fteSpace": 10.0,
+   "staffTotal": 17.0,
+   "spaceRevenueHufM": null,
+   "totalRevenueHufM": null,
+   "spaceRevenueEurM": null
+  },
+  {
+   "name": "Hungarian Astronautical Society (MANT)",
+   "kind": "non-profit",
+   "fteSpace": 0.0,
+   "staffTotal": 6.0,
+   "spaceRevenueHufM": null,
+   "totalRevenueHufM": null,
+   "spaceRevenueEurM": null
+  },
+  {
+   "name": "Hungarian Solar Physics Foundation",
+   "kind": "non-profit",
+   "fteSpace": 5.0,
+   "staffTotal": 6.0,
+   "spaceRevenueHufM": null,
+   "totalRevenueHufM": null,
+   "spaceRevenueEurM": null
+  },
+  {
+   "name": "University of Miskolc Materials Science Research Group",
+   "kind": "university or public research",
+   "fteSpace": null,
+   "staffTotal": null,
+   "spaceRevenueHufM": null,
+   "totalRevenueHufM": null,
+   "spaceRevenueEurM": null
+  },
+  {
+   "name": "Ludovika University of Public Service – Institute of Space Law and Policy",
+   "kind": "university or public research",
+   "fteSpace": null,
+   "staffTotal": null,
+   "spaceRevenueHufM": null,
+   "totalRevenueHufM": null,
+   "spaceRevenueEurM": null
+  },
+  {
+   "name": "UPS Research Group for Space Economy and National Economy Competitiveness",
+   "kind": "university or public research",
+   "fteSpace": 5.0,
+   "staffTotal": 5.0,
+   "spaceRevenueHufM": null,
+   "totalRevenueHufM": null,
+   "spaceRevenueEurM": null
+  },
+  {
+   "name": "Óbuda University Institute of Geoinformatics",
+   "kind": "university or public research",
+   "fteSpace": 2.0,
+   "staffTotal": 11.0,
+   "spaceRevenueHufM": null,
+   "totalRevenueHufM": null,
+   "spaceRevenueEurM": null
+  },
+  {
+   "name": "Hungarian Meteorological Service (OMSZ)",
+   "kind": "public body",
+   "fteSpace": 5.0,
+   "staffTotal": 196.0,
+   "spaceRevenueHufM": null,
+   "totalRevenueHufM": null,
+   "spaceRevenueEurM": null
+  },
+  {
+   "name": "University of Szeged Nonlinear Dynamics and Kinetics Group",
+   "kind": "university or public research",
+   "fteSpace": 4.0,
+   "staffTotal": 8.0,
+   "spaceRevenueHufM": null,
+   "totalRevenueHufM": null,
+   "spaceRevenueEurM": null
+  },
+  {
+   "name": "University of Szeged, Department of Aviation and Space Medicine",
+   "kind": "university or public research",
+   "fteSpace": 2.0,
+   "staffTotal": 5.0,
+   "spaceRevenueHufM": null,
+   "totalRevenueHufM": null,
+   "spaceRevenueEurM": null
+  }
+ ]
+}

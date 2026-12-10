@@ -1,0 +1,3459 @@
+[
+ {
+  "host": "unesco.org",
+  "url": "https://www.unesco.org/",
+  "citations": 8,
+  "countries": [
+   "DZA",
+   "MDG",
+   "GAB",
+   "TUN"
+  ],
+  "names": [
+   "Islamic Astronomy Heritage — North Africa",
+   "UNESCO",
+   "Malagasy Cultural Heritage",
+   "Bwiti Spiritual Heritage",
+   "UNESCO Cultural Heritage",
+   "Islamic Astronomy of the Maghreb"
+  ],
+  "status": 200,
+  "verdict": "resolves_but_owner_not_named"
+ },
+ {
+  "host": "sparrso.gov.bd",
+  "url": "https://sparrso.gov.bd/",
+  "citations": 8,
+  "countries": [
+   "BGD",
+   "MDV"
+  ],
+  "names": [
+   "SPARRSO",
+   "Bangabandhu-1 -- National Pride Satellite",
+   "Climate Vulnerability and Satellite Monitoring",
+   "SPARRSO / World Bank"
+  ],
+  "status": null,
+  "verdict": "inconclusive_blocked"
+ },
+ {
+  "host": "abae.gob.ve",
+  "url": "https://abae.gob.ve/",
+  "citations": 6,
+  "countries": [
+   "VEN"
+  ],
+  "names": [
+   "ABAE",
+   "Chinese-Venezuelan Lunar Agreement",
+   "ABAE International Agreements"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "coralreefwatch.noaa.gov",
+  "url": "https://coralreefwatch.noaa.gov/",
+  "citations": 6,
+  "countries": [
+   "BLZ",
+   "BRB",
+   "GRD"
+  ],
+  "names": [
+   "NOAA Coral Reef Watch",
+   "NOAA",
+   "NOAA Coral Reef Watch Barbados",
+   "NOAA Coral Reef Watch — Grenada"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "census.gov",
+  "url": "https://www.census.gov/",
+  "citations": 5,
+  "countries": [
+   "USA",
+   "PRI"
+  ],
+  "names": [
+   "U.S. Census Decennial 2020",
+   "U.S. Census Bureau",
+   "US Census Bureau",
+   "US Census"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "insee.fr",
+  "url": "https://www.insee.fr/",
+  "citations": 5,
+  "countries": [
+   "FRA",
+   "GUF"
+  ],
+  "names": [
+   "INSEE",
+   "INSEE Guyane"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "cnsa.gov.cn",
+  "url": "https://www.cnsa.gov.cn/",
+  "citations": 5,
+  "countries": [
+   "CHN",
+   "NIC"
+  ],
+  "names": [
+   "CNSA Official Website",
+   "CNSA",
+   "CNSA Tiangong Programme",
+   "ILRS Agreement"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "egsa.gov.eg",
+  "url": "https://egsa.gov.eg/",
+  "citations": 5,
+  "countries": [
+   "EGY"
+  ],
+  "names": [
+   "EgSA",
+   "Egyptian Space Agency",
+   "EgSA Annual Report",
+   "African Space Agency — Headquarters Cairo",
+   "African Union / EgSA"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "asal.dz",
+  "url": "https://asal.dz/",
+  "citations": 5,
+  "countries": [
+   "DZA"
+  ],
+  "names": [
+   "ASAL",
+   "Algerian Space Agency",
+   "ASAL — Alcomsat-1"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "crts.gov.ma",
+  "url": "https://www.crts.gov.ma/",
+  "citations": 5,
+  "countries": [
+   "MAR"
+  ],
+  "names": [
+   "CRTS",
+   "Royal Centre for Remote Sensing",
+   "CRTS Morocco",
+   "Mohammed VI Satellite Programme",
+   "Moroccan Ministry of Defense / CRTS"
+  ],
+  "status": null,
+  "verdict": "inconclusive_blocked"
+ },
+ {
+  "host": "gistda.or.th",
+  "url": "https://www.gistda.or.th/",
+  "citations": 5,
+  "countries": [
+   "THA"
+  ],
+  "names": [
+   "GISTDA THEOS",
+   "GISTDA",
+   "THEOS-2 — Fresh National Achievement (2023)"
+  ],
+  "status": null,
+  "verdict": "inconclusive_blocked"
+ },
+ {
+  "host": "space.si",
+  "url": "https://www.space.si/",
+  "citations": 5,
+  "countries": [
+   "SVN"
+  ],
+  "names": [
+   "SPACE-SI",
+   "Centre of Excellence for Space Sciences",
+   "Noordung — Space Station Visionary from Slovenia",
+   "SPACE-SI / Noordung Centre",
+   "NEMO-HD — Slovenian Microsatellite",
+   "Slovenia Alpine Space Training and Education",
+   "SPACE-SI / University of Ljubljana"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "eratosthenes.org.cy",
+  "url": "https://www.eratosthenes.org.cy/",
+  "citations": 5,
+  "countries": [
+   "CYP"
+  ],
+  "names": [
+   "ERATOSTHENES CoE",
+   "Cyprus University of Technology",
+   "Cyprus Univ. of Technology",
+   "audited_dump.json space_capability.agency_name (curated, per",
+   "ERATOSTHENES Centre of Excellence",
+   "CUT"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "azercosmos.az",
+  "url": "https://azercosmos.az/",
+  "citations": 5,
+  "countries": [
+   "AZE"
+  ],
+  "names": [
+   "Azercosmos",
+   "Azercosmos OJSC",
+   "Azercosmos Satellites"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "cnes.fr",
+  "url": "https://cnes.fr/",
+  "citations": 4,
+  "countries": [
+   "FRA",
+   "COG"
+  ],
+  "names": [
+   "CNES Official Website",
+   "CNES",
+   "CNES African Ground Stations"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "sansa.org.za",
+  "url": "https://www.sansa.org.za/",
+  "citations": 4,
+  "countries": [
+   "ZAF",
+   "SWZ"
+  ],
+  "names": [
+   "SANSA Impact Reports",
+   "SANSA",
+   "SANSA Regional Services",
+   "South African National Space Agency"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "nasrda.gov.ng",
+  "url": "https://nasrda.gov.ng/",
+  "citations": 4,
+  "countries": [
+   "NGA"
+  ],
+  "names": [
+   "NASRDA",
+   "NASRDA Strategic Mandate",
+   "NASRDA — Agency History"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "gssti.org",
+  "url": "https://gssti.org/",
+  "citations": 4,
+  "countries": [
+   "GHA"
+  ],
+  "names": [
+   "GSSTI",
+   "Ghana Atomic Energy Commission",
+   "GSSTI Programme"
+  ],
+  "status": 406,
+  "verdict": "http_error"
+ },
+ {
+  "host": "space.gov.rw",
+  "url": "https://space.gov.rw/",
+  "citations": 4,
+  "countries": [
+   "RWA"
+  ],
+  "names": [
+   "RSA Strategic Plan",
+   "Rwanda Space Agency",
+   "RSA ITU Constellation Filing",
+   "Rwanda Space Agency / ITU"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "marine.copernicus.eu",
+  "url": "https://marine.copernicus.eu/",
+  "citations": 4,
+  "countries": [
+   "STP",
+   "AGO"
+  ],
+  "names": [
+   "São Tomé EEZ Monitoring",
+   "ESA Copernicus Marine Service",
+   "ESA Sentinel-3 — Benguela Current"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "darksky.org",
+  "url": "https://www.darksky.org/",
+  "citations": 4,
+  "countries": [
+   "ESH",
+   "MNG"
+  ],
+  "names": [
+   "Saharan Dark Sky Assessment",
+   "International Dark-Sky Association",
+   "Mongolian Dark Skies"
+  ],
+  "status": 403,
+  "verdict": "inconclusive_blocked"
+ },
+ {
+  "host": "brin.go.id",
+  "url": "https://www.brin.go.id/",
+  "citations": 4,
+  "countries": [
+   "IDN"
+  ],
+  "names": [
+   "BRIN/LAPAN History",
+   "BRIN",
+   "BRIN Space Programme",
+   "Palapa Satellite Programme — National Unity Symbol",
+   "BRIN (ex-LAPAN)"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "mysa.gov.my",
+  "url": "https://www.mysa.gov.my/",
+  "citations": 4,
+  "countries": [
+   "MYS"
+  ],
+  "names": [
+   "MYSA Space Programme",
+   "MYSA"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "philsa.gov.ph",
+  "url": "https://philsa.gov.ph/",
+  "citations": 4,
+  "countries": [
+   "PHL"
+  ],
+  "names": [
+   "PhilSA DIWATA Programme",
+   "PhilSA",
+   "DIWATA Satellites — Filipino Mythology in Orbit",
+   "PhilSA / DOST"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "narit.or.th",
+  "url": "https://www.narit.or.th/",
+  "citations": 4,
+  "countries": [
+   "THA"
+  ],
+  "names": [
+   "NARIT",
+   "NARIT — Southeast Asias Astronomy Hub",
+   "Thai Astronomical Heritage",
+   "NARIT Heritage Programme"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "vnsc.org.vn",
+  "url": "https://vnsc.org.vn/",
+  "citations": 4,
+  "countries": [
+   "VNM"
+  ],
+  "names": [
+   "VNSC",
+   "VAST",
+   "Pham Tuan -- First Asian in Space",
+   "VNSC / VAST",
+   "LOTUSat Programme"
+  ],
+  "status": null,
+  "verdict": "inconclusive_blocked"
+ },
+ {
+  "host": "spaceoffice.nl",
+  "url": "https://www.spaceoffice.nl/",
+  "citations": 4,
+  "countries": [
+   "NLD"
+  ],
+  "names": [
+   "NSO Netherlands",
+   "Netherlands Space Office",
+   "NSO",
+   "audited_dump.json space_capability.agency_name (curated, per"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "space.dtu.dk",
+  "url": "https://www.space.dtu.dk/",
+  "citations": 4,
+  "countries": [
+   "DNK"
+  ],
+  "names": [
+   "DTU Space",
+   "Technical University of Denmark",
+   "Ole Romer — Speed of Light Discovery",
+   "DTU Space / Copenhagen University",
+   "DTU Space — Denmark Technical Space Hub"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "space.gov.hu",
+  "url": "https://space.gov.hu/",
+  "citations": 4,
+  "countries": [
+   "HUN"
+  ],
+  "names": [
+   "Hungarian Space Office",
+   "Ministry of Innovation",
+   "Bertalan Farkas — Hungarian Cosmonaut",
+   "HUNSAT — Hungarian Satellite Programme"
+  ],
+  "status": null,
+  "verdict": "inconclusive_blocked"
+ },
+ {
+  "host": "virac.eu",
+  "url": "https://www.virac.eu/",
+  "citations": 4,
+  "countries": [
+   "LVA"
+  ],
+  "names": [
+   "VIRAC",
+   "Ventspils University",
+   "Irbene Radio Telescope — Cold War to Science",
+   "Ventspils International Radio Astronomy Centre and Digital H",
+   "VIRAC / Ventspils University"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "mcst.gov.mt",
+  "url": "https://mcst.gov.mt/",
+  "citations": 4,
+  "countries": [
+   "MLT"
+  ],
+  "names": [
+   "MCST",
+   "Malta Council for Science and Technology",
+   "audited_dump.json space_capability.agency_name (curated, per"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "eshailsat.qa",
+  "url": "https://eshailsat.qa/",
+  "citations": 4,
+  "countries": [
+   "QAT"
+  ],
+  "names": [
+   "Es'hailSat",
+   "Es'hailSat Qatar Satellite Company",
+   "QO-100 Amateur Satellite",
+   "AMSAT / Es'hailSat"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "destatis.de",
+  "url": "https://www.destatis.de/",
+  "citations": 3,
+  "countries": [
+   "DEU"
+  ],
+  "names": [
+   "Destatis Mikrozensus 2022",
+   "Destatis",
+   "Destatis Migration and Integration 2022"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "censusindia.gov.in",
+  "url": "https://censusindia.gov.in/",
+  "citations": 3,
+  "countries": [
+   "IND"
+  ],
+  "names": [
+   "Census of India 2011 — Language Data",
+   "Office of the Registrar General of India",
+   "Census of India 2011",
+   "Office of the Registrar General"
+  ],
+  "status": null,
+  "verdict": "inconclusive_blocked"
+ },
+ {
+  "host": "isro.gov.in",
+  "url": "https://www.isro.gov.in/",
+  "citations": 3,
+  "countries": [
+   "IND"
+  ],
+  "names": [
+   "ISRO Official Website",
+   "ISRO",
+   "ISRO History",
+   "Department of Space, India"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "ibge.gov.br",
+  "url": "https://www.ibge.gov.br/",
+  "citations": 3,
+  "countries": [
+   "BRA"
+  ],
+  "names": [
+   "IBGE Census 2022",
+   "IBGE"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "sarao.ac.za",
+  "url": "https://www.sarao.ac.za/",
+  "citations": 3,
+  "countries": [
+   "ZAF"
+  ],
+  "names": [
+   "SKA South Africa / SARAO",
+   "NRF",
+   "SARAO — MeerKAT",
+   "South African Radio Astronomy Observatory"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "skao.int",
+  "url": "https://www.skao.int/",
+  "citations": 3,
+  "countries": [
+   "AUS"
+  ],
+  "names": [
+   "SKA Observatory - Indigenous Partnerships",
+   "SKAO",
+   "SKAO — SKA-Low Australia",
+   "SKA Observatory"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "aboriginalastronomy.com.au",
+  "url": "http://www.aboriginalastronomy.com.au/",
+  "citations": 3,
+  "countries": [
+   "AUS"
+  ],
+  "names": [
+   "Australian Indigenous Astronomy",
+   "Aboriginal Astronomy Project"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "space.gov.au",
+  "url": "https://www.space.gov.au/",
+  "citations": 3,
+  "countries": [
+   "AUS"
+  ],
+  "names": [
+   "Australian Space Agency"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "indec.gob.ar",
+  "url": "https://www.indec.gob.ar/",
+  "citations": 3,
+  "countries": [
+   "ARG"
+  ],
+  "names": [
+   "INDEC Census",
+   "INDEC"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "statcan.gc.ca",
+  "url": "https://www.statcan.gc.ca/",
+  "citations": 3,
+  "countries": [
+   "CAN"
+  ],
+  "names": [
+   "Statistics Canada Census 2021",
+   "StatCan",
+   "StatCan Census 2021"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "asc-csa.gc.ca",
+  "url": "https://www.asc-csa.gc.ca/",
+  "citations": 3,
+  "countries": [
+   "CAN"
+  ],
+  "names": [
+   "CSA Official Website",
+   "CSA",
+   "CSA Public Engagement Archives"
+  ],
+  "status": 200,
+  "verdict": "resolves_but_owner_not_named"
+ },
+ {
+  "host": "mikmawmoons.com",
+  "url": "https://mikmawmoons.com/",
+  "citations": 3,
+  "countries": [
+   "CAN"
+  ],
+  "names": [
+   "Mi'kmaw Moons Project",
+   "Mi'kmaw Moons",
+   "Mi'kmaw Moons Education",
+   "Acaciaville"
+  ],
+  "status": null,
+  "verdict": "inconclusive_blocked"
+ },
+ {
+  "host": "agenciaespacial.es",
+  "url": "https://www.agenciaespacial.es/",
+  "citations": 3,
+  "countries": [
+   "ESP"
+  ],
+  "names": [
+   "AEE",
+   "Agencia Espacial Española"
+  ],
+  "status": null,
+  "verdict": "inconclusive_blocked"
+ },
+ {
+  "host": "inegi.org.mx",
+  "url": "https://www.inegi.org.mx/",
+  "citations": 3,
+  "countries": [
+   "MEX"
+  ],
+  "names": [
+   "INEGI Census",
+   "INEGI"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "dane.gov.co",
+  "url": "https://www.dane.gov.co/",
+  "citations": 3,
+  "countries": [
+   "COL"
+  ],
+  "names": [
+   "DANE",
+   "DANE Census 2018"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "inei.gob.pe",
+  "url": "https://www.inei.gob.pe/",
+  "citations": 3,
+  "countries": [
+   "PER"
+  ],
+  "names": [
+   "INEI Census",
+   "INEI",
+   "INEI Census 2017"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "statisticsguyana.gov.gy",
+  "url": "https://statisticsguyana.gov.gy/",
+  "citations": 3,
+  "countries": [
+   "GUY"
+  ],
+  "names": [
+   "Guyana Bureau of Statistics",
+   "Bureau of Statistics"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "inec.cr",
+  "url": "https://inec.cr/",
+  "citations": 3,
+  "countries": [
+   "CRI"
+  ],
+  "names": [
+   "INEC Costa Rica",
+   "INEC",
+   "INEC Census"
+  ],
+  "status": 403,
+  "verdict": "inconclusive_blocked"
+ },
+ {
+  "host": "inec.gob.pa",
+  "url": "https://www.inec.gob.pa/",
+  "citations": 3,
+  "countries": [
+   "PAN"
+  ],
+  "names": [
+   "INEC Panama",
+   "INEC"
+  ],
+  "status": null,
+  "verdict": "inconclusive_blocked"
+ },
+ {
+  "host": "sica.int",
+  "url": "https://www.sica.int/",
+  "citations": 3,
+  "countries": [
+   "HND"
+  ],
+  "names": [
+   "Proyecto Morazán",
+   "SICA/CSUCA",
+   "SICA Proyecto Morazán",
+   "SICA"
+  ],
+  "status": 403,
+  "verdict": "inconclusive_blocked"
+ },
+ {
+  "host": "digestyc.gob.sv",
+  "url": "http://www.digestyc.gob.sv/",
+  "citations": 3,
+  "countries": [
+   "SLV"
+  ],
+  "names": [
+   "El Salvador Census",
+   "DIGESTYC"
+  ],
+  "status": null,
+  "verdict": "inconclusive_blocked"
+ },
+ {
+  "host": "inide.gob.ni",
+  "url": "https://www.inide.gob.ni/",
+  "citations": 3,
+  "countries": [
+   "NIC"
+  ],
+  "names": [
+   "INIDE Nicaragua",
+   "INIDE"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "onei.gob.cu",
+  "url": "http://www.onei.gob.cu/",
+  "citations": 3,
+  "countries": [
+   "CUB"
+  ],
+  "names": [
+   "ONEI Cuba",
+   "ONEI",
+   "ONEI Census"
+  ],
+  "status": 200,
+  "verdict": "resolves_but_owner_not_named"
+ },
+ {
+  "host": "disasterscharter.org",
+  "url": "https://disasterscharter.org/",
+  "citations": 3,
+  "countries": [
+   "HTI"
+  ],
+  "names": [
+   "Disaster Charter Activations",
+   "International Charter"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "riftvalley.net",
+  "url": "https://riftvalley.net/",
+  "citations": 3,
+  "countries": [
+   "XSL"
+  ],
+  "names": [
+   "Rift Valley Institute Somalia/Somaliland Reports",
+   "Rift Valley Institute",
+   "Somali Cushitic Star Calendar Documentation",
+   "Rift Valley Institute / BBC Media Action"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "space.org.sg",
+  "url": "https://www.space.org.sg/",
+  "citations": 3,
+  "countries": [
+   "SGP"
+  ],
+  "names": [
+   "SSTA",
+   "Singapore Space and Technology Association",
+   "growing Space Startup Ecosystem"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "suparco.gov.pk",
+  "url": "https://suparco.gov.pk/",
+  "citations": 3,
+  "countries": [
+   "PAK"
+  ],
+  "names": [
+   "SUPARCO",
+   "SUPARCO -- Pioneer Asian Space Programme"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "kazcosmos.gov.kz",
+  "url": "https://kazcosmos.gov.kz/",
+  "citations": 3,
+  "countries": [
+   "KAZ"
+  ],
+  "names": [
+   "KazCosmos",
+   "Baikonur Cosmodrome"
+  ],
+  "status": null,
+  "verdict": "inconclusive_blocked"
+ },
+ {
+  "host": "isee.nc",
+  "url": "https://www.isee.nc/",
+  "citations": 3,
+  "countries": [
+   "NCL"
+  ],
+  "names": [
+   "ISEE New Caledonia Census",
+   "Institut de la statistique et des etudes economiques",
+   "ISEE Barometer",
+   "ISEE New Caledonia"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "ispf.pf",
+  "url": "https://www.ispf.pf/",
+  "citations": 3,
+  "countries": [
+   "PYF"
+  ],
+  "names": [
+   "ISPF Census",
+   "Institut de la statistique de PF",
+   "ISPF Barometer",
+   "ISPF"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "birrcastle.com",
+  "url": "https://birrcastle.com/",
+  "citations": 3,
+  "countries": [
+   "IRL"
+  ],
+  "names": [
+   "Birr Castle Telescope",
+   "Birr Castle Demesne",
+   "Birr Castle Leviathan — World Largest Telescope"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "czechspace.cz",
+  "url": "https://www.czechspace.cz/",
+  "citations": 3,
+  "countries": [
+   "CZE"
+  ],
+  "names": [
+   "Czech Space Office",
+   "Ministry of Transport",
+   "Czech NewSpace Ecosystem — Hidden European Champion"
+  ],
+  "status": 466,
+  "verdict": "http_error"
+ },
+ {
+  "host": "rosa.ro",
+  "url": "https://www.rosa.ro/",
+  "citations": 3,
+  "countries": [
+   "ROU"
+  ],
+  "names": [
+   "ROSA",
+   "Romanian Space Agency",
+   "Dumitru Prunariu — Romanian Cosmonaut and UNESCO Ambassador",
+   "ROSA / UNESCO"
+  ],
+  "status": null,
+  "verdict": "inconclusive_blocked"
+ },
+ {
+  "host": "manu.edu.mk",
+  "url": "https://www.manu.edu.mk/",
+  "citations": 3,
+  "countries": [
+   "MKD"
+  ],
+  "names": [
+   "Byzantine Astronomical Manuscripts Heritage",
+   "Ohrid UNESCO / MANU",
+   "Cocev Kamen — Megalithic Archaeoastronomy",
+   "MANU / Museum of North Macedonia"
+  ],
+  "status": null,
+  "verdict": "inconclusive_blocked"
+ },
+ {
+  "host": "vaticanobservatory.org",
+  "url": "https://www.vaticanobservatory.org/",
+  "citations": 3,
+  "countries": [
+   "VAT"
+  ],
+  "names": [
+   "Vatican Observatory",
+   "Specola Vaticana",
+   "Vatican Observatory — 133 Years of Astronomy"
+  ],
+  "status": 307,
+  "verdict": "resolves_but_owner_not_named"
+ },
+ {
+  "host": "spaceil.com",
+  "url": "https://www.spaceil.com/",
+  "citations": 3,
+  "countries": [
+   "ISR"
+  ],
+  "names": [
+   "SpaceIL Beresheet",
+   "SpaceIL",
+   "SpaceIL Beresheet Mission"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "mcit.gov.qa",
+  "url": "https://www.mcit.gov.qa/",
+  "citations": 3,
+  "countries": [
+   "QAT"
+  ],
+  "names": [
+   "Qatar MCIT Space",
+   "MCIT Qatar",
+   "MCIT Qatar Media Regulation"
+  ],
+  "status": 403,
+  "verdict": "inconclusive_blocked"
+ },
+ {
+  "host": "britishmuseum.org",
+  "url": "https://www.britishmuseum.org/",
+  "citations": 3,
+  "countries": [
+   "IRQ"
+  ],
+  "names": [
+   "Enuma Anu Enlil Babylonian Astronomy",
+   "British Museum / Academic record",
+   "Babylonian Astronomical Contributions",
+   "British Museum / IAU Heritage"
+  ],
+  "status": 403,
+  "verdict": "inconclusive_blocked"
+ },
+ {
+  "host": "kisr.edu.kw",
+  "url": "https://www.kisr.edu.kw/",
+  "citations": 3,
+  "countries": [
+   "KWT"
+  ],
+  "names": [
+   "Kuwait Institute for Scientific Research",
+   "KISR",
+   "KISR Kuwait"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "unrwa.org",
+  "url": "https://www.unrwa.org/",
+  "citations": 3,
+  "countries": [
+   "PSE"
+  ],
+  "names": [
+   "UNRWA Palestine Statistics",
+   "UNRWA"
+  ],
+  "status": 403,
+  "verdict": "inconclusive_blocked"
+ },
+ {
+  "host": "pcbs.gov.ps",
+  "url": "https://www.pcbs.gov.ps/",
+  "citations": 3,
+  "countries": [
+   "PSE"
+  ],
+  "names": [
+   "PCBS Palestinian Statistics",
+   "Palestinian Central Bureau of Statistics",
+   "PCBS"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "history.nasa.gov",
+  "url": "https://history.nasa.gov/",
+  "citations": 2,
+  "countries": [
+   "USA"
+  ],
+  "names": [
+   "NASA History Program Office",
+   "NASA"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "nativeskywatchers.com",
+  "url": "https://nativeskywatchers.com/",
+  "citations": 2,
+  "countries": [
+   "USA"
+  ],
+  "names": [
+   "Native Skywatchers Initiative",
+   "Native Skywatchers"
+  ],
+  "status": 406,
+  "verdict": "http_error"
+ },
+ {
+  "host": "spacescotland.org",
+  "url": "https://spacescotland.org/",
+  "citations": 2,
+  "countries": [
+   "GBR"
+  ],
+  "names": [
+   "Scottish Space Strategy",
+   "Space Scotland"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "jodrellbank.net",
+  "url": "https://www.jodrellbank.net/",
+  "citations": 2,
+  "countries": [
+   "GBR"
+  ],
+  "names": [
+   "Jodrell Bank Observatory — UNESCO World Heritage Radio Astro",
+   "University of Manchester / UNESCO"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "cnil.fr",
+  "url": "https://www.cnil.fr/",
+  "citations": 2,
+  "countries": [
+   "FRA"
+  ],
+  "names": [
+   "CNIL Guidelines on Ethnic Statistics",
+   "CNIL"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "picdumidi.com",
+  "url": "https://www.picdumidi.com/",
+  "citations": 2,
+  "countries": [
+   "FRA"
+  ],
+  "names": [
+   "Pic du Midi Observatory — High-Altitude Astronomical Heritag",
+   "Observatoire Midi-Pyrénées / Université de Toulouse"
+  ],
+  "status": 200,
+  "verdict": "resolves_but_owner_not_named"
+ },
+ {
+  "host": "enmap.org",
+  "url": "https://www.enmap.org/",
+  "citations": 2,
+  "countries": [
+   "DEU"
+  ],
+  "names": [
+   "EnMAP Mission",
+   "DLR"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "kepler-museum.de",
+  "url": "https://www.kepler-museum.de/",
+  "citations": 2,
+  "countries": [
+   "DEU"
+  ],
+  "names": [
+   "Kepler and German Astronomical Heritage",
+   "Kepler Museum Weil der Stadt / DLR"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "aebescolavirtual.aeb.gov.br",
+  "url": "https://aebescolavirtual.aeb.gov.br/",
+  "citations": 2,
+  "countries": [
+   "BRA"
+  ],
+  "names": [
+   "AEB Escola Virtual",
+   "AEB"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "statssa.gov.za",
+  "url": "https://www.statssa.gov.za/",
+  "citations": 2,
+  "countries": [
+   "ZAF"
+  ],
+  "names": [
+   "Stats SA Census 2022",
+   "Statistics South Africa"
+  ],
+  "status": 200,
+  "verdict": "resolves_but_owner_not_named"
+ },
+ {
+  "host": "kostat.go.kr",
+  "url": "http://kostat.go.kr/",
+  "citations": 2,
+  "countries": [
+   "KOR"
+  ],
+  "names": [
+   "Statistics Korea",
+   "KOSTAT"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "msit.go.kr",
+  "url": "https://www.msit.go.kr/",
+  "citations": 2,
+  "countries": [
+   "KOR"
+  ],
+  "names": [
+   "KASA Establishment",
+   "Republic of Korea MSIT"
+  ],
+  "status": 200,
+  "verdict": "resolves_but_owner_not_named"
+ },
+ {
+  "host": "aerospace.csis.org",
+  "url": "https://aerospace.csis.org/",
+  "citations": 2,
+  "countries": [
+   "KOR"
+  ],
+  "names": [
+   "ROK-DPRK Space Capability Analysis",
+   "CSIS Aerospace Security"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "pldspace.com",
+  "url": "https://www.pldspace.com/",
+  "citations": 2,
+  "countries": [
+   "ESP"
+  ],
+  "names": [
+   "PLD Space"
+  ],
+  "status": null,
+  "verdict": "inconclusive_blocked"
+ },
+ {
+  "host": "arcetri.inaf.it",
+  "url": "https://www.arcetri.inaf.it/",
+  "citations": 2,
+  "countries": [
+   "ITA"
+  ],
+  "names": [
+   "Galileo Galilei",
+   "Arcetri Observatory / University of Padua"
+  ],
+  "status": null,
+  "verdict": "inconclusive_blocked"
+ },
+ {
+  "host": "sscspace.com",
+  "url": "https://sscspace.com/",
+  "citations": 2,
+  "countries": [
+   "SWE"
+  ],
+  "names": [
+   "SSC — Swedish Space Corporation Global Ground Station Networ",
+   "SSC"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "astro.uu.se",
+  "url": "https://www.astro.uu.se/",
+  "citations": 2,
+  "countries": [
+   "SWE"
+  ],
+  "names": [
+   "Anders Celsius and Swedish Astronomical Heritage",
+   "Uppsala University / Swedish National Space Agency"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "polsa.gov.pl",
+  "url": "https://polsa.gov.pl/",
+  "citations": 2,
+  "countries": [
+   "POL"
+  ],
+  "names": [
+   "POLSA"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "astro.umk.pl",
+  "url": "https://www.astro.umk.pl/",
+  "citations": 2,
+  "countries": [
+   "POL"
+  ],
+  "names": [
+   "Torun Centre for Astronomy — Radio Astronomy in Copernicus C",
+   "Nicolaus Copernicus University"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "biust.ac.bw",
+  "url": "https://www.biust.ac.bw/",
+  "citations": 2,
+  "countries": [
+   "BWA"
+  ],
+  "names": [
+   "BIRDS-5 / BIUST",
+   "Kyushu University / BIUST"
+  ],
+  "status": null,
+  "verdict": "inconclusive_blocked"
+ },
+ {
+  "host": "birds4.birds-project.com",
+  "url": "https://birds4.birds-project.com/",
+  "citations": 2,
+  "countries": [
+   "PRY"
+  ],
+  "names": [
+   "JAXA BIRDS-4",
+   "JAXA / Kyutech"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "forestry.gov.gy",
+  "url": "https://forestry.gov.gy/",
+  "citations": 2,
+  "countries": [
+   "GUY"
+  ],
+  "names": [
+   "Guyana Forestry Commission",
+   "GFC"
+  ],
+  "status": 522,
+  "verdict": "http_error"
+ },
+ {
+  "host": "acae-ca.org",
+  "url": "https://www.acae-ca.org/",
+  "citations": 2,
+  "countries": [
+   "CRI"
+  ],
+  "names": [
+   "ACAE"
+  ],
+  "status": null,
+  "verdict": "inconclusive_blocked"
+ },
+ {
+  "host": "copernicus.eu",
+  "url": "https://copernicus.eu/",
+  "citations": 2,
+  "countries": [
+   "PAN"
+  ],
+  "names": [
+   "Copernicus LAC Panama",
+   "ESA / EU"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "mire.gob.pa",
+  "url": "https://mire.gob.pa/",
+  "citations": 2,
+  "countries": [
+   "PAN"
+  ],
+  "names": [
+   "Copernicus LAC Hub",
+   "EU / MIRE"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "presidencia.gob.sv",
+  "url": "https://www.presidencia.gob.sv/",
+  "citations": 2,
+  "countries": [
+   "SLV"
+  ],
+  "names": [
+   "El Salvador Tech Initiatives",
+   "Presidencia SV"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "lagaceta.gob.ni",
+  "url": "https://www.lagaceta.gob.ni/",
+  "citations": 2,
+  "countries": [
+   "NIC"
+  ],
+  "names": [
+   "Nicaragua Space Secretariat Law",
+   "La Gaceta (Nicaragua)"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "citma.gob.cu",
+  "url": "https://www.citma.gob.cu/",
+  "citations": 2,
+  "countries": [
+   "CUB"
+  ],
+  "names": [
+   "IGA CITMA",
+   "CITMA"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "intec.edu.do",
+  "url": "https://www.intec.edu.do/",
+  "citations": 2,
+  "countries": [
+   "DOM"
+  ],
+  "names": [
+   "INTEC Aerospace",
+   "INTEC"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "ihsi.ht",
+  "url": "http://www.ihsi.ht/",
+  "citations": 2,
+  "countries": [
+   "HTI"
+  ],
+  "names": [
+   "IHSI Haiti",
+   "IHSI"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "birds5.birds-project.com",
+  "url": "https://birds5.birds-project.com/",
+  "citations": 2,
+  "countries": [
+   "UGA"
+  ],
+  "names": [
+   "BIRDS-5 Program",
+   "Kyushu University / STI Secretariat"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "buganda.or.ug",
+  "url": "https://www.buganda.or.ug/",
+  "citations": 2,
+  "countries": [
+   "UGA"
+  ],
+  "names": [
+   "Buganda Kingdom Cultural Heritage",
+   "Buganda Kingdom Official"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "cenacarta.gov.mz",
+  "url": "https://www.cenacarta.gov.mz/",
+  "citations": 2,
+  "countries": [
+   "MOZ"
+  ],
+  "names": [
+   "CENACARTA"
+  ],
+  "status": null,
+  "verdict": "inconclusive_blocked"
+ },
+ {
+  "host": "lhda.org.ls",
+  "url": "https://www.lhda.org.ls/",
+  "citations": 2,
+  "countries": [
+   "LSO"
+  ],
+  "names": [
+   "Lesotho Highlands Water Project",
+   "LHDA"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "firms.modaps.eosdis.nasa.gov",
+  "url": "https://firms.modaps.eosdis.nasa.gov/",
+  "citations": 2,
+  "countries": [
+   "MDG"
+  ],
+  "names": [
+   "NASA FIRMS — Madagascar",
+   "NASA / Global Forest Watch"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "eumetsat.int",
+  "url": "https://www.eumetsat.int/",
+  "citations": 2,
+  "countries": [
+   "COM"
+  ],
+  "names": [
+   "EUMETSAT Indian Ocean Meteorology",
+   "EUMETSAT"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "seychelles.gov.sc",
+  "url": "https://www.seychelles.gov.sc/",
+  "citations": 2,
+  "countries": [
+   "SYC"
+  ],
+  "names": [
+   "Seychelles EEZ Management",
+   "SEPA / EU SWIOFISH"
+  ],
+  "status": null,
+  "verdict": "inconclusive_blocked"
+ },
+ {
+  "host": "landsat.gsfc.nasa.gov",
+  "url": "https://landsat.gsfc.nasa.gov/",
+  "citations": 2,
+  "countries": [
+   "TCD"
+  ],
+  "names": [
+   "Lake Chad Basin Monitoring — NASA Landsat",
+   "NASA / Lake Chad Basin Commission"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "swot.jpl.nasa.gov",
+  "url": "https://swot.jpl.nasa.gov/",
+  "citations": 2,
+  "countries": [
+   "COD"
+  ],
+  "names": [
+   "NASA SWOT — Congo River",
+   "NASA / ESA"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "lcrsss.ly",
+  "url": "https://lcrsss.ly/",
+  "citations": 2,
+  "countries": [
+   "LBY"
+  ],
+  "names": [
+   "LCRSSS official site (lcrsss.ly), departments and functions"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "afrobarometer.org",
+  "url": "https://www.afrobarometer.org/",
+  "citations": 2,
+  "countries": [
+   "SEN"
+  ],
+  "names": [
+   "Afrobarometer Round 10",
+   "Afrobarometer"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "undp.org",
+  "url": "https://www.undp.org/",
+  "citations": 2,
+  "countries": [
+   "SLE"
+  ],
+  "names": [
+   "EO for Disaster Management",
+   "UNDP / SLMet"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "spaceforumafrica.org",
+  "url": "https://spaceforumafrica.org/",
+  "citations": 2,
+  "countries": [
+   "TGO"
+  ],
+  "names": [
+   "Space Forum Africa Hosting",
+   "National Media / African Geospace"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "edbmauritius.org",
+  "url": "https://edbmauritius.org/",
+  "citations": 2,
+  "countries": [
+   "MUS"
+  ],
+  "names": [
+   "Mauritius Space Hub",
+   "Economic Development Board Mauritius"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "mauritian-wildlife.org",
+  "url": "https://www.mauritian-wildlife.org/",
+  "citations": 2,
+  "countries": [
+   "MUS"
+  ],
+  "names": [
+   "Mauritius Wildlife Foundation EO",
+   "MWF / ESA Copernicus"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "earthobservatory.nasa.gov",
+  "url": "https://earthobservatory.nasa.gov/",
+  "citations": 2,
+  "countries": [
+   "ATG"
+  ],
+  "names": [
+   "NASA Earth Observatory — Hurricane Irma Barbuda",
+   "NASA"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "antiguanationalarchives.org",
+  "url": "https://www.antiguanationalarchives.org/",
+  "citations": 2,
+  "countries": [
+   "ATG"
+  ],
+  "names": [
+   "Antigua Colonial Maritime Heritage",
+   "Antigua & Barbuda National Archives"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "noaa.gov",
+  "url": "https://www.noaa.gov/",
+  "citations": 2,
+  "countries": [
+   "KNA"
+  ],
+  "names": [
+   "NOAA GOES Caribbean SIDS Monitoring",
+   "NOAA"
+  ],
+  "status": 403,
+  "verdict": "inconclusive_blocked"
+ },
+ {
+  "host": "cimh.edu.bb",
+  "url": "https://www.cimh.edu.bb/",
+  "citations": 2,
+  "countries": [
+   "LCA"
+  ],
+  "names": [
+   "CIMH Caribbean",
+   "Caribbean Institute for Meteorology and Hydrology"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "stats.govt.nz",
+  "url": "https://www.stats.govt.nz/",
+  "citations": 2,
+  "countries": [
+   "NZL"
+  ],
+  "names": [
+   "Stats NZ Census 2023",
+   "Stats NZ"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "rocketlabusa.com",
+  "url": "https://www.rocketlabusa.com/",
+  "citations": 2,
+  "countries": [
+   "NZL"
+  ],
+  "names": [
+   "Rocket Lab Launch Complex 1",
+   "Rocket Lab"
+  ],
+  "status": 403,
+  "verdict": "inconclusive_blocked"
+ },
+ {
+  "host": "dosm.gov.my",
+  "url": "https://www.dosm.gov.my/",
+  "citations": 2,
+  "countries": [
+   "MYS"
+  ],
+  "names": [
+   "DOSM Malaysia Census",
+   "DOSM"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "jakim.gov.my",
+  "url": "https://www.jakim.gov.my/",
+  "citations": 2,
+  "countries": [
+   "MYS"
+  ],
+  "names": [
+   "Islamic Guidelines for Space — Worlds First",
+   "JAKIM / Malaysian Dept of Islamic Development"
+  ],
+  "status": null,
+  "verdict": "inconclusive_blocked"
+ },
+ {
+  "host": "planetarium.gov.my",
+  "url": "https://www.planetarium.gov.my/",
+  "citations": 2,
+  "countries": [
+   "MYS"
+  ],
+  "names": [
+   "National Planetarium Kuala Lumpur",
+   "National Planetarium Malaysia"
+  ],
+  "status": null,
+  "verdict": "inconclusive_blocked"
+ },
+ {
+  "host": "measat.com",
+  "url": "https://www.measat.com/",
+  "citations": 2,
+  "countries": [
+   "MYS"
+  ],
+  "names": [
+   "MEASAT Satellite Heritage",
+   "MEASAT Global Berhad"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "pagasa.dost.gov.ph",
+  "url": "https://www.pagasa.dost.gov.ph/",
+  "citations": 2,
+  "countries": [
+   "PHL"
+  ],
+  "names": [
+   "Typhoon Preparedness and Satellite Data",
+   "PAGASA"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "singstat.gov.sg",
+  "url": "https://www.singstat.gov.sg/",
+  "citations": 2,
+  "countries": [
+   "SGP"
+  ],
+  "names": [
+   "SingStat Census 2020",
+   "Department of Statistics Singapore"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "smartnation.gov.sg",
+  "url": "https://www.smartnation.gov.sg/",
+  "citations": 2,
+  "countries": [
+   "SGP"
+  ],
+  "names": [
+   "Smart Nation and Space Data Integration",
+   "Smart Nation Singapore"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "science.edu.sg",
+  "url": "https://www.science.edu.sg/",
+  "citations": 2,
+  "countries": [
+   "SGP"
+  ],
+  "names": [
+   "Singapore Science Centre — Gateway to Space",
+   "Singapore Science Centre"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "polyu.edu.hk",
+  "url": "https://www.polyu.edu.hk/",
+  "citations": 2,
+  "countries": [
+   "HKG"
+  ],
+  "names": [
+   "PolyU Lunar/Mars Instruments",
+   "Hong Kong Polytechnic University"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "nast.gov.np",
+  "url": "https://www.nast.gov.np/",
+  "citations": 2,
+  "countries": [
+   "NPL"
+  ],
+  "names": [
+   "NepaliSat-1 -- Himalayan Pride",
+   "NAST Nepal"
+  ],
+  "status": null,
+  "verdict": "inconclusive_blocked"
+ },
+ {
+  "host": "stat.gov.kz",
+  "url": "https://stat.gov.kz/",
+  "citations": 2,
+  "countries": [
+   "KAZ"
+  ],
+  "names": [
+   "BSNK Kazakhstan",
+   "Bureau of National Statistics"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "stat.uz",
+  "url": "https://stat.uz/",
+  "citations": 2,
+  "countries": [
+   "UZB"
+  ],
+  "names": [
+   "State Statistics Committee Uzbekistan",
+   "SSC"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "gnhc.gov.bt",
+  "url": "https://www.gnhc.gov.bt/",
+  "citations": 2,
+  "countries": [
+   "BTN"
+  ],
+  "names": [
+   "Gross National Happiness and Technology",
+   "GNH Commission Bhutan"
+  ],
+  "status": null,
+  "verdict": "inconclusive_blocked"
+ },
+ {
+  "host": "heartofborneo.org",
+  "url": "https://www.heartofborneo.org/",
+  "citations": 2,
+  "countries": [
+   "BRN"
+  ],
+  "names": [
+   "Heart of Borneo Conservation",
+   "Heart of Borneo Initiative"
+  ],
+  "status": null,
+  "verdict": "inconclusive_blocked"
+ },
+ {
+  "host": "thalesaleniaspace.com",
+  "url": "https://www.thalesaleniaspace.com/",
+  "citations": 2,
+  "countries": [
+   "TKM"
+  ],
+  "names": [
+   "TurkmenAlem 52E",
+   "Thales Alenia Space / UNOOSA"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "timor-leste.gov.tl",
+  "url": "http://timor-leste.gov.tl/",
+  "citations": 2,
+  "countries": [
+   "TLS"
+  ],
+  "names": [
+   "Independence and Nation-Building",
+   "Government of Timor-Leste"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "unfccc.int",
+  "url": "https://unfccc.int/",
+  "citations": 2,
+  "countries": [
+   "FJI"
+  ],
+  "names": [
+   "COP23 Climate Leadership",
+   "UNFCCC"
+  ],
+  "status": 200,
+  "verdict": "resolves_but_owner_not_named"
+ },
+ {
+  "host": "ipcc.ch",
+  "url": "https://www.ipcc.ch/",
+  "citations": 2,
+  "countries": [
+   "KIR"
+  ],
+  "names": [
+   "Existential Climate Threat",
+   "IPCC / Kiribati Government"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "sprep.org",
+  "url": "https://www.sprep.org/",
+  "citations": 2,
+  "countries": [
+   "NRU"
+  ],
+  "names": [
+   "Post-Phosphate Rehabilitation",
+   "SPREP / Nauru Government"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "iucn.org",
+  "url": "https://www.iucn.org/",
+  "citations": 2,
+  "countries": [
+   "PLW"
+  ],
+  "names": [
+   "Palau National Marine Sanctuary",
+   "IUCN / Palau Government"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "darkskyalqueva.com",
+  "url": "https://www.darkskyalqueva.com/",
+  "citations": 2,
+  "countries": [
+   "PRT"
+  ],
+  "names": [
+   "Dark Sky Alqueva — World First Starlight Tourism Destination",
+   "Dark Sky Alqueva"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "planetario.marinha.pt",
+  "url": "https://planetario.marinha.pt/",
+  "citations": 2,
+  "countries": [
+   "PRT"
+  ],
+  "names": [
+   "Lisbon Planetarium and Escola Naval — Maritime-Space Educati",
+   "Planetario de Lisboa / Marinha Portuguesa"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "cheops.unibe.ch",
+  "url": "https://cheops.unibe.ch/",
+  "citations": 2,
+  "countries": [
+   "CHE"
+  ],
+  "names": [
+   "CHEOPS — Swiss-Led Exoplanet Mission",
+   "University of Bern / ESA"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "clearspace.today",
+  "url": "https://clearspace.today/",
+  "citations": 2,
+  "countries": [
+   "CHE"
+  ],
+  "names": [
+   "ClearSpace-1 — Cleaning Up Space Debris",
+   "ClearSpace / ESA"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "hfsjg.ch",
+  "url": "https://www.hfsjg.ch/",
+  "citations": 2,
+  "countries": [
+   "CHE"
+  ],
+  "names": [
+   "Jungfraujoch Research Station — Top of Europe Space Science",
+   "International Foundation HFSJG"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "sron.nl",
+  "url": "https://www.sron.nl/",
+  "citations": 2,
+  "countries": [
+   "NLD"
+  ],
+  "names": [
+   "SRON — Netherlands Institute for Space Research",
+   "SRON"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "belspo.be",
+  "url": "https://www.belspo.be/",
+  "citations": 2,
+  "countries": [
+   "BEL"
+  ],
+  "names": [
+   "BELSPO Space",
+   "BELSPO"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "eurospacecenter.be",
+  "url": "https://www.eurospacecenter.be/",
+  "citations": 2,
+  "countries": [
+   "BEL"
+  ],
+  "names": [
+   "Euro Space Center Transinne",
+   "Euro Space Center"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "enterprise-ireland.com",
+  "url": "https://www.enterprise-ireland.com/",
+  "citations": 2,
+  "countries": [
+   "IRL"
+  ],
+  "names": [
+   "Enterprise Ireland Space",
+   "Enterprise Ireland"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "kerrydarksky.com",
+  "url": "https://kerrydarksky.com/",
+  "citations": 2,
+  "countries": [
+   "IRL"
+  ],
+  "names": [
+   "Kerry and Mayo Dark Sky Reserves — Ireland Stargazing Herita",
+   "Kerry Dark Sky Reserve / DarkSky International"
+  ],
+  "status": null,
+  "verdict": "inconclusive_blocked"
+ },
+ {
+  "host": "ksat.no",
+  "url": "https://www.ksat.no/",
+  "citations": 2,
+  "countries": [
+   "NOR"
+  ],
+  "names": [
+   "SvalSat — World Northernmost Ground Station",
+   "KSAT"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "rannis.is",
+  "url": "https://www.rannis.is/",
+  "citations": 2,
+  "countries": [
+   "ISL"
+  ],
+  "names": [
+   "Rannis Iceland Space",
+   "Rannis"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "visiticeland.com",
+  "url": "https://www.visiticeland.com/",
+  "citations": 2,
+  "countries": [
+   "ISL"
+  ],
+  "names": [
+   "Askja Caldera — Apollo Astronaut Training Ground",
+   "NASA History Office / Visit Iceland"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "planetarium.dk",
+  "url": "https://www.planetarium.dk/",
+  "citations": 2,
+  "countries": [
+   "DNK"
+  ],
+  "names": [
+   "Tycho Brahe — Pre-Telescopic Astronomy",
+   "Tycho Brahe Planetarium Copenhagen"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "darkskymoen.dk",
+  "url": "https://www.darkskymoen.dk/",
+  "citations": 2,
+  "countries": [
+   "DNK"
+  ],
+  "names": [
+   "Møn Dark Sky Park — Denmark First",
+   "Dark Sky Møn / Vordingborg Municipality"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "iceye.com",
+  "url": "https://www.iceye.com/",
+  "citations": 2,
+  "countries": [
+   "FIN"
+  ],
+  "names": [
+   "ICEYE — European SAR Pioneer",
+   "ICEYE"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "aalto.fi",
+  "url": "https://www.aalto.fi/",
+  "citations": 2,
+  "countries": [
+   "FIN"
+  ],
+  "names": [
+   "Aalto-1 — First Finnish Satellite",
+   "Aalto University"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "visitrovaniemi.fi",
+  "url": "https://www.visitrovaniemi.fi/",
+  "citations": 2,
+  "countries": [
+   "FIN"
+  ],
+  "names": [
+   "Rovaniemi Arctic Space Centre — Santa Claus and Satellites",
+   "Visit Rovaniemi / FMI"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "prague.eu",
+  "url": "https://www.prague.eu/",
+  "citations": 2,
+  "countries": [
+   "CZE"
+  ],
+  "names": [
+   "Prague Astronomical Clock (Orloj)",
+   "City of Prague"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "sibiu.ro",
+  "url": "https://www.sibiu.ro/",
+  "citations": 2,
+  "countries": [
+   "ROU"
+  ],
+  "names": [
+   "Hermann Oberth — Father of Rocketry from Sibiu",
+   "Hermann Oberth Museum Sibiu"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "eli-np.ro",
+  "url": "https://www.eli-np.ro/",
+  "citations": 2,
+  "countries": [
+   "ROU"
+  ],
+  "names": [
+   "ELI-NP — World Most Powerful Laser",
+   "ELI-NP"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "ispace-inc.com",
+  "url": "https://ispace-inc.com/",
+  "citations": 2,
+  "countries": [
+   "LUX"
+  ],
+  "names": [
+   "ispace Europe — Lunar Resource Exploration",
+   "ispace Europe / LSA"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "luxembourgforfinance.com",
+  "url": "https://www.luxembourgforfinance.com/",
+  "citations": 2,
+  "countries": [
+   "LUX"
+  ],
+  "names": [
+   "European Space Fund — Luxembourg as Space FinTech Hub",
+   "LSA / Luxembourg for Finance"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "konkoly.hu",
+  "url": "https://konkoly.hu/",
+  "citations": 2,
+  "countries": [
+   "HUN"
+  ],
+  "names": [
+   "Konkoly Observatory and Pecs Solar Physics",
+   "MTA CSFK"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "astro.sk",
+  "url": "https://www.astro.sk/",
+  "citations": 2,
+  "countries": [
+   "SVK"
+  ],
+  "names": [
+   "Stara Lesna Observatory — High Tatras Astronomy",
+   "Slovak Academy of Sciences"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "sosa.sk",
+  "url": "https://www.sosa.sk/",
+  "citations": 2,
+  "countries": [
+   "SVK"
+  ],
+  "names": [
+   "skCUBE — First Slovak Satellite",
+   "Slovak Organisation for Space Activities (SOSA)"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "hazu.hr",
+  "url": "https://www.hazu.hr/",
+  "citations": 2,
+  "countries": [
+   "HRV"
+  ],
+  "names": [
+   "Tesla-Boskovic Heritage — Dual Scientific Pillars",
+   "Croatian Academy of Sciences (HAZU)"
+  ],
+  "status": null,
+  "verdict": "inconclusive_blocked"
+ },
+ {
+  "host": "e-estonia.com",
+  "url": "https://e-estonia.com/",
+  "citations": 2,
+  "countries": [
+   "EST"
+  ],
+  "names": [
+   "E-Estonia and Space Data",
+   "E-Estonia"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "estcube.eu",
+  "url": "https://www.estcube.eu/",
+  "citations": 2,
+  "countries": [
+   "EST"
+  ],
+  "names": [
+   "ESTCube — Student Satellite Innovation",
+   "University of Tartu"
+  ],
+  "status": null,
+  "verdict": "inconclusive_blocked"
+ },
+ {
+  "host": "space.lt",
+  "url": "https://www.space.lt/",
+  "citations": 2,
+  "countries": [
+   "LTU"
+  ],
+  "names": [
+   "Lithuanian Space Association",
+   "LSA"
+  ],
+  "status": 200,
+  "verdict": "resolves_but_owner_not_named"
+ },
+ {
+  "host": "ekspla.com",
+  "url": "https://www.ekspla.com/",
+  "citations": 2,
+  "countries": [
+   "LTU"
+  ],
+  "names": [
+   "EKSPLA — Lithuanian Laser Precision for Space",
+   "EKSPLA"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "nanoavionics.com",
+  "url": "https://nanoavionics.com/",
+  "citations": 2,
+  "countries": [
+   "LTU"
+  ],
+  "names": [
+   "NanoAvionics — Lithuanian CubeSat Manufacturer",
+   "NanoAvionics"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "nao-rozhen.org",
+  "url": "https://nao-rozhen.org/",
+  "citations": 2,
+  "countries": [
+   "BGR"
+  ],
+  "names": [
+   "Rozhen National Astronomical Observatory",
+   "Bulgarian Academy of Sciences"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "nikolateslamuseum.org",
+  "url": "https://nikolateslamuseum.org/",
+  "citations": 2,
+  "countries": [
+   "SRB"
+  ],
+  "names": [
+   "Tesla — Electromagnetic Heritage for Space Communications",
+   "Nikola Tesla Museum Belgrade"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "anubih.ba",
+  "url": "https://www.anubih.ba/",
+  "citations": 2,
+  "countries": [
+   "BIH"
+  ],
+  "names": [
+   "Academy of Sciences BiH",
+   "ANUBiH"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "npsutjeska.net",
+  "url": "https://www.npsutjeska.net/",
+  "citations": 2,
+  "countries": [
+   "BIH"
+  ],
+  "names": [
+   "Sutjeska National Park — Primeval Forest Dark Skies",
+   "National Park Sutjeska"
+  ],
+  "status": null,
+  "verdict": "inconclusive_blocked"
+ },
+ {
+  "host": "canu.me",
+  "url": "https://www.canu.me/",
+  "citations": 2,
+  "countries": [
+   "MNE"
+  ],
+  "names": [
+   "Montenegrin Academy",
+   "CANU"
+  ],
+  "status": 406,
+  "verdict": "http_error"
+ },
+ {
+  "host": "asig.gov.al",
+  "url": "https://www.asig.gov.al/",
+  "citations": 2,
+  "countries": [
+   "ALB"
+  ],
+  "names": [
+   "Albania Growing Geospatial Technology Sector",
+   "ASIG (Albanian Authority for Geospatial Information)"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "tuik.gov.tr",
+  "url": "https://www.tuik.gov.tr/",
+  "citations": 2,
+  "countries": [
+   "TUR"
+  ],
+  "names": [
+   "TUiK Turkey Statistics",
+   "Turkish Statistical Institute"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "ssau.gov.ua",
+  "url": "https://www.ssau.gov.ua/",
+  "citations": 2,
+  "countries": [
+   "UKR"
+  ],
+  "names": [
+   "SSAU"
+  ],
+  "status": null,
+  "verdict": "inconclusive_blocked"
+ },
+ {
+  "host": "korolyov.org.ua",
+  "url": "https://korolyov.org.ua/",
+  "citations": 2,
+  "countries": [
+   "UKR"
+  ],
+  "names": [
+   "Korolyov — Father of Soviet Space from Ukraine",
+   "Zhytomyr Museum"
+  ],
+  "status": null,
+  "verdict": "inconclusive_blocked"
+ },
+ {
+  "host": "yuzhnoye.com",
+  "url": "https://www.yuzhnoye.com/",
+  "citations": 2,
+  "countries": [
+   "UKR"
+  ],
+  "names": [
+   "Yuzhnoye / Yuzhmash — Dnipro Rocket City",
+   "Yuzhnoye SDO"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "khai.edu",
+  "url": "https://www.khai.edu/",
+  "citations": 2,
+  "countries": [
+   "UKR"
+  ],
+  "names": [
+   "Kharkiv Polytechnic — Spacecraft Engineering Heritage",
+   "KhAI"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "belta.by",
+  "url": "https://www.belta.by/",
+  "citations": 2,
+  "countries": [
+   "BLR"
+  ],
+  "names": [
+   "Marina Vasilevskaya — First Belarusian in Space",
+   "BelTA"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "peleng.by",
+  "url": "https://www.peleng.by/",
+  "citations": 2,
+  "countries": [
+   "BLR"
+  ],
+  "names": [
+   "Peleng JSC — Space Optics from Minsk",
+   "Peleng JSC"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "nationalmuseum.md",
+  "url": "https://www.nationalmuseum.md/",
+  "citations": 2,
+  "countries": [
+   "MDA"
+  ],
+  "names": [
+   "Orheiul Vechi — Ancient Celestial Landscape",
+   "Moldova National Museum"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "visitandorra.com",
+  "url": "https://visitandorra.com/",
+  "citations": 2,
+  "countries": [
+   "AND"
+  ],
+  "names": [
+   "Pyrenean Dark Sky Reserve — Comapedrosa",
+   "Andorra Ministry of Tourism"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "govern.ad",
+  "url": "https://www.govern.ad/",
+  "citations": 2,
+  "countries": [
+   "AND"
+  ],
+  "names": [
+   "Andorra la Vella — Europe Highest Capital and Altitude Astro",
+   "Govern d Andorra"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "cultura.ad",
+  "url": "https://www.cultura.ad/",
+  "citations": 2,
+  "countries": [
+   "AND"
+  ],
+  "names": [
+   "Pyrenean Shepherd Star Lore",
+   "Andorra Cultural Heritage / Council of Europe"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "poste.sm",
+  "url": "https://www.poste.sm/",
+  "citations": 2,
+  "countries": [
+   "SMR"
+  ],
+  "names": [
+   "San Marino Philately — Space Stamps as Cultural Ambassadors",
+   "Poste San Marino"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "vaticanlibrary.va",
+  "url": "https://www.vaticanlibrary.va/",
+  "citations": 2,
+  "countries": [
+   "VAT"
+  ],
+  "names": [
+   "Gregorian Calendar — Astronomy Shaping Civilisation",
+   "Vatican Apostolic Library"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "stikk.org",
+  "url": "https://stikk.org/",
+  "citations": 2,
+  "countries": [
+   "XKX"
+  ],
+  "names": [
+   "Pristina Innovation Hub — Digital Leapfrog to Space Data",
+   "Kosovo ICT Association / STIKK"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "geostat.ge",
+  "url": "https://www.geostat.ge/",
+  "citations": 2,
+  "countries": [
+   "GEO"
+  ],
+  "names": [
+   "Geostat Georgia Statistics",
+   "National Statistics Office Georgia"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "armstat.am",
+  "url": "https://www.armstat.am/",
+  "citations": 2,
+  "countries": [
+   "ARM"
+  ],
+  "names": [
+   "ArmStat Armenia Statistics",
+   "Statistical Committee of Armenia"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "stat.gov.az",
+  "url": "https://www.stat.gov.az/",
+  "citations": 2,
+  "countries": [
+   "AZE"
+  ],
+  "names": [
+   "SSCRA Azerbaijan Statistics",
+   "State Statistical Committee of Azerbaijan"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "gibraltarheritagetrust.org.gi",
+  "url": "https://www.gibraltarheritagetrust.org.gi/",
+  "citations": 2,
+  "countries": [
+   "GIB"
+  ],
+  "names": [
+   "Rock of Gibraltar — Mediterranean Navigation Landmark",
+   "Gibraltar Heritage Trust"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "gibraltarastro.com",
+  "url": "https://www.gibraltarastro.com/",
+  "citations": 2,
+  "countries": [
+   "GIB"
+  ],
+  "names": [
+   "Gibraltar Astronomical Society — Outpost Stargazing",
+   "Gibraltar Astronomical Society"
+  ],
+  "status": null,
+  "verdict": "inconclusive_blocked"
+ },
+ {
+  "host": "fcsc.gov.ae",
+  "url": "https://fcsc.gov.ae/",
+  "citations": 2,
+  "countries": [
+   "ARE"
+  ],
+  "names": [
+   "UAE Federal Competitiveness and Statistics Centre",
+   "UAE FCSC"
+  ],
+  "status": 403,
+  "verdict": "inconclusive_blocked"
+ },
+ {
+  "host": "mbrsc.ae",
+  "url": "https://www.mbrsc.ae/",
+  "citations": 2,
+  "countries": [
+   "ARE"
+  ],
+  "names": [
+   "Mohammed bin Rashid Space Centre",
+   "MBRSC"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "citc.gov.sa",
+  "url": "https://www.citc.gov.sa/",
+  "citations": 2,
+  "countries": [
+   "SAU"
+  ],
+  "names": [
+   "CITC Saudi Telecom Regulator",
+   "CITC"
+  ],
+  "status": null,
+  "verdict": "inconclusive_blocked"
+ },
+ {
+  "host": "innovationisrael.org.il",
+  "url": "https://innovationisrael.org.il/",
+  "citations": 2,
+  "countries": [
+   "ISR"
+  ],
+  "names": [
+   "Israel Innovation Authority Space",
+   "Israel Innovation Authority"
+  ],
+  "status": 403,
+  "verdict": "inconclusive_blocked"
+ },
+ {
+  "host": "space.gov.il",
+  "url": "https://www.space.gov.il/",
+  "citations": 2,
+  "countries": [
+   "ISR"
+  ],
+  "names": [
+   "Ilan Ramon Heritage",
+   "Israel Space Agency"
+  ],
+  "status": 200,
+  "verdict": "resolves_but_owner_not_named"
+ },
+ {
+  "host": "aljazeera.com",
+  "url": "https://www.aljazeera.com/",
+  "citations": 2,
+  "countries": [
+   "QAT"
+  ],
+  "names": [
+   "Al Jazeera Network",
+   "Al Jazeera Media Network"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "mcit.gov.ir",
+  "url": "https://www.mcit.gov.ir/",
+  "citations": 2,
+  "countries": [
+   "IRN"
+  ],
+  "names": [
+   "MCIT Iran",
+   "Ministry of ICT Iran"
+  ],
+  "status": null,
+  "verdict": "inconclusive_blocked"
+ },
+ {
+  "host": "kuwaitastronomy.com",
+  "url": "https://kuwaitastronomy.com/",
+  "citations": 2,
+  "countries": [
+   "KWT"
+  ],
+  "names": [
+   "Kuwait Astronomical Society",
+   "KAS"
+  ],
+  "status": null,
+  "verdict": "inconclusive_blocked"
+ },
+ {
+  "host": "omanas.org",
+  "url": "https://www.omanas.org/",
+  "citations": 2,
+  "countries": [
+   "OMN"
+  ],
+  "names": [
+   "Oman Astronomical Society"
+  ],
+  "status": null,
+  "verdict": "inconclusive_blocked"
+ },
+ {
+  "host": "birzeit.edu",
+  "url": "https://www.birzeit.edu/",
+  "citations": 2,
+  "countries": [
+   "PSE"
+  ],
+  "names": [
+   "Birzeit University Space Research",
+   "Birzeit University"
+  ],
+  "status": 403,
+  "verdict": "inconclusive_blocked"
+ },
+ {
+  "host": "spaceforce.mil",
+  "url": "https://www.spaceforce.mil/",
+  "citations": 2,
+  "countries": [
+   "GRL"
+  ],
+  "names": [
+   "Pituffik Space Base Factsheet",
+   "US Space Force"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "inuitcircumpolar.com",
+  "url": "https://www.inuitcircumpolar.com/",
+  "citations": 2,
+  "countries": [
+   "GRL"
+  ],
+  "names": [
+   "Inuit Circumpolar Council — IQ Framework",
+   "Inuit Circumpolar Council"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "scar.org",
+  "url": "https://www.scar.org/",
+  "citations": 2,
+  "countries": [
+   "ATA"
+  ],
+  "names": [
+   "Scientific Committee on Antarctic Research",
+   "SCAR"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "icecube.wisc.edu",
+  "url": "https://icecube.wisc.edu/",
+  "citations": 2,
+  "countries": [
+   "ATA"
+  ],
+  "names": [
+   "IceCube Neutrino Observatory",
+   "IceCube Collaboration / NSF"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "pole.uchicago.edu",
+  "url": "https://pole.uchicago.edu/",
+  "citations": 2,
+  "countries": [
+   "ATA"
+  ],
+  "names": [
+   "South Pole Telescope",
+   "SPT Collaboration / University of Chicago"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "ssgi.gov.et",
+  "url": "https://www.ssgi.gov.et/",
+  "citations": 1,
+  "countries": [
+   "ETH"
+  ],
+  "names": [],
+  "status": null,
+  "verdict": "inconclusive_blocked"
+ },
+ {
+  "host": "costech.or.tz",
+  "url": "https://www.costech.or.tz/",
+  "citations": 1,
+  "countries": [
+   "TZA"
+  ],
+  "names": [],
+  "status": 200,
+  "verdict": "resolves_but_owner_not_named"
+ },
+ {
+  "host": "mosti.go.ug",
+  "url": "https://www.mosti.go.ug/",
+  "citations": 1,
+  "countries": [
+   "UGA"
+  ],
+  "names": [],
+  "status": 200,
+  "verdict": "resolves_but_owner_not_named"
+ },
+ {
+  "host": "presidence.dj",
+  "url": "https://www.presidence.dj/",
+  "citations": 1,
+  "countries": [
+   "DJI"
+  ],
+  "names": [],
+  "status": 200,
+  "verdict": "resolves_but_owner_not_named"
+ },
+ {
+  "host": "mhesr.gov.sd",
+  "url": "https://www.mhesr.gov.sd/",
+  "citations": 1,
+  "countries": [
+   "SDN"
+  ],
+  "names": [],
+  "status": null,
+  "verdict": "inconclusive_blocked"
+ },
+ {
+  "host": "mctes.gov.mz",
+  "url": "https://www.mctes.gov.mz/",
+  "citations": 1,
+  "countries": [
+   "MOZ"
+  ],
+  "names": [],
+  "status": null,
+  "verdict": "inconclusive_blocked"
+ },
+ {
+  "host": "mosttvt.gov.zm",
+  "url": "https://www.mosttvt.gov.zm/",
+  "citations": 1,
+  "countries": [
+   "ZMB"
+  ],
+  "names": [],
+  "status": null,
+  "verdict": "inconclusive_blocked"
+ },
+ {
+  "host": "mesupres.gov.mg",
+  "url": "https://www.mesupres.gov.mg/",
+  "citations": 1,
+  "countries": [
+   "MDG"
+  ],
+  "names": [],
+  "status": 200,
+  "verdict": "resolves_but_owner_not_named"
+ },
+ {
+  "host": "ncst.mw",
+  "url": "https://www.ncst.mw/",
+  "citations": 1,
+  "countries": [
+   "MWI"
+  ],
+  "names": [],
+  "status": 200,
+  "verdict": "resolves_but_owner_not_named"
+ },
+ {
+  "host": "minresi.gov.cm",
+  "url": "https://www.minresi.gov.cm/",
+  "citations": 1,
+  "countries": [
+   "CMR"
+  ],
+  "names": [],
+  "status": 200,
+  "verdict": "resolves_but_owner_not_named"
+ },
+ {
+  "host": "plan.gouv.cg",
+  "url": "https://www.plan.gouv.cg/",
+  "citations": 1,
+  "countries": [
+   "COG"
+  ],
+  "names": [],
+  "status": null,
+  "verdict": "inconclusive_blocked"
+ },
+ {
+  "host": "numerique.cd",
+  "url": "https://www.numerique.cd/",
+  "citations": 1,
+  "countries": [
+   "COD"
+  ],
+  "names": [],
+  "status": null,
+  "verdict": "inconclusive_blocked"
+ },
+ {
+  "host": "aget.ga",
+  "url": "https://aget.ga/",
+  "citations": 1,
+  "countries": [
+   "GAB"
+  ],
+  "names": [],
+  "status": null,
+  "verdict": "inconclusive_blocked"
+ },
+ {
+  "host": "gouv.bj",
+  "url": "https://www.gouv.bj/",
+  "citations": 1,
+  "countries": [
+   "BEN"
+  ],
+  "names": [],
+  "status": 200,
+  "verdict": "resolves_but_owner_not_named"
+ },
+ {
+  "host": "mdenp.gov.bf",
+  "url": "https://www.mdenp.gov.bf/",
+  "citations": 1,
+  "countries": [
+   "BFA"
+  ],
+  "names": [],
+  "status": 200,
+  "verdict": "resolves_but_owner_not_named"
+ },
+ {
+  "host": "enseignement.gouv.ci",
+  "url": "https://www.enseignement.gouv.ci/",
+  "citations": 1,
+  "countries": [
+   "CIV"
+  ],
+  "names": [],
+  "status": 200,
+  "verdict": "resolves_but_owner_not_named"
+ },
+ {
+  "host": "numerique.gouv.sn",
+  "url": "https://www.numerique.gouv.sn/",
+  "citations": 1,
+  "countries": [
+   "SEN"
+  ],
+  "names": [],
+  "status": 200,
+  "verdict": "resolves_but_owner_not_named"
+ },
+ {
+  "host": "ggpen.gov.ao",
+  "url": "https://www.ggpen.gov.ao/",
+  "citations": 1,
+  "countries": [
+   "AGO"
+  ],
+  "names": [],
+  "status": 200,
+  "verdict": "resolves_but_owner_not_named"
+ },
+ {
+  "host": "tasa.org.tw",
+  "url": "https://www.tasa.org.tw/",
+  "citations": 1,
+  "countries": [
+   "TWN"
+  ],
+  "names": [
+   "Taiwan Space Agency"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "most.gov.la",
+  "url": "https://www.most.gov.la/",
+  "citations": 1,
+  "countries": [
+   "LAO"
+  ],
+  "names": [],
+  "status": null,
+  "verdict": "inconclusive_blocked"
+ },
+ {
+  "host": "msro.mv",
+  "url": "https://msro.mv/",
+  "citations": 1,
+  "countries": [
+   "MDV"
+  ],
+  "names": [],
+  "status": 200,
+  "verdict": "resolves_but_owner_not_named"
+ },
+ {
+  "host": "bmimi.gv.at",
+  "url": "https://www.bmimi.gv.at/",
+  "citations": 1,
+  "countries": [
+   "AUT"
+  ],
+  "names": [
+   "Bundesministerium für Innovation, Mobilität und Infrastruktu"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "icelandspaceagency.is",
+  "url": "https://www.icelandspaceagency.is/",
+  "citations": 1,
+  "countries": [
+   "ISL"
+  ],
+  "names": [
+   "Iceland Space Agency"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "economy.gov.mk",
+  "url": "https://www.economy.gov.mk/",
+  "citations": 1,
+  "countries": [
+   "MKD"
+  ],
+  "names": [],
+  "status": null,
+  "verdict": "inconclusive_blocked"
+ },
+ {
+  "host": "arsh.gov.al",
+  "url": "https://arsh.gov.al/",
+  "citations": 1,
+  "countries": [
+   "ALB"
+  ],
+  "names": [],
+  "status": null,
+  "verdict": "inconclusive_blocked"
+ },
+ {
+  "host": "most.gov.iq",
+  "url": "https://www.most.gov.iq/",
+  "citations": 1,
+  "countries": [
+   "IRQ"
+  ],
+  "names": [],
+  "status": null,
+  "verdict": "inconclusive_blocked"
+ },
+ {
+  "host": "iiss.org",
+  "url": "https://www.iiss.org/",
+  "citations": 1,
+  "countries": [
+   "IRN"
+  ],
+  "names": [
+   "UNOOSA / IISS open-source assessments"
+  ],
+  "status": 200,
+  "verdict": "resolves_and_names_owner"
+ },
+ {
+  "host": "nssa.gov.bh",
+  "url": "https://www.nssa.gov.bh/",
+  "citations": 1,
+  "countries": [
+   "BHR"
+  ],
+  "names": [],
+  "status": 403,
+  "verdict": "inconclusive_blocked"
+ },
+ {
+  "host": "scpd.gov.kw",
+  "url": "https://www.scpd.gov.kw/",
+  "citations": 1,
+  "countries": [
+   "KWT"
+  ],
+  "names": [],
+  "status": null,
+  "verdict": "inconclusive_blocked"
+ }
+]

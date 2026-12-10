@@ -1,0 +1,1793 @@
+{
+ "checkedAt": "2026-08-26",
+ "controls": {
+  "mustFind": "found",
+  "mustNot": "none"
+ },
+ "note": "A capture is a repair for the citation, not a replacement source: it shows the reader the document the figure was taken from. \"blocked\" is not a finding.",
+ "counts": {
+  "found": 48,
+  "none": 90,
+  "blocked": 7
+ },
+ "results": [
+  {
+   "url": "http://www.digestyc.gob.sv/",
+   "state": "found",
+   "captures": [
+    {
+     "timestamp": "20221212083057",
+     "year": "2022",
+     "url": "https://web.archive.org/web/20221212083057/http://www.digestyc.gob.sv/"
+    },
+    {
+     "timestamp": "20221130043026",
+     "year": "2022",
+     "url": "https://web.archive.org/web/20221130043026/http://www.digestyc.gob.sv/"
+    },
+    {
+     "timestamp": "20221031152438",
+     "year": "2022",
+     "url": "https://web.archive.org/web/20221031152438/http://www.digestyc.gob.sv/"
+    },
+    {
+     "timestamp": "20220930152230",
+     "year": "2022",
+     "url": "https://web.archive.org/web/20220930152230/http://www.digestyc.gob.sv/"
+    },
+    {
+     "timestamp": "20220829161819",
+     "year": "2022",
+     "url": "https://web.archive.org/web/20220829161819/http://www.digestyc.gob.sv/"
+    }
+   ]
+  },
+  {
+   "url": "http://www.obt.inpe.br/obt/assuntos/programas/amazonia/prodes",
+   "state": "found",
+   "captures": [
+    {
+     "timestamp": "20251007084336",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20251007084336/http://www.obt.inpe.br/OBT/assuntos/programas/amazonia/prodes"
+    },
+    {
+     "timestamp": "20250929005539",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20250929005539/http://www.obt.inpe.br/OBT/assuntos/programas/amazonia/prodes"
+    },
+    {
+     "timestamp": "20250828082039",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20250828082039/http://www.obt.inpe.br/OBT/assuntos/programas/amazonia/prodes"
+    },
+    {
+     "timestamp": "20250720205754",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20250720205754/http://www.obt.inpe.br/OBT/assuntos/programas/amazonia/prodes"
+    },
+    {
+     "timestamp": "20250616095146",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20250616095146/http://www.obt.inpe.br/OBT/assuntos/programas/amazonia/prodes"
+    }
+   ]
+  },
+  {
+   "url": "http://www.sntc.org.sz/",
+   "state": "found",
+   "captures": [
+    {
+     "timestamp": "20230612083412",
+     "year": "2023",
+     "url": "https://web.archive.org/web/20230612083412/http://www.sntc.org.sz/"
+    },
+    {
+     "timestamp": "20210427215332",
+     "year": "2021",
+     "url": "https://web.archive.org/web/20210427215332/http://www.sntc.org.sz/"
+    },
+    {
+     "timestamp": "20210225053257",
+     "year": "2021",
+     "url": "https://web.archive.org/web/20210225053257/http://sntc.org.sz/"
+    },
+    {
+     "timestamp": "20210119091509",
+     "year": "2021",
+     "url": "https://web.archive.org/web/20210119091509/http://sntc.org.sz/"
+    },
+    {
+     "timestamp": "20201228150326",
+     "year": "2020",
+     "url": "https://web.archive.org/web/20201228150326/http://www.sntc.org.sz/"
+    }
+   ]
+  },
+  {
+   "url": "http://www2.rosa.ro/index.php/en/",
+   "state": "found",
+   "captures": [
+    {
+     "timestamp": "20230607065517",
+     "year": "2023",
+     "url": "https://web.archive.org/web/20230607065517/https://www.rosa.ro/index.php/en/"
+    },
+    {
+     "timestamp": "20230530143637",
+     "year": "2023",
+     "url": "https://web.archive.org/web/20230530143637/https://www.rosa.ro/index.php/en/"
+    },
+    {
+     "timestamp": "20230401200006",
+     "year": "2023",
+     "url": "https://web.archive.org/web/20230401200006/https://rosa.ro/index.php/en/"
+    },
+    {
+     "timestamp": "20230326085335",
+     "year": "2023",
+     "url": "https://web.archive.org/web/20230326085335/https://www.rosa.ro/index.php/en/"
+    },
+    {
+     "timestamp": "20230218160500",
+     "year": "2023",
+     "url": "https://web.archive.org/web/20230218160500/https://www.rosa.ro/index.php/en/"
+    }
+   ]
+  },
+  {
+   "url": "http://www2.rosa.ro/index.php/en/rosa-home",
+   "state": "found",
+   "captures": [
+    {
+     "timestamp": "20221003094828",
+     "year": "2022",
+     "url": "https://web.archive.org/web/20221003094828/https://www.rosa.ro/index.php/en/rosa-home"
+    },
+    {
+     "timestamp": "20220814134107",
+     "year": "2022",
+     "url": "https://web.archive.org/web/20220814134107/https://rosa.ro/index.php/en/rosa-home"
+    },
+    {
+     "timestamp": "20220529093656",
+     "year": "2022",
+     "url": "https://web.archive.org/web/20220529093656/https://rosa.ro/index.php/en/rosa-home"
+    },
+    {
+     "timestamp": "20220404202720",
+     "year": "2022",
+     "url": "https://web.archive.org/web/20220404202720/https://www.rosa.ro/index.php/en/rosa-home"
+    },
+    {
+     "timestamp": "20220201195103",
+     "year": "2022",
+     "url": "https://web.archive.org/web/20220201195103/https://www.rosa.ro/index.php/en/rosa-home"
+    }
+   ]
+  },
+  {
+   "url": "http://www2.rosa.ro/index.php/en/space-strategy/programul-star",
+   "state": "found",
+   "captures": [
+    {
+     "timestamp": "20221001201733",
+     "year": "2022",
+     "url": "https://web.archive.org/web/20221001201733/https://www.rosa.ro/index.php/en/space-strategy/programul-star"
+    },
+    {
+     "timestamp": "20220814131425",
+     "year": "2022",
+     "url": "https://web.archive.org/web/20220814131425/https://www.rosa.ro/index.php/en/space-strategy/programul-star"
+    },
+    {
+     "timestamp": "20220529090859",
+     "year": "2022",
+     "url": "https://web.archive.org/web/20220529090859/https://rosa.ro/index.php/en/space-strategy/programul-star"
+    },
+    {
+     "timestamp": "20220404202723",
+     "year": "2022",
+     "url": "https://web.archive.org/web/20220404202723/https://www.rosa.ro/index.php/en/space-strategy/programul-star"
+    },
+    {
+     "timestamp": "20220201195114",
+     "year": "2022",
+     "url": "https://web.archive.org/web/20220201195114/https://www.rosa.ro/index.php/en/space-strategy/programul-star"
+    }
+   ]
+  },
+  {
+   "url": "https://aget.ga/",
+   "state": "none"
+  },
+  {
+   "url": "https://arsh.gov.al/",
+   "state": "none"
+  },
+  {
+   "url": "https://au.int/en/african-space-policy",
+   "state": "none"
+  },
+  {
+   "url": "https://bleekandlloyd.ac.za/",
+   "state": "none"
+  },
+  {
+   "url": "https://comercio.gob.es/ImportacionExportacion/Regimenes/Paginas/analisis-jimddu.aspx",
+   "state": "none"
+  },
+  {
+   "url": "https://dermine.belgium.be/en/revision-royal-decree-implementation-law-space-objects",
+   "state": "blocked",
+   "why": "UND_ERR_CONNECT_TIMEOUT"
+  },
+  {
+   "url": "https://en.wal.unige.ch/",
+   "state": "none"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Hague_Code_of_Conduct_against_Ballistic_Missile_Proliferation",
+   "state": "none"
+  },
+  {
+   "url": "https://ens.dk/en/our-responsibilities/spectrum",
+   "state": "found",
+   "captures": [
+    {
+     "timestamp": "20220517105711",
+     "year": "2022",
+     "url": "https://web.archive.org/web/20220517105711/https://ens.dk/en/our-responsibilities/spectrum"
+    },
+    {
+     "timestamp": "20220319165602",
+     "year": "2022",
+     "url": "https://web.archive.org/web/20220319165602/https://ens.dk/en/our-responsibilities/spectrum"
+    },
+    {
+     "timestamp": "20211121111828",
+     "year": "2021",
+     "url": "https://web.archive.org/web/20211121111828/https://ens.dk/en/our-responsibilities/spectrum"
+    },
+    {
+     "timestamp": "20211024025954",
+     "year": "2021",
+     "url": "https://web.archive.org/web/20211024025954/https://ens.dk/en/our-responsibilities/spectrum"
+    },
+    {
+     "timestamp": "20210817073545",
+     "year": "2021",
+     "url": "https://web.archive.org/web/20210817073545/https://ens.dk/en/our-responsibilities/spectrum"
+    }
+   ]
+  },
+  {
+   "url": "https://espi.or.at/publications/yearbook",
+   "state": "none"
+  },
+  {
+   "url": "https://exportprac.com/detail.html?sub_id=0b87cc1650",
+   "state": "none"
+  },
+  {
+   "url": "https://frontpageafricaonline.com/news/liberia-lta-awards-starlink-one-year-provisional-licensing-agreement-to-provide-full-internet-service-across-liberia/",
+   "state": "found",
+   "captures": [
+    {
+     "timestamp": "20260517180715",
+     "year": "2026",
+     "url": "https://web.archive.org/web/20260517180715/https://frontpageafricaonline.com/news/liberia-lta-awards-starlink-one-year-provisional-licensing-agreement-to-provide-full-internet-service-across-liberia/"
+    },
+    {
+     "timestamp": "20250401180635",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20250401180635/https://frontpageafricaonline.com/news/liberia-lta-awards-starlink-one-year-provisional-licensing-agreement-to-provide-full-internet-service-across-liberia/"
+    },
+    {
+     "timestamp": "20250318124854",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20250318124854/https://frontpageafricaonline.com/news/liberia-lta-awards-starlink-one-year-provisional-licensing-agreement-to-provide-full-internet-service-across-liberia/"
+    },
+    {
+     "timestamp": "20241111160808",
+     "year": "2024",
+     "url": "https://web.archive.org/web/20241111160808/https://frontpageafricaonline.com/news/liberia-lta-awards-starlink-one-year-provisional-licensing-agreement-to-provide-full-internet-service-across-liberia/"
+    }
+   ]
+  },
+  {
+   "url": "https://hrvatska2030.hr/wp-content/uploads/2021/02/Nacionalna-razvojna-strategija-RH-do-2030.pdf",
+   "state": "none"
+  },
+  {
+   "url": "https://humans-in-space.jaxa.jp/en/biz-lab/news/detail/000596.html",
+   "state": "none"
+  },
+  {
+   "url": "https://iie.fing.edu.uy/investigacion/grupos/antelsat/",
+   "state": "none"
+  },
+  {
+   "url": "https://kazcosmos.gov.kz/",
+   "state": "found",
+   "captures": [
+    {
+     "timestamp": "20151218143119",
+     "year": "2015",
+     "url": "https://web.archive.org/web/20151218143119/http://kazcosmos.gov.kz:80/"
+    },
+    {
+     "timestamp": "20151109123228",
+     "year": "2015",
+     "url": "https://web.archive.org/web/20151109123228/http://kazcosmos.gov.kz:80/"
+    },
+    {
+     "timestamp": "20151009054244",
+     "year": "2015",
+     "url": "https://web.archive.org/web/20151009054244/http://kazcosmos.gov.kz:80/"
+    },
+    {
+     "timestamp": "20150908035840",
+     "year": "2015",
+     "url": "https://web.archive.org/web/20150908035840/http://kazcosmos.gov.kz:80/"
+    },
+    {
+     "timestamp": "20150609032717",
+     "year": "2015",
+     "url": "https://web.archive.org/web/20150609032717/http://kazcosmos.gov.kz:80/"
+    }
+   ]
+  },
+  {
+   "url": "https://kazcosmos.gov.kz/en",
+   "state": "found",
+   "captures": [
+    {
+     "timestamp": "20200225125043",
+     "year": "2020",
+     "url": "https://web.archive.org/web/20200225125043/http://kazcosmos.gov.kz:80/en"
+    },
+    {
+     "timestamp": "20200126072846",
+     "year": "2020",
+     "url": "https://web.archive.org/web/20200126072846/http://kazcosmos.gov.kz:80/en"
+    },
+    {
+     "timestamp": "20191227010222",
+     "year": "2019",
+     "url": "https://web.archive.org/web/20191227010222/http://kazcosmos.gov.kz:80/en"
+    },
+    {
+     "timestamp": "20191126200242",
+     "year": "2019",
+     "url": "https://web.archive.org/web/20191126200242/http://kazcosmos.gov.kz:80/en"
+    },
+    {
+     "timestamp": "20191027080622",
+     "year": "2019",
+     "url": "https://web.archive.org/web/20191027080622/http://kazcosmos.gov.kz:80/en"
+    }
+   ]
+  },
+  {
+   "url": "https://kuwaitastronomy.com/",
+   "state": "none"
+  },
+  {
+   "url": "https://lca.org.ls/public-announcement-licensing-of-the-first-satellite-internet-service-in-lesotho/",
+   "state": "found",
+   "captures": [
+    {
+     "timestamp": "20260414125150",
+     "year": "2026",
+     "url": "https://web.archive.org/web/20260414125150/https://lca.org.ls/public-announcement-licensing-of-the-first-satellite-internet-service-in-lesotho/"
+    },
+    {
+     "timestamp": "20260201012810",
+     "year": "2026",
+     "url": "https://web.archive.org/web/20260201012810/https://lca.org.ls/public-announcement-licensing-of-the-first-satellite-internet-service-in-lesotho/"
+    },
+    {
+     "timestamp": "20251111203515",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20251111203515/https://lca.org.ls/public-announcement-licensing-of-the-first-satellite-internet-service-in-lesotho/"
+    },
+    {
+     "timestamp": "20250903151541",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20250903151541/https://lca.org.ls/public-announcement-licensing-of-the-first-satellite-internet-service-in-lesotho/"
+    },
+    {
+     "timestamp": "20250718112116",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20250718112116/https://lca.org.ls/public-announcement-licensing-of-the-first-satellite-internet-service-in-lesotho/"
+    }
+   ]
+  },
+  {
+   "url": "https://magyarkozlony.hu/dokumentumok/63d6ed0a02898c7088b8a14d97a4a4dca6a1b015/megtekintes",
+   "state": "none"
+  },
+  {
+   "url": "https://mikmawmoons.com/",
+   "state": "none"
+  },
+  {
+   "url": "https://mkm.ee/majandusareng-ja-tehnoloogia/kosmosepoliitika",
+   "state": "none"
+  },
+  {
+   "url": "https://msa.gov.mm/en/",
+   "state": "none"
+  },
+  {
+   "url": "https://mtcr.info/guidelines-for-sensitive-missile-relevant-transfers/",
+   "state": "found",
+   "captures": [
+    {
+     "timestamp": "20230921222831",
+     "year": "2023",
+     "url": "https://web.archive.org/web/20230921222831/https://mtcr.info/guidelines-for-sensitive-missile-relevant-transfers/"
+    },
+    {
+     "timestamp": "20230322235911",
+     "year": "2023",
+     "url": "https://web.archive.org/web/20230322235911/https://mtcr.info/guidelines-for-sensitive-missile-relevant-transfers/"
+    },
+    {
+     "timestamp": "20230207044417",
+     "year": "2023",
+     "url": "https://web.archive.org/web/20230207044417/https://mtcr.info/guidelines-for-sensitive-missile-relevant-transfers/"
+    },
+    {
+     "timestamp": "20221101034928",
+     "year": "2022",
+     "url": "https://web.archive.org/web/20221101034928/https://mtcr.info/guidelines-for-sensitive-missile-relevant-transfers/"
+    },
+    {
+     "timestamp": "20221004031603",
+     "year": "2022",
+     "url": "https://web.archive.org/web/20221004031603/https://mtcr.info/guidelines-for-sensitive-missile-relevant-transfers/"
+    }
+   ]
+  },
+  {
+   "url": "https://nasrda.gov.ng/national-space-policy/",
+   "state": "none"
+  },
+  {
+   "url": "https://nca.gov.so/national-communications-authority-grants-starlink-official-license-to-operate-in-somalia/",
+   "state": "found",
+   "captures": [
+    {
+     "timestamp": "20260526191622",
+     "year": "2026",
+     "url": "https://web.archive.org/web/20260526191622/https://nca.gov.so/national-communications-authority-grants-starlink-official-license-to-operate-in-somalia/"
+    },
+    {
+     "timestamp": "20250815115055",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20250815115055/https://nca.gov.so/national-communications-authority-grants-starlink-official-license-to-operate-in-somalia/"
+    },
+    {
+     "timestamp": "20250507133529",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20250507133529/https://nca.gov.so/national-communications-authority-grants-starlink-official-license-to-operate-in-somalia/"
+    },
+    {
+     "timestamp": "20250430125121",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20250430125121/https://nca.gov.so/national-communications-authority-grants-starlink-official-license-to-operate-in-somalia/"
+    }
+   ]
+  },
+  {
+   "url": "https://orbitaltoday.com/2025/04/09/hungary-opens-space-manufacturing-centre-with-global-collaboration-in-focus/",
+   "state": "found",
+   "captures": [
+    {
+     "timestamp": "20250429122100",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20250429122100/https://orbitaltoday.com/2025/04/09/hungary-opens-space-manufacturing-centre-with-global-collaboration-in-focus/"
+    }
+   ]
+  },
+  {
+   "url": "https://polsa.gov.pl/en/",
+   "state": "found",
+   "captures": [
+    {
+     "timestamp": "20251119074119",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20251119074119/https://polsa.gov.pl/en/"
+    },
+    {
+     "timestamp": "20251031200532",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20251031200532/https://polsa.gov.pl/en/"
+    },
+    {
+     "timestamp": "20250930194340",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20250930194340/https://polsa.gov.pl/en/"
+    },
+    {
+     "timestamp": "20250831194401",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20250831194401/https://polsa.gov.pl/en/"
+    },
+    {
+     "timestamp": "20250731212556",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20250731212556/https://polsa.gov.pl/en/"
+    }
+   ]
+  },
+  {
+   "url": "https://public.spectrum.center/public/sms-award-by-moc-israel/",
+   "state": "found",
+   "captures": [
+    {
+     "timestamp": "20230201063520",
+     "year": "2023",
+     "url": "https://web.archive.org/web/20230201063520/https://public.spectrum.center/public/sms-award-by-moc-israel/"
+    },
+    {
+     "timestamp": "20220811151721",
+     "year": "2022",
+     "url": "https://web.archive.org/web/20220811151721/https://public.spectrum.center/public/sms-award-by-moc-israel/"
+    },
+    {
+     "timestamp": "20200809000441",
+     "year": "2020",
+     "url": "https://web.archive.org/web/20200809000441/https://public.spectrum.center/public/sms-award-by-moc-israel/"
+    },
+    {
+     "timestamp": "20191208214116",
+     "year": "2019",
+     "url": "https://web.archive.org/web/20191208214116/https://public.spectrum.center/public/sms-award-by-moc-israel/"
+    }
+   ]
+  },
+  {
+   "url": "https://rjgc.gov.jo/en",
+   "state": "found",
+   "captures": [
+    {
+     "timestamp": "20260616000100",
+     "year": "2026",
+     "url": "https://web.archive.org/web/20260616000100/https://rjgc.gov.jo/en"
+    },
+    {
+     "timestamp": "20260515182833",
+     "year": "2026",
+     "url": "https://web.archive.org/web/20260515182833/https://rjgc.gov.jo/en"
+    },
+    {
+     "timestamp": "20260216023546",
+     "year": "2026",
+     "url": "https://web.archive.org/web/20260216023546/https://rjgc.gov.jo/en"
+    },
+    {
+     "timestamp": "20251210043846",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20251210043846/https://rjgc.gov.jo/en"
+    },
+    {
+     "timestamp": "20250718122716",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20250718122716/https://rjgc.gov.jo/en"
+    }
+   ]
+  },
+  {
+   "url": "https://rwandalii.org/akn/rw/act/law/2021/7/eng@2021-02-05",
+   "state": "none"
+  },
+  {
+   "url": "https://sbdu.entreprises.gouv.fr/en/sbdu/our-export-control-mission",
+   "state": "found",
+   "captures": [
+    {
+     "timestamp": "20230128030910",
+     "year": "2023",
+     "url": "https://web.archive.org/web/20230128030910/https://sbdu.entreprises.gouv.fr/en/sbdu/our-export-control-mission"
+    },
+    {
+     "timestamp": "20221129145942",
+     "year": "2022",
+     "url": "https://web.archive.org/web/20221129145942/https://sbdu.entreprises.gouv.fr/en/sbdu/our-export-control-mission"
+    },
+    {
+     "timestamp": "20220816195227",
+     "year": "2022",
+     "url": "https://web.archive.org/web/20220816195227/https://sbdu.entreprises.gouv.fr/en/sbdu/our-export-control-mission"
+    },
+    {
+     "timestamp": "20220630134434",
+     "year": "2022",
+     "url": "https://web.archive.org/web/20220630134434/https://sbdu.entreprises.gouv.fr/en/sbdu/our-export-control-mission"
+    },
+    {
+     "timestamp": "20220518041527",
+     "year": "2022",
+     "url": "https://web.archive.org/web/20220518041527/https://sbdu.entreprises.gouv.fr/en/sbdu/our-export-control-mission"
+    }
+   ]
+  },
+  {
+   "url": "https://sbdu.entreprises.gouv.fr/en/types-licence/do-i-need-licence",
+   "state": "found",
+   "captures": [
+    {
+     "timestamp": "20220405191159",
+     "year": "2022",
+     "url": "https://web.archive.org/web/20220405191159/https://sbdu.entreprises.gouv.fr/en/types-licence/do-i-need-licence"
+    },
+    {
+     "timestamp": "20220319182852",
+     "year": "2022",
+     "url": "https://web.archive.org/web/20220319182852/https://sbdu.entreprises.gouv.fr/en/types-licence/do-i-need-licence"
+    },
+    {
+     "timestamp": "20211208131153",
+     "year": "2021",
+     "url": "https://web.archive.org/web/20211208131153/https://sbdu.entreprises.gouv.fr/en/types-licence/do-i-need-licence"
+    },
+    {
+     "timestamp": "20211026045429",
+     "year": "2021",
+     "url": "https://web.archive.org/web/20211026045429/https://sbdu.entreprises.gouv.fr/en/types-licence/do-i-need-licence"
+    },
+    {
+     "timestamp": "20210805175101",
+     "year": "2021",
+     "url": "https://web.archive.org/web/20210805175101/https://sbdu.entreprises.gouv.fr/en/types-licence/do-i-need-licence"
+    }
+   ]
+  },
+  {
+   "url": "https://space-agency.public.lu/en/agency/legal-framework",
+   "state": "none"
+  },
+  {
+   "url": "https://spaceinafrica.com/2026/01/26/russia-burkina-faso-discuss-launch-of-russia-burkina-faso-discuss-launch-of-sahel-communications-satellite/",
+   "state": "none"
+  },
+  {
+   "url": "https://ssbc.sd/",
+   "state": "none"
+  },
+  {
+   "url": "https://sscspace.com/esrange-space-center/",
+   "state": "none"
+  },
+  {
+   "url": "https://tdra.gov.ae/en/About/tdra-sectors/telecommunication/spectrum-management-affairs-department/satellite-telecommunications",
+   "state": "found",
+   "captures": [
+    {
+     "timestamp": "20250830021812",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20250830021812/https://tdra.gov.ae/en/About/tdra-sectors/telecommunication/spectrum-management-affairs-department/satellite-telecommunications"
+    }
+   ]
+  },
+  {
+   "url": "https://tem.fi/en/space-activities",
+   "state": "none"
+  },
+  {
+   "url": "https://tracxn.com/d/explore/space-tech-startups-in-japan/",
+   "state": "none"
+  },
+  {
+   "url": "https://tracxn.com/d/explore/space-tech-startups-in-southern-africa/__BESj4d9x4zszA5qiSdkfb2M9Lb9gLhS22i7LIvzLIWE/companies",
+   "state": "none"
+  },
+  {
+   "url": "https://tv.tj/",
+   "state": "none"
+  },
+  {
+   "url": "https://u.ae/en/information-and-services/business/doing-business-on-the-mainland/full-foreign-ownership-of-commercial-companies",
+   "state": "found",
+   "captures": [
+    {
+     "timestamp": "20260513040532",
+     "year": "2026",
+     "url": "https://web.archive.org/web/20260513040532/https://u.ae/en/information-and-services/business/doing-business-on-the-mainland/full-foreign-ownership-of-commercial-companies"
+    },
+    {
+     "timestamp": "20260305121013",
+     "year": "2026",
+     "url": "https://web.archive.org/web/20260305121013/https://u.ae/en/information-and-services/business/doing-business-on-the-mainland/full-foreign-ownership-of-commercial-companies"
+    },
+    {
+     "timestamp": "20260213004007",
+     "year": "2026",
+     "url": "https://web.archive.org/web/20260213004007/https://u.ae/en/information-and-services/business/doing-business-on-the-mainland/full-foreign-ownership-of-commercial-companies?"
+    },
+    {
+     "timestamp": "20260117164820",
+     "year": "2026",
+     "url": "https://web.archive.org/web/20260117164820/https://u.ae/en/information-and-services/business/doing-business-on-the-mainland/full-foreign-ownership-of-commercial-companies"
+    },
+    {
+     "timestamp": "20251117230659",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20251117230659/https://u.ae/en/information-and-services/business/doing-business-on-the-mainland/full-foreign-ownership-of-commercial-companies"
+    }
+   ]
+  },
+  {
+   "url": "https://www.abe.bo/tksat-1/",
+   "state": "none"
+  },
+  {
+   "url": "https://www.agenciaespacial.es/",
+   "state": "none"
+  },
+  {
+   "url": "https://www.asc-csa.gc.ca/eng/about/bio-lisa-campbell.asp",
+   "state": "found",
+   "captures": [
+    {
+     "timestamp": "20260306085953",
+     "year": "2026",
+     "url": "https://web.archive.org/web/20260306085953/https://www.asc-csa.gc.ca/eng/about/bio-lisa-campbell.asp"
+    },
+    {
+     "timestamp": "20251017182326",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20251017182326/https://www.asc-csa.gc.ca/eng/about/bio-lisa-campbell.asp"
+    },
+    {
+     "timestamp": "20250913020750",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20250913020750/https://www.asc-csa.gc.ca/eng/about/bio-lisa-campbell.asp"
+    },
+    {
+     "timestamp": "20250814172937",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20250814172937/https://www.asc-csa.gc.ca/eng/about/bio-lisa-campbell.asp"
+    },
+    {
+     "timestamp": "20250731070432",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20250731070432/https://www.asc-csa.gc.ca/eng/about/bio-lisa-campbell.asp"
+    }
+   ]
+  },
+  {
+   "url": "https://www.asi.it/en/the-agency/headquarters/the-president-2/",
+   "state": "found",
+   "captures": [
+    {
+     "timestamp": "20260613144542",
+     "year": "2026",
+     "url": "https://web.archive.org/web/20260613144542/https://www.asi.it/en/the-agency/headquarters/the-president-2/"
+    },
+    {
+     "timestamp": "20260310035638",
+     "year": "2026",
+     "url": "https://web.archive.org/web/20260310035638/https://www.asi.it/en/the-agency/headquarters/the-president-2/"
+    },
+    {
+     "timestamp": "20251206100747",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20251206100747/https://www.asi.it/en/the-agency/headquarters/the-president-2/"
+    },
+    {
+     "timestamp": "20250812130335",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20250812130335/https://www.asi.it/en/the-agency/headquarters/the-president-2/"
+    },
+    {
+     "timestamp": "20250427104337",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20250427104337/https://www.asi.it/en/the-agency/headquarters/the-president-2/"
+    }
+   ]
+  },
+  {
+   "url": "https://www.axiomspace.com/missions/ax-1",
+   "state": "none"
+  },
+  {
+   "url": "https://www.axiomspace.com/missions/ax-2",
+   "state": "none"
+  },
+  {
+   "url": "https://www.bahrainmedia.bh/",
+   "state": "blocked",
+   "why": "TimeoutError"
+  },
+  {
+   "url": "https://www.businessfinland.fi/en/whats-new/news/press-releases/2025/business-finland-grants-funding-to-iceye",
+   "state": "blocked",
+   "why": "TimeoutError"
+  },
+  {
+   "url": "https://www.cenacarta.gov.mz/",
+   "state": "none"
+  },
+  {
+   "url": "https://www.cosmic.ucar.edu/what-is-cosmic-2/",
+   "state": "none"
+  },
+  {
+   "url": "https://www.csm.mc/",
+   "state": "none"
+  },
+  {
+   "url": "https://www.czechspace.cz/en",
+   "state": "found",
+   "captures": [
+    {
+     "timestamp": "20240618183858",
+     "year": "2024",
+     "url": "https://web.archive.org/web/20240618183858/https://www.czechspace.cz/en"
+    },
+    {
+     "timestamp": "20240523131655",
+     "year": "2024",
+     "url": "https://web.archive.org/web/20240523131655/https://www.czechspace.cz/en/"
+    },
+    {
+     "timestamp": "20240305140537",
+     "year": "2024",
+     "url": "https://web.archive.org/web/20240305140537/https://www.czechspace.cz/en"
+    },
+    {
+     "timestamp": "20231211033918",
+     "year": "2023",
+     "url": "https://web.archive.org/web/20231211033918/https://www.czechspace.cz/en/"
+    },
+    {
+     "timestamp": "20231006111953",
+     "year": "2023",
+     "url": "https://web.archive.org/web/20231006111953/https://www.czechspace.cz/en/"
+    }
+   ]
+  },
+  {
+   "url": "https://www.dec.gov.cy/dec/dec.nsf/index_en/index_en?openform",
+   "state": "none"
+  },
+  {
+   "url": "https://www.ecuadorencifras.gob.pe/",
+   "state": "none"
+  },
+  {
+   "url": "https://www.em.gov.lv/sites/em/files/media_file/the-space-strategy-of-latvia-2021-2027.pdf",
+   "state": "found",
+   "captures": [
+    {
+     "timestamp": "20260206091136",
+     "year": "2026",
+     "url": "https://web.archive.org/web/20260206091136/https://www.em.gov.lv/sites/em/files/media_file/the-space-strategy-of-latvia-2021-2027.pdf"
+    },
+    {
+     "timestamp": "20241208063517",
+     "year": "2024",
+     "url": "https://web.archive.org/web/20241208063517/https://www.em.gov.lv/sites/em/files/media_file/the-space-strategy-of-latvia-2021-2027.pdf"
+    },
+    {
+     "timestamp": "20241107152535",
+     "year": "2024",
+     "url": "https://web.archive.org/web/20241107152535/https://www.em.gov.lv/sites/em/files/media_file/the-space-strategy-of-latvia-2021-2027.pdf"
+    },
+    {
+     "timestamp": "20231205161623",
+     "year": "2023",
+     "url": "https://web.archive.org/web/20231205161623/https://www.em.gov.lv/sites/em/files/media_file/the-space-strategy-of-latvia-2021-2027.pdf"
+    },
+    {
+     "timestamp": "20221209062045",
+     "year": "2022",
+     "url": "https://web.archive.org/web/20221209062045/https://www.em.gov.lv/sites/em/files/media_file/the-space-strategy-of-latvia-2021-2027.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://www.enterprise-ireland.com/en/research-innovation/space/",
+   "state": "none"
+  },
+  {
+   "url": "https://www.epfl.ch/research/domains/space-center/",
+   "state": "none"
+  },
+  {
+   "url": "https://www.esa.int/Newsroom/Press_Releases/Ariane_5_flight_501_failure_report",
+   "state": "none"
+  },
+  {
+   "url": "https://www.esa.int/Newsroom/Press_Releases/Public_support_for_space",
+   "state": "none"
+  },
+  {
+   "url": "https://www.esa.int/Science_Exploration/Space_Science/Ulysses",
+   "state": "none"
+  },
+  {
+   "url": "https://www.eso.org/public/about-eso/esoinchile/",
+   "state": "none"
+  },
+  {
+   "url": "https://www.faa.gov/space/launches_reentries",
+   "state": "none"
+  },
+  {
+   "url": "https://www.finlex.fi/en/laki/kaannokset/2018/en20180063",
+   "state": "found",
+   "captures": [
+    {
+     "timestamp": "20180310055744",
+     "year": "2018",
+     "url": "https://web.archive.org/web/20180310055744/http://www.finlex.fi:80/en/laki/kaannokset/2018/en20180063"
+    }
+   ]
+  },
+  {
+   "url": "https://www.gbcghana.com/",
+   "state": "found",
+   "captures": [
+    {
+     "timestamp": "20260821161640",
+     "year": "2026",
+     "url": "https://web.archive.org/web/20260821161640/https://www.gbcghana.com/"
+    },
+    {
+     "timestamp": "20260718224504",
+     "year": "2026",
+     "url": "https://web.archive.org/web/20260718224504/https://www.gbcghana.com/"
+    },
+    {
+     "timestamp": "20260207005711",
+     "year": "2026",
+     "url": "https://web.archive.org/web/20260207005711/https://gbcghana.com/"
+    },
+    {
+     "timestamp": "20251213215657",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20251213215657/https://gbcghana.com/"
+    },
+    {
+     "timestamp": "20251113225158",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20251113225158/https://www.gbcghana.com/"
+    }
+   ]
+  },
+  {
+   "url": "https://www.gibraltarastro.com/",
+   "state": "none"
+  },
+  {
+   "url": "https://www.gov.bw/ministries/ministry-communications-knowledge-and-technology",
+   "state": "found",
+   "captures": [
+    {
+     "timestamp": "20260225045721",
+     "year": "2026",
+     "url": "https://web.archive.org/web/20260225045721/https://gov.bw/ministries/ministry-communications-knowledge-and-technology"
+    },
+    {
+     "timestamp": "20260131183842",
+     "year": "2026",
+     "url": "https://web.archive.org/web/20260131183842/https://gov.bw/ministries/ministry-communications-knowledge-and-technology"
+    },
+    {
+     "timestamp": "20251231184352",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20251231184352/https://gov.bw/ministries/ministry-communications-knowledge-and-technology"
+    },
+    {
+     "timestamp": "20251130110329",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20251130110329/https://gov.bw/ministries/ministry-communications-knowledge-and-technology"
+    },
+    {
+     "timestamp": "20251031185143",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20251031185143/https://gov.bw/ministries/ministry-communications-knowledge-and-technology"
+    }
+   ]
+  },
+  {
+   "url": "https://www.government.nl/topics/export-controls-of-strategic-goods/question-and-answer/how-can-i-obtain-an-export-licence-for-strategic-goods-or-dual-use-goods",
+   "state": "found",
+   "captures": [
+    {
+     "timestamp": "20260313175717",
+     "year": "2026",
+     "url": "https://web.archive.org/web/20260313175717/https://www.government.nl/topics/export-controls-of-strategic-goods/question-and-answer/how-can-i-obtain-an-export-licence-for-strategic-goods-or-dual-use-goods"
+    },
+    {
+     "timestamp": "20251110081821",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20251110081821/https://www.government.nl/topics/export-controls-of-strategic-goods/question-and-answer/how-can-i-obtain-an-export-licence-for-strategic-goods-or-dual-use-goods"
+    },
+    {
+     "timestamp": "20250806030936",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20250806030936/https://www.government.nl/topics/export-controls-of-strategic-goods/question-and-answer/how-can-i-obtain-an-export-licence-for-strategic-goods-or-dual-use-goods"
+    },
+    {
+     "timestamp": "20250620083045",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20250620083045/https://www.government.nl/topics/export-controls-of-strategic-goods/question-and-answer/how-can-i-obtain-an-export-licence-for-strategic-goods-or-dual-use-goods"
+    },
+    {
+     "timestamp": "20250404194751",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20250404194751/https://www.government.nl/topics/export-controls-of-strategic-goods/question-and-answer/how-can-i-obtain-an-export-licence-for-strategic-goods-or-dual-use-goods"
+    }
+   ]
+  },
+  {
+   "url": "https://www.hasil.gov.my/en/international/double-taxation-avoidance-agreement-dtadtaa/",
+   "state": "found",
+   "captures": [
+    {
+     "timestamp": "20260611035510",
+     "year": "2026",
+     "url": "https://web.archive.org/web/20260611035510/https://www.hasil.gov.my/en/international/double-taxation-avoidance-agreement-dtadtaa/"
+    },
+    {
+     "timestamp": "20260506010759",
+     "year": "2026",
+     "url": "https://web.archive.org/web/20260506010759/https://www.hasil.gov.my/en/international/double-taxation-avoidance-agreement-dtadtaa/"
+    },
+    {
+     "timestamp": "20260324091857",
+     "year": "2026",
+     "url": "https://web.archive.org/web/20260324091857/https://www.hasil.gov.my/en/international/double-taxation-avoidance-agreement-dtadtaa/"
+    },
+    {
+     "timestamp": "20250811163323",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20250811163323/https://www.hasil.gov.my/en/international/double-taxation-avoidance-agreement-dtadtaa/"
+    },
+    {
+     "timestamp": "20250417060205",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20250417060205/https://www.hasil.gov.my/en/international/double-taxation-avoidance-agreement-dtadtaa/"
+    }
+   ]
+  },
+  {
+   "url": "https://www.hcoc.at/subscribing-states.html",
+   "state": "none"
+  },
+  {
+   "url": "https://www.iau.org/public/themes/naming_stars/",
+   "state": "found",
+   "captures": [
+    {
+     "timestamp": "20250310063743",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20250310063743/https://www.iau.org/public/themes/naming_stars/"
+    },
+    {
+     "timestamp": "20250224033814",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20250224033814/https://www.iau.org/public/themes/naming_stars/"
+    },
+    {
+     "timestamp": "20250124211635",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20250124211635/https://www.iau.org/public/themes/naming_stars/"
+    },
+    {
+     "timestamp": "20241227130426",
+     "year": "2024",
+     "url": "https://web.archive.org/web/20241227130426/https://iau.org/public/themes/naming_stars/"
+    },
+    {
+     "timestamp": "20241129182440",
+     "year": "2024",
+     "url": "https://web.archive.org/web/20241129182440/https://www.iau.org/public/themes/naming_stars/"
+    }
+   ]
+  },
+  {
+   "url": "https://www.inta.es/INTA/es/instalaciones/cedea/",
+   "state": "none"
+  },
+  {
+   "url": "https://www.isro.gov.in/Aryabhata.html",
+   "state": "none"
+  },
+  {
+   "url": "https://www.isro.gov.in/Chandrayaan_3.html",
+   "state": "none"
+  },
+  {
+   "url": "https://www.isro.gov.in/INSAT_3DS.html",
+   "state": "none"
+  },
+  {
+   "url": "https://www.isro.gov.in/Mars_Orbiter_Mission_Spacecraft.html",
+   "state": "none"
+  },
+  {
+   "url": "https://www.isro.gov.in/PSLV-C37.html",
+   "state": "none"
+  },
+  {
+   "url": "https://www.isro.gov.in/Rohini_Satellite.html",
+   "state": "none"
+  },
+  {
+   "url": "https://www.jsa.jo/",
+   "state": "found",
+   "captures": [
+    {
+     "timestamp": "20250114102911",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20250114102911/https://jsa.jo/"
+    },
+    {
+     "timestamp": "20240808215822",
+     "year": "2024",
+     "url": "https://web.archive.org/web/20240808215822/https://jsa.jo/"
+    },
+    {
+     "timestamp": "20240518025324",
+     "year": "2024",
+     "url": "https://web.archive.org/web/20240518025324/http://jsa.jo/"
+    }
+   ]
+  },
+  {
+   "url": "https://www.kmu.gov.ua/npas/pro-shvalennya-koncepciyi-zagalnoderzhavnoyi-cilovoyi-naukovo-tehnichnoyi-kosmichnoyi-programi-ukrayini-na-20212025-i101220-1245",
+   "state": "none"
+  },
+  {
+   "url": "https://www.malaysia.gov.my/portal/content/30922",
+   "state": "blocked",
+   "why": "UND_ERR_CONNECT_TIMEOUT"
+  },
+  {
+   "url": "https://www.mbrsc.ae/en/UAE-Astronaut-Programme",
+   "state": "none"
+  },
+  {
+   "url": "https://www.mbrsc.ae/en/programme/emm",
+   "state": "none"
+  },
+  {
+   "url": "https://www.mcit.gov.ir/",
+   "state": "none"
+  },
+  {
+   "url": "https://www.medios.gob.ec/",
+   "state": "none"
+  },
+  {
+   "url": "https://www.mhesr.gov.sd/",
+   "state": "none"
+  },
+  {
+   "url": "https://www.mi.government.bg/en/themes/national-innovation-strategy-for-smart-specialization/",
+   "state": "none"
+  },
+  {
+   "url": "https://www.moa.gov.cy/moa/gsd/",
+   "state": "none"
+  },
+  {
+   "url": "https://www.most.gov.la/",
+   "state": "blocked",
+   "why": "ECONNRESET"
+  },
+  {
+   "url": "https://www.mosttvt.gov.zm/",
+   "state": "none"
+  },
+  {
+   "url": "https://www.mpn.gov.rs/wp-content/uploads/2021/03/Strategija-naucnog-i-tehnoloskog-razvoja-2021-2025.pdf",
+   "state": "none"
+  },
+  {
+   "url": "https://www.mptc.gov.la/",
+   "state": "none"
+  },
+  {
+   "url": "https://www.muzejnm.mk/",
+   "state": "none"
+  },
+  {
+   "url": "https://www.nasa.gov/centers-and-facilities/ames/pioneer-10/",
+   "state": "blocked",
+   "why": "ECONNRESET"
+  },
+  {
+   "url": "https://www.nasa.gov/history/apollo-soyuz-test-project/",
+   "state": "none"
+  },
+  {
+   "url": "https://www.nasa.gov/history/challenger-sts-51l-accident/",
+   "state": "none"
+  },
+  {
+   "url": "https://www.nasa.gov/history/columbia-sts-107-accident/",
+   "state": "none"
+  },
+  {
+   "url": "https://www.nasa.gov/history/the-apollo-1-tragedy/",
+   "state": "none"
+  },
+  {
+   "url": "https://www.nasa.gov/mission/cygnus-orb-3/",
+   "state": "none"
+  },
+  {
+   "url": "https://www.nasa.gov/mission/freedom-7/",
+   "state": "none"
+  },
+  {
+   "url": "https://www.nasa.gov/mission/lucy/",
+   "state": "none"
+  },
+  {
+   "url": "https://www.nasa.gov/mission/nasa-spacex-crew-7/",
+   "state": "none"
+  },
+  {
+   "url": "https://www.nasa.gov/mission/nasa-spacex-demo-2/",
+   "state": "none"
+  },
+  {
+   "url": "https://www.nasa.gov/mission/spacex-crs-29/",
+   "state": "none"
+  },
+  {
+   "url": "https://www.nasa.gov/mission/viking-1/",
+   "state": "blocked",
+   "why": "UND_ERR_CONNECT_TIMEOUT"
+  },
+  {
+   "url": "https://www.nasa.gov/mission_pages/station/structure/elements/zarya",
+   "state": "none"
+  },
+  {
+   "url": "https://www.nasa.gov/mission_pages/station/structure/launch/COTS_Demo_2.html",
+   "state": "none"
+  },
+  {
+   "url": "https://www.nasa.gov/servir/",
+   "state": "found",
+   "captures": [
+    {
+     "timestamp": "20250122015704",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20250122015704/https://www.nasa.gov/servir/"
+    },
+    {
+     "timestamp": "20241219231324",
+     "year": "2024",
+     "url": "https://web.archive.org/web/20241219231324/https://www.nasa.gov/servir/"
+    },
+    {
+     "timestamp": "20241009171600",
+     "year": "2024",
+     "url": "https://web.archive.org/web/20241009171600/https://www.nasa.gov/servir/"
+    },
+    {
+     "timestamp": "20240930055908",
+     "year": "2024",
+     "url": "https://web.archive.org/web/20240930055908/https://www.nasa.gov/servir/"
+    },
+    {
+     "timestamp": "20240729164153",
+     "year": "2024",
+     "url": "https://web.archive.org/web/20240729164153/https://www.nasa.gov/servir/"
+    }
+   ]
+  },
+  {
+   "url": "https://www.nesdis.noaa.gov/about/our-history/tiros",
+   "state": "none"
+  },
+  {
+   "url": "https://www.omanas.org/",
+   "state": "none"
+  },
+  {
+   "url": "https://www.omantv.om/",
+   "state": "none"
+  },
+  {
+   "url": "https://www.ortc.td/",
+   "state": "none"
+  },
+  {
+   "url": "https://www.pewresearch.org/short-reads/2023/07/10/nasa-at-65/",
+   "state": "none"
+  },
+  {
+   "url": "https://www.pitchdrive.com/academy/top-20-venture-capital-firms-in-portugal-for-startups-in-2025",
+   "state": "found",
+   "captures": [
+    {
+     "timestamp": "20260116154529",
+     "year": "2026",
+     "url": "https://web.archive.org/web/20260116154529/https://www.pitchdrive.com/academy/top-20-venture-capital-firms-in-portugal-for-startups-in-2025"
+    },
+    {
+     "timestamp": "20251009113021",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20251009113021/https://www.pitchdrive.com/academy/top-20-venture-capital-firms-in-portugal-for-startups-in-2025"
+    }
+   ]
+  },
+  {
+   "url": "https://www.planetarium.gov.my/",
+   "state": "none"
+  },
+  {
+   "url": "https://www.ptvnews.ph/",
+   "state": "found",
+   "captures": [
+    {
+     "timestamp": "20260823104221",
+     "year": "2026",
+     "url": "https://web.archive.org/web/20260823104221/https://ptvnews.ph/"
+    },
+    {
+     "timestamp": "20260727055450",
+     "year": "2026",
+     "url": "https://web.archive.org/web/20260727055450/https://ptvnews.ph/"
+    },
+    {
+     "timestamp": "20260604002030",
+     "year": "2026",
+     "url": "https://web.archive.org/web/20260604002030/https://ptvnews.ph/"
+    },
+    {
+     "timestamp": "20260522093830",
+     "year": "2026",
+     "url": "https://web.archive.org/web/20260522093830/https://ptvnews.ph/"
+    },
+    {
+     "timestamp": "20260426180918",
+     "year": "2026",
+     "url": "https://web.archive.org/web/20260426180918/https://ptvnews.ph/"
+    }
+   ]
+  },
+  {
+   "url": "https://www.rijksoverheid.nl/onderwerpen/ruimtevaart/documenten",
+   "state": "found",
+   "captures": [
+    {
+     "timestamp": "20260218025236",
+     "year": "2026",
+     "url": "https://web.archive.org/web/20260218025236/https://www.rijksoverheid.nl/onderwerpen/ruimtevaart/documenten"
+    },
+    {
+     "timestamp": "20251114145309",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20251114145309/https://www.rijksoverheid.nl/onderwerpen/ruimtevaart/documenten"
+    },
+    {
+     "timestamp": "20250619201724",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20250619201724/https://www.rijksoverheid.nl/onderwerpen/ruimtevaart/documenten"
+    },
+    {
+     "timestamp": "20250126135838",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20250126135838/https://www.rijksoverheid.nl/onderwerpen/ruimtevaart/documenten"
+    },
+    {
+     "timestamp": "20230528161651",
+     "year": "2023",
+     "url": "https://web.archive.org/web/20230528161651/https://www.rijksoverheid.nl/onderwerpen/ruimtevaart/documenten"
+    }
+   ]
+  },
+  {
+   "url": "https://www.romsenter.no/eng",
+   "state": "found",
+   "captures": [
+    {
+     "timestamp": "20231205234133",
+     "year": "2023",
+     "url": "https://web.archive.org/web/20231205234133/https://www.romsenter.no/eng"
+    },
+    {
+     "timestamp": "20231130170139",
+     "year": "2023",
+     "url": "https://web.archive.org/web/20231130170139/https://www.romsenter.no/eng"
+    },
+    {
+     "timestamp": "20231031233418",
+     "year": "2023",
+     "url": "https://web.archive.org/web/20231031233418/https://www.romsenter.no/eng"
+    },
+    {
+     "timestamp": "20230927154600",
+     "year": "2023",
+     "url": "https://web.archive.org/web/20230927154600/https://www.romsenter.no/eng/"
+    },
+    {
+     "timestamp": "20230825010120",
+     "year": "2023",
+     "url": "https://web.archive.org/web/20230825010120/https://www.romsenter.no/eng"
+    }
+   ]
+  },
+  {
+   "url": "https://www.rrt.lt/en/satellite-communications/",
+   "state": "found",
+   "captures": [
+    {
+     "timestamp": "20260122020823",
+     "year": "2026",
+     "url": "https://web.archive.org/web/20260122020823/https://www.rrt.lt/en/satellite-communications/"
+    },
+    {
+     "timestamp": "20251119035319",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20251119035319/https://www.rrt.lt/en/satellite-communications/"
+    },
+    {
+     "timestamp": "20250914033833",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20250914033833/https://www.rrt.lt/en/satellite-communications/"
+    },
+    {
+     "timestamp": "20250621023454",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20250621023454/https://www.rrt.lt/en/satellite-communications/"
+    },
+    {
+     "timestamp": "20250211094533",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20250211094533/https://www.rrt.lt/en/satellite-communications/"
+    }
+   ]
+  },
+  {
+   "url": "https://www.rrt.lt/en/the-new-law-on-electronic-communications-enters-into-force/",
+   "state": "none"
+  },
+  {
+   "url": "https://www.rta.org.af/",
+   "state": "found",
+   "captures": [
+    {
+     "timestamp": "20230205100416",
+     "year": "2023",
+     "url": "https://web.archive.org/web/20230205100416/http://www.rta.org.af/"
+    },
+    {
+     "timestamp": "20221002193956",
+     "year": "2022",
+     "url": "https://web.archive.org/web/20221002193956/https://www.rta.org.af/"
+    },
+    {
+     "timestamp": "20220630132242",
+     "year": "2022",
+     "url": "https://web.archive.org/web/20220630132242/https://rta.org.af/"
+    },
+    {
+     "timestamp": "20220521162719",
+     "year": "2022",
+     "url": "https://web.archive.org/web/20220521162719/https://www.rta.org.af/"
+    },
+    {
+     "timestamp": "20220423233613",
+     "year": "2022",
+     "url": "https://web.archive.org/web/20220423233613/https://www.rta.org.af/"
+    }
+   ]
+  },
+  {
+   "url": "https://www.sario.sk/en/invest-in-slovakia/sector-profiles/space",
+   "state": "none"
+  },
+  {
+   "url": "https://www.sbfi.admin.ch/sbfi/en/home/research-and-innovation/space.html",
+   "state": "found",
+   "captures": [
+    {
+     "timestamp": "20250922200356",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20250922200356/https://www.sbfi.admin.ch/sbfi/en/home/research-and-innovation/space.html"
+    },
+    {
+     "timestamp": "20250625232510",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20250625232510/https://www.sbfi.admin.ch/sbfi/en/home/research-and-innovation/space.html"
+    },
+    {
+     "timestamp": "20250519060700",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20250519060700/https://www.sbfi.admin.ch/sbfi/en/home/research-and-innovation/space.html"
+    },
+    {
+     "timestamp": "20250424195635",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20250424195635/https://www.sbfi.admin.ch/sbfi/en/home/research-and-innovation/space.html"
+    },
+    {
+     "timestamp": "20250326190351",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20250326190351/https://www.sbfi.admin.ch/sbfi/en/home/research-and-innovation/space.html"
+    }
+   ]
+  },
+  {
+   "url": "https://www.sbfi.admin.ch/sbfi/en/home/services/publications/data-base-publications/federal-space-policy-2023.html",
+   "state": "found",
+   "captures": [
+    {
+     "timestamp": "20241006162850",
+     "year": "2024",
+     "url": "https://web.archive.org/web/20241006162850/https://www.sbfi.admin.ch/sbfi/en/home/services/publications/data-base-publications/federal-space-policy-2023.html"
+    },
+    {
+     "timestamp": "20240529084133",
+     "year": "2024",
+     "url": "https://web.archive.org/web/20240529084133/https://www.sbfi.admin.ch/sbfi/en/home/services/publications/data-base-publications/federal-space-policy-2023.html"
+    },
+    {
+     "timestamp": "20240430201648",
+     "year": "2024",
+     "url": "https://web.archive.org/web/20240430201648/https://www.sbfi.admin.ch/sbfi/en/home/services/publications/data-base-publications/federal-space-policy-2023.html"
+    },
+    {
+     "timestamp": "20240227131802",
+     "year": "2024",
+     "url": "https://web.archive.org/web/20240227131802/https://www.sbfi.admin.ch/sbfi/en/home/services/publications/data-base-publications/federal-space-policy-2023.html"
+    },
+    {
+     "timestamp": "20230711010223",
+     "year": "2023",
+     "url": "https://web.archive.org/web/20230711010223/https://www.sbfi.admin.ch/sbfi/en/home/services/publications/data-base-publications/federal-space-policy-2023.html"
+    }
+   ]
+  },
+  {
+   "url": "https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/Internationale_Investitionen/Auslandsinvestitionen/Investitionskontrollen.html",
+   "state": "found",
+   "captures": [
+    {
+     "timestamp": "20260307010501",
+     "year": "2026",
+     "url": "https://web.archive.org/web/20260307010501/https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/Internationale_Investitionen/Auslandsinvestitionen/Investitionskontrollen.html"
+    },
+    {
+     "timestamp": "20250620142654",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20250620142654/https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/Internationale_Investitionen/Auslandsinvestitionen/Investitionskontrollen.html"
+    },
+    {
+     "timestamp": "20241114054204",
+     "year": "2024",
+     "url": "https://web.archive.org/web/20241114054204/https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/Internationale_Investitionen/Auslandsinvestitionen/Investitionskontrollen.html"
+    },
+    {
+     "timestamp": "20240614070117",
+     "year": "2024",
+     "url": "https://web.archive.org/web/20240614070117/https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/Internationale_Investitionen/Auslandsinvestitionen/Investitionskontrollen.html"
+    },
+    {
+     "timestamp": "20240512161500",
+     "year": "2024",
+     "url": "https://web.archive.org/web/20240512161500/https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/Internationale_Investitionen/Auslandsinvestitionen/Investitionskontrollen.html"
+    }
+   ]
+  },
+  {
+   "url": "https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/exportkontrolle_industriegueter.html",
+   "state": "found",
+   "captures": [
+    {
+     "timestamp": "20260606171319",
+     "year": "2026",
+     "url": "https://web.archive.org/web/20260606171319/https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/exportkontrolle_industriegueter.html"
+    },
+    {
+     "timestamp": "20260120094119",
+     "year": "2026",
+     "url": "https://web.archive.org/web/20260120094119/https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/exportkontrolle_industriegueter.html"
+    },
+    {
+     "timestamp": "20251017082959",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20251017082959/https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/exportkontrolle_industriegueter.html"
+    },
+    {
+     "timestamp": "20250411124545",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20250411124545/https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/exportkontrolle_industriegueter.html"
+    },
+    {
+     "timestamp": "20241111083800",
+     "year": "2024",
+     "url": "https://web.archive.org/web/20241111083800/https://www.seco.admin.ch/seco/en/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/exportkontrollen-und-sanktionen/exportkontrolle_industriegueter.html"
+    }
+   ]
+  },
+  {
+   "url": "https://www.seychelles.gov.sc/",
+   "state": "none"
+  },
+  {
+   "url": "https://www.space.gov.sg/singapore-space-ecosystems/singapore-space-ecosystem/",
+   "state": "found",
+   "captures": [
+    {
+     "timestamp": "20260110081159",
+     "year": "2026",
+     "url": "https://web.archive.org/web/20260110081159/https://www.space.gov.sg/singapore-space-ecosystems/singapore-space-ecosystem/"
+    },
+    {
+     "timestamp": "20251117190057",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20251117190057/https://www.space.gov.sg/singapore-space-ecosystems/singapore-space-ecosystem/"
+    },
+    {
+     "timestamp": "20251008053931",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20251008053931/https://www.space.gov.sg/singapore-space-ecosystems/singapore-space-ecosystem/"
+    },
+    {
+     "timestamp": "20250911055412",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20250911055412/https://www.space.gov.sg/singapore-space-ecosystems/singapore-space-ecosystem/"
+    },
+    {
+     "timestamp": "20250703044423",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20250703044423/https://www.space.gov.sg/singapore-space-ecosystems/singapore-space-ecosystem/"
+    }
+   ]
+  },
+  {
+   "url": "https://www.space.lt/en/",
+   "state": "none"
+  },
+  {
+   "url": "https://www.ssau.gov.ua/",
+   "state": "none"
+  },
+  {
+   "url": "https://www.ssau.gov.ua/en/",
+   "state": "none"
+  },
+  {
+   "url": "https://www.tradeandinvest.lu/news/luxembourg-based-space-fund-closes-at-e120-million/",
+   "state": "found",
+   "captures": [
+    {
+     "timestamp": "20241001154733",
+     "year": "2024",
+     "url": "https://web.archive.org/web/20241001154733/https://www.tradeandinvest.lu/news/luxembourg-based-space-fund-closes-at-e120-million/"
+    },
+    {
+     "timestamp": "20240921132643",
+     "year": "2024",
+     "url": "https://web.archive.org/web/20240921132643/https://www.tradeandinvest.lu/news/luxembourg-based-space-fund-closes-at-e120-million/"
+    },
+    {
+     "timestamp": "20240629200040",
+     "year": "2024",
+     "url": "https://web.archive.org/web/20240629200040/https://www.tradeandinvest.lu/news/luxembourg-based-space-fund-closes-at-e120-million/"
+    },
+    {
+     "timestamp": "20240523162330",
+     "year": "2024",
+     "url": "https://web.archive.org/web/20240523162330/https://www.tradeandinvest.lu/news/luxembourg-based-space-fund-closes-at-e120-million/"
+    },
+    {
+     "timestamp": "20240420143430",
+     "year": "2024",
+     "url": "https://web.archive.org/web/20240420143430/https://www.tradeandinvest.lu/news/luxembourg-based-space-fund-closes-at-e120-million/"
+    }
+   ]
+  },
+  {
+   "url": "https://www.virac.eu/en",
+   "state": "found",
+   "captures": [
+    {
+     "timestamp": "20230120020906",
+     "year": "2023",
+     "url": "https://web.archive.org/web/20230120020906/https://www.virac.eu/en"
+    },
+    {
+     "timestamp": "20220331215525",
+     "year": "2022",
+     "url": "https://web.archive.org/web/20220331215525/https://www.virac.eu/en"
+    },
+    {
+     "timestamp": "20220121063356",
+     "year": "2022",
+     "url": "https://web.archive.org/web/20220121063356/https://www.virac.eu/en"
+    },
+    {
+     "timestamp": "20201230132559",
+     "year": "2020",
+     "url": "https://web.archive.org/web/20201230132559/http://www.virac.eu/en/"
+    }
+   ]
+  },
+  {
+   "url": "https://www.vtv.gob.ve/",
+   "state": "found",
+   "captures": [
+    {
+     "timestamp": "20260105192625",
+     "year": "2026",
+     "url": "https://web.archive.org/web/20260105192625/https://www.vtv.gob.ve/"
+    },
+    {
+     "timestamp": "20251231220113",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20251231220113/https://www.vtv.gob.ve/"
+    },
+    {
+     "timestamp": "20251130225230",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20251130225230/https://www.vtv.gob.ve/"
+    },
+    {
+     "timestamp": "20251031231546",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20251031231546/https://www.vtv.gob.ve/"
+    },
+    {
+     "timestamp": "20250930235958",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20250930235958/https://www.vtv.gob.ve/"
+    }
+   ]
+  },
+  {
+   "url": "https://www.wkfl.li/",
+   "state": "none"
+  },
+  {
+   "url": "https://eis.ee/eesti-kosmoseburoo/",
+   "state": "found",
+   "captures": [
+    {
+     "timestamp": "20250806110931",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20250806110931/https://eis.ee/eesti-kosmoseburoo/"
+    },
+    {
+     "timestamp": "20250518134136",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20250518134136/https://eis.ee/eesti-kosmoseburoo/"
+    },
+    {
+     "timestamp": "20250425075257",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20250425075257/https://eis.ee/eesti-kosmoseburoo/"
+    },
+    {
+     "timestamp": "20250326190414",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20250326190414/https://eis.ee/eesti-kosmoseburoo/"
+    },
+    {
+     "timestamp": "20250222191737",
+     "year": "2025",
+     "url": "https://web.archive.org/web/20250222191737/https://eis.ee/eesti-kosmoseburoo/"
+    }
+   ]
+  },
+  {
+   "url": "https://www.unoosa.org/oosa/en/ourwork/spacelaw/nationalspacelaw/egypt/index.html",
+   "state": "none"
+  }
+ ]
+}

@@ -1,0 +1,766 @@
+{
+  "compiled_from": "National space-agency publications, ESA, NASA, JAXA, ISRO, Roscosmos, KARI, AEB, UAE Space Agency",
+  "compiled_at": "2026-05",
+  "countries": {
+    "RUS": {
+      "sovereign_launch_capable": true,
+      "summary": "Russia operates several orbital and suborbital launch sites on its sovereign territory. The historically dominant Baikonur Cosmodrome lies in Kazakhstan and is leased by Russia, so it is noted here but not counted as a Russian launch centre.",
+      "launch_centres": [
+        {
+          "name": "Plesetsk Cosmodrome",
+          "operator": "Roscosmos / Russian Aerospace Forces",
+          "location": "Mirny, Arkhangelsk Oblast",
+          "latitude": 62.93,
+          "longitude": 40.57,
+          "kind": "orbital",
+          "first_launch_year": 1966,
+          "note": "World's busiest spaceport by total launches; military and civil dual use for Soyuz and Angara vehicles.",
+          "source": { "label": "Roscosmos", "url": "https://www.roscosmos.ru/" }
+        },
+        {
+          "name": "Vostochny Cosmodrome",
+          "operator": "Roscosmos",
+          "location": "Tsiolkovsky, Amur Oblast",
+          "latitude": 51.88,
+          "longitude": 128.33,
+          "kind": "orbital",
+          "first_launch_year": 2016,
+          "note": "Modern civilian cosmodrome built to reduce reliance on Baikonur; hosts Soyuz-2 and Angara launches.",
+          "source": { "label": "Roscosmos", "url": "https://www.roscosmos.ru/" }
+        },
+        {
+          "name": "Kapustin Yar Cosmodrome",
+          "operator": "Russian Aerospace Forces",
+          "location": "Znamensk, Astrakhan Oblast",
+          "latitude": 48.57,
+          "longitude": 45.80,
+          "kind": "suborbital and orbital test",
+          "first_launch_year": 1947,
+          "note": "Historic missile and sounding-rocket range; occasional small orbital launches and military test flights.",
+          "source": { "label": "Russian Ministry of Defence", "url": "https://mil.ru/" }
+        },
+        {
+          "name": "Yasny Launch Base (Dombarovsky)",
+          "operator": "Russian Strategic Missile Forces / ISC Kosmotras (retired)",
+          "location": "Yasny, Orenburg Oblast",
+          "latitude": 51.10,
+          "longitude": 59.85,
+          "kind": "orbital (retired)",
+          "first_launch_year": 2006,
+          "note": "Silo-based site used for Dnepr converted-ICBM launches; Dnepr programme effectively retired since 2015.",
+          "source": { "label": "Roscosmos", "url": "https://www.roscosmos.ru/" }
+        },
+        {
+          "name": "Baikonur Cosmodrome (note only, not counted)",
+          "operator": "Roscosmos (leased from Kazakhstan)",
+          "location": "Baikonur, Kyzylorda Region, Kazakhstan",
+          "latitude": 45.97,
+          "longitude": 63.31,
+          "kind": "orbital",
+          "first_launch_year": 1957,
+          "note": "Listed for completeness only. Located in Kazakhstan and leased by Russia; not counted as Russian territory.",
+          "source": { "label": "Roscosmos", "url": "https://www.roscosmos.ru/" }
+        }
+      ],
+      "ground_stations": [
+        {
+          "name": "Yevpatoria RT-70 deep-space station",
+          "operator": "Roscosmos / Russian Space Forces (status disputed)",
+          "location": "Yevpatoria, Crimea (status disputed post-2014)",
+          "bands": "70 m antenna, S and X band deep-space communications",
+          "source": { "label": "Roscosmos", "url": "https://www.roscosmos.ru/" }
+        },
+        {
+          "name": "Ussuriysk RT-70 deep-space station",
+          "operator": "Roscosmos",
+          "location": "Galenki, Primorsky Krai",
+          "bands": "70 m antenna, deep-space S and X band",
+          "source": { "label": "Roscosmos", "url": "https://www.roscosmos.ru/" }
+        },
+        {
+          "name": "Bear Lakes (Medvezhi Ozyora) deep-space station",
+          "operator": "Roscosmos / RKS",
+          "location": "Medvezhi Ozyora, Moscow Oblast",
+          "bands": "64 m TNA-1500 antenna, deep-space and lunar communications",
+          "source": { "label": "Russian Space Systems (RKS)", "url": "https://www.russianspacesystems.ru/" }
+        },
+        {
+          "name": "Korolyov Mission Control Centre (TsUP)",
+          "operator": "TsNIIMash / Roscosmos",
+          "location": "Korolyov, Moscow Oblast",
+          "bands": "Mission control hub for crewed and robotic missions; multi-band relay",
+          "source": { "label": "TsNIIMash", "url": "https://www.tsniimash.ru/" }
+        },
+        {
+          "name": "Galenki TT&C complex (OKIK-15)",
+          "operator": "Russian Aerospace Forces",
+          "location": "Galenki, Primorsky Krai",
+          "bands": "Telemetry, tracking and command for military and civil spacecraft",
+          "source": { "label": "Russian Ministry of Defence", "url": "https://mil.ru/" }
+        },
+        {
+          "name": "Klin-7 tracking station",
+          "operator": "Russian Aerospace Forces",
+          "location": "Klin, Moscow Oblast",
+          "bands": "TT&C and early warning support",
+          "source": { "label": "Russian Ministry of Defence", "url": "https://mil.ru/" }
+        },
+        {
+          "name": "Shchyolkovo (Schelkovo) tracking station",
+          "operator": "Russian Aerospace Forces",
+          "location": "Shchyolkovo, Moscow Oblast",
+          "bands": "Optical and radio tracking",
+          "source": { "label": "Russian Ministry of Defence", "url": "https://mil.ru/" }
+        },
+        {
+          "name": "Yenisei (Krasnoyarsk) GLONASS monitoring station",
+          "operator": "Roscosmos / IAC PNT",
+          "location": "Krasnoyarsk, Siberia",
+          "bands": "GLONASS L1, L2, L3 monitoring",
+          "source": { "label": "Information Analytical Center for PNT", "url": "https://www.glonass-iac.ru/" }
+        },
+        {
+          "name": "Yakutsk GLONASS monitoring station",
+          "operator": "Roscosmos / IAC PNT",
+          "location": "Yakutsk, Sakha Republic",
+          "bands": "GLONASS monitoring",
+          "source": { "label": "Information Analytical Center for PNT", "url": "https://www.glonass-iac.ru/" }
+        },
+        {
+          "name": "Petropavlovsk-Kamchatsky tracking station",
+          "operator": "Russian Aerospace Forces",
+          "location": "Yelizovo, Kamchatka Krai",
+          "bands": "TT&C downrange support for eastern launches",
+          "source": { "label": "Russian Ministry of Defence", "url": "https://mil.ru/" }
+        },
+        {
+          "name": "Ulan-Ude tracking and command station",
+          "operator": "Russian Aerospace Forces",
+          "location": "Ulan-Ude, Buryatia",
+          "bands": "TT&C, low Earth orbit support",
+          "source": { "label": "Russian Ministry of Defence", "url": "https://mil.ru/" }
+        },
+        {
+          "name": "Vorkuta northern tracking station",
+          "operator": "Russian Aerospace Forces",
+          "location": "Vorkuta, Komi Republic",
+          "bands": "High-latitude TT&C",
+          "source": { "label": "Russian Ministry of Defence", "url": "https://mil.ru/" }
+        }
+      ]
+    },
+    "FRA": {
+      "sovereign_launch_capable": true,
+      "summary": "France operates the Centre Spatial Guyanais in French Guiana, the principal European spaceport, plus sounding-rocket facilities in metropolitan France. CNES manages a global ground-segment network jointly with ESA partners.",
+      "launch_centres": [
+        {
+          "name": "Centre Spatial Guyanais (Guiana Space Centre)",
+          "operator": "CNES with ESA and Arianespace",
+          "location": "Kourou, French Guiana",
+          "latitude": 5.24,
+          "longitude": -52.77,
+          "kind": "orbital",
+          "first_launch_year": 1968,
+          "note": "Europe's primary spaceport; hosts Ariane 6, Vega-C and historical Soyuz operations near the equator.",
+          "source": { "label": "CNES", "url": "https://cnes.fr/" }
+        },
+        {
+          "name": "Centre d'Essais des Landes (Biscarrosse)",
+          "operator": "DGA / French Ministry of Armed Forces",
+          "location": "Biscarrosse, Landes",
+          "latitude": 44.37,
+          "longitude": -1.24,
+          "kind": "suborbital",
+          "first_launch_year": 1962,
+          "note": "Military missile and sounding-rocket test range on the Atlantic coast.",
+          "source": { "label": "DGA", "url": "https://www.defense.gouv.fr/dga" }
+        }
+      ],
+      "ground_stations": [
+        {
+          "name": "CNES Toulouse Space Centre (CST)",
+          "operator": "CNES",
+          "location": "Toulouse, Occitanie",
+          "bands": "Mission control hub, multi-band TT&C and payload operations",
+          "source": { "label": "CNES", "url": "https://cnes.fr/" }
+        },
+        {
+          "name": "Aussaguel tracking station",
+          "operator": "CNES",
+          "location": "Issus-Aussaguel, Haute-Garonne",
+          "bands": "S band TT&C, telecommand for CNES missions",
+          "source": { "label": "CNES", "url": "https://cnes.fr/" }
+        },
+        {
+          "name": "Kourou CNES ground station",
+          "operator": "CNES",
+          "location": "Kourou, French Guiana",
+          "bands": "S and X band TT&C for launcher and LEO support",
+          "source": { "label": "CNES", "url": "https://cnes.fr/" }
+        },
+        {
+          "name": "Hartebeesthoek CNES collaboration",
+          "operator": "CNES with SANSA",
+          "location": "Hartebeesthoek, South Africa",
+          "bands": "S band downrange TT&C for Ariane and LEO missions",
+          "source": { "label": "CNES", "url": "https://cnes.fr/" }
+        },
+        {
+          "name": "ESTRACK Cebreros (ESA, French participation)",
+          "operator": "ESA with CNES contribution",
+          "location": "Cebreros, Avila, Spain",
+          "bands": "35 m deep-space X and Ka band",
+          "source": { "label": "ESA ESTRACK", "url": "https://www.esa.int/Enabling_Support/Operations/ESTRACK" }
+        },
+        {
+          "name": "Pleumeur-Bodou earth station",
+          "operator": "Orange and CNES heritage site",
+          "location": "Pleumeur-Bodou, Cotes-d'Armor",
+          "bands": "Historic Telstar telecom site; current Ku and C band telecom relay",
+          "source": { "label": "CNES", "url": "https://cnes.fr/" }
+        },
+        {
+          "name": "Kerguelen tracking station",
+          "operator": "CNES",
+          "location": "Port-aux-Francais, Kerguelen Islands",
+          "bands": "S band TT&C, downrange support and Argos reception",
+          "source": { "label": "CNES", "url": "https://cnes.fr/" }
+        }
+      ]
+    },
+    "GBR": {
+      "sovereign_launch_capable": true,
+      "summary": "The United Kingdom is developing several vertical and horizontal launch spaceports in Scotland and Cornwall. Its ground-segment ecosystem centres on Goonhilly and the Harwell space cluster.",
+      "launch_centres": [
+        {
+          "name": "SaxaVord Spaceport",
+          "operator": "SaxaVord Spaceport Ltd",
+          "location": "Unst, Shetland Islands",
+          "latitude": 60.82,
+          "longitude": -0.78,
+          "kind": "orbital",
+          "first_launch_year": 2025,
+          "note": "First licensed vertical-launch orbital spaceport in the UK; hosts RFA and other small launchers.",
+          "source": { "label": "UK Civil Aviation Authority", "url": "https://www.caa.co.uk/space/" }
+        },
+        {
+          "name": "Sutherland Spaceport",
+          "operator": "Orbex with Highlands and Islands Enterprise",
+          "location": "A'Mhoine, Sutherland, Highland",
+          "latitude": 58.55,
+          "longitude": -4.34,
+          "kind": "orbital (under development)",
+          "first_launch_year": null,
+          "note": "Planned vertical-launch site for Orbex Prime small launcher.",
+          "source": { "label": "UK Space Agency", "url": "https://www.gov.uk/government/organisations/uk-space-agency" }
+        },
+        {
+          "name": "Spaceport Cornwall",
+          "operator": "Cornwall Council with Cornwall Airport Newquay",
+          "location": "Newquay, Cornwall",
+          "latitude": 50.44,
+          "longitude": -4.99,
+          "kind": "horizontal air-launch",
+          "first_launch_year": 2023,
+          "note": "Hosted the Virgin Orbit LauncherOne mission in January 2023; Virgin Orbit ceased operations later that year.",
+          "source": { "label": "UK Space Agency", "url": "https://www.gov.uk/government/organisations/uk-space-agency" }
+        },
+        {
+          "name": "Prestwick Spaceport",
+          "operator": "Prestwick Airport / Glasgow Prestwick Spaceport consortium",
+          "location": "Prestwick, South Ayrshire",
+          "latitude": 55.51,
+          "longitude": -4.61,
+          "kind": "horizontal air-launch (planned)",
+          "first_launch_year": null,
+          "note": "Planned horizontal launch and spaceplane hub in western Scotland.",
+          "source": { "label": "UK Space Agency", "url": "https://www.gov.uk/government/organisations/uk-space-agency" }
+        }
+      ],
+      "ground_stations": [
+        {
+          "name": "Goonhilly Earth Station",
+          "operator": "Goonhilly Earth Station Ltd",
+          "location": "Goonhilly Downs, Cornwall",
+          "bands": "S, X, Ka band deep-space and commercial telecom; lunar comms partner with ESA",
+          "source": { "label": "Goonhilly Earth Station", "url": "https://www.goonhilly.org/" }
+        },
+        {
+          "name": "Chilbolton Observatory",
+          "operator": "UKRI Science and Technology Facilities Council",
+          "location": "Chilbolton, Hampshire",
+          "bands": "25 m radio telescope; Earth-observation calibration and atmospheric radar",
+          "source": { "label": "STFC Chilbolton", "url": "https://www.stfc.ukri.org/about-us/where-we-work/chilbolton-observatory/" }
+        },
+        {
+          "name": "Harwell Space Cluster ground segment",
+          "operator": "UK Space Agency, ESA ECSAT, STFC RAL Space",
+          "location": "Harwell Campus, Oxfordshire",
+          "bands": "S and X band TT&C, mission operations support for ESA and UK missions",
+          "source": { "label": "UK Space Agency", "url": "https://www.gov.uk/government/organisations/uk-space-agency" }
+        },
+        {
+          "name": "RAL Space ground station, Chilbolton",
+          "operator": "STFC RAL Space",
+          "location": "Chilbolton, Hampshire",
+          "bands": "S band TT&C for CubeSats and small satellites",
+          "source": { "label": "STFC RAL Space", "url": "https://www.ralspace.stfc.ac.uk/" }
+        },
+        {
+          "name": "Dstl Portsdown West",
+          "operator": "Defence Science and Technology Laboratory (Dstl)",
+          "location": "Portsdown, Hampshire",
+          "bands": "Defence TT&C and signals research",
+          "source": { "label": "Dstl", "url": "https://www.gov.uk/government/organisations/defence-science-and-technology-laboratory" }
+        },
+        {
+          "name": "NSL Tonbridge teleport",
+          "operator": "NSSLGlobal / NSL",
+          "location": "Tonbridge, Kent",
+          "bands": "C, Ku, Ka band commercial satcom and TT&C",
+          "source": { "label": "NSSLGlobal", "url": "https://www.nsslglobal.com/" }
+        },
+        {
+          "name": "Lasham Earth Station",
+          "operator": "Inmarsat / Viasat",
+          "location": "Lasham, Hampshire",
+          "bands": "L, C, Ka band gateway for Inmarsat fleet",
+          "source": { "label": "Inmarsat", "url": "https://www.inmarsat.com/" }
+        }
+      ]
+    },
+    "KOR": {
+      "sovereign_launch_capable": true,
+      "summary": "South Korea operates the Naro Space Center on the southern coast and supports operations through KARI and KASI sites in Daejeon and on Jeju.",
+      "launch_centres": [
+        {
+          "name": "Naro Space Center",
+          "operator": "Korea Aerospace Research Institute (KARI)",
+          "location": "Goheung County, South Jeolla Province",
+          "latitude": 34.43,
+          "longitude": 127.53,
+          "kind": "orbital",
+          "first_launch_year": 2009,
+          "note": "South Korea's only orbital launch site; hosts the Nuri (KSLV-II) launcher.",
+          "source": { "label": "KARI", "url": "https://www.kari.re.kr/eng/" }
+        }
+      ],
+      "ground_stations": [
+        {
+          "name": "KARI Daejeon headquarters control centre",
+          "operator": "Korea Aerospace Research Institute (KARI)",
+          "location": "Daejeon",
+          "bands": "S and X band TT&C; mission control for KOMPSAT and Nuri programmes",
+          "source": { "label": "KARI", "url": "https://www.kari.re.kr/eng/" }
+        },
+        {
+          "name": "Naro Space Center tracking station",
+          "operator": "KARI",
+          "location": "Goheung, South Jeolla",
+          "bands": "S band launch TT&C and downrange tracking",
+          "source": { "label": "KARI", "url": "https://www.kari.re.kr/eng/" }
+        },
+        {
+          "name": "Jeju Tracking Station",
+          "operator": "KARI",
+          "location": "Jeju Island",
+          "bands": "S band downrange tracking and telemetry for Naro launches",
+          "source": { "label": "KARI", "url": "https://www.kari.re.kr/eng/" }
+        },
+        {
+          "name": "Korea Astronomy and Space Science Institute (KASI) Daejeon",
+          "operator": "KASI",
+          "location": "Daejeon",
+          "bands": "Radio astronomy and VLBI; space-weather monitoring",
+          "source": { "label": "KASI", "url": "https://www.kasi.re.kr/eng/" }
+        },
+        {
+          "name": "Korean VLBI Network Yonsei station",
+          "operator": "KASI",
+          "location": "Seoul",
+          "bands": "21 m radio telescope, K and Q band VLBI",
+          "source": { "label": "KASI", "url": "https://www.kasi.re.kr/eng/" }
+        },
+        {
+          "name": "Korean VLBI Network Ulsan station",
+          "operator": "KASI",
+          "location": "Ulsan",
+          "bands": "21 m radio telescope, K and Q band VLBI",
+          "source": { "label": "KASI", "url": "https://www.kasi.re.kr/eng/" }
+        }
+      ]
+    },
+    "JPN": {
+      "sovereign_launch_capable": true,
+      "summary": "Japan operates the Tanegashima and Uchinoura launch sites under JAXA, plus emerging commercial spaceports in Hokkaido and Wakayama. Its ground network spans Tsukuba, Sagamihara, and the Usuda deep-space station.",
+      "launch_centres": [
+        {
+          "name": "Tanegashima Space Center",
+          "operator": "JAXA",
+          "location": "Minamitane, Tanegashima Island, Kagoshima",
+          "latitude": 30.40,
+          "longitude": 130.97,
+          "kind": "orbital",
+          "first_launch_year": 1969,
+          "note": "Japan's primary spaceport; hosts H-IIA, H3 and the retired H-IIB launchers.",
+          "source": { "label": "JAXA", "url": "https://global.jaxa.jp/" }
+        },
+        {
+          "name": "Uchinoura Space Center",
+          "operator": "JAXA",
+          "location": "Kimotsuki, Kagoshima",
+          "latitude": 31.25,
+          "longitude": 131.08,
+          "kind": "orbital and suborbital",
+          "first_launch_year": 1962,
+          "note": "Hosts the Epsilon solid-fuel launcher and sounding rockets; legacy ISAS site.",
+          "source": { "label": "JAXA", "url": "https://global.jaxa.jp/" }
+        },
+        {
+          "name": "Hokkaido Spaceport (Taiki)",
+          "operator": "Space Cotan / Town of Taiki",
+          "location": "Taiki, Hokkaido",
+          "latitude": 42.50,
+          "longitude": 143.44,
+          "kind": "orbital and suborbital (commercial)",
+          "first_launch_year": 2019,
+          "note": "Commercial spaceport hosting Interstellar Technologies suborbital flights and planned orbital launches.",
+          "source": { "label": "Hokkaido Spaceport", "url": "https://hokkaidospaceport.com/" }
+        },
+        {
+          "name": "Spaceport Kii",
+          "operator": "Space One Co.",
+          "location": "Kushimoto, Wakayama",
+          "latitude": 33.45,
+          "longitude": 135.85,
+          "kind": "orbital (commercial)",
+          "first_launch_year": 2024,
+          "note": "Commercial spaceport for the Kairos small launcher.",
+          "source": { "label": "Space One", "url": "https://www.space-one.co.jp/" }
+        }
+      ],
+      "ground_stations": [
+        {
+          "name": "Tsukuba Space Center",
+          "operator": "JAXA",
+          "location": "Tsukuba, Ibaraki",
+          "bands": "Mission control hub; multi-band TT&C for ISS Kibo and Earth-observation",
+          "source": { "label": "JAXA", "url": "https://global.jaxa.jp/" }
+        },
+        {
+          "name": "Sagamihara Campus (ISAS)",
+          "operator": "JAXA Institute of Space and Astronautical Science",
+          "location": "Sagamihara, Kanagawa",
+          "bands": "Deep-space and planetary mission operations centre",
+          "source": { "label": "JAXA ISAS", "url": "https://www.isas.jaxa.jp/en/" }
+        },
+        {
+          "name": "Usuda Deep Space Center",
+          "operator": "JAXA",
+          "location": "Saku, Nagano",
+          "bands": "64 m antenna, S and X band deep-space communications",
+          "source": { "label": "JAXA", "url": "https://global.jaxa.jp/" }
+        },
+        {
+          "name": "Misasa Deep Space Station",
+          "operator": "JAXA",
+          "location": "Saku, Nagano",
+          "bands": "54 m GREAT antenna, X and Ka band deep-space (successor to Usuda)",
+          "source": { "label": "JAXA", "url": "https://global.jaxa.jp/" }
+        },
+        {
+          "name": "Katsuura Tracking and Communications Station",
+          "operator": "JAXA",
+          "location": "Katsuura, Chiba",
+          "bands": "S and X band TT&C for LEO and GEO satellites",
+          "source": { "label": "JAXA", "url": "https://global.jaxa.jp/" }
+        },
+        {
+          "name": "Masuda Tracking and Communications Station",
+          "operator": "JAXA",
+          "location": "Tanegashima, Kagoshima",
+          "bands": "S band launch and LEO TT&C",
+          "source": { "label": "JAXA", "url": "https://global.jaxa.jp/" }
+        },
+        {
+          "name": "Okinawa Tracking and Communications Station",
+          "operator": "JAXA",
+          "location": "Onna, Okinawa",
+          "bands": "S band downrange launch tracking",
+          "source": { "label": "JAXA", "url": "https://global.jaxa.jp/" }
+        },
+        {
+          "name": "Ogasawara Downrange Station",
+          "operator": "JAXA",
+          "location": "Chichijima, Ogasawara Islands",
+          "bands": "S band downrange tracking for Tanegashima launches",
+          "source": { "label": "JAXA", "url": "https://global.jaxa.jp/" }
+        },
+        {
+          "name": "Uchinoura Tracking and Communications Station",
+          "operator": "JAXA",
+          "location": "Kimotsuki, Kagoshima",
+          "bands": "S band launch TT&C co-located with Uchinoura Space Center",
+          "source": { "label": "JAXA", "url": "https://global.jaxa.jp/" }
+        }
+      ]
+    },
+    "ARE": {
+      "sovereign_launch_capable": false,
+      "summary": "The United Arab Emirates has no domestic orbital launch capability; UAE missions launch from foreign sites including Tanegashima, Cape Canaveral and Baikonur on partner vehicles. Its space infrastructure is concentrated in ground operations and mission control.",
+      "launch_centres": [],
+      "ground_stations": [
+        {
+          "name": "Mohammed Bin Rashid Space Centre (MBRSC) ground station",
+          "operator": "MBRSC",
+          "location": "Al Khawaneej, Dubai",
+          "bands": "S and X band TT&C and EO downlink; mission control for KhalifaSat and Emirates Mars Mission",
+          "source": { "label": "MBRSC", "url": "https://www.mbrsc.ae/" }
+        },
+        {
+          "name": "Yahsat Al Ain primary gateway",
+          "operator": "Al Yah Satellite Communications Company (Yahsat)",
+          "location": "Al Ain, Abu Dhabi",
+          "bands": "C, Ku, Ka band telecom gateway for Y1A, Y1B and Thuraya fleet",
+          "source": { "label": "Yahsat", "url": "https://www.yahsat.com/" }
+        },
+        {
+          "name": "UAE Space Agency headquarters operations centre",
+          "operator": "UAE Space Agency",
+          "location": "Abu Dhabi",
+          "bands": "Programme coordination and data relay for national missions",
+          "source": { "label": "UAE Space Agency", "url": "https://space.gov.ae/" }
+        },
+        {
+          "name": "Thuraya primary gateway",
+          "operator": "Yahsat / Thuraya Telecommunications",
+          "location": "Sharjah",
+          "bands": "L band mobile satellite gateway for Thuraya constellation",
+          "source": { "label": "Thuraya", "url": "https://www.thuraya.com/" }
+        },
+        {
+          "name": "Sharjah Academy for Astronomy Space Sciences and Technology ground station",
+          "operator": "Sharjah Academy / University of Sharjah",
+          "location": "Sharjah",
+          "bands": "S band CubeSat TT&C and educational ground operations",
+          "source": { "label": "Sharjah Academy", "url": "https://www.sharjah.ac.ae/en/Research/saasst" }
+        },
+        {
+          "name": "Masdar Institute ground station",
+          "operator": "Khalifa University / Masdar Institute",
+          "location": "Abu Dhabi",
+          "bands": "S band TT&C for MeznSat and CubeSat research missions",
+          "source": { "label": "Khalifa University", "url": "https://www.ku.ac.ae/" }
+        }
+      ]
+    },
+    "BRA": {
+      "sovereign_launch_capable": true,
+      "summary": "Brazil operates two national launch ranges plus a national INPE ground-segment network, including Cuiaba, Cachoeira Paulista and Alcantara reception sites for CBERS and Amazonia data.",
+      "launch_centres": [
+        {
+          "name": "Centro de Lancamento de Alcantara (CLA)",
+          "operator": "Brazilian Air Force (FAB) / Brazilian Space Agency (AEB)",
+          "location": "Alcantara, Maranhao",
+          "latitude": -2.37,
+          "longitude": -44.40,
+          "kind": "orbital",
+          "first_launch_year": 1990,
+          "note": "Equatorial spaceport with the lowest latitude of any operational launch site; hosts national VLM-1 development and international commercial agreements.",
+          "source": { "label": "Brazilian Space Agency (AEB)", "url": "https://www.gov.br/aeb/pt-br" }
+        },
+        {
+          "name": "Centro de Lancamento da Barreira do Inferno (CLBI)",
+          "operator": "Brazilian Air Force (FAB)",
+          "location": "Parnamirim, Rio Grande do Norte",
+          "latitude": -5.92,
+          "longitude": -35.16,
+          "kind": "suborbital",
+          "first_launch_year": 1965,
+          "note": "Sounding-rocket and downrange tracking range supporting national and international research flights.",
+          "source": { "label": "Brazilian Space Agency (AEB)", "url": "https://www.gov.br/aeb/pt-br" }
+        }
+      ],
+      "ground_stations": [
+        {
+          "name": "INPE Cuiaba ground station",
+          "operator": "Instituto Nacional de Pesquisas Espaciais (INPE)",
+          "location": "Cuiaba, Mato Grosso",
+          "bands": "S and X band reception for CBERS, Amazonia-1 and partner EO satellites",
+          "source": { "label": "INPE", "url": "https://www.gov.br/inpe/pt-br" }
+        },
+        {
+          "name": "INPE Cachoeira Paulista ground station",
+          "operator": "INPE",
+          "location": "Cachoeira Paulista, Sao Paulo",
+          "bands": "S and X band TT&C and EO data processing centre",
+          "source": { "label": "INPE", "url": "https://www.gov.br/inpe/pt-br" }
+        },
+        {
+          "name": "INPE Atibaia tracking and telemetry station",
+          "operator": "INPE",
+          "location": "Atibaia, Sao Paulo",
+          "bands": "S band TT&C for SCD and CBERS missions",
+          "source": { "label": "INPE", "url": "https://www.gov.br/inpe/pt-br" }
+        },
+        {
+          "name": "Alcantara tracking station",
+          "operator": "Brazilian Air Force / INPE",
+          "location": "Alcantara, Maranhao",
+          "bands": "S band launch and downrange tracking",
+          "source": { "label": "Brazilian Space Agency (AEB)", "url": "https://www.gov.br/aeb/pt-br" }
+        },
+        {
+          "name": "INPE Sao Jose dos Campos control centre",
+          "operator": "INPE",
+          "location": "Sao Jose dos Campos, Sao Paulo",
+          "bands": "Mission control hub for INPE satellites and Amazonia-1",
+          "source": { "label": "INPE", "url": "https://www.gov.br/inpe/pt-br" }
+        },
+        {
+          "name": "INPE Comandante Ferraz Antarctic station support",
+          "operator": "INPE with Brazilian Antarctic Programme",
+          "location": "King George Island, Antarctica",
+          "bands": "Space-weather and ionospheric monitoring",
+          "source": { "label": "INPE", "url": "https://www.gov.br/inpe/pt-br" }
+        }
+      ]
+    },
+    "IND": {
+      "sovereign_launch_capable": true,
+      "summary": "India operates the Satish Dhawan Space Centre at Sriharikota plus historic and emerging sites, and runs ISTRAC and IDSN ground networks with overseas stations in Mauritius and Brunei.",
+      "launch_centres": [
+        {
+          "name": "Satish Dhawan Space Centre (SDSC SHAR)",
+          "operator": "Indian Space Research Organisation (ISRO)",
+          "location": "Sriharikota, Andhra Pradesh",
+          "latitude": 13.72,
+          "longitude": 80.23,
+          "kind": "orbital",
+          "first_launch_year": 1971,
+          "note": "India's primary spaceport; hosts PSLV, GSLV and LVM3 launches and crewed Gaganyaan preparation.",
+          "source": { "label": "ISRO", "url": "https://www.isro.gov.in/" }
+        },
+        {
+          "name": "Vikram Sarabhai Space Centre / Thumba Equatorial Rocket Launching Station",
+          "operator": "ISRO / VSSC",
+          "location": "Thumba, Thiruvananthapuram, Kerala",
+          "latitude": 8.53,
+          "longitude": 76.87,
+          "kind": "suborbital",
+          "first_launch_year": 1963,
+          "note": "Historic equatorial sounding-rocket range; continues atmospheric and educational launches.",
+          "source": { "label": "ISRO", "url": "https://www.isro.gov.in/" }
+        },
+        {
+          "name": "Kulasekarapattinam Spaceport",
+          "operator": "ISRO",
+          "location": "Kulasekarapattinam, Thoothukudi District, Tamil Nadu",
+          "latitude": 8.40,
+          "longitude": 78.10,
+          "kind": "orbital (under construction)",
+          "first_launch_year": null,
+          "note": "Planned small-satellite launch complex for SSLV and commercial small launchers.",
+          "source": { "label": "ISRO", "url": "https://www.isro.gov.in/" }
+        },
+        {
+          "name": "Abdul Kalam Island (Wheeler Island) Integrated Test Range",
+          "operator": "Defence Research and Development Organisation (DRDO)",
+          "location": "Abdul Kalam Island, Odisha",
+          "latitude": 20.76,
+          "longitude": 87.10,
+          "kind": "suborbital test",
+          "first_launch_year": 1989,
+          "note": "Missile and re-entry vehicle test range used by DRDO, including Agni series tests.",
+          "source": { "label": "DRDO", "url": "https://www.drdo.gov.in/" }
+        }
+      ],
+      "ground_stations": [
+        {
+          "name": "ISTRAC Bangalore Spacecraft Control Centre",
+          "operator": "ISRO Telemetry Tracking and Command Network (ISTRAC)",
+          "location": "Peenya, Bangalore, Karnataka",
+          "bands": "Multi-mission control centre; S and X band TT&C network hub",
+          "source": { "label": "ISRO ISTRAC", "url": "https://www.isro.gov.in/ISTRAC.html" }
+        },
+        {
+          "name": "ISTRAC Lucknow tracking station",
+          "operator": "ISTRAC",
+          "location": "Lucknow, Uttar Pradesh",
+          "bands": "S band TT&C for LEO launch ascent and on-orbit support",
+          "source": { "label": "ISRO ISTRAC", "url": "https://www.isro.gov.in/ISTRAC.html" }
+        },
+        {
+          "name": "ISTRAC Sriharikota SHAR ground station",
+          "operator": "ISTRAC",
+          "location": "Sriharikota, Andhra Pradesh",
+          "bands": "S band launch TT&C and downrange support",
+          "source": { "label": "ISRO ISTRAC", "url": "https://www.isro.gov.in/ISTRAC.html" }
+        },
+        {
+          "name": "ISTRAC Port Blair tracking station",
+          "operator": "ISTRAC",
+          "location": "Port Blair, Andaman and Nicobar Islands",
+          "bands": "S band TT&C and launch downrange tracking",
+          "source": { "label": "ISRO ISTRAC", "url": "https://www.isro.gov.in/ISTRAC.html" }
+        },
+        {
+          "name": "ISTRAC Mauritius ground station",
+          "operator": "ISTRAC (overseas)",
+          "location": "Mauritius",
+          "bands": "S band TT&C for launch ascent over the Indian Ocean",
+          "source": { "label": "ISRO ISTRAC", "url": "https://www.isro.gov.in/ISTRAC.html" }
+        },
+        {
+          "name": "ISTRAC Brunei ground station",
+          "operator": "ISTRAC (overseas)",
+          "location": "Brunei Darussalam",
+          "bands": "S band TT&C downrange support",
+          "source": { "label": "ISRO ISTRAC", "url": "https://www.isro.gov.in/ISTRAC.html" }
+        },
+        {
+          "name": "Indian Deep Space Network (IDSN) Byalalu",
+          "operator": "ISRO",
+          "location": "Byalalu, Karnataka",
+          "bands": "32 m and 18 m antennas, S and X band deep-space (Chandrayaan, Mangalyaan, Aditya-L1)",
+          "source": { "label": "ISRO IDSN", "url": "https://www.isro.gov.in/" }
+        },
+        {
+          "name": "Master Control Facility Hassan",
+          "operator": "ISRO",
+          "location": "Hassan, Karnataka",
+          "bands": "C and Ku band TT&C for INSAT and GSAT geostationary satellites",
+          "source": { "label": "ISRO MCF", "url": "https://www.isro.gov.in/" }
+        },
+        {
+          "name": "Master Control Facility Bhopal",
+          "operator": "ISRO",
+          "location": "Bhopal, Madhya Pradesh",
+          "bands": "C and Ku band TT&C for INSAT and GSAT fleet (redundant to Hassan)",
+          "source": { "label": "ISRO MCF", "url": "https://www.isro.gov.in/" }
+        },
+        {
+          "name": "National Remote Sensing Centre Shadnagar",
+          "operator": "ISRO NRSC",
+          "location": "Shadnagar, Telangana",
+          "bands": "X band EO reception for Resourcesat, Cartosat and partner satellites",
+          "source": { "label": "ISRO NRSC", "url": "https://www.nrsc.gov.in/" }
+        },
+        {
+          "name": "Antarctic Bharati ground station",
+          "operator": "ISRO with National Centre for Polar and Ocean Research",
+          "location": "Bharati Station, Larsemann Hills, Antarctica",
+          "bands": "X band polar EO data reception for Indian and partner satellites",
+          "source": { "label": "ISRO NRSC", "url": "https://www.nrsc.gov.in/" }
+        },
+        {
+          "name": "IRNSS / NavIC ground network operations",
+          "operator": "ISRO Satellite Navigation Programme",
+          "location": "Multiple sites incl. Hassan and Bhopal control facilities",
+          "bands": "L5 and S band navigation monitoring and uplink",
+          "source": { "label": "ISRO", "url": "https://www.isro.gov.in/" }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,399 @@
+{
+  "region": "Africa",
+  "compiled_from": "UN-SPIDER, Copernicus GMES & Africa, African Space Agency, national agency reports",
+  "compiled_at": "2026-05",
+  "countries": {
+    "ZAF": {
+      "primary_use_case": "Multi-hazard monitoring, agricultural assessment and wildfire detection across southern Africa",
+      "recurrent_hazards": ["Droughts", "Wildfires", "Floods", "Coastal erosion", "Urban heat"],
+      "consumed_services": ["Sentinel-1/2", "Landsat", "MODIS", "SPOT", "SumbandilaSat archive", "GMES & Africa"],
+      "note": "South Africa hosts SANSA, operates the CSIR Meraka EO platform and is a founding member of the African Space Agency. EOSat-1 is planned.",
+      "confidence": "high"
+    },
+    "NGA": {
+      "primary_use_case": "Flood mapping, agricultural monitoring and security applications across the Niger basin",
+      "recurrent_hazards": ["Floods", "Droughts", "Desertification", "Coastal erosion", "Conflict displacement"],
+      "consumed_services": ["NigeriaSat-1/2/X", "Sentinel-1/2", "Landsat", "MODIS", "GMES & Africa ECOWAS node"],
+      "note": "NASRDA operates the NigeriaSat constellation. Nigeria co-hosts the ECOWAS GMES & Africa node with Senegal.",
+      "confidence": "high"
+    },
+    "KEN": {
+      "primary_use_case": "Drought monitoring and pastoral early warning in the Horn of Africa",
+      "recurrent_hazards": ["Droughts", "Floods", "Locust swarms", "Wildfires", "Coastal erosion"],
+      "consumed_services": ["Sentinel-1/2", "MODIS", "CHIRPS", "Landsat", "GMES & Africa IGAD node", "Taifa-1"],
+      "note": "Kenya is a regional EO hub via the Regional Centre for Mapping of Resources for Development (RCMRD); the National Drought Management Authority uses satellite-derived indices operationally. Kenya Space Agency operates Taifa-1.",
+      "confidence": "high"
+    },
+    "BWA": {
+      "primary_use_case": "Drought and rangeland monitoring across the Kalahari and Okavango basin",
+      "recurrent_hazards": ["Droughts", "Wildfires", "Floods", "Foot-and-mouth disease vectors"],
+      "consumed_services": ["Sentinel-1/2", "MODIS", "Landsat", "GMES & Africa SADC node"],
+      "note": "Botswana hosts the SADC GMES & Africa regional implementation centre and the Okavango Research Institute.",
+      "confidence": "high"
+    },
+    "ETH": {
+      "primary_use_case": "Food security, drought early warning and agricultural assessment on the Ethiopian highlands",
+      "recurrent_hazards": ["Droughts", "Floods", "Locust swarms", "Landslides", "Conflict displacement"],
+      "consumed_services": ["ETRSS-1", "Sentinel-1/2", "MODIS", "CHIRPS", "Landsat", "GMES & Africa IGAD node"],
+      "note": "Ethiopian Space Science and Technology Institute (ESSTI) operates ETRSS-1; Ethiopia is an IGAD member with strong drought monitoring capacity.",
+      "confidence": "high"
+    },
+    "EGY": {
+      "primary_use_case": "Nile delta monitoring, agricultural assessment and desert encroachment tracking",
+      "recurrent_hazards": ["Droughts", "Dust storms", "Coastal erosion", "Sea-level rise", "Flash floods"],
+      "consumed_services": ["EgyptSat-A", "Sentinel-1/2", "Landsat", "MODIS", "GMES & Africa"],
+      "note": "NARSS and the Egyptian Space Agency (EgSA) headquarter the African Space Agency in Cairo.",
+      "confidence": "high"
+    },
+    "DZA": {
+      "primary_use_case": "Desertification monitoring, agricultural assessment and hydrocarbon infrastructure surveillance",
+      "recurrent_hazards": ["Droughts", "Dust storms", "Wildfires", "Flash floods", "Earthquakes"],
+      "consumed_services": ["AlSat-1B/2A/Nano", "Sentinel-1/2", "Landsat", "MODIS", "GMES & Africa OSS node"],
+      "note": "Algerian Space Agency (ASAL) operates the AlSat constellation including the disaster-monitoring AlSat-1B.",
+      "confidence": "high"
+    },
+    "MAR": {
+      "primary_use_case": "Agricultural monitoring, urban planning and coastal management",
+      "recurrent_hazards": ["Droughts", "Floods", "Earthquakes", "Dust storms", "Coastal erosion"],
+      "consumed_services": ["Mohammed VI-A/B", "Sentinel-1/2", "Landsat", "MODIS", "GMES & Africa OSS node"],
+      "note": "CRTS operates the Mohammed VI Earth observation satellites; Morocco is an active African Space Agency member.",
+      "confidence": "high"
+    },
+    "GHA": {
+      "primary_use_case": "Cocoa belt monitoring, illegal mining (galamsey) detection and coastal erosion tracking",
+      "recurrent_hazards": ["Floods", "Coastal erosion", "Droughts", "Wildfires", "Dust storms"],
+      "consumed_services": ["GhanaSat-1 archive", "Sentinel-1/2", "Landsat", "MODIS", "GMES & Africa ECOWAS node"],
+      "note": "Ghana Space Science and Technology Institute operates a ground station; GhanaSat-1 was the first Ghanaian CubeSat.",
+      "confidence": "high"
+    },
+    "TZA": {
+      "primary_use_case": "Agricultural monitoring, wildlife corridor management and inland fisheries assessment",
+      "recurrent_hazards": ["Droughts", "Floods", "Wildfires", "Coastal erosion", "Landslides"],
+      "consumed_services": ["Sentinel-1/2", "MODIS", "Landsat", "CHIRPS", "GMES & Africa IGAD/SADC nodes"],
+      "note": "Tanzania uses EO products through RCMRD and SADC channels for the Selous and Serengeti ecosystems.",
+      "confidence": "high"
+    },
+    "UGA": {
+      "primary_use_case": "Lake Victoria basin monitoring, agricultural assessment and refugee settlement mapping",
+      "recurrent_hazards": ["Floods", "Landslides", "Droughts", "Locust swarms", "Refugee displacement"],
+      "consumed_services": ["PearlAfricaSat-1", "Sentinel-1/2", "MODIS", "CHIRPS", "GMES & Africa IGAD node"],
+      "note": "Uganda launched PearlAfricaSat-1 in 2022 and uses RCMRD products for landslide early warning in Bududa.",
+      "confidence": "high"
+    },
+    "RWA": {
+      "primary_use_case": "Land-use planning, agricultural monitoring and landslide risk in the Great Lakes highlands",
+      "recurrent_hazards": ["Landslides", "Floods", "Droughts", "Soil erosion"],
+      "consumed_services": ["RwaSat-1", "Sentinel-1/2", "Landsat", "MODIS", "GMES & Africa"],
+      "note": "Rwanda Space Agency (RSA) was established in 2020; RwaSat-1 deployed from ISS in 2019.",
+      "confidence": "high"
+    },
+    "DJI": {
+      "primary_use_case": "Drought monitoring and port-infrastructure surveillance at the Horn of Africa gateway",
+      "recurrent_hazards": ["Droughts", "Flash floods", "Coastal erosion", "Refugee displacement"],
+      "consumed_services": ["Sentinel-1/2", "MODIS", "CHIRPS", "GMES & Africa IGAD node"],
+      "note": "Djibouti hosts the IGAD GMES & Africa node and the IGAD Climate Prediction and Applications Centre.",
+      "confidence": "high"
+    },
+    "SDN": {
+      "primary_use_case": "Nile basin monitoring, drought assessment and conflict-driven displacement mapping",
+      "recurrent_hazards": ["Droughts", "Floods", "Dust storms", "Locust swarms", "Conflict displacement"],
+      "consumed_services": ["Sentinel-1/2", "MODIS", "CHIRPS", "Landsat", "GMES & Africa IGAD node"],
+      "note": "Sudan Remote Sensing Authority and IGAD provide EO products; UNOSAT supports humanitarian mapping during the conflict.",
+      "confidence": "moderate"
+    },
+    "SOM": {
+      "primary_use_case": "Drought and famine early warning, pastoral rangeland monitoring",
+      "recurrent_hazards": ["Droughts", "Floods", "Locust swarms", "Conflict displacement", "Coastal erosion"],
+      "consumed_services": ["Sentinel-1/2", "MODIS", "CHIRPS", "GMES & Africa IGAD node", "FEWS NET"],
+      "note": "Somalia relies on FAO-SWALIM, FEWS NET and IGAD-ICPAC products; limited national EO capacity.",
+      "confidence": "moderate"
+    },
+    "SSD": {
+      "primary_use_case": "Humanitarian mapping, flood monitoring and food security assessment",
+      "recurrent_hazards": ["Floods", "Droughts", "Conflict displacement", "Locust swarms"],
+      "consumed_services": ["Sentinel-1/2", "MODIS", "CHIRPS", "GMES & Africa IGAD node", "UNOSAT"],
+      "note": "South Sudan EO consumption is primarily through humanitarian channels (UNOSAT, FAO, REACH).",
+      "confidence": "limited"
+    },
+    "ERI": {
+      "primary_use_case": "Drought and food security monitoring in the Horn of Africa",
+      "recurrent_hazards": ["Droughts", "Floods", "Locust swarms", "Coastal erosion"],
+      "consumed_services": ["Sentinel-1/2", "MODIS", "CHIRPS", "GMES & Africa IGAD node"],
+      "note": "Eritrea EO consumption is via IGAD-ICPAC and UN agencies; limited published national programme.",
+      "confidence": "limited"
+    },
+    "BDI": {
+      "primary_use_case": "Landslide and flood monitoring in the Great Lakes region",
+      "recurrent_hazards": ["Landslides", "Floods", "Droughts", "Soil erosion"],
+      "consumed_services": ["Sentinel-1/2", "MODIS", "CHIRPS", "GMES & Africa"],
+      "note": "Burundi accesses EO products mainly through RCMRD and East African Community channels.",
+      "confidence": "limited"
+    },
+    "MOZ": {
+      "primary_use_case": "Tropical cyclone impact assessment, flood mapping and coastal management",
+      "recurrent_hazards": ["Tropical cyclones", "Floods", "Droughts", "Coastal erosion", "Wildfires"],
+      "consumed_services": ["Sentinel-1/2", "MODIS", "Landsat", "GMES & Africa SADC node", "International Charter Space and Major Disasters"],
+      "note": "Mozambique routinely activates the International Charter; INGD coordinates cyclone response using SADC EO products.",
+      "confidence": "high"
+    },
+    "ZWE": {
+      "primary_use_case": "Agricultural monitoring, drought assessment and mining surveillance",
+      "recurrent_hazards": ["Droughts", "Floods", "Wildfires", "Cyclones"],
+      "consumed_services": ["ZimSat-1", "Sentinel-1/2", "MODIS", "Landsat", "GMES & Africa SADC node"],
+      "note": "Zimbabwe National Geospatial and Space Agency (ZINGSA) operates ZimSat-1, deployed from ISS in 2022.",
+      "confidence": "high"
+    },
+    "ZMB": {
+      "primary_use_case": "Agricultural monitoring, copper-belt environmental surveillance and Zambezi basin hydrology",
+      "recurrent_hazards": ["Droughts", "Floods", "Wildfires", "Crop pests"],
+      "consumed_services": ["Sentinel-1/2", "MODIS", "Landsat", "GMES & Africa SADC node"],
+      "note": "Zambia uses SADC EO products through the Zambezi Watercourse Commission.",
+      "confidence": "moderate"
+    },
+    "SWZ": {
+      "primary_use_case": "Agricultural and drought monitoring in the Lowveld",
+      "recurrent_hazards": ["Droughts", "Wildfires", "Floods", "Hailstorms"],
+      "consumed_services": ["Sentinel-1/2", "MODIS", "Landsat", "GMES & Africa SADC node"],
+      "note": "Eswatini accesses EO via SADC and South African (SANSA) channels.",
+      "confidence": "moderate"
+    },
+    "LSO": {
+      "primary_use_case": "Mountain hydrology, snow cover and rangeland monitoring",
+      "recurrent_hazards": ["Droughts", "Snowstorms", "Soil erosion", "Floods"],
+      "consumed_services": ["Sentinel-1/2", "MODIS", "Landsat", "GMES & Africa SADC node"],
+      "note": "Lesotho Highlands Water Project relies on EO products through SADC and SANSA partnerships.",
+      "confidence": "moderate"
+    },
+    "MDG": {
+      "primary_use_case": "Tropical cyclone monitoring, deforestation tracking and biodiversity conservation",
+      "recurrent_hazards": ["Tropical cyclones", "Floods", "Droughts", "Wildfires", "Locust swarms"],
+      "consumed_services": ["Sentinel-1/2", "MODIS", "Landsat", "GMES & Africa SADC node", "International Charter"],
+      "note": "Madagascar regularly activates the International Charter for cyclone response; BNGRC coordinates EO-based assessments.",
+      "confidence": "moderate"
+    },
+    "MWI": {
+      "primary_use_case": "Agricultural monitoring, drought and flood assessment around Lake Malawi",
+      "recurrent_hazards": ["Droughts", "Floods", "Tropical cyclones", "Wildfires"],
+      "consumed_services": ["Sentinel-1/2", "MODIS", "CHIRPS", "GMES & Africa SADC node"],
+      "note": "Malawi DCCMS uses SADC CSC and CHIRPS for seasonal forecasting and food security.",
+      "confidence": "moderate"
+    },
+    "COM": {
+      "primary_use_case": "Tropical cyclone monitoring and volcanic activity tracking on Karthala",
+      "recurrent_hazards": ["Tropical cyclones", "Volcanic eruptions", "Coastal erosion", "Sea-level rise"],
+      "consumed_services": ["Sentinel-1/2", "MODIS", "GMES & Africa", "International Charter"],
+      "note": "Comoros EO consumption is through Indian Ocean Commission and UN mechanisms; limited national capacity.",
+      "confidence": "limited"
+    },
+    "SYC": {
+      "primary_use_case": "Marine surveillance, coral reef monitoring and illegal fishing detection",
+      "recurrent_hazards": ["Sea-level rise", "Coastal erosion", "Tropical cyclones", "Marine biodiversity loss"],
+      "consumed_services": ["Sentinel-1/2/3", "MODIS", "GMES & Africa marine service"],
+      "note": "Seychelles benefits from GMES & Africa marine and coastal services; small-state EO consumption pattern.",
+      "confidence": "limited"
+    },
+    "CMR": {
+      "primary_use_case": "Forest cover monitoring, Lake Chad surveillance and coastal management",
+      "recurrent_hazards": ["Floods", "Droughts", "Deforestation", "Volcanic eruptions", "Coastal erosion"],
+      "consumed_services": ["Sentinel-1/2", "MODIS", "Landsat", "GMES & Africa CICOS node", "Lake Chad Basin Commission"],
+      "note": "Cameroon is served by both the CICOS Congo basin GMES & Africa node and the Lake Chad Basin Commission node.",
+      "confidence": "moderate"
+    },
+    "CAF": {
+      "primary_use_case": "Deforestation monitoring and conflict-displacement mapping in the Congo basin",
+      "recurrent_hazards": ["Floods", "Deforestation", "Conflict displacement", "Droughts"],
+      "consumed_services": ["Sentinel-1/2", "MODIS", "Landsat", "GMES & Africa CICOS node", "UNOSAT"],
+      "note": "Central African Republic EO consumption is primarily through CICOS, OFAC and humanitarian channels.",
+      "confidence": "limited"
+    },
+    "TCD": {
+      "primary_use_case": "Lake Chad shrinkage monitoring, drought and refugee mapping",
+      "recurrent_hazards": ["Droughts", "Floods", "Dust storms", "Locust swarms", "Conflict displacement"],
+      "consumed_services": ["Sentinel-1/2", "MODIS", "CHIRPS", "GMES & Africa Lake Chad Basin Commission node"],
+      "note": "Chad hosts the Lake Chad Basin Commission GMES & Africa node and works with AGRHYMET on Sahel monitoring.",
+      "confidence": "high"
+    },
+    "COG": {
+      "primary_use_case": "Congo basin deforestation and oil-spill monitoring",
+      "recurrent_hazards": ["Floods", "Deforestation", "Coastal erosion", "Oil-spill pollution"],
+      "consumed_services": ["Sentinel-1/2", "MODIS", "Landsat", "GMES & Africa CICOS node"],
+      "note": "Republic of Congo is part of the CICOS GMES & Africa Congo basin EO consortium.",
+      "confidence": "moderate"
+    },
+    "COD": {
+      "primary_use_case": "Congo basin deforestation, volcanic activity and humanitarian mapping",
+      "recurrent_hazards": ["Volcanic eruptions", "Floods", "Deforestation", "Landslides", "Conflict displacement"],
+      "consumed_services": ["Sentinel-1/2", "MODIS", "Landsat", "GMES & Africa CICOS node", "UNOSAT"],
+      "note": "DRC monitors Nyiragongo via the Goma Volcano Observatory with international EO support; CICOS is the GMES & Africa node.",
+      "confidence": "moderate"
+    },
+    "GNQ": {
+      "primary_use_case": "Forest cover monitoring and coastal-oil infrastructure surveillance",
+      "recurrent_hazards": ["Floods", "Coastal erosion", "Deforestation", "Volcanic activity"],
+      "consumed_services": ["Sentinel-1/2", "MODIS", "Landsat", "GMES & Africa CICOS node"],
+      "note": "Equatorial Guinea accesses EO via CICOS and ECCAS channels; limited published national programme.",
+      "confidence": "limited"
+    },
+    "GAB": {
+      "primary_use_case": "Congo basin forest carbon monitoring and ocean management",
+      "recurrent_hazards": ["Floods", "Coastal erosion", "Deforestation"],
+      "consumed_services": ["GaboSat (planned)", "Sentinel-1/2", "MODIS", "Landsat", "GMES & Africa CICOS node"],
+      "note": "Gabon AGEOS uses EO for the national forest reference emission level under REDD+; CICOS partner.",
+      "confidence": "high"
+    },
+    "STP": {
+      "primary_use_case": "Marine surveillance and coastal erosion monitoring",
+      "recurrent_hazards": ["Coastal erosion", "Sea-level rise", "Floods"],
+      "consumed_services": ["Sentinel-1/2/3", "MODIS", "GMES & Africa marine service"],
+      "note": "Sao Tome and Principe accesses EO through GMES & Africa and CPLP cooperation; small-state pattern.",
+      "confidence": "limited"
+    },
+    "LBY": {
+      "primary_use_case": "Desert hydrology, oil infrastructure and dust storm monitoring",
+      "recurrent_hazards": ["Droughts", "Dust storms", "Flash floods", "Conflict damage"],
+      "consumed_services": ["Sentinel-1/2", "MODIS", "Landsat", "GMES & Africa OSS node"],
+      "note": "Libya Centre for Remote Sensing operates within constrained conditions; OSS Tunis hosts the regional GMES & Africa node.",
+      "confidence": "moderate"
+    },
+    "ESH": {
+      "primary_use_case": "Humanitarian situation monitoring and desert hydrology in disputed Western Sahara",
+      "recurrent_hazards": ["Droughts", "Dust storms", "Flash floods"],
+      "consumed_services": ["Sentinel-1/2", "MODIS", "Landsat", "UNOSAT"],
+      "note": "Western Sahara is under Moroccan administration; EO consumption is humanitarian via MINURSO and UNOSAT.",
+      "confidence": "limited"
+    },
+    "BEN": {
+      "primary_use_case": "Agricultural monitoring, coastal erosion and Niger river basin management",
+      "recurrent_hazards": ["Floods", "Coastal erosion", "Droughts", "Dust storms"],
+      "consumed_services": ["Sentinel-1/2", "MODIS", "Landsat", "GMES & Africa ECOWAS node", "AGRHYMET"],
+      "note": "Benin uses AGRHYMET regional products for Sahelian agro-meteorology and ECOWAS GMES & Africa services.",
+      "confidence": "moderate"
+    },
+    "BFA": {
+      "primary_use_case": "Sahelian agro-pastoral monitoring, drought and conflict displacement",
+      "recurrent_hazards": ["Droughts", "Floods", "Dust storms", "Locust swarms", "Conflict displacement"],
+      "consumed_services": ["Sentinel-1/2", "MODIS", "CHIRPS", "GMES & Africa ECOWAS node", "AGRHYMET"],
+      "note": "Burkina Faso uses AGRHYMET and CILSS products for the Sahel drought belt and security-related displacement monitoring.",
+      "confidence": "moderate"
+    },
+    "CPV": {
+      "primary_use_case": "Drought monitoring and marine surveillance for the Atlantic archipelago",
+      "recurrent_hazards": ["Droughts", "Volcanic eruptions", "Coastal erosion", "Sea-level rise"],
+      "consumed_services": ["Sentinel-1/2/3", "MODIS", "GMES & Africa marine service"],
+      "note": "Cabo Verde monitors Fogo volcano with international EO support; small-state consumption via GMES & Africa and CPLP.",
+      "confidence": "limited"
+    },
+    "CIV": {
+      "primary_use_case": "Cocoa belt monitoring, deforestation tracking and coastal erosion management",
+      "recurrent_hazards": ["Floods", "Coastal erosion", "Deforestation", "Droughts"],
+      "consumed_services": ["Sentinel-1/2", "MODIS", "Landsat", "GMES & Africa ECOWAS node"],
+      "note": "Cote d'Ivoire CURAT uses EO for cocoa traceability and EUDR compliance.",
+      "confidence": "moderate"
+    },
+    "GMB": {
+      "primary_use_case": "Coastal erosion and Gambia river basin monitoring",
+      "recurrent_hazards": ["Coastal erosion", "Floods", "Sea-level rise", "Droughts"],
+      "consumed_services": ["Sentinel-1/2", "MODIS", "Landsat", "GMES & Africa ECOWAS node", "OMVG"],
+      "note": "Gambia accesses EO via ECOWAS, AGRHYMET and the Gambia River Basin Organisation.",
+      "confidence": "limited"
+    },
+    "GIN": {
+      "primary_use_case": "Bauxite mining surveillance, river basin and forest monitoring",
+      "recurrent_hazards": ["Floods", "Landslides", "Coastal erosion", "Deforestation"],
+      "consumed_services": ["Sentinel-1/2", "MODIS", "Landsat", "GMES & Africa ECOWAS node"],
+      "note": "Guinea uses EO via the OMVS and OMVG basin authorities and ECOWAS GMES & Africa services.",
+      "confidence": "limited"
+    },
+    "GNB": {
+      "primary_use_case": "Coastal mangrove monitoring and rice agriculture assessment",
+      "recurrent_hazards": ["Coastal erosion", "Floods", "Sea-level rise"],
+      "consumed_services": ["Sentinel-1/2", "MODIS", "Landsat", "GMES & Africa ECOWAS node"],
+      "note": "Guinea-Bissau accesses EO via ECOWAS and CPLP cooperation channels.",
+      "confidence": "limited"
+    },
+    "LBR": {
+      "primary_use_case": "Forest cover monitoring, iron-ore mining surveillance and post-conflict land planning",
+      "recurrent_hazards": ["Floods", "Coastal erosion", "Deforestation", "Disease outbreaks"],
+      "consumed_services": ["Sentinel-1/2", "MODIS", "Landsat", "GMES & Africa ECOWAS node"],
+      "note": "Liberia uses EO via the Forestry Development Authority for REDD+ and ECOWAS services.",
+      "confidence": "limited"
+    },
+    "MLI": {
+      "primary_use_case": "Sahelian agro-pastoral monitoring, Niger inner delta and conflict displacement",
+      "recurrent_hazards": ["Droughts", "Floods", "Dust storms", "Locust swarms", "Conflict displacement"],
+      "consumed_services": ["Sentinel-1/2", "MODIS", "CHIRPS", "GMES & Africa ECOWAS node", "AGRHYMET"],
+      "note": "Mali hosts a major AGRHYMET-affiliated programme for the Niger inner delta and uses CILSS products for the Sahel.",
+      "confidence": "moderate"
+    },
+    "MRT": {
+      "primary_use_case": "Desertification, locust breeding ground and coastal fisheries monitoring",
+      "recurrent_hazards": ["Droughts", "Dust storms", "Locust swarms", "Coastal erosion", "Flash floods"],
+      "consumed_services": ["Sentinel-1/2", "MODIS", "Landsat", "GMES & Africa OSS/ECOWAS nodes", "AGRHYMET"],
+      "note": "Mauritania is a frontline state for desert locust early warning under FAO DLCC and uses AGRHYMET products.",
+      "confidence": "moderate"
+    },
+    "NER": {
+      "primary_use_case": "Sahelian drought, agro-pastoral and locust monitoring",
+      "recurrent_hazards": ["Droughts", "Floods", "Dust storms", "Locust swarms", "Conflict displacement"],
+      "consumed_services": ["Sentinel-1/2", "MODIS", "CHIRPS", "GMES & Africa ECOWAS node", "AGRHYMET"],
+      "note": "Niger hosts the AGRHYMET Regional Centre in Niamey, a CILSS institution that is a hub for Sahel EO products.",
+      "confidence": "high"
+    },
+    "SEN": {
+      "primary_use_case": "Sahelian agriculture, coastal erosion and fisheries surveillance",
+      "recurrent_hazards": ["Droughts", "Floods", "Coastal erosion", "Dust storms", "Locust swarms"],
+      "consumed_services": ["GaindeSat-1A", "Sentinel-1/2", "MODIS", "Landsat", "GMES & Africa ECOWAS node", "AGRHYMET"],
+      "note": "Senegal co-hosts the ECOWAS GMES & Africa node with Nigeria; the Agence Senegalaise d'Etudes Spatiales (ASES) launched GaindeSat-1A in 2024.",
+      "confidence": "high"
+    },
+    "SLE": {
+      "primary_use_case": "Landslide and flood monitoring around Freetown and post-Ebola surveillance",
+      "recurrent_hazards": ["Landslides", "Floods", "Coastal erosion", "Disease outbreaks"],
+      "consumed_services": ["Sentinel-1/2", "MODIS", "Landsat", "GMES & Africa ECOWAS node"],
+      "note": "Sierra Leone benefited from International Charter activation after the 2017 Freetown mudslide and uses ECOWAS GMES & Africa services.",
+      "confidence": "limited"
+    },
+    "TGO": {
+      "primary_use_case": "Coastal erosion, agricultural and Volta basin monitoring",
+      "recurrent_hazards": ["Floods", "Coastal erosion", "Droughts", "Dust storms"],
+      "consumed_services": ["Sentinel-1/2", "MODIS", "Landsat", "GMES & Africa ECOWAS node"],
+      "note": "Togo accesses EO via the Volta Basin Authority and ECOWAS GMES & Africa channels.",
+      "confidence": "limited"
+    },
+    "TUN": {
+      "primary_use_case": "Drought, desertification and coastal monitoring across the Maghreb",
+      "recurrent_hazards": ["Droughts", "Floods", "Dust storms", "Wildfires", "Coastal erosion"],
+      "consumed_services": ["Challenge-One", "Sentinel-1/2", "MODIS", "Landsat", "GMES & Africa OSS node"],
+      "note": "Tunisia hosts the Observatory of the Sahara and Sahel (OSS), which coordinates the North/West Africa GMES & Africa node; TelNet launched Challenge-One in 2021.",
+      "confidence": "high"
+    },
+    "MUS": {
+      "primary_use_case": "Tropical cyclone monitoring, marine surveillance and coral reef management",
+      "recurrent_hazards": ["Tropical cyclones", "Sea-level rise", "Coastal erosion", "Storm surges"],
+      "consumed_services": ["MIR-SAT1", "Sentinel-1/2/3", "MODIS", "GMES & Africa marine service"],
+      "note": "Mauritius Research and Innovation Council deployed MIR-SAT1 from ISS in 2021; the country is a leader in small-state EO.",
+      "confidence": "high"
+    },
+    "NAM": {
+      "primary_use_case": "Drought, rangeland and marine fisheries monitoring in the Benguela system",
+      "recurrent_hazards": ["Droughts", "Wildfires", "Floods", "Coastal fog/erosion"],
+      "consumed_services": ["Sentinel-1/2/3", "MODIS", "Landsat", "GMES & Africa SADC node"],
+      "note": "Namibia uses EO through the SADC node and the Benguela Current Commission for fisheries management.",
+      "confidence": "moderate"
+    },
+    "AGO": {
+      "primary_use_case": "Agricultural monitoring, oil infrastructure surveillance and Kwanza basin hydrology",
+      "recurrent_hazards": ["Droughts", "Floods", "Wildfires", "Coastal erosion"],
+      "consumed_services": ["AngoSat-2", "Sentinel-1/2", "MODIS", "Landsat", "GMES & Africa SADC node"],
+      "note": "GGPEN operates AngoSat-2 launched in 2022 after AngoSat-1 was lost; Angola is a SADC GMES & Africa beneficiary.",
+      "confidence": "high"
+    },
+    "XSL": {
+      "primary_use_case": "Humanitarian situation monitoring in disputed Western Sahara territory",
+      "recurrent_hazards": ["Droughts", "Dust storms", "Flash floods", "Refugee displacement"],
+      "consumed_services": ["Sentinel-1/2", "MODIS", "Landsat", "UNOSAT"],
+      "note": "XSL covers the Western Sahara/SADR humanitarian situation; EO consumption is via MINURSO, UNHCR and UNOSAT for Tindouf refugee camps.",
+      "confidence": "limited"
+    }
+  }
+}

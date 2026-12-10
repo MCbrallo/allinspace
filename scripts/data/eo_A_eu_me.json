@@ -1,0 +1,441 @@
+{
+  "region": "Europe + Middle East",
+  "compiled_from": "UN-SPIDER country profiles + Copernicus Earthnet + national space agency reports",
+  "compiled_at": "2026-05",
+  "countries": {
+    "GBR": {
+      "primary_use_case": "Coastal flooding and storm surge monitoring around the British Isles",
+      "recurrent_hazards": ["Coastal flooding", "Storms", "River flooding", "Landslides"],
+      "consumed_services": ["Sentinel-1/2/3", "Copernicus EMS", "Copernicus Marine Service", "NovaSAR-1 (national)", "Landsat"],
+      "note": "UK Space Agency operates NovaSAR-1 and funds national EO programmes. The Satellite Applications Catapult coordinates downstream use; Copernicus access continues via the UK-EU cooperation arrangement.",
+      "confidence": "high"
+    },
+    "FRA": {
+      "primary_use_case": "National and overseas territory hazard mapping using Pleiades and SPOT",
+      "recurrent_hazards": ["Floods", "Wildfires", "Storms", "Volcanic activity (overseas territories)"],
+      "consumed_services": ["Sentinel-1/2/3", "Pleiades / Pleiades Neo (national)", "SPOT (national)", "Microcarb", "Copernicus EMS", "Copernicus Atmosphere Monitoring Service"],
+      "note": "CNES operates Pleiades, Pleiades Neo, SPOT and the Microcarb GHG mission. Toulouse and Kourou are key downlink hubs and France is a founding Copernicus contributor.",
+      "confidence": "high"
+    },
+    "DEU": {
+      "primary_use_case": "Radar flood and land surface monitoring with TerraSAR-X and EnMAP",
+      "recurrent_hazards": ["River flooding", "Storms", "Heatwaves", "Forest fires"],
+      "consumed_services": ["Sentinel-1/2/3/5P", "TerraSAR-X / TanDEM-X (national)", "EnMAP (national)", "RapidEye heritage", "Copernicus EMS", "Copernicus Atmosphere Monitoring Service"],
+      "note": "DLR operates Neustrelitz, Oberpfaffenhofen and the German Remote Sensing Data Center. Germany is the largest Copernicus contributor after the EU itself.",
+      "confidence": "high"
+    },
+    "RUS": {
+      "primary_use_case": "National monitoring of forest fires, ice cover and large river floods",
+      "recurrent_hazards": ["Forest fires", "Floods", "Permafrost thaw", "Sea ice / Arctic navigation hazards"],
+      "consumed_services": ["Resurs-P (national)", "Kanopus-V (national)", "Meteor-M (national)", "Elektro-L (national)", "Arktika-M (national)"],
+      "note": "Roscosmos operates the Resurs-P, Kanopus-V, Meteor-M and Arktika-M series. International Copernicus cooperation is suspended; EO is provided by domestic systems and BRICS partners.",
+      "confidence": "high"
+    },
+    "ESP": {
+      "primary_use_case": "Wildfire monitoring across Iberian Mediterranean",
+      "recurrent_hazards": ["Wildfires", "Droughts", "Coastal erosion", "Flash floods"],
+      "consumed_services": ["Sentinel-1/2/3", "Copernicus EMS", "Copernicus Climate Change Service", "Landsat", "Deimos-2 (national)", "PAZ (national)"],
+      "note": "Spain is a major Copernicus user; INTA and the Spanish Space Agency coordinate national EO downlink at the Maspalomas, Villafranca and INTA-Torrejón stations. Wildfires and droughts are the dominant operational drivers.",
+      "confidence": "high"
+    },
+    "ITA": {
+      "primary_use_case": "Radar disaster response using COSMO-SkyMed for floods, landslides and earthquakes",
+      "recurrent_hazards": ["Earthquakes", "Volcanic activity", "Landslides", "Floods", "Wildfires"],
+      "consumed_services": ["Sentinel-1/2/3", "COSMO-SkyMed / SG (national)", "PRISMA (national)", "Copernicus EMS"],
+      "note": "ASI operates COSMO-SkyMed Second Generation and the PRISMA hyperspectral mission. Matera hosts a major Copernicus collaborative ground segment.",
+      "confidence": "high"
+    },
+    "SWE": {
+      "primary_use_case": "Boreal forest, snow and Baltic ice monitoring",
+      "recurrent_hazards": ["Forest fires", "Floods", "Sea ice", "Storms"],
+      "consumed_services": ["Sentinel-1/2/3", "MATS (national, atmospheric)", "Copernicus EMS", "Copernicus Climate Change Service", "Landsat"],
+      "note": "Swedish National Space Agency runs Esrange near Kiruna, a key polar EO downlink station. National EO satellites are limited; MATS is a small atmospheric mission.",
+      "confidence": "high"
+    },
+    "POL": {
+      "primary_use_case": "Agricultural monitoring and Vistula basin flood response",
+      "recurrent_hazards": ["River flooding", "Droughts", "Storms", "Forest fires"],
+      "consumed_services": ["Sentinel-1/2/3", "Copernicus EMS", "Copernicus Land Monitoring Service", "Landsat"],
+      "note": "POLSA leads national Copernicus uptake and Poland hosts a Copernicus collaborative ground segment. Several Polish SAR and optical smallsat ventures (ICEYE-PL, SatRevolution) are emerging.",
+      "confidence": "high"
+    },
+    "PRT": {
+      "primary_use_case": "Wildfire detection and damage assessment on the Atlantic margin",
+      "recurrent_hazards": ["Wildfires", "Droughts", "Coastal erosion", "Floods"],
+      "consumed_services": ["Sentinel-1/2/3", "Copernicus EMS", "Copernicus Marine Service", "Landsat"],
+      "note": "Portugal Space coordinates national EO; the Santa Maria (Azores) station supports Atlantic downlink and the country participates in the Atlantic International Research Centre.",
+      "confidence": "high"
+    },
+    "CHE": {
+      "primary_use_case": "Alpine glacier, snowpack and landslide monitoring",
+      "recurrent_hazards": ["Landslides", "Avalanches", "Glacier retreat", "Floods"],
+      "consumed_services": ["Sentinel-1/2/3", "Copernicus EMS", "Copernicus Climate Change Service", "Landsat"],
+      "note": "Switzerland participates in ESA and Copernicus via cooperation agreements; the Swiss Space Office and WSL Birmensdorf coordinate national EO use for alpine hazards.",
+      "confidence": "high"
+    },
+    "NLD": {
+      "primary_use_case": "Coastal defence, subsidence and atmospheric trace gas monitoring",
+      "recurrent_hazards": ["Coastal flooding", "Land subsidence", "Storms", "Drought"],
+      "consumed_services": ["Sentinel-1/2/3/5P", "TROPOMI on Sentinel-5P (Dutch-led instrument)", "Copernicus Atmosphere Monitoring Service", "Copernicus Marine Service"],
+      "note": "NSO and KNMI lead the TROPOMI instrument on Sentinel-5P, a flagship Dutch contribution to Copernicus atmospheric monitoring.",
+      "confidence": "high"
+    },
+    "BEL": {
+      "primary_use_case": "Vegetation and atmospheric composition monitoring with PROBA heritage",
+      "recurrent_hazards": ["River flooding", "Storms", "Heatwaves"],
+      "consumed_services": ["Sentinel-1/2/3/5P", "PROBA-V heritage / PROBA-1 (national-ESA)", "Copernicus Atmosphere Monitoring Service", "Copernicus Land Monitoring Service"],
+      "note": "Belgium hosts VITO Mol, a key Copernicus Land processing centre, and led the PROBA-V vegetation mission.",
+      "confidence": "high"
+    },
+    "AUT": {
+      "primary_use_case": "Alpine snow, avalanche and Danube flood monitoring",
+      "recurrent_hazards": ["Avalanches", "Landslides", "River flooding", "Storms"],
+      "consumed_services": ["Sentinel-1/2/3", "Copernicus EMS", "Copernicus Land Monitoring Service", "Landsat"],
+      "note": "FFG and EODC Vienna operate one of the largest Copernicus data and information access services (DIAS / CDSE node).",
+      "confidence": "high"
+    },
+    "IRL": {
+      "primary_use_case": "Marine, peatland and agricultural monitoring on the Atlantic seaboard",
+      "recurrent_hazards": ["Storms", "Coastal flooding", "River flooding", "Peatland fires"],
+      "consumed_services": ["Sentinel-1/2/3", "Copernicus Marine Service", "Copernicus Land Monitoring Service", "Copernicus EMS"],
+      "note": "Enterprise Ireland coordinates ESA participation; Irish entities are active in Copernicus Marine downstream services.",
+      "confidence": "high"
+    },
+    "NOR": {
+      "primary_use_case": "Polar downlink for global EO and Arctic sea ice monitoring",
+      "recurrent_hazards": ["Avalanches", "Landslides", "Sea ice", "Coastal storms"],
+      "consumed_services": ["Sentinel-1/2/3", "Copernicus Marine Service", "Copernicus Climate Change Service", "Landsat", "NorSat-TD (national)"],
+      "note": "KSAT operates the Svalbard Satellite Station (SvalSat) and Tromsø, the most-used polar EO downlink complex in the world. Norway is an associated Copernicus participant.",
+      "confidence": "high"
+    },
+    "ISL": {
+      "primary_use_case": "Volcanic eruption and glacier outburst (jökulhlaup) monitoring",
+      "recurrent_hazards": ["Volcanic eruptions", "Glacier outburst floods", "Earthquakes", "Storms"],
+      "consumed_services": ["Sentinel-1/2/3", "Copernicus EMS", "Copernicus Atmosphere Monitoring Service", "Landsat"],
+      "note": "The Icelandic Met Office is a primary Copernicus EMS authorised user; Sentinel-1 InSAR is operational for tracking Reykjanes peninsula and Grímsvötn activity.",
+      "confidence": "high"
+    },
+    "DNK": {
+      "primary_use_case": "Greenland ice sheet, North Sea storms and agriculture monitoring",
+      "recurrent_hazards": ["Storms", "Coastal flooding", "Sea ice (Greenland)", "Drought"],
+      "consumed_services": ["Sentinel-1/2/3", "Copernicus Climate Change Service", "Copernicus Marine Service", "Landsat"],
+      "note": "DTU Space leads Danish EO; the Kangerlussuaq and Kongsberg-DTU receiving stations support Greenland ice sheet and polar observation.",
+      "confidence": "high"
+    },
+    "FIN": {
+      "primary_use_case": "Boreal forest, lake ice and SAR small-satellite operations",
+      "recurrent_hazards": ["Forest fires", "Storms", "Floods", "Sea ice"],
+      "consumed_services": ["Sentinel-1/2/3", "ICEYE (national/private SAR constellation)", "Copernicus EMS", "Landsat"],
+      "note": "ICEYE operates a private SAR constellation with Finnish national support; FMI is a major Copernicus authorised user. Sodankylä hosts an ESA polar station.",
+      "confidence": "high"
+    },
+    "CZE": {
+      "primary_use_case": "Flood, drought and air quality monitoring in Central Europe",
+      "recurrent_hazards": ["River flooding", "Droughts", "Storms", "Air pollution episodes"],
+      "consumed_services": ["Sentinel-1/2/3/5P", "Copernicus EMS", "Copernicus Atmosphere Monitoring Service", "Copernicus Land Monitoring Service"],
+      "note": "Czech Republic hosts the EU Agency for the Space Programme (EUSPA) in Prague, giving it operational governance over Galileo and Copernicus services.",
+      "confidence": "high"
+    },
+    "ROU": {
+      "primary_use_case": "Danube floodplain and Black Sea coastal monitoring",
+      "recurrent_hazards": ["River flooding", "Droughts", "Landslides", "Earthquakes"],
+      "consumed_services": ["Sentinel-1/2/3", "Copernicus EMS", "Copernicus Land Monitoring Service", "Landsat"],
+      "note": "ROSA participates in ESA and Copernicus; Romania has a UN-SPIDER regional support office aspiration and active Sentinel-1 InSAR work for Vrancea seismicity.",
+      "confidence": "high"
+    },
+    "GRC": {
+      "primary_use_case": "Wildfire and earthquake response across the Aegean",
+      "recurrent_hazards": ["Wildfires", "Earthquakes", "Floods", "Droughts"],
+      "consumed_services": ["Sentinel-1/2/3", "Copernicus EMS", "Copernicus Marine Service", "Landsat"],
+      "note": "Hellenic Space Center coordinates national EO. Greece is one of the most frequent Copernicus EMS activators in Europe due to recurrent Attica and Evia wildfires.",
+      "confidence": "high"
+    },
+    "LUX": {
+      "primary_use_case": "Hyperspectral and optical EO investments via national space resources strategy",
+      "recurrent_hazards": ["River flooding", "Storms"],
+      "consumed_services": ["Sentinel-1/2/3", "Copernicus EMS", "Copernicus Land Monitoring Service"],
+      "note": "Luxembourg Space Agency funds OroraTech (thermal), Kleos and other EO ventures; ESRIC partnership orients much of the national programme toward resource and EO data.",
+      "confidence": "high"
+    },
+    "HUN": {
+      "primary_use_case": "Agricultural monitoring and Tisza/Danube flood response",
+      "recurrent_hazards": ["River flooding", "Droughts", "Storms"],
+      "consumed_services": ["Sentinel-1/2/3", "Copernicus EMS", "Copernicus Land Monitoring Service", "Landsat"],
+      "note": "Hungary is an ESA member state and Copernicus user; the Government Information Technology Development Agency hosts the national Copernicus relay.",
+      "confidence": "high"
+    },
+    "SVK": {
+      "primary_use_case": "Carpathian flood, landslide and forest monitoring",
+      "recurrent_hazards": ["River flooding", "Landslides", "Forest fires", "Storms"],
+      "consumed_services": ["Sentinel-1/2/3", "Copernicus EMS", "Copernicus Land Monitoring Service"],
+      "note": "Slovakia is an ESA associate member and a Copernicus user; the Slovak Organisation for Space Activities coordinates EO uptake.",
+      "confidence": "moderate"
+    },
+    "SVN": {
+      "primary_use_case": "Karst flood and landslide monitoring in the Eastern Alps",
+      "recurrent_hazards": ["Floods", "Landslides", "Forest fires", "Storms"],
+      "consumed_services": ["Sentinel-1/2/3", "Copernicus EMS", "Copernicus Land Monitoring Service"],
+      "note": "Slovenia is an ESA member; Sinergise (Ljubljana) operates Sentinel Hub, a central Copernicus data access platform.",
+      "confidence": "high"
+    },
+    "HRV": {
+      "primary_use_case": "Adriatic coastal, wildfire and karst flood monitoring",
+      "recurrent_hazards": ["Wildfires", "Floods", "Earthquakes", "Coastal erosion"],
+      "consumed_services": ["Sentinel-1/2/3", "Copernicus EMS", "Copernicus Marine Service", "Landsat"],
+      "note": "Croatia is an ESA cooperating state and Copernicus user; activations followed the 2020 Petrinja earthquake and recurring Dalmatian wildfires.",
+      "confidence": "high"
+    },
+    "EST": {
+      "primary_use_case": "Baltic Sea, forest and land cover monitoring",
+      "recurrent_hazards": ["Storms", "Sea ice", "Floods", "Forest fires"],
+      "consumed_services": ["Sentinel-1/2/3", "ESTCube heritage (educational)", "Copernicus Marine Service", "Copernicus Land Monitoring Service"],
+      "note": "Estonia is an ESA member; the Tartu Observatory hosts the national Copernicus relay and the country runs the ESTCube smallsat programme.",
+      "confidence": "moderate"
+    },
+    "LVA": {
+      "primary_use_case": "Forestry, agriculture and Baltic coastal monitoring",
+      "recurrent_hazards": ["Storms", "Floods", "Forest fires", "Sea ice"],
+      "consumed_services": ["Sentinel-1/2/3", "Copernicus EMS", "Copernicus Land Monitoring Service"],
+      "note": "Latvia is an ESA associate member; Ventspils International Radio Astronomy Centre supports EO data reception activities.",
+      "confidence": "moderate"
+    },
+    "LTU": {
+      "primary_use_case": "Agriculture, Curonian lagoon and Baltic coastal monitoring",
+      "recurrent_hazards": ["Storms", "Floods", "Forest fires", "Coastal erosion"],
+      "consumed_services": ["Sentinel-1/2/3", "Copernicus EMS", "Copernicus Land Monitoring Service"],
+      "note": "Lithuania is an ESA associate member; Vilnius hosts the Space Hub LT and the country runs the LituanicaSAT educational smallsats.",
+      "confidence": "moderate"
+    },
+    "BGR": {
+      "primary_use_case": "Black Sea coastal, flood and wildfire monitoring",
+      "recurrent_hazards": ["Floods", "Wildfires", "Earthquakes", "Droughts"],
+      "consumed_services": ["Sentinel-1/2/3", "Copernicus EMS", "Copernicus Marine Service", "Landsat"],
+      "note": "Bulgaria is an ESA cooperating state and Copernicus user; the Space Research and Technology Institute (SRTI-BAS) coordinates EO.",
+      "confidence": "moderate"
+    },
+    "MLT": {
+      "primary_use_case": "Mediterranean maritime surveillance and coastal monitoring",
+      "recurrent_hazards": ["Coastal erosion", "Storms", "Droughts", "Maritime SAR events"],
+      "consumed_services": ["Sentinel-1/2/3", "Copernicus Marine Service", "Copernicus EMS"],
+      "note": "Malta hosts EMSA in Valletta, the EU Maritime Safety Agency that operates Copernicus maritime services and CleanSeaNet.",
+      "confidence": "high"
+    },
+    "CYP": {
+      "primary_use_case": "Wildfire, drought and Eastern Mediterranean coastal monitoring",
+      "recurrent_hazards": ["Wildfires", "Droughts", "Earthquakes", "Coastal erosion"],
+      "consumed_services": ["Sentinel-1/2/3", "Copernicus EMS", "Copernicus Atmosphere Monitoring Service", "Copernicus Marine Service"],
+      "note": "Cyprus hosts the Eratosthenes Centre of Excellence, an ESA-supported EO research hub in Limassol.",
+      "confidence": "high"
+    },
+    "SRB": {
+      "primary_use_case": "Danube and Sava flood monitoring, plus agriculture",
+      "recurrent_hazards": ["River flooding", "Droughts", "Landslides", "Forest fires"],
+      "consumed_services": ["Sentinel-1/2/3", "Copernicus EMS", "Copernicus Land Monitoring Service"],
+      "note": "Serbia gained Copernicus user access via the Western Balkans cooperation; EMS was activated during the 2014 and 2023 Sava floods.",
+      "confidence": "moderate"
+    },
+    "BIH": {
+      "primary_use_case": "Flood and landslide monitoring across the Drina and Sava basins",
+      "recurrent_hazards": ["River flooding", "Landslides", "Forest fires", "Earthquakes"],
+      "consumed_services": ["Sentinel-1/2/3", "Copernicus EMS", "Copernicus Land Monitoring Service"],
+      "note": "Bosnia and Herzegovina activated Copernicus EMS for the 2014 floods, one of the largest EMS responses on record. National space governance remains limited.",
+      "confidence": "moderate"
+    },
+    "MNE": {
+      "primary_use_case": "Adriatic wildfire and earthquake monitoring",
+      "recurrent_hazards": ["Wildfires", "Earthquakes", "Floods", "Coastal erosion"],
+      "consumed_services": ["Sentinel-1/2/3", "Copernicus EMS"],
+      "note": "Montenegro accesses Copernicus through the EU Western Balkans cooperation framework; no national space agency.",
+      "confidence": "moderate"
+    },
+    "MKD": {
+      "primary_use_case": "Wildfire and flood monitoring in the Vardar basin",
+      "recurrent_hazards": ["Wildfires", "Floods", "Earthquakes", "Droughts"],
+      "consumed_services": ["Sentinel-1/2/3", "Copernicus EMS", "Copernicus Land Monitoring Service"],
+      "note": "North Macedonia uses Copernicus via the EU Western Balkans framework; multiple EMS activations for forest fires.",
+      "confidence": "moderate"
+    },
+    "ALB": {
+      "primary_use_case": "Flood and earthquake response mapping",
+      "recurrent_hazards": ["Floods", "Earthquakes", "Wildfires", "Landslides"],
+      "consumed_services": ["Sentinel-1/2/3", "Copernicus EMS"],
+      "note": "Copernicus EMS was activated for the 2019 Durrës earthquake; Albania has limited national EO capacity and relies on EU services.",
+      "confidence": "moderate"
+    },
+    "TUR": {
+      "primary_use_case": "Earthquake and wildfire response with national and Copernicus assets",
+      "recurrent_hazards": ["Earthquakes", "Wildfires", "Floods", "Landslides"],
+      "consumed_services": ["Sentinel-1/2/3", "Göktürk-1/2/3 (national)", "RASAT (national)", "İMECE (national)", "Copernicus EMS"],
+      "note": "TUA (Turkish Space Agency) operates the Göktürk and İMECE Earth observation satellites. The 2023 Kahramanmaraş earthquake triggered one of the largest Copernicus EMS activations ever.",
+      "confidence": "high"
+    },
+    "UKR": {
+      "primary_use_case": "Conflict damage assessment, agriculture and Dnipro flood monitoring",
+      "recurrent_hazards": ["Conflict-related infrastructure damage", "Floods", "Wildfires", "Droughts"],
+      "consumed_services": ["Sentinel-1/2/3", "Copernicus EMS", "Sich-2-30 (national)", "Landsat", "UNOSAT analyses"],
+      "note": "SSAU operates the Sich series; following the 2022 invasion, Ukraine receives extensive EO support via Copernicus, UNOSAT and commercial providers (Maxar, Planet, ICEYE).",
+      "confidence": "high"
+    },
+    "BLR": {
+      "primary_use_case": "Agriculture and forest monitoring with the BKA national satellite",
+      "recurrent_hazards": ["Floods", "Forest fires", "Storms"],
+      "consumed_services": ["BKA / BelKA-2 (national)", "Kanopus-V (joint with Russia)", "Landsat (historical)"],
+      "note": "Belarus operates the BKA satellite with Roscosmos. EU Copernicus access is restricted under sanctions; EO depends on Russian and BRICS cooperation.",
+      "confidence": "moderate"
+    },
+    "MDA": {
+      "primary_use_case": "Agricultural drought and Dniester flood monitoring",
+      "recurrent_hazards": ["Droughts", "Floods", "Landslides", "Storms"],
+      "consumed_services": ["Sentinel-1/2/3", "Copernicus EMS", "Copernicus Land Monitoring Service"],
+      "note": "Moldova gained Copernicus access through the EU association agreement; no national EO satellites.",
+      "confidence": "moderate"
+    },
+    "AND": {
+      "primary_use_case": "Pyrenean avalanche and landslide monitoring",
+      "recurrent_hazards": ["Avalanches", "Landslides", "Forest fires", "Floods"],
+      "consumed_services": ["Sentinel-1/2/3", "Copernicus EMS"],
+      "note": "Andorra has no national space programme; EO is consumed through Spain/France Copernicus relays. Inferred from regional alpine pattern.",
+      "confidence": "limited"
+    },
+    "MCO": {
+      "primary_use_case": "Mediterranean coastal and maritime surveillance",
+      "recurrent_hazards": ["Coastal erosion", "Storms", "Maritime pollution"],
+      "consumed_services": ["Sentinel-1/2/3", "Copernicus Marine Service"],
+      "note": "Monaco has no national EO programme; consumes Copernicus Marine via French cooperation. Inferred from regional pattern.",
+      "confidence": "limited"
+    },
+    "SMR": {
+      "primary_use_case": "Landslide and storm monitoring in the central Apennines",
+      "recurrent_hazards": ["Landslides", "Storms", "Earthquakes"],
+      "consumed_services": ["Sentinel-1/2/3", "Copernicus EMS"],
+      "note": "San Marino has no national EO programme; EO is consumed through Italian Copernicus relays. Inferred from regional pattern.",
+      "confidence": "limited"
+    },
+    "VAT": {
+      "primary_use_case": "Urban heritage and environmental monitoring of the enclave",
+      "recurrent_hazards": ["Heatwaves", "Storms"],
+      "consumed_services": ["Sentinel-2"],
+      "note": "Vatican City has no space activities or EO programme; any EO use is incidental via Italian Copernicus services. Inferred from regional pattern.",
+      "confidence": "limited"
+    },
+    "XKX": {
+      "primary_use_case": "Floods, landslides and air quality monitoring in the Western Balkans",
+      "recurrent_hazards": ["Floods", "Landslides", "Wildfires", "Air pollution"],
+      "consumed_services": ["Sentinel-1/2/3", "Copernicus EMS"],
+      "note": "Kosovo accesses Copernicus through the EU Western Balkans cooperation; no national EO programme. Inferred from regional pattern.",
+      "confidence": "limited"
+    },
+    "LIE": {
+      "primary_use_case": "Alpine landslide and flood monitoring",
+      "recurrent_hazards": ["Landslides", "Floods", "Avalanches", "Storms"],
+      "consumed_services": ["Sentinel-1/2/3", "Copernicus EMS"],
+      "note": "Liechtenstein has no national EO programme; EO is consumed via Swiss and Austrian Copernicus relays. Inferred from regional pattern.",
+      "confidence": "limited"
+    },
+    "GIB": {
+      "primary_use_case": "Strait of Gibraltar maritime surveillance and coastal monitoring",
+      "recurrent_hazards": ["Storms", "Coastal erosion", "Maritime pollution"],
+      "consumed_services": ["Sentinel-1/2/3", "Copernicus Marine Service"],
+      "note": "Gibraltar is a UK Overseas Territory; EO is consumed via UK and EMSA services. Inferred from regional pattern.",
+      "confidence": "limited"
+    },
+    "ARE": {
+      "primary_use_case": "Dust storm, coastal erosion and urban heat monitoring",
+      "recurrent_hazards": ["Dust storms", "Coastal erosion", "Extreme heat", "Flash floods"],
+      "consumed_services": ["KhalifaSat (national)", "MBZ-Sat (national)", "DubaiSat-1/2 (national)", "Sentinel-1/2/3", "Landsat"],
+      "note": "MBRSC (Mohammed bin Rashid Space Centre) and the UAE Space Agency operate KhalifaSat, DubaiSat and the new MBZ-Sat. UAE is one of the most capable EO operators in the region.",
+      "confidence": "high"
+    },
+    "SAU": {
+      "primary_use_case": "Desert, water resource and pilgrimage urban monitoring",
+      "recurrent_hazards": ["Dust storms", "Flash floods", "Extreme heat", "Water stress"],
+      "consumed_services": ["SaudiSat series (national, KACST)", "Shaheen-Sat (national)", "Sentinel-1/2/3", "Landsat"],
+      "note": "KACST and the Saudi Space Agency operate the SaudiSat series; the King Abdulaziz City for Science and Technology hosts the national EO ground segment.",
+      "confidence": "high"
+    },
+    "ISR": {
+      "primary_use_case": "Wildfire, water stress and high-resolution defence imaging",
+      "recurrent_hazards": ["Wildfires", "Droughts", "Water stress", "Dust storms", "Earthquakes"],
+      "consumed_services": ["EROS-A/B/C (national, ImageSat)", "Ofek series (national, defence)", "Venμs (national-French)", "Sentinel-1/2/3", "Landsat"],
+      "note": "ISA operates the Ofek defence reconnaissance series; ImageSat International operates the commercial EROS satellites; Venμs is a joint mission with CNES.",
+      "confidence": "high"
+    },
+    "QAT": {
+      "primary_use_case": "Coastal, dust and urban expansion monitoring",
+      "recurrent_hazards": ["Dust storms", "Extreme heat", "Coastal erosion", "Flash floods"],
+      "consumed_services": ["Sentinel-1/2/3", "Landsat", "Es'hailSat heritage (telecom, not EO)"],
+      "note": "Qatar has no operational national EO satellite; consumption is via Copernicus, Landsat and commercial providers. Qatar University hosts national EO research.",
+      "confidence": "moderate"
+    },
+    "JOR": {
+      "primary_use_case": "Water resource, drought and refugee settlement monitoring",
+      "recurrent_hazards": ["Droughts", "Flash floods", "Dust storms", "Water stress"],
+      "consumed_services": ["Sentinel-1/2/3", "Landsat", "Copernicus EMS (associated)", "UNOSAT analyses"],
+      "note": "RSS (Royal Scientific Society) and the Royal Jordanian Geographic Center lead national EO. UNOSAT supports Za'atari and Azraq refugee camp mapping.",
+      "confidence": "moderate"
+    },
+    "LBN": {
+      "primary_use_case": "Wildfire, landslide and coastal monitoring",
+      "recurrent_hazards": ["Wildfires", "Landslides", "Earthquakes", "Coastal erosion"],
+      "consumed_services": ["Sentinel-1/2/3", "Copernicus EMS", "Landsat", "UNOSAT analyses"],
+      "note": "CNRS-L (Lebanese National Center for Remote Sensing) is the national EO authority. Copernicus EMS was activated for the 2020 Beirut port explosion.",
+      "confidence": "moderate"
+    },
+    "IRQ": {
+      "primary_use_case": "Drought, dust storm and Tigris-Euphrates water monitoring",
+      "recurrent_hazards": ["Droughts", "Dust storms", "Floods", "Water stress"],
+      "consumed_services": ["Sentinel-1/2/3", "Landsat", "UNOSAT analyses", "Copernicus EMS"],
+      "note": "Iraqi Space and Communications Commission coordinates limited national EO; humanitarian EO is largely via UNOSAT and Copernicus EMS for conflict and flood events.",
+      "confidence": "moderate"
+    },
+    "IRN": {
+      "primary_use_case": "Earthquake, drought and dust storm monitoring",
+      "recurrent_hazards": ["Earthquakes", "Droughts", "Dust storms", "Floods"],
+      "consumed_services": ["Khayyam (national, jointly with Russia)", "Pars-1 (national)", "Nahid heritage (national)", "Sentinel-2 (open data)", "Landsat"],
+      "note": "ISA (Iranian Space Agency) operates Khayyam and Pars-1 with Russian launch support. EU Copernicus access is constrained by sanctions; open Sentinel data is still consumed.",
+      "confidence": "moderate"
+    },
+    "BHR": {
+      "primary_use_case": "Coastal reclamation and dust storm monitoring",
+      "recurrent_hazards": ["Dust storms", "Extreme heat", "Coastal erosion", "Flash floods"],
+      "consumed_services": ["Sentinel-1/2/3", "Landsat"],
+      "note": "Bahrain's National Space Science Agency runs the Light-1 cubesat (astronomy) and consumes Copernicus open data; no operational EO satellite.",
+      "confidence": "moderate"
+    },
+    "KWT": {
+      "primary_use_case": "Dust storm, coastal and oil infrastructure monitoring",
+      "recurrent_hazards": ["Dust storms", "Extreme heat", "Coastal erosion", "Oil spills"],
+      "consumed_services": ["Sentinel-1/2/3", "Landsat", "KuwaitSat-1 (national, educational)"],
+      "note": "Kuwait Space Rocket and Kuwait University lead nascent EO activities. KuwaitSat-1 is an educational cubesat; main EO consumption is via Copernicus and Landsat open data.",
+      "confidence": "moderate"
+    },
+    "OMN": {
+      "primary_use_case": "Tropical cyclone, coastal and arid land monitoring",
+      "recurrent_hazards": ["Tropical cyclones", "Flash floods", "Dust storms", "Coastal erosion"],
+      "consumed_services": ["Sentinel-1/2/3", "Landsat", "Copernicus EMS (associated)"],
+      "note": "Oman established a National Space Programme in 2024 and the OmanSat-1 EO project is in development. Copernicus EMS was activated for cyclone Shaheen in 2021.",
+      "confidence": "moderate"
+    },
+    "PSE": {
+      "primary_use_case": "Conflict damage assessment in Gaza and the West Bank",
+      "recurrent_hazards": ["Conflict-related infrastructure damage", "Droughts", "Water stress", "Flash floods"],
+      "consumed_services": ["UNOSAT analyses", "Sentinel-1/2", "Commercial VHR (Planet, Maxar)", "Copernicus EMS (humanitarian)"],
+      "note": "Palestine has no national space programme; EO is almost entirely humanitarian, delivered through UNOSAT and Copernicus EMS for Gaza damage assessment.",
+      "confidence": "moderate"
+    },
+    "YEM": {
+      "primary_use_case": "Humanitarian damage and food security monitoring",
+      "recurrent_hazards": ["Conflict-related infrastructure damage", "Droughts", "Flash floods", "Tropical cyclones"],
+      "consumed_services": ["UNOSAT analyses", "Sentinel-1/2", "Landsat", "FEWS NET (food security)"],
+      "note": "Yemen has no national space programme; EO is delivered humanitarianly through UNOSAT, FAO and Copernicus EMS. Primary use case is damage and food security assessment.",
+      "confidence": "moderate"
+    },
+    "SYR": {
+      "primary_use_case": "Conflict damage, drought and refugee mapping",
+      "recurrent_hazards": ["Conflict-related infrastructure damage", "Droughts", "Earthquakes", "Water stress"],
+      "consumed_services": ["UNOSAT analyses", "Sentinel-1/2", "Landsat", "Copernicus EMS (humanitarian)"],
+      "note": "Syria has no operational national EO programme; the 2023 Kahramanmaraş earthquake and the long civil war drive humanitarian EO via UNOSAT and Copernicus EMS.",
+      "confidence": "moderate"
+    }
+  }
+}

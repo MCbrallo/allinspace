@@ -1,0 +1,662 @@
+{
+ "pages": {
+  "AFG": {
+   "slug": "afghanistan",
+   "ts": "20230422024019"
+  },
+  "AGO": {
+   "slug": "angola",
+   "ts": "20230426142431"
+  },
+  "ALB": {
+   "slug": "albania",
+   "ts": "20230204163320"
+  },
+  "AND": {
+   "slug": "andorra",
+   "ts": "20230204163332"
+  },
+  "ARE": {
+   "slug": "united-arab-emirates",
+   "ts": "20230506203808"
+  },
+  "ARM": {
+   "slug": "armenia",
+   "ts": "20230204163333"
+  },
+  "ATG": {
+   "slug": "antigua-and-barbuda",
+   "ts": "20230204163332"
+  },
+  "AUT": {
+   "slug": "austria",
+   "ts": "20230204163332"
+  },
+  "AZE": {
+   "slug": "azerbaijan",
+   "ts": "20230426142721"
+  },
+  "BDI": {
+   "slug": "burundi",
+   "ts": "20230505025438"
+  },
+  "BEL": {
+   "slug": "belgium",
+   "ts": "20230204163332"
+  },
+  "BEN": {
+   "slug": "benin",
+   "ts": "20230204163332"
+  },
+  "BFA": {
+   "slug": "burkina-faso",
+   "ts": "20230506204241"
+  },
+  "BGD": {
+   "slug": "bangladesh",
+   "ts": "20230426142819"
+  },
+  "BGR": {
+   "slug": "bulgaria",
+   "ts": "20230204163333"
+  },
+  "BHR": {
+   "slug": "bahrain",
+   "ts": "20230204163333"
+  },
+  "BHS": {
+   "slug": "bahamas",
+   "ts": "20230426142742"
+  },
+  "BIH": {
+   "slug": "bosnia-and-herzegovina",
+   "ts": "20230204163332"
+  },
+  "BLR": {
+   "slug": "belarus",
+   "ts": "20230204163332"
+  },
+  "BRB": {
+   "slug": "barbados",
+   "ts": "20230426142839"
+  },
+  "BRN": {
+   "slug": "brunei-darussalam",
+   "ts": "20230204163332"
+  },
+  "BTN": {
+   "slug": "bhutan",
+   "ts": "20230426143033"
+  },
+  "BWA": {
+   "slug": "botswana",
+   "ts": "20230204163332"
+  },
+  "CAF": {
+   "slug": "central-african-republic",
+   "ts": "20230511163217"
+  },
+  "CHE": {
+   "slug": "switzerland",
+   "ts": "20230511171837"
+  },
+  "CMR": {
+   "slug": "cameroon",
+   "ts": "20230510212605"
+  },
+  "COG": {
+   "slug": "congo",
+   "ts": "20230511163319"
+  },
+  "COM": {
+   "slug": "comoros",
+   "ts": "20230505025503"
+  },
+  "CPV": {
+   "slug": "cabo-verde",
+   "ts": "20230506204314"
+  },
+  "CYP": {
+   "slug": "cyprus",
+   "ts": "20230506002730"
+  },
+  "CZE": {
+   "slug": "czechia",
+   "ts": "20230510030059"
+  },
+  "DJI": {
+   "slug": "djibouti",
+   "ts": "20230505025526"
+  },
+  "DMA": {
+   "slug": "dominica",
+   "ts": "20230504054724"
+  },
+  "DNK": {
+   "slug": "denmark",
+   "ts": "20230507160407"
+  },
+  "DZA": {
+   "slug": "algeria",
+   "ts": "20230204163332"
+  },
+  "EGY": {
+   "slug": "egypt",
+   "ts": "20230512120436"
+  },
+  "ERI": {
+   "slug": "eritrea",
+   "ts": "20230505025559"
+  },
+  "ESP": {
+   "slug": "spain",
+   "ts": "20230507160119"
+  },
+  "EST": {
+   "slug": "estonia",
+   "ts": "20230507160431"
+  },
+  "ETH": {
+   "slug": "ethiopia",
+   "ts": "20230505025625"
+  },
+  "FIN": {
+   "slug": "finland",
+   "ts": "20230428040534"
+  },
+  "FJI": {
+   "slug": "fiji",
+   "ts": "20230512121536"
+  },
+  "GAB": {
+   "slug": "gabon",
+   "ts": "20230511170858"
+  },
+  "GEO": {
+   "slug": "georgia",
+   "ts": "20230506002805"
+  },
+  "GHA": {
+   "slug": "ghana",
+   "ts": "20230506204456"
+  },
+  "GIN": {
+   "slug": "guinea",
+   "ts": "20230506204524"
+  },
+  "GMB": {
+   "slug": "gambia",
+   "ts": "20230506204425"
+  },
+  "GNB": {
+   "slug": "guinea-bissau",
+   "ts": "20230506204552"
+  },
+  "GNQ": {
+   "slug": "equatorial-guinea",
+   "ts": "20230511170832"
+  },
+  "GRC": {
+   "slug": "greece",
+   "ts": "20230507155803"
+  },
+  "GRD": {
+   "slug": "grenada",
+   "ts": "20230504054823"
+  },
+  "HRV": {
+   "slug": "croatia",
+   "ts": "20230507155743"
+  },
+  "HUN": {
+   "slug": "hungary",
+   "ts": "20230510030121"
+  },
+  "IDN": {
+   "slug": "indonesia",
+   "ts": "20230508115648"
+  },
+  "IRL": {
+   "slug": "ireland",
+   "ts": "20230309085745"
+  },
+  "IRQ": {
+   "slug": "iraq",
+   "ts": "20230506002829"
+  },
+  "ISL": {
+   "slug": "iceland",
+   "ts": "20230508114411"
+  },
+  "ITA": {
+   "slug": "italy",
+   "ts": "20230507155832"
+  },
+  "JAM": {
+   "slug": "jamaica",
+   "ts": "20230504054938"
+  },
+  "JOR": {
+   "slug": "jordan",
+   "ts": "20230506002914"
+  },
+  "KAZ": {
+   "slug": "kazakhstan",
+   "ts": "20230512121244"
+  },
+  "KEN": {
+   "slug": "kenya",
+   "ts": "20230505025653"
+  },
+  "KGZ": {
+   "slug": "kyrgyzstan",
+   "ts": "20230512121309"
+  },
+  "KHM": {
+   "slug": "cambodia",
+   "ts": "20230508115627"
+  },
+  "KIR": {
+   "slug": "kiribati",
+   "ts": "20230513070549"
+  },
+  "KNA": {
+   "slug": "saint-kitts-and-nevis",
+   "ts": "20230504055040"
+  },
+  "KWT": {
+   "slug": "kuwait",
+   "ts": "20230506203324"
+  },
+  "LBN": {
+   "slug": "lebanon",
+   "ts": "20230506203347"
+  },
+  "LBR": {
+   "slug": "liberia",
+   "ts": "20230506204630"
+  },
+  "LBY": {
+   "slug": "libya",
+   "ts": "20230512120457"
+  },
+  "LCA": {
+   "slug": "saint-lucia",
+   "ts": "20230504055142"
+  },
+  "LKA": {
+   "slug": "sri-lanka",
+   "ts": "20230510212352"
+  },
+  "LSO": {
+   "slug": "lesotho",
+   "ts": "20230513070823"
+  },
+  "LTU": {
+   "slug": "lithuania",
+   "ts": "20230427065903"
+  },
+  "LUX": {
+   "slug": "luxembourg",
+   "ts": "20230511171732"
+  },
+  "LVA": {
+   "slug": "latvia",
+   "ts": "20230508114500"
+  },
+  "MAR": {
+   "slug": "morocco",
+   "ts": "20230512120526"
+  },
+  "MCO": {
+   "slug": "monaco",
+   "ts": "20230511171756"
+  },
+  "MDG": {
+   "slug": "madagascar",
+   "ts": "20230505025719"
+  },
+  "MDV": {
+   "slug": "maldives",
+   "ts": "20230510212210"
+  },
+  "MHL": {
+   "slug": "marshall-islands",
+   "ts": "20230513070609"
+  },
+  "MKD": {
+   "slug": "north-macedonia",
+   "ts": "20230507155929"
+  },
+  "MLI": {
+   "slug": "mali",
+   "ts": "20230506204700"
+  },
+  "MLT": {
+   "slug": "malta",
+   "ts": "20230507155851"
+  },
+  "MMR": {
+   "slug": "myanmar",
+   "ts": "20230508115753"
+  },
+  "MNE": {
+   "slug": "montenegro",
+   "ts": "20230507155909"
+  },
+  "MNG": {
+   "slug": "mongolia",
+   "ts": "20230512120239"
+  },
+  "MOZ": {
+   "slug": "mozambique",
+   "ts": "20230505025845"
+  },
+  "MRT": {
+   "slug": "mauritania",
+   "ts": "20230506204721"
+  },
+  "MUS": {
+   "slug": "mauritius",
+   "ts": "20230505025809"
+  },
+  "MWI": {
+   "slug": "malawi",
+   "ts": "20230505025748"
+  },
+  "MYS": {
+   "slug": "malaysia",
+   "ts": "20230508115732"
+  },
+  "NAM": {
+   "slug": "namibia",
+   "ts": "20230513070850"
+  },
+  "NCL": {
+   "slug": "new-caledonia",
+   "ts": "20230512121557"
+  },
+  "NER": {
+   "slug": "niger",
+   "ts": "20230506204756"
+  },
+  "NGA": {
+   "slug": "nigeria",
+   "ts": "20230506204819"
+  },
+  "NLD": {
+   "slug": "netherlands",
+   "ts": "20230511171817"
+  },
+  "NOR": {
+   "slug": "norway",
+   "ts": "20230508114549"
+  },
+  "NPL": {
+   "slug": "nepal",
+   "ts": "20230223114718"
+  },
+  "NRU": {
+   "slug": "nauru",
+   "ts": "20230513070700"
+  },
+  "NZL": {
+   "slug": "new-zealand",
+   "ts": "20230513070952"
+  },
+  "OMN": {
+   "slug": "oman",
+   "ts": "20230506203412"
+  },
+  "PAK": {
+   "slug": "pakistan",
+   "ts": "20230510212329"
+  },
+  "PHL": {
+   "slug": "philippines",
+   "ts": "20230508115839"
+  },
+  "PLW": {
+   "slug": "palau",
+   "ts": "20230513070722"
+  },
+  "PNG": {
+   "slug": "papua-new-guinea",
+   "ts": "20230512121618"
+  },
+  "POL": {
+   "slug": "poland",
+   "ts": "20230428012035"
+  },
+  "PRT": {
+   "slug": "portugal",
+   "ts": "20230507155950"
+  },
+  "QAT": {
+   "slug": "qatar",
+   "ts": "20230506203454"
+  },
+  "ROU": {
+   "slug": "romania",
+   "ts": "20230510030238"
+  },
+  "RWA": {
+   "slug": "rwanda",
+   "ts": "20230505025912"
+  },
+  "SAU": {
+   "slug": "saudi-arabia",
+   "ts": "20230506203523"
+  },
+  "SDN": {
+   "slug": "sudan",
+   "ts": "20230512120558"
+  },
+  "SEN": {
+   "slug": "senegal",
+   "ts": "20230506204848"
+  },
+  "SGP": {
+   "slug": "singapore",
+   "ts": "20230509074829"
+  },
+  "SLB": {
+   "slug": "solomon-islands",
+   "ts": "20230512121638"
+  },
+  "SLE": {
+   "slug": "sierra-leone",
+   "ts": "20230506204924"
+  },
+  "SMR": {
+   "slug": "san-marino",
+   "ts": "20230507160014"
+  },
+  "SOM": {
+   "slug": "somalia",
+   "ts": "20230505030006"
+  },
+  "SRB": {
+   "slug": "serbia",
+   "ts": "20230507160032"
+  },
+  "SSD": {
+   "slug": "south-sudan",
+   "ts": "20230505030034"
+  },
+  "STP": {
+   "slug": "sao-tome-and-principe",
+   "ts": "20230511170923"
+  },
+  "SVK": {
+   "slug": "slovakia",
+   "ts": "20230510030345"
+  },
+  "SVN": {
+   "slug": "slovenia",
+   "ts": "20230507160100"
+  },
+  "SWE": {
+   "slug": "sweden",
+   "ts": "20230508114620"
+  },
+  "SWZ": {
+   "slug": "eswatini",
+   "ts": "20230513070804"
+  },
+  "SYC": {
+   "slug": "seychelles",
+   "ts": "20230505025944"
+  },
+  "TCD": {
+   "slug": "chad",
+   "ts": "20230511163249"
+  },
+  "TGO": {
+   "slug": "togo",
+   "ts": "20230506204950"
+  },
+  "THA": {
+   "slug": "thailand",
+   "ts": "20230509074846"
+  },
+  "TJK": {
+   "slug": "tajikistan",
+   "ts": "20230512121338"
+  },
+  "TKM": {
+   "slug": "turkmenistan",
+   "ts": "20230512121406"
+  },
+  "TLS": {
+   "slug": "timor-leste",
+   "ts": "20230509074906"
+  },
+  "TON": {
+   "slug": "tonga",
+   "ts": "20230512120948"
+  },
+  "TTO": {
+   "slug": "trinidad-and-tobago",
+   "ts": "20230504055316"
+  },
+  "TUN": {
+   "slug": "tunisia",
+   "ts": "20230512120629"
+  },
+  "TUR": {
+   "slug": "turkiye",
+   "ts": "20240917163322"
+  },
+  "TUV": {
+   "slug": "tuvalu",
+   "ts": "20230512121007"
+  },
+  "UGA": {
+   "slug": "uganda",
+   "ts": "20230505030112"
+  },
+  "UKR": {
+   "slug": "ukraine",
+   "ts": "20230510030410"
+  },
+  "UZB": {
+   "slug": "uzbekistan",
+   "ts": "20230512121428"
+  },
+  "VNM": {
+   "slug": "viet-nam",
+   "ts": "20230509074927"
+  },
+  "VUT": {
+   "slug": "vanuatu",
+   "ts": "20230512121701"
+  },
+  "WSM": {
+   "slug": "samoa",
+   "ts": "20230512120903"
+  },
+  "YEM": {
+   "slug": "yemen",
+   "ts": "20230506203853"
+  },
+  "ZAF": {
+   "slug": "south-africa",
+   "ts": "20230513070910"
+  },
+  "ZMB": {
+   "slug": "zambia",
+   "ts": "20230506002200"
+  },
+  "ZWE": {
+   "slug": "zimbabwe",
+   "ts": "20230506002231"
+  },
+  "CIV": {
+   "slug": "cote-divoire",
+   "ts": "20230506204345"
+  },
+  "COD": {
+   "slug": "democratic-republic-congo",
+   "ts": "20230511170810"
+  },
+  "FSM": {
+   "slug": "micronesia-federated-states",
+   "ts": "20230513070630"
+  },
+  "IRN": {
+   "slug": "iran-islamic-republic",
+   "ts": "20230510212150"
+  },
+  "LAO": {
+   "slug": "lao-peoples-democratic-republic",
+   "ts": "20230508115712"
+  },
+  "MAC": {
+   "slug": "macao-china",
+   "ts": "20230512120222"
+  },
+  "MDA": {
+   "slug": "republic-moldova",
+   "ts": "20230428033234"
+  },
+  "PRK": {
+   "slug": "democratic-peoples-republic-korea",
+   "ts": "20230511172056"
+  },
+  "PSE": {
+   "slug": "state-palestine",
+   "ts": "20230506203556"
+  },
+  "RUS": {
+   "slug": "russian-federation",
+   "ts": "20230510030303"
+  },
+  "SYR": {
+   "slug": "syrian-arab-republic",
+   "ts": "20230506203625"
+  },
+  "TZA": {
+   "slug": "united-republic-tanzania",
+   "ts": "20230506002136"
+  },
+  "VCT": {
+   "slug": "saint-vincent-and-grenadines",
+   "ts": "20230504055213"
+  }
+ },
+ "noPage": [
+  "ATA",
+  "ESH",
+  "GIB",
+  "GRL",
+  "HKG",
+  "ISR",
+  "LIE",
+  "PYF",
+  "VAT",
+  "XKX",
+  "TWN",
+  "XSL"
+ ]
+}

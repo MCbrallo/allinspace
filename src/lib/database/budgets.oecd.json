@@ -1,0 +1,402 @@
+{
+  "AUS": {
+    "iso3": "AUS",
+    "budgetUsdMillionsPpp": 110.1,
+    "year": 2025,
+    "measure": "GBARD",
+    "objective": "NABS11",
+    "objectiveLabel": "Exploration and exploitation of space",
+    "unit": "USD PPP, current prices, millions",
+    "source": "OECD SDMX · GBARD by socio-economic objective"
+  },
+  "AUT": {
+    "iso3": "AUT",
+    "budgetUsdMillionsPpp": 59.7,
+    "year": 2025,
+    "measure": "GBARD",
+    "objective": "NABS11",
+    "objectiveLabel": "Exploration and exploitation of space",
+    "unit": "USD PPP, current prices, millions",
+    "source": "OECD SDMX · GBARD by socio-economic objective"
+  },
+  "BEL": {
+    "iso3": "BEL",
+    "budgetUsdMillionsPpp": 136.2,
+    "year": 2024,
+    "measure": "GBARD",
+    "objective": "NABS11",
+    "objectiveLabel": "Exploration and exploitation of space",
+    "unit": "USD PPP, current prices, millions",
+    "source": "OECD SDMX · GBARD by socio-economic objective"
+  },
+  "CAN": {
+    "iso3": "CAN",
+    "budgetUsdMillionsPpp": 290.4,
+    "year": 2023,
+    "measure": "GBARD",
+    "objective": "NABS11",
+    "objectiveLabel": "Exploration and exploitation of space",
+    "unit": "USD PPP, current prices, millions",
+    "source": "OECD SDMX · GBARD by socio-economic objective"
+  },
+  "CHL": {
+    "iso3": "CHL",
+    "budgetUsdMillionsPpp": 1.3,
+    "year": 2023,
+    "measure": "GBARD",
+    "objective": "NABS11",
+    "objectiveLabel": "Exploration and exploitation of space",
+    "unit": "USD PPP, current prices, millions",
+    "source": "OECD SDMX · GBARD by socio-economic objective"
+  },
+  "COL": {
+    "iso3": "COL",
+    "budgetUsdMillionsPpp": 24.8,
+    "year": 2020,
+    "measure": "GBARD",
+    "objective": "NABS11",
+    "objectiveLabel": "Exploration and exploitation of space",
+    "unit": "USD PPP, current prices, millions",
+    "source": "OECD SDMX · GBARD by socio-economic objective"
+  },
+  "CZE": {
+    "iso3": "CZE",
+    "budgetUsdMillionsPpp": 59.2,
+    "year": 2025,
+    "measure": "GBARD",
+    "objective": "NABS11",
+    "objectiveLabel": "Exploration and exploitation of space",
+    "unit": "USD PPP, current prices, millions",
+    "source": "OECD SDMX · GBARD by socio-economic objective"
+  },
+  "DNK": {
+    "iso3": "DNK",
+    "budgetUsdMillionsPpp": 81.1,
+    "year": 2024,
+    "measure": "GBARD",
+    "objective": "NABS11",
+    "objectiveLabel": "Exploration and exploitation of space",
+    "unit": "USD PPP, current prices, millions",
+    "source": "OECD SDMX · GBARD by socio-economic objective"
+  },
+  "EST": {
+    "iso3": "EST",
+    "budgetUsdMillionsPpp": 4.6,
+    "year": 2024,
+    "measure": "GBARD",
+    "objective": "NABS11",
+    "objectiveLabel": "Exploration and exploitation of space",
+    "unit": "USD PPP, current prices, millions",
+    "source": "OECD SDMX · GBARD by socio-economic objective"
+  },
+  "FIN": {
+    "iso3": "FIN",
+    "budgetUsdMillionsPpp": 68,
+    "year": 2024,
+    "measure": "GBARD",
+    "objective": "NABS11",
+    "objectiveLabel": "Exploration and exploitation of space",
+    "unit": "USD PPP, current prices, millions",
+    "source": "OECD SDMX · GBARD by socio-economic objective"
+  },
+  "FRA": {
+    "iso3": "FRA",
+    "budgetUsdMillionsPpp": 47.6,
+    "year": 2024,
+    "measure": "GBARD",
+    "objective": "NABS11",
+    "objectiveLabel": "Exploration and exploitation of space",
+    "unit": "USD PPP, current prices, millions",
+    "source": "OECD SDMX · GBARD by socio-economic objective"
+  },
+  "DEU": {
+    "iso3": "DEU",
+    "budgetUsdMillionsPpp": 1065.7,
+    "year": 2024,
+    "measure": "GBARD",
+    "objective": "NABS11",
+    "objectiveLabel": "Exploration and exploitation of space",
+    "unit": "USD PPP, current prices, millions",
+    "source": "OECD SDMX · GBARD by socio-economic objective"
+  },
+  "GRC": {
+    "iso3": "GRC",
+    "budgetUsdMillionsPpp": 134.7,
+    "year": 2024,
+    "measure": "GBARD",
+    "objective": "NABS11",
+    "objectiveLabel": "Exploration and exploitation of space",
+    "unit": "USD PPP, current prices, millions",
+    "source": "OECD SDMX · GBARD by socio-economic objective"
+  },
+  "HUN": {
+    "iso3": "HUN",
+    "budgetUsdMillionsPpp": 14.6,
+    "year": 2024,
+    "measure": "GBARD",
+    "objective": "NABS11",
+    "objectiveLabel": "Exploration and exploitation of space",
+    "unit": "USD PPP, current prices, millions",
+    "source": "OECD SDMX · GBARD by socio-economic objective"
+  },
+  "ISL": {
+    "iso3": "ISL",
+    "budgetUsdMillionsPpp": 2.3,
+    "year": 2024,
+    "measure": "GBARD",
+    "objective": "NABS11",
+    "objectiveLabel": "Exploration and exploitation of space",
+    "unit": "USD PPP, current prices, millions",
+    "source": "OECD SDMX · GBARD by socio-economic objective"
+  },
+  "IRL": {
+    "iso3": "IRL",
+    "budgetUsdMillionsPpp": 12.8,
+    "year": 2024,
+    "measure": "GBARD",
+    "objective": "NABS11",
+    "objectiveLabel": "Exploration and exploitation of space",
+    "unit": "USD PPP, current prices, millions",
+    "source": "OECD SDMX · GBARD by socio-economic objective"
+  },
+  "ISR": {
+    "iso3": "ISR",
+    "budgetUsdMillionsPpp": 29.4,
+    "year": 2024,
+    "measure": "GBARD",
+    "objective": "NABS11",
+    "objectiveLabel": "Exploration and exploitation of space",
+    "unit": "USD PPP, current prices, millions",
+    "source": "OECD SDMX · GBARD by socio-economic objective"
+  },
+  "JPN": {
+    "iso3": "JPN",
+    "budgetUsdMillionsPpp": 1023.5,
+    "year": 2025,
+    "measure": "GBARD",
+    "objective": "NABS11",
+    "objectiveLabel": "Exploration and exploitation of space",
+    "unit": "USD PPP, current prices, millions",
+    "source": "OECD SDMX · GBARD by socio-economic objective"
+  },
+  "ITA": {
+    "iso3": "ITA",
+    "budgetUsdMillionsPpp": 703.5,
+    "year": 2024,
+    "measure": "GBARD",
+    "objective": "NABS11",
+    "objectiveLabel": "Exploration and exploitation of space",
+    "unit": "USD PPP, current prices, millions",
+    "source": "OECD SDMX · GBARD by socio-economic objective"
+  },
+  "KOR": {
+    "iso3": "KOR",
+    "budgetUsdMillionsPpp": 548.7,
+    "year": 2024,
+    "measure": "GBARD",
+    "objective": "NABS11",
+    "objectiveLabel": "Exploration and exploitation of space",
+    "unit": "USD PPP, current prices, millions",
+    "source": "OECD SDMX · GBARD by socio-economic objective"
+  },
+  "LVA": {
+    "iso3": "LVA",
+    "budgetUsdMillionsPpp": 6.6,
+    "year": 2024,
+    "measure": "GBARD",
+    "objective": "NABS11",
+    "objectiveLabel": "Exploration and exploitation of space",
+    "unit": "USD PPP, current prices, millions",
+    "source": "OECD SDMX · GBARD by socio-economic objective"
+  },
+  "LUX": {
+    "iso3": "LUX",
+    "budgetUsdMillionsPpp": 16.2,
+    "year": 2024,
+    "measure": "GBARD",
+    "objective": "NABS11",
+    "objectiveLabel": "Exploration and exploitation of space",
+    "unit": "USD PPP, current prices, millions",
+    "source": "OECD SDMX · GBARD by socio-economic objective"
+  },
+  "LTU": {
+    "iso3": "LTU",
+    "budgetUsdMillionsPpp": 19.5,
+    "year": 2024,
+    "measure": "GBARD",
+    "objective": "NABS11",
+    "objectiveLabel": "Exploration and exploitation of space",
+    "unit": "USD PPP, current prices, millions",
+    "source": "OECD SDMX · GBARD by socio-economic objective"
+  },
+  "MEX": {
+    "iso3": "MEX",
+    "budgetUsdMillionsPpp": 185.6,
+    "year": 2024,
+    "measure": "GBARD",
+    "objective": "NABS11",
+    "objectiveLabel": "Exploration and exploitation of space",
+    "unit": "USD PPP, current prices, millions",
+    "source": "OECD SDMX · GBARD by socio-economic objective"
+  },
+  "NLD": {
+    "iso3": "NLD",
+    "budgetUsdMillionsPpp": 149,
+    "year": 2025,
+    "measure": "GBARD",
+    "objective": "NABS11",
+    "objectiveLabel": "Exploration and exploitation of space",
+    "unit": "USD PPP, current prices, millions",
+    "source": "OECD SDMX · GBARD by socio-economic objective"
+  },
+  "NOR": {
+    "iso3": "NOR",
+    "budgetUsdMillionsPpp": 186.2,
+    "year": 2025,
+    "measure": "GBARD",
+    "objective": "NABS11",
+    "objectiveLabel": "Exploration and exploitation of space",
+    "unit": "USD PPP, current prices, millions",
+    "source": "OECD SDMX · GBARD by socio-economic objective"
+  },
+  "POL": {
+    "iso3": "POL",
+    "budgetUsdMillionsPpp": 15.5,
+    "year": 2024,
+    "measure": "GBARD",
+    "objective": "NABS11",
+    "objectiveLabel": "Exploration and exploitation of space",
+    "unit": "USD PPP, current prices, millions",
+    "source": "OECD SDMX · GBARD by socio-economic objective"
+  },
+  "PRT": {
+    "iso3": "PRT",
+    "budgetUsdMillionsPpp": 22.7,
+    "year": 2024,
+    "measure": "GBARD",
+    "objective": "NABS11",
+    "objectiveLabel": "Exploration and exploitation of space",
+    "unit": "USD PPP, current prices, millions",
+    "source": "OECD SDMX · GBARD by socio-economic objective"
+  },
+  "SVK": {
+    "iso3": "SVK",
+    "budgetUsdMillionsPpp": 19.5,
+    "year": 2024,
+    "measure": "GBARD",
+    "objective": "NABS11",
+    "objectiveLabel": "Exploration and exploitation of space",
+    "unit": "USD PPP, current prices, millions",
+    "source": "OECD SDMX · GBARD by socio-economic objective"
+  },
+  "SVN": {
+    "iso3": "SVN",
+    "budgetUsdMillionsPpp": 25.7,
+    "year": 2024,
+    "measure": "GBARD",
+    "objective": "NABS11",
+    "objectiveLabel": "Exploration and exploitation of space",
+    "unit": "USD PPP, current prices, millions",
+    "source": "OECD SDMX · GBARD by socio-economic objective"
+  },
+  "ESP": {
+    "iso3": "ESP",
+    "budgetUsdMillionsPpp": 159.5,
+    "year": 2024,
+    "measure": "GBARD",
+    "objective": "NABS11",
+    "objectiveLabel": "Exploration and exploitation of space",
+    "unit": "USD PPP, current prices, millions",
+    "source": "OECD SDMX · GBARD by socio-economic objective"
+  },
+  "SWE": {
+    "iso3": "SWE",
+    "budgetUsdMillionsPpp": 73.5,
+    "year": 2025,
+    "measure": "GBARD",
+    "objective": "NABS11",
+    "objectiveLabel": "Exploration and exploitation of space",
+    "unit": "USD PPP, current prices, millions",
+    "source": "OECD SDMX · GBARD by socio-economic objective"
+  },
+  "CHE": {
+    "iso3": "CHE",
+    "budgetUsdMillionsPpp": 514.3,
+    "year": 2024,
+    "measure": "GBARD",
+    "objective": "NABS11",
+    "objectiveLabel": "Exploration and exploitation of space",
+    "unit": "USD PPP, current prices, millions",
+    "source": "OECD SDMX · GBARD by socio-economic objective"
+  },
+  "TUR": {
+    "iso3": "TUR",
+    "budgetUsdMillionsPpp": 20.4,
+    "year": 2025,
+    "measure": "GBARD",
+    "objective": "NABS11",
+    "objectiveLabel": "Exploration and exploitation of space",
+    "unit": "USD PPP, current prices, millions",
+    "source": "OECD SDMX · GBARD by socio-economic objective"
+  },
+  "GBR": {
+    "iso3": "GBR",
+    "budgetUsdMillionsPpp": 1019,
+    "year": 2023,
+    "measure": "GBARD",
+    "objective": "NABS11",
+    "objectiveLabel": "Exploration and exploitation of space",
+    "unit": "USD PPP, current prices, millions",
+    "source": "OECD SDMX · GBARD by socio-economic objective"
+  },
+  "USA": {
+    "iso3": "USA",
+    "budgetUsdMillionsPpp": 642,
+    "year": 2025,
+    "measure": "GBARD",
+    "objective": "NABS11",
+    "objectiveLabel": "Exploration and exploitation of space",
+    "unit": "USD PPP, current prices, millions",
+    "source": "OECD SDMX · GBARD by socio-economic objective"
+  },
+  "BGR": {
+    "iso3": "BGR",
+    "budgetUsdMillionsPpp": 10.7,
+    "year": 2024,
+    "measure": "GBARD",
+    "objective": "NABS11",
+    "objectiveLabel": "Exploration and exploitation of space",
+    "unit": "USD PPP, current prices, millions",
+    "source": "OECD SDMX · GBARD by socio-economic objective"
+  },
+  "HRV": {
+    "iso3": "HRV",
+    "budgetUsdMillionsPpp": 12,
+    "year": 2024,
+    "measure": "GBARD",
+    "objective": "NABS11",
+    "objectiveLabel": "Exploration and exploitation of space",
+    "unit": "USD PPP, current prices, millions",
+    "source": "OECD SDMX · GBARD by socio-economic objective"
+  },
+  "ROU": {
+    "iso3": "ROU",
+    "budgetUsdMillionsPpp": 5.9,
+    "year": 2024,
+    "measure": "GBARD",
+    "objective": "NABS11",
+    "objectiveLabel": "Exploration and exploitation of space",
+    "unit": "USD PPP, current prices, millions",
+    "source": "OECD SDMX · GBARD by socio-economic objective"
+  },
+  "TWN": {
+    "iso3": "TWN",
+    "budgetUsdMillionsPpp": 149.3,
+    "year": 2024,
+    "measure": "GBARD",
+    "objective": "NABS11",
+    "objectiveLabel": "Exploration and exploitation of space",
+    "unit": "USD PPP, current prices, millions",
+    "source": "OECD SDMX · GBARD by socio-economic objective"
+  }
+}

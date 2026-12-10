@@ -1,0 +1,465 @@
+{
+ "map": {
+  "ARM": [
+   {
+    "id": 162,
+    "title": "Byurakan Astrophysical Observatory (BAO), Armenia"
+   }
+  ],
+  "AUT": [
+   {
+    "id": 98,
+    "title": "Kremsmünster Observatory, Austria"
+   },
+   {
+    "id": 147,
+    "title": "Jesuit Observatory Vienna, Austria"
+   },
+   {
+    "id": 148,
+    "title": "University Observatory Vienna-W├ñhring, Austria"
+   },
+   {
+    "id": 220,
+    "title": "Marinoni Observatory, Mölkerbastei, Vienna, Austria"
+   },
+   {
+    "id": 232,
+    "title": "Old University Observatory Vienna (before 1879), now Academy of Sciences), Austria"
+   },
+   {
+    "id": 233,
+    "title": "Kuffner Observatory, Vienna-Ottakring, Austria"
+   }
+  ],
+  "BGR": [
+   {
+    "id": 245,
+    "title": "Sofia University Observatory, Sofia, Bulgaria"
+   }
+  ],
+  "CHE": [
+   {
+    "id": 149,
+    "title": "ETH Observatory, Zuerich, Switzerland"
+   },
+   {
+    "id": 211,
+    "title": "Observatoire cantonal de Neuchâtel, Switzerland"
+   },
+   {
+    "id": 212,
+    "title": "Observatoire de Genève, Geneva, Switzerland"
+   }
+  ],
+  "CZE": [
+   {
+    "id": 112,
+    "title": "Astronomical Tower in Clementinum Prague, Czech Republic"
+   },
+   {
+    "id": 205,
+    "title": "Ond&rcaron;ejov Observatory, Czech Republic"
+   }
+  ],
+  "DNK": [
+   {
+    "id": 138,
+    "title": "Rundetårn, Copenhagen, Denmark"
+   },
+   {
+    "id": 139,
+    "title": "Ole Rømer Observatory, Denmark"
+   },
+   {
+    "id": 240,
+    "title": "Østervold Observatory, Copenhagen University, Denmark"
+   },
+   {
+    "id": 241,
+    "title": "Brorfelde Observatory, Copenhagen University, Denmark"
+   },
+   {
+    "id": 242,
+    "title": "Ole Rømer Observatory, Aarhus University, Denmark"
+   }
+  ],
+  "ESP": [
+   {
+    "id": 45,
+    "title": "Canarian observatories, Spain (multiple locations)"
+   },
+   {
+    "id": 77,
+    "title": "Risco Caído and the sacred mountains of Gran Canaria, Spain"
+   },
+   {
+    "id": 91,
+    "title": "Risco Caído and the Sacred Mountains of Gran Canaria, Spain"
+   },
+   {
+    "id": 164,
+    "title": "Fabra Observatory, Barcelona, Spain"
+   },
+   {
+    "id": 165,
+    "title": "Real Instituto y Observatorio de la Armada de San Fernando, Cádiz, Spain"
+   },
+   {
+    "id": 166,
+    "title": "Real Observatorio Astronómico de Madrid, Spain"
+   }
+  ],
+  "EST": [
+   {
+    "id": 109,
+    "title": "Tartu Observatory, Estonia"
+   }
+  ],
+  "FIN": [
+   {
+    "id": 202,
+    "title": "Vartiovuori Observatory, Åbo/Turku, Finland"
+   },
+   {
+    "id": 203,
+    "title": "Helsinki / Helsingfors Observatory, Finland"
+   }
+  ],
+  "GEO": [
+   {
+    "id": 179,
+    "title": "Abastumani Observatory, Georgia"
+   },
+   {
+    "id": 219,
+    "title": "Tbilisi Observatory, Georgia"
+   }
+  ],
+  "GRC": [
+   {
+    "id": 26,
+    "title": "The Pnyx, Athens, Greece"
+   },
+   {
+    "id": 90,
+    "title": "Tower of the Winds, Greece"
+   },
+   {
+    "id": 160,
+    "title": "National Observatory of Athens, Greece"
+   }
+  ],
+  "HUN": [
+   {
+    "id": 111,
+    "title": "Konkoly Observatory, Hungary"
+   }
+  ],
+  "IRL": [
+   {
+    "id": 194,
+    "title": "Dunsink Observatory, Dublin, Ireland"
+   },
+   {
+    "id": 198,
+    "title": "Lord Rosse’s Leviathan of Parsonstown, Birr Castle, Irland"
+   },
+   {
+    "id": 222,
+    "title": "Crawford Observatory, University College Cork, Ireland"
+   }
+  ],
+  "IRN": [
+   {
+    "id": 29,
+    "title": "Maragheh observatory, Iran"
+   }
+  ],
+  "ISR": [
+   {
+    "id": 193,
+    "title": "Wise Observatory of Tel Aviv University, Mitzpeh Ramon, Israel"
+   }
+  ],
+  "ITA": [
+   {
+    "id": 27,
+    "title": "Acropolis of Alatri, Italy"
+   },
+   {
+    "id": 28,
+    "title": "The Pantheon, Rome, Italy"
+   },
+   {
+    "id": 32,
+    "title": "Baptistery of Parma, Italy"
+   },
+   {
+    "id": 66,
+    "title": "The Pantheon, Rome, Italy"
+   },
+   {
+    "id": 107,
+    "title": "Palermo Astronomical Observatory, Italy"
+   },
+   {
+    "id": 196,
+    "title": "Western Alpine and Grana Valley Sky Sanctuary, Italy"
+   },
+   {
+    "id": 213,
+    "title": "La Specola, Bologna Observatory, Italy"
+   },
+   {
+    "id": 214,
+    "title": "La Specola, Osservatorio Astronomico di Padova, Italy"
+   },
+   {
+    "id": 215,
+    "title": "Osservatorio Astronomico di Brera, Milano, Italy"
+   },
+   {
+    "id": 256,
+    "title": "La Specola, Florence´s first Observatory, Firenze, Italy"
+   },
+   {
+    "id": 267,
+    "title": "Catania Astrophysical Observatory, Catania, Sicily, Italy"
+   },
+   {
+    "id": 268,
+    "title": "Osservatorio Astronomico di Roma Sede di Monte Mario, Rome, Italy"
+   },
+   {
+    "id": 269,
+    "title": "Osservatorio Astronomico di Roma - Monte Porzio Catone, Rome, Italy"
+   },
+   {
+    "id": 270,
+    "title": "Osservatorio del Collegio Romano, Cathedral of St. Ignatius of Loyola, Rome, Italy"
+   }
+  ],
+  "LTU": [
+   {
+    "id": 108,
+    "title": "Vilnius observatory, Lithuania"
+   }
+  ],
+  "LVA": [
+   {
+    "id": 266,
+    "title": "Astronomical Observatory of the University of Latvia, Riga, Latvia"
+   }
+  ],
+  "NLD": [
+   {
+    "id": 150,
+    "title": "Academy Observatory Leiden-Rapenburg (before 1860), Netherlands"
+   },
+   {
+    "id": 151,
+    "title": "Oude Sterrewacht Leiden - Observatory of Leiden, Netherlands"
+   },
+   {
+    "id": 152,
+    "title": "Sonnenborgh Observatory, Utrecht, Netherlands"
+   },
+   {
+    "id": 155,
+    "title": "Eise Eisinga Planetarium, Netherlands"
+   }
+  ],
+  "NOR": [
+   {
+    "id": 201,
+    "title": "Christiania Observatory, Oslo, Norway"
+   }
+  ],
+  "POL": [
+   {
+    "id": 8,
+    "title": "The Stone Circles at Odry, Poland"
+   },
+   {
+    "id": 101,
+    "title": "Hevelius observatory, Danzig, Poland"
+   },
+   {
+    "id": 175,
+    "title": "Breslau Observatory, Wrocław, Poland"
+   },
+   {
+    "id": 176,
+    "title": "Mathematical Tower, University of Breslau / Wrocław, Poland"
+   },
+   {
+    "id": 180,
+    "title": "Cracow Observatory, Poland"
+   },
+   {
+    "id": 181,
+    "title": "Warsaw Observatory, Poland"
+   },
+   {
+    "id": 182,
+    "title": "Poznan Observatory, Poland"
+   },
+   {
+    "id": 183,
+    "title": "Torun-Piwnice Observatory, Poland"
+   },
+   {
+    "id": 253,
+    "title": "Collegium Maius at the time of Copernicus, Jagiellonian University, Kraków/Cracow, Poland"
+   },
+   {
+    "id": 254,
+    "title": "Heliograph (Astronomical Table), Olsztyn/Allenstein Castle, Poland"
+   },
+   {
+    "id": 255,
+    "title": "Copernicus observing site in Frauenburg / Frombork, Poland"
+   }
+  ],
+  "PRT": [
+   {
+    "id": 7,
+    "title": "Seven-stone Antas, Portugal/Spain (multiple locations)"
+   },
+   {
+    "id": 50,
+    "title": "Seven-stone Antas, Portugal/Spain (multiple locations)"
+   },
+   {
+    "id": 223,
+    "title": "Coimbra Observatory, Portugal"
+   },
+   {
+    "id": 278,
+    "title": "Astronomic Observatory of Professor Manuel de Barros, Porto, Portugal"
+   }
+  ],
+  "ROU": [
+   {
+    "id": 216,
+    "title": "Bucharest Observatory, Bucuresti, Romania"
+   },
+   {
+    "id": 235,
+    "title": "Specula Batthyaniana, Alba Iulia, Transylvania, Romania"
+   }
+  ],
+  "RUS": [
+   {
+    "id": 88,
+    "title": "Central Astronomical Observatory at Pulkovo, Russian Federation"
+   },
+   {
+    "id": 93,
+    "title": "Central Astronomical Observatory at Pulkovo, Russian Federation"
+   },
+   {
+    "id": 102,
+    "title": "Königsberg Observatory, Russia"
+   },
+   {
+    "id": 115,
+    "title": "Kazan Observatory, Russia"
+   },
+   {
+    "id": 158,
+    "title": "Engelhardt Astronomical Observatory, Kazan, Tatarstan, Russia"
+   },
+   {
+    "id": 178,
+    "title": "Sternberg Astronomical Institute, Moscow, Russia"
+   }
+  ],
+  "SRB": [
+   {
+    "id": 159,
+    "title": "Belgrade, Serbia"
+   }
+  ],
+  "SVK": [
+   {
+    "id": 110,
+    "title": "Hurbanovo Observatory, Slovakia"
+   }
+  ],
+  "SWE": [
+   {
+    "id": 100,
+    "title": "Uraniborg and Stellaeburgum, Sweden"
+   },
+   {
+    "id": 106,
+    "title": "Uppsala Astronomical Observatory, Sweden"
+   },
+   {
+    "id": 209,
+    "title": "Stockholm Observatory (until 1931), Sweden"
+   },
+   {
+    "id": 243,
+    "title": "Lunds gamla observatorium, Lund, Sweden"
+   },
+   {
+    "id": 244,
+    "title": "Saltsjöbaden Observatory, Södermanland, Sweden"
+   }
+  ],
+  "TUR": [
+   {
+    "id": 184,
+    "title": "Taqi ad-Din Observatory, Constantinople (Istanbul), Turkey"
+   },
+   {
+    "id": 185,
+    "title": "Imperial Observatory - Kandilli Observatory, Istanbul, Turkey"
+   },
+   {
+    "id": 186,
+    "title": "Istanbul University Observatory, Turkey"
+   }
+  ],
+  "UKR": [
+   {
+    "id": 169,
+    "title": "Lviv Observatory, Lviv (Lemberg), Ukraine"
+   },
+   {
+    "id": 170,
+    "title": "Kiev (Kyiv) Observatory, Ukraine"
+   },
+   {
+    "id": 171,
+    "title": "Kharkov Observatory, Ukraine"
+   },
+   {
+    "id": 172,
+    "title": "Mykolaiv (Nikolaev) Observatory, Ukraine"
+   },
+   {
+    "id": 173,
+    "title": "Odessa Observatory, Ukraine"
+   },
+   {
+    "id": 174,
+    "title": "Simeiz Observatory, Ukraine"
+   }
+  ],
+  "VAT": [
+   {
+    "id": 271,
+    "title": "Specola Vaticana, Torre dei Venti, Vatican Observatory, Vatican City"
+   },
+   {
+    "id": 272,
+    "title": "Castel Gandolfo Observatory in the Papal Summer Apostolic Palace, Vatican City"
+   }
+  ]
+ },
+ "entries": 238
+}

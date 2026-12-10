@@ -1,0 +1,1502 @@
+{
+ "AFG": {
+  "label": "Afghanistan",
+  "url": "http://news.bbc.co.uk/1/hi/world/south_asia/country_profiles/1162668.stm",
+  "region": "south_asia",
+  "id": 1162668,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-south-asia-12011352",
+  "guideUrl": "https://www.bbc.co.uk/news/world-south-asia-12013942",
+  "status": 200
+ },
+ "AGO": {
+  "label": "Angola",
+  "url": "http://news.bbc.co.uk/1/hi/world/africa/country_profiles/1063073.stm",
+  "region": "africa",
+  "id": 1063073,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-africa-13036732",
+  "guideUrl": "https://www.bbc.co.uk/news/world-africa-13036740",
+  "status": 200
+ },
+ "ALB": {
+  "label": "Albania",
+  "url": "http://www.bbc.co.uk/news/world-europe-17679574",
+  "region": "world-europe",
+  "id": 17679574,
+  "shape": "modern",
+  "profileUrl": "https://www.bbc.co.uk/news/world-europe-17679574",
+  "guideUrl": "https://www.bbc.co.uk/news/world-europe-17680734",
+  "status": 200
+ },
+ "AND": {
+  "label": "Andorra",
+  "url": "http://www.bbc.co.uk/news/world-europe-17028050",
+  "region": "world-europe",
+  "id": 17028050,
+  "shape": "modern",
+  "profileUrl": "https://www.bbc.co.uk/news/world-europe-17028050",
+  "guideUrl": "https://www.bbc.co.uk/news/world-europe-17028059",
+  "status": 200
+ },
+ "ARE": {
+  "label": "UAE",
+  "url": "http://news.bbc.co.uk/1/hi/world/middle_east/country_profiles/737620.stm",
+  "region": "middle_east",
+  "id": 737620,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-middle-east-14703998",
+  "guideUrl": "https://www.bbc.co.uk/news/world-middle-east-14704229",
+  "status": 200
+ },
+ "ARM": {
+  "label": "Armenia",
+  "url": "http://www.bbc.co.uk/news/world-europe-17398605",
+  "region": "world-europe",
+  "id": 17398605,
+  "shape": "modern",
+  "profileUrl": "https://www.bbc.co.uk/news/world-europe-17398605",
+  "guideUrl": "https://www.bbc.co.uk/news/world-europe-64001628",
+  "status": 200
+ },
+ "ATG": {
+  "label": "Antigua/Barbuda",
+  "url": "http://www.bbc.co.uk/news/world-latin-america-18706079",
+  "region": "world-latin-america",
+  "id": 18706079,
+  "shape": "modern",
+  "profileUrl": "https://www.bbc.co.uk/news/world-latin-america-18706079",
+  "guideUrl": "https://www.bbc.co.uk/news/world-latin-america-18706082",
+  "status": 200
+ },
+ "AZE": {
+  "label": "Azerbaijan",
+  "url": "http://www.bbc.co.uk/news/world-europe-17043424",
+  "region": "world-europe",
+  "id": 17043424,
+  "shape": "modern",
+  "profileUrl": "https://www.bbc.co.uk/news/world-europe-17043424",
+  "guideUrl": "https://www.bbc.co.uk/news/world-europe-17047325",
+  "status": 200
+ },
+ "BDI": {
+  "label": "Burundi",
+  "url": "http://news.bbc.co.uk/1/hi/world/africa/country_profiles/1068873.stm",
+  "region": "africa",
+  "id": 1068873,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-africa-13085064",
+  "guideUrl": "https://www.bbc.co.uk/news/world-africa-13085066",
+  "status": 200
+ },
+ "BEN": {
+  "label": "Benin",
+  "url": "http://news.bbc.co.uk/1/hi/world/africa/country_profiles/1064527.stm",
+  "region": "africa",
+  "id": 1064527,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-africa-13037572",
+  "guideUrl": "https://www.bbc.co.uk/news/world-africa-13040368",
+  "status": 200
+ },
+ "BFA": {
+  "label": "Burkina Faso",
+  "url": "http://news.bbc.co.uk/1/hi/world/africa/country_profiles/1032616.stm",
+  "region": "africa",
+  "id": 1032616,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-africa-13072774",
+  "guideUrl": "https://www.bbc.co.uk/news/world-africa-13072778",
+  "status": 200
+ },
+ "BGD": {
+  "label": "Bangladesh",
+  "url": "http://news.bbc.co.uk/1/hi/world/south_asia/country_profiles/1160598.stm",
+  "region": "south_asia",
+  "id": 1160598,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-south-asia-12650940",
+  "guideUrl": "https://www.bbc.co.uk/news/world-south-asia-12650946",
+  "status": 200
+ },
+ "BHR": {
+  "label": "Bahrain",
+  "url": "http://news.bbc.co.uk/1/hi/world/middle_east/country_profiles/790690.stm",
+  "region": "middle_east",
+  "id": 790690,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-middle-east-14540571",
+  "guideUrl": "https://www.bbc.co.uk/news/world-middle-east-14541053",
+  "status": 200
+ },
+ "BHS": {
+  "label": "Bahamas",
+  "url": "http://www.bbc.co.uk/news/world-latin-america-18722984",
+  "region": "world-latin-america",
+  "id": 18722984,
+  "shape": "modern",
+  "profileUrl": "https://www.bbc.co.uk/news/world-latin-america-18722984",
+  "guideUrl": "https://www.bbc.co.uk/news/world-latin-america-18722987",
+  "status": 200
+ },
+ "BIH": {
+  "label": "Bosnia-Herceg",
+  "url": "http://www.bbc.co.uk/news/world-europe-17211415",
+  "region": "world-europe",
+  "id": 17211415,
+  "shape": "modern",
+  "profileUrl": "https://www.bbc.co.uk/news/world-europe-17211415",
+  "guideUrl": "https://www.bbc.co.uk/news/world-europe-17211939",
+  "status": 200
+ },
+ "BLR": {
+  "label": "Belarus",
+  "url": "http://www.bbc.co.uk/news/world-europe-17941131",
+  "region": "world-europe",
+  "id": 17941131,
+  "shape": "modern",
+  "profileUrl": "https://www.bbc.co.uk/news/world-europe-17941131",
+  "guideUrl": "https://www.bbc.co.uk/news/world-europe-17941331",
+  "status": 200
+ },
+ "BLZ": {
+  "label": "Belize",
+  "url": "http://www.bbc.co.uk/news/world-latin-america-18724590",
+  "region": "world-latin-america",
+  "id": 18724590,
+  "shape": "modern",
+  "profileUrl": "https://www.bbc.co.uk/news/world-latin-america-18724590",
+  "guideUrl": "https://www.bbc.co.uk/news/world-latin-america-18727131",
+  "status": 200
+ },
+ "BOL": {
+  "label": "Bolivia",
+  "url": "http://www.bbc.co.uk/news/world-latin-america-18727507",
+  "region": "world-latin-america",
+  "id": 18727507,
+  "shape": "modern",
+  "profileUrl": "https://www.bbc.co.uk/news/world-latin-america-18727507",
+  "guideUrl": "https://www.bbc.co.uk/news/world-latin-america-18729332",
+  "status": 200
+ },
+ "BRB": {
+  "label": "Barbados",
+  "url": "http://www.bbc.co.uk/news/world-latin-america-18723928",
+  "region": "world-latin-america",
+  "id": 18723928,
+  "shape": "modern",
+  "profileUrl": "https://www.bbc.co.uk/news/world-latin-america-18723928",
+  "guideUrl": "https://www.bbc.co.uk/news/world-latin-america-18724158",
+  "status": 200
+ },
+ "BRN": {
+  "label": "Brunei",
+  "url": "http://news.bbc.co.uk/1/hi/world/asia-pacific/country_profiles/1298607.stm",
+  "region": "asia-pacific",
+  "id": 1298607,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-asia-pacific-12990058",
+  "guideUrl": "https://www.bbc.co.uk/news/world-asia-pacific-12990064",
+  "status": 200
+ },
+ "BTN": {
+  "label": "Bhutan",
+  "url": "http://news.bbc.co.uk/1/hi/world/south_asia/country_profiles/1166513.stm",
+  "region": "south_asia",
+  "id": 1166513,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-south-asia-12480707",
+  "guideUrl": "https://www.bbc.co.uk/news/world-south-asia-12484025",
+  "status": 200
+ },
+ "BWA": {
+  "label": "Botswana",
+  "url": "http://news.bbc.co.uk/1/hi/world/africa/country_profiles/1068674.stm",
+  "region": "africa",
+  "id": 1068674,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-africa-13040376",
+  "guideUrl": "https://www.bbc.co.uk/news/world-africa-13041484",
+  "status": 200
+ },
+ "CAF": {
+  "label": "Central African",
+  "url": "http://news.bbc.co.uk/1/hi/world/africa/country_profiles/1067518.stm",
+  "region": "africa",
+  "id": 1067518,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-africa-13150040",
+  "guideUrl": "https://www.bbc.co.uk/news/world-africa-13150043",
+  "status": 200
+ },
+ "CHN": {
+  "label": "China",
+  "url": "http://www.bbc.co.uk/news/world-asia-pacific-13017877",
+  "region": "world-asia-pacific",
+  "id": 13017877,
+  "shape": "modern",
+  "profileUrl": "https://www.bbc.co.uk/news/world-asia-pacific-13017877",
+  "guideUrl": "https://www.bbc.co.uk/news/world-asia-pacific-13017881",
+  "status": 200
+ },
+ "CIV": {
+  "label": "Ivory Coast",
+  "url": "http://news.bbc.co.uk/1/hi/world/africa/country_profiles/1043014.stm",
+  "region": "africa",
+  "id": 1043014,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-africa-13287216",
+  "guideUrl": "https://www.bbc.co.uk/news/world-africa-13287219",
+  "status": 200
+ },
+ "CMR": {
+  "label": "Cameroon",
+  "url": "http://news.bbc.co.uk/1/hi/world/africa/country_profiles/1042937.stm",
+  "region": "africa",
+  "id": 1042937,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-africa-13146029",
+  "guideUrl": "https://www.bbc.co.uk/news/world-africa-13146033",
+  "status": 200
+ },
+ "COD": {
+  "label": "Dem Rep Congo",
+  "url": "http://news.bbc.co.uk/1/hi/world/africa/country_profiles/1076399.stm",
+  "region": "africa",
+  "id": 1076399,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-africa-13283212",
+  "guideUrl": "https://www.bbc.co.uk/news/world-africa-13285760",
+  "status": 200
+ },
+ "COG": {
+  "label": "Rep of Congo",
+  "url": "http://news.bbc.co.uk/1/hi/world/africa/country_profiles/1076794.stm",
+  "region": "africa",
+  "id": 1076794,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-africa-14121191",
+  "guideUrl": null,
+  "status": 200
+ },
+ "COM": {
+  "label": "Comoros",
+  "url": "http://news.bbc.co.uk/1/hi/world/africa/country_profiles/1070727.stm",
+  "region": "africa",
+  "id": 1070727,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-africa-13229685",
+  "guideUrl": "https://www.bbc.co.uk/news/world-africa-13229688",
+  "status": 200
+ },
+ "CPV": {
+  "label": "Cape Verde",
+  "url": "http://news.bbc.co.uk/1/hi/world/africa/country_profiles/1021202.stm",
+  "region": "africa",
+  "id": 1021202,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-africa-13148486",
+  "guideUrl": "https://www.bbc.co.uk/news/world-africa-13148489",
+  "status": 200
+ },
+ "CRI": {
+  "label": "Costa Rica",
+  "url": "http://www.bbc.co.uk/news/world-latin-america-19414068",
+  "region": "world-latin-america",
+  "id": 19414068,
+  "shape": "modern",
+  "profileUrl": "https://www.bbc.co.uk/news/world-latin-america-19414068",
+  "guideUrl": "https://www.bbc.co.uk/news/world-latin-america-19414705",
+  "status": 200
+ },
+ "CUB": {
+  "label": "Cuba",
+  "url": "http://www.bbc.co.uk/news/world-latin-america-19583447",
+  "region": "world-latin-america",
+  "id": 19583447,
+  "shape": "modern",
+  "profileUrl": "https://www.bbc.co.uk/news/world-latin-america-19583447",
+  "guideUrl": "https://www.bbc.co.uk/news/world-latin-america-19578348",
+  "status": 200
+ },
+ "CYP": {
+  "label": "Cyprus",
+  "url": "http://www.bbc.co.uk/news/world-europe-17217956",
+  "region": "world-europe",
+  "id": 17217956,
+  "shape": "modern",
+  "profileUrl": "https://www.bbc.co.uk/news/world-europe-17217956",
+  "guideUrl": "https://www.bbc.co.uk/news/world-europe-17219246",
+  "status": 200
+ },
+ "DJI": {
+  "label": "Djibouti",
+  "url": "http://news.bbc.co.uk/1/hi/world/africa/country_profiles/1070579.stm",
+  "region": "africa",
+  "id": 1070579,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-africa-13231761",
+  "guideUrl": "https://www.bbc.co.uk/news/world-africa-13231765",
+  "status": 200
+ },
+ "DMA": {
+  "label": "Dominica",
+  "url": "http://www.bbc.co.uk/news/world-latin-america-19246342",
+  "region": "world-latin-america",
+  "id": 19246342,
+  "shape": "modern",
+  "profileUrl": "https://www.bbc.co.uk/news/world-latin-america-19246342",
+  "guideUrl": "https://www.bbc.co.uk/news/world-latin-america-19401214",
+  "status": 200
+ },
+ "DOM": {
+  "label": "Dominican Republ",
+  "url": "http://www.bbc.co.uk/news/world-latin-america-19246340",
+  "region": "world-latin-america",
+  "id": 19246340,
+  "shape": "modern",
+  "profileUrl": "https://www.bbc.co.uk/news/world-latin-america-19246340",
+  "guideUrl": "https://www.bbc.co.uk/news/world-latin-america-19286985",
+  "status": 200
+ },
+ "DZA": {
+  "label": "Algeria",
+  "url": "http://news.bbc.co.uk/1/hi/world/middle_east/country_profiles/790556.stm",
+  "region": "middle_east",
+  "id": 790556,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-africa-14118852",
+  "guideUrl": "https://www.bbc.co.uk/news/world-africa-64423937",
+  "status": 200
+ },
+ "ECU": {
+  "label": "Ecuador",
+  "url": "http://www.bbc.co.uk/news/world-latin-america-19331501",
+  "region": "world-latin-america",
+  "id": 19331501,
+  "shape": "modern",
+  "profileUrl": "https://www.bbc.co.uk/news/world-latin-america-19331501",
+  "guideUrl": "https://www.bbc.co.uk/news/world-latin-america-19401181",
+  "status": 200
+ },
+ "ERI": {
+  "label": "Eritrea",
+  "url": "http://news.bbc.co.uk/1/hi/world/africa/country_profiles/1070813.stm",
+  "region": "africa",
+  "id": 1070813,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-africa-13349078",
+  "guideUrl": "https://www.bbc.co.uk/news/world-africa-13349077",
+  "status": 200
+ },
+ "ESH": {
+  "label": "Western Sahara",
+  "url": "http://news.bbc.co.uk/1/hi/world/africa/country_profiles/3466917.stm",
+  "region": "africa",
+  "id": 3466917,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-africa-14115273",
+  "guideUrl": null,
+  "status": 200
+ },
+ "ETH": {
+  "label": "Ethiopia",
+  "url": "http://news.bbc.co.uk/1/hi/world/africa/country_profiles/1072164.stm",
+  "region": "africa",
+  "id": 1072164,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-africa-13349398",
+  "guideUrl": "https://www.bbc.co.uk/news/world-africa-13349401",
+  "status": 200
+ },
+ "FJI": {
+  "label": "Fiji",
+  "url": "http://news.bbc.co.uk/1/hi/world/asia-pacific/country_profiles/1300477.stm",
+  "region": "asia-pacific",
+  "id": 1300477,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-asia-pacific-14919067",
+  "guideUrl": "https://www.bbc.co.uk/news/world-asia-pacific-14919686",
+  "status": 200
+ },
+ "FSM": {
+  "label": "Micronesia",
+  "url": "http://news.bbc.co.uk/1/hi/world/asia-pacific/country_profiles/1300849.stm",
+  "region": "asia-pacific",
+  "id": 1300849,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-asia-pacific-15494620",
+  "guideUrl": null,
+  "status": 200
+ },
+ "GAB": {
+  "label": "Gabon",
+  "url": "http://news.bbc.co.uk/1/hi/world/africa/country_profiles/1023203.stm",
+  "region": "africa",
+  "id": 1023203,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-africa-13376333",
+  "guideUrl": "https://www.bbc.co.uk/news/world-africa-13376336",
+  "status": 200
+ },
+ "GEO": {
+  "label": "Georgia",
+  "url": "http://www.bbc.co.uk/news/world-europe-17301647",
+  "region": "world-europe",
+  "id": 17301647,
+  "shape": "modern",
+  "profileUrl": "https://www.bbc.co.uk/news/world-europe-17301647",
+  "guideUrl": "https://www.bbc.co.uk/news/world-europe-17303294",
+  "status": 200
+ },
+ "GHA": {
+  "label": "Ghana",
+  "url": "http://news.bbc.co.uk/1/hi/world/africa/country_profiles/1023355.stm",
+  "region": "africa",
+  "id": 1023355,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-africa-13433790",
+  "guideUrl": null,
+  "status": 200
+ },
+ "GIB": {
+  "label": "Gibraltar",
+  "url": "http://www.bbc.co.uk/news/world-europe-18219307",
+  "region": "world-europe",
+  "id": 18219307,
+  "shape": "modern",
+  "profileUrl": "https://www.bbc.co.uk/news/world-europe-18219307",
+  "guideUrl": "https://www.bbc.co.uk/news/world-europe-18221930",
+  "status": 200
+ },
+ "GIN": {
+  "label": "Guinea",
+  "url": "http://news.bbc.co.uk/1/hi/world/africa/country_profiles/1032311.stm",
+  "region": "africa",
+  "id": 1032311,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-africa-13442051",
+  "guideUrl": "https://www.bbc.co.uk/news/world-africa-65275475",
+  "status": 200
+ },
+ "GMB": {
+  "label": "Gambia",
+  "url": "http://news.bbc.co.uk/1/hi/world/africa/country_profiles/1032156.stm",
+  "region": "africa",
+  "id": 1032156,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-africa-13376517",
+  "guideUrl": "https://www.bbc.co.uk/news/world-africa-13378353",
+  "status": 200
+ },
+ "GNB": {
+  "label": "Guinea-Bissau",
+  "url": "http://news.bbc.co.uk/1/hi/world/africa/country_profiles/1043287.stm",
+  "region": "africa",
+  "id": 1043287,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-africa-13443186",
+  "guideUrl": "https://www.bbc.co.uk/news/world-africa-13444868",
+  "status": 200
+ },
+ "GNQ": {
+  "label": "Equator'l Guinea",
+  "url": "http://news.bbc.co.uk/1/hi/world/africa/country_profiles/1023151.stm",
+  "region": "africa",
+  "id": 1023151,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-africa-13317174",
+  "guideUrl": null,
+  "status": 200
+ },
+ "GRD": {
+  "label": "Grenada",
+  "url": "http://www.bbc.co.uk/news/world-latin-america-19598301",
+  "region": "world-latin-america",
+  "id": 19598301,
+  "shape": "modern",
+  "profileUrl": "https://www.bbc.co.uk/news/world-latin-america-19598301",
+  "guideUrl": "https://www.bbc.co.uk/news/world-latin-america-19596910",
+  "status": 200
+ },
+ "GRL": {
+  "label": "Greenland",
+  "url": "http://www.bbc.co.uk/news/world-europe-18249474",
+  "region": "world-europe",
+  "id": 18249474,
+  "shape": "modern",
+  "profileUrl": "https://www.bbc.co.uk/news/world-europe-18249474",
+  "guideUrl": "https://www.bbc.co.uk/news/world-europe-18249814",
+  "status": 200
+ },
+ "GTM": {
+  "label": "Guatemala",
+  "url": "http://www.bbc.co.uk/news/world-latin-america-19635877",
+  "region": "world-latin-america",
+  "id": 19635877,
+  "shape": "modern",
+  "profileUrl": "https://www.bbc.co.uk/news/world-latin-america-19635877",
+  "guideUrl": "https://www.bbc.co.uk/news/world-latin-america-19635977",
+  "status": 200
+ },
+ "GUF": {
+  "label": "French Guiana",
+  "url": "http://www.bbc.co.uk/news/world-latin-america-20376142",
+  "region": "world-latin-america",
+  "id": 20376142,
+  "shape": "modern",
+  "profileUrl": "https://www.bbc.co.uk/news/world-latin-america-20376142",
+  "guideUrl": "https://www.bbc.co.uk/news/world-latin-america-20413716",
+  "status": 200
+ },
+ "GUY": {
+  "label": "Guyana",
+  "url": "http://www.bbc.co.uk/news/world-latin-america-19546909",
+  "region": "world-latin-america",
+  "id": 19546909,
+  "shape": "modern",
+  "profileUrl": "https://www.bbc.co.uk/news/world-latin-america-19546909",
+  "guideUrl": "https://www.bbc.co.uk/news/world-latin-america-19546912",
+  "status": 200
+ },
+ "HND": {
+  "label": "Honduras",
+  "url": "http://www.bbc.co.uk/news/world-latin-america-18954311",
+  "region": "world-latin-america",
+  "id": 18954311,
+  "shape": "modern",
+  "profileUrl": "https://www.bbc.co.uk/news/world-latin-america-18954311",
+  "guideUrl": "https://www.bbc.co.uk/news/world-latin-america-18954314",
+  "status": 200
+ },
+ "HTI": {
+  "label": "Haiti",
+  "url": "http://www.bbc.co.uk/news/world-latin-america-19548810",
+  "region": "world-latin-america",
+  "id": 19548810,
+  "shape": "modern",
+  "profileUrl": "https://www.bbc.co.uk/news/world-latin-america-19548810",
+  "guideUrl": "https://www.bbc.co.uk/news/world-latin-america-19548813",
+  "status": 200
+ },
+ "IRN": {
+  "label": "Iran",
+  "url": "http://news.bbc.co.uk/1/hi/world/middle_east/country_profiles/790877.stm",
+  "region": "middle_east",
+  "id": 790877,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-middle-east-14541327",
+  "guideUrl": "https://www.bbc.co.uk/news/world-middle-east-14542234",
+  "status": 200
+ },
+ "IRQ": {
+  "label": "Iraq",
+  "url": "http://news.bbc.co.uk/1/hi/world/middle_east/country_profiles/791014.stm",
+  "region": "middle_east",
+  "id": 791014,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-middle-east-14542954",
+  "guideUrl": "https://www.bbc.co.uk/news/world-middle-east-14546541",
+  "status": 200
+ },
+ "JAM": {
+  "label": "Jamaica",
+  "url": "http://www.bbc.co.uk/news/world-latin-america-18784061",
+  "region": "world-latin-america",
+  "id": 18784061,
+  "shape": "modern",
+  "profileUrl": "https://www.bbc.co.uk/news/world-latin-america-18784061",
+  "guideUrl": "https://www.bbc.co.uk/news/world-latin-america-18784064",
+  "status": 200
+ },
+ "JOR": {
+  "label": "Jordan",
+  "url": "http://news.bbc.co.uk/1/hi/world/middle_east/country_profiles/828763.stm",
+  "region": "middle_east",
+  "id": 828763,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-middle-east-14631981",
+  "guideUrl": "https://www.bbc.co.uk/news/world-middle-east-14636310",
+  "status": 200
+ },
+ "KAZ": {
+  "label": "Kazakhstan",
+  "url": "http://www.bbc.co.uk/news/world-asia-pacific-15263826",
+  "region": "world-asia-pacific",
+  "id": 15263826,
+  "shape": "modern",
+  "profileUrl": "https://www.bbc.co.uk/news/world-asia-pacific-15263826",
+  "guideUrl": "https://www.bbc.co.uk/news/world-asia-pacific-15482614",
+  "status": 200
+ },
+ "KGZ": {
+  "label": "Kyrgyzstan",
+  "url": "http://news.bbc.co.uk/1/hi/world/asia-pacific/country_profiles/1296485.stm",
+  "region": "asia-pacific",
+  "id": 1296485,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-asia-16186907",
+  "guideUrl": "https://www.bbc.co.uk/news/world-asia-16187183",
+  "status": 200
+ },
+ "KHM": {
+  "label": "Cambodia",
+  "url": "http://news.bbc.co.uk/1/hi/world/asia-pacific/country_profiles/1243892.stm",
+  "region": "asia-pacific",
+  "id": 1243892,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-asia-pacific-13006539",
+  "guideUrl": "https://www.bbc.co.uk/news/world-asia-pacific-13006543",
+  "status": 200
+ },
+ "KIR": {
+  "label": "Kiribati",
+  "url": "http://www.bbc.co.uk/news/world-asia-pacific-16431122",
+  "region": "world-asia-pacific",
+  "id": 16431122,
+  "shape": "modern",
+  "profileUrl": "https://www.bbc.co.uk/news/world-asia-pacific-16431122",
+  "guideUrl": "https://www.bbc.co.uk/news/world-asia-pacific-16433902",
+  "status": 200
+ },
+ "KNA": {
+  "label": "St Kitts and Nev",
+  "url": "http://www.bbc.co.uk/news/world-latin-america-20032548",
+  "region": "world-latin-america",
+  "id": 20032548,
+  "shape": "modern",
+  "profileUrl": "https://www.bbc.co.uk/news/world-latin-america-20032548",
+  "guideUrl": "https://www.bbc.co.uk/news/world-latin-america-20032557",
+  "status": 200
+ },
+ "KWT": {
+  "label": "Kuwait",
+  "url": "http://news.bbc.co.uk/1/hi/world/middle_east/country_profiles/791053.stm",
+  "region": "middle_east",
+  "id": 791053,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-middle-east-14644252",
+  "guideUrl": "https://www.bbc.co.uk/news/world-middle-east-14646837",
+  "status": 200
+ },
+ "LAO": {
+  "label": "Laos",
+  "url": "http://news.bbc.co.uk/1/hi/world/asia-pacific/country_profiles/1154621.stm",
+  "region": "asia-pacific",
+  "id": 1154621,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-asia-pacific-15351898",
+  "guideUrl": "https://www.bbc.co.uk/news/world-asia-pacific-15353971",
+  "status": 200
+ },
+ "LBN": {
+  "label": "Lebanon",
+  "url": "http://news.bbc.co.uk/1/hi/world/middle_east/country_profiles/791071.stm",
+  "region": "middle_east",
+  "id": 791071,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-middle-east-14647308",
+  "guideUrl": "https://www.bbc.co.uk/news/world-middle-east-14648683",
+  "status": 200
+ },
+ "LBR": {
+  "label": "Liberia",
+  "url": "http://news.bbc.co.uk/1/hi/world/africa/country_profiles/1043500.stm",
+  "region": "africa",
+  "id": 1043500,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-africa-13729504",
+  "guideUrl": "https://www.bbc.co.uk/news/world-africa-13729507",
+  "status": 200
+ },
+ "LBY": {
+  "label": "Libya",
+  "url": "http://news.bbc.co.uk/1/hi/world/africa/country_profiles/819291.stm",
+  "region": "africa",
+  "id": 819291,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-africa-13754897",
+  "guideUrl": null,
+  "status": 200
+ },
+ "LCA": {
+  "label": "St Lucia",
+  "url": "http://www.bbc.co.uk/news/world-latin-america-19833213",
+  "region": "world-latin-america",
+  "id": 19833213,
+  "shape": "modern",
+  "profileUrl": "https://www.bbc.co.uk/news/world-latin-america-19833213",
+  "guideUrl": "https://www.bbc.co.uk/news/world-latin-america-19833216",
+  "status": 200
+ },
+ "LIE": {
+  "label": "Liechtenstein",
+  "url": "http://www.bbc.co.uk/news/world-europe-17535108",
+  "region": "world-europe",
+  "id": 17535108,
+  "shape": "modern",
+  "profileUrl": "https://www.bbc.co.uk/news/world-europe-17535108",
+  "guideUrl": null,
+  "status": 200
+ },
+ "LKA": {
+  "label": "Sri Lanka",
+  "url": "http://news.bbc.co.uk/1/hi/world/south_asia/country_profiles/1168427.stm",
+  "region": "south_asia",
+  "id": 1168427,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-south-asia-11999611",
+  "guideUrl": "https://www.bbc.co.uk/news/world-south-asia-12000330",
+  "status": 200
+ },
+ "LSO": {
+  "label": "Lesotho",
+  "url": "http://news.bbc.co.uk/1/hi/world/africa/country_profiles/1063291.stm",
+  "region": "africa",
+  "id": 1063291,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-africa-13728324",
+  "guideUrl": "https://www.bbc.co.uk/news/world-africa-13728327",
+  "status": 200
+ },
+ "MAC": {
+  "label": "Macau",
+  "url": "http://news.bbc.co.uk/1/hi/world/asia-pacific/country_profiles/4080105.stm",
+  "region": "asia-pacific",
+  "id": 4080105,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-asia-pacific-16599919",
+  "guideUrl": "https://www.bbc.co.uk/news/world-asia-pacific-16599928",
+  "status": 200
+ },
+ "MCO": {
+  "label": "Monaco",
+  "url": "http://www.bbc.co.uk/news/world-europe-17615784",
+  "region": "world-europe",
+  "id": 17615784,
+  "shape": "modern",
+  "profileUrl": "https://www.bbc.co.uk/news/world-europe-17615784",
+  "guideUrl": "https://www.bbc.co.uk/news/world-europe-17616158",
+  "status": 200
+ },
+ "MDA": {
+  "label": "Moldova",
+  "url": "http://www.bbc.co.uk/news/world-europe-17601580",
+  "region": "world-europe",
+  "id": 17601580,
+  "shape": "modern",
+  "profileUrl": "https://www.bbc.co.uk/news/world-europe-17601580",
+  "guideUrl": "https://www.bbc.co.uk/news/world-europe-17602346",
+  "status": 200
+ },
+ "MDG": {
+  "label": "Madagascar",
+  "url": "http://news.bbc.co.uk/1/hi/world/africa/country_profiles/1063208.stm",
+  "region": "africa",
+  "id": 1063208,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-africa-13861843",
+  "guideUrl": "https://www.bbc.co.uk/news/world-africa-13861846",
+  "status": 200
+ },
+ "MDV": {
+  "label": "The Maldives",
+  "url": "http://news.bbc.co.uk/1/hi/world/south_asia/country_profiles/1166511.stm",
+  "region": "south_asia",
+  "id": 1166511,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-south-asia-12651486",
+  "guideUrl": "https://www.bbc.co.uk/news/world-south-asia-12653775",
+  "status": 200
+ },
+ "MHL": {
+  "label": "Marshall Islands",
+  "url": "http://news.bbc.co.uk/1/hi/world/asia-pacific/country_profiles/1167854.stm",
+  "region": "asia-pacific",
+  "id": 1167854,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-asia-15595431",
+  "guideUrl": null,
+  "status": 200
+ },
+ "MKD": {
+  "label": "Macedonia",
+  "url": "http://www.bbc.co.uk/news/world-europe-17550407",
+  "region": "world-europe",
+  "id": 17550407,
+  "shape": "modern",
+  "profileUrl": "https://www.bbc.co.uk/news/world-europe-17550407",
+  "guideUrl": "https://www.bbc.co.uk/news/world-europe-17551488",
+  "status": 200
+ },
+ "MLI": {
+  "label": "Mali",
+  "url": "http://news.bbc.co.uk/1/hi/world/africa/country_profiles/1021454.stm",
+  "region": "africa",
+  "id": 1021454,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-africa-13881370",
+  "guideUrl": "https://www.bbc.co.uk/news/world-africa-13881373",
+  "status": 200
+ },
+ "MLT": {
+  "label": "Malta",
+  "url": "http://www.bbc.co.uk/news/world-europe-17597837",
+  "region": "world-europe",
+  "id": 17597837,
+  "shape": "modern",
+  "profileUrl": "https://www.bbc.co.uk/news/world-europe-17597837",
+  "guideUrl": "https://www.bbc.co.uk/news/world-europe-17598077",
+  "status": 200
+ },
+ "MMR": {
+  "label": "Burma",
+  "url": "http://news.bbc.co.uk/1/hi/world/asia-pacific/country_profiles/1300003.stm",
+  "region": "asia-pacific",
+  "id": 1300003,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-asia-pacific-12990563",
+  "guideUrl": "https://www.bbc.co.uk/news/world-asia-pacific-12991727",
+  "status": 200
+ },
+ "MNE": {
+  "label": "Montenegro",
+  "url": "http://www.bbc.co.uk/news/world-europe-17667132",
+  "region": "world-europe",
+  "id": 17667132,
+  "shape": "modern",
+  "profileUrl": "https://www.bbc.co.uk/news/world-europe-17667132",
+  "guideUrl": "https://www.bbc.co.uk/news/world-europe-17670042",
+  "status": 200
+ },
+ "MNG": {
+  "label": "Mongolia",
+  "url": "http://news.bbc.co.uk/1/hi/world/asia-pacific/country_profiles/1235560.stm",
+  "region": "asia-pacific",
+  "id": 1235560,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-asia-pacific-15460525",
+  "guideUrl": "https://www.bbc.co.uk/news/world-asia-pacific-15464297",
+  "status": 200
+ },
+ "MOZ": {
+  "label": "Mozambique",
+  "url": "http://news.bbc.co.uk/1/hi/world/africa/country_profiles/1063120.stm",
+  "region": "africa",
+  "id": 1063120,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-africa-13890416",
+  "guideUrl": "https://www.bbc.co.uk/news/world-africa-13890419",
+  "status": 200
+ },
+ "MRT": {
+  "label": "Mauritania",
+  "url": "http://news.bbc.co.uk/1/hi/world/middle_east/country_profiles/791083.stm",
+  "region": "middle_east",
+  "id": 791083,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-africa-13881985",
+  "guideUrl": "https://www.bbc.co.uk/news/world-africa-13882165",
+  "status": 200
+ },
+ "MUS": {
+  "label": "Mauritius",
+  "url": "http://news.bbc.co.uk/1/hi/world/africa/country_profiles/1063172.stm",
+  "region": "africa",
+  "id": 1063172,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-africa-13882233",
+  "guideUrl": "https://www.bbc.co.uk/news/world-africa-13882483",
+  "status": 200
+ },
+ "MWI": {
+  "label": "Malawi",
+  "url": "http://news.bbc.co.uk/1/hi/world/africa/country_profiles/1068913.stm",
+  "region": "africa",
+  "id": 1068913,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-africa-13864367",
+  "guideUrl": "https://www.bbc.co.uk/news/world-africa-13864370",
+  "status": 200
+ },
+ "NAM": {
+  "label": "Namibia",
+  "url": "http://news.bbc.co.uk/1/hi/world/africa/country_profiles/1063245.stm",
+  "region": "africa",
+  "id": 1063245,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-africa-13890726",
+  "guideUrl": "https://www.bbc.co.uk/news/world-africa-13890725",
+  "status": 200
+ },
+ "NCL": {
+  "label": "New Caledonia",
+  "url": "http://news.bbc.co.uk/1/hi/world/asia-pacific/country_profiles/3921323.stm",
+  "region": "asia-pacific",
+  "id": 3921323,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-asia-pacific-16740838",
+  "guideUrl": "https://www.bbc.co.uk/news/world-asia-pacific-16926806",
+  "status": 200
+ },
+ "NER": {
+  "label": "Niger",
+  "url": "http://news.bbc.co.uk/1/hi/world/africa/country_profiles/1054396.stm",
+  "region": "africa",
+  "id": 1054396,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-africa-13943662",
+  "guideUrl": "https://www.bbc.co.uk/news/world-africa-13943665",
+  "status": 200
+ },
+ "NIC": {
+  "label": "Nicaragua",
+  "url": "http://www.bbc.co.uk/news/world-latin-america-19735631",
+  "region": "world-latin-america",
+  "id": 19735631,
+  "shape": "modern",
+  "profileUrl": "https://www.bbc.co.uk/news/world-latin-america-19735631",
+  "guideUrl": "https://www.bbc.co.uk/news/world-latin-america-19914143",
+  "status": 200
+ },
+ "NPL": {
+  "label": "Nepal",
+  "url": "http://news.bbc.co.uk/1/hi/world/south_asia/country_profiles/1166502.stm",
+  "region": "south_asia",
+  "id": 1166502,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-south-asia-12511455",
+  "guideUrl": "https://www.bbc.co.uk/news/world-south-asia-12561481",
+  "status": 200
+ },
+ "NRU": {
+  "label": "Nauru",
+  "url": "http://news.bbc.co.uk/1/hi/world/asia-pacific/country_profiles/1134221.stm",
+  "region": "asia-pacific",
+  "id": 1134221,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-asia-pacific-15433616",
+  "guideUrl": null,
+  "status": 200
+ },
+ "OMN": {
+  "label": "Oman",
+  "url": "http://news.bbc.co.uk/1/hi/world/middle_east/country_profiles/791892.stm",
+  "region": "middle_east",
+  "id": 791892,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-middle-east-14654150",
+  "guideUrl": "https://www.bbc.co.uk/news/world-middle-east-14654265",
+  "status": 200
+ },
+ "PAK": {
+  "label": "Pakistan",
+  "url": "http://news.bbc.co.uk/1/hi/world/south_asia/country_profiles/1157960.stm",
+  "region": "south_asia",
+  "id": 1157960,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-south-asia-12965779",
+  "guideUrl": "https://www.bbc.co.uk/news/world-south-asia-12965785",
+  "status": 200
+ },
+ "PAN": {
+  "label": "Panama",
+  "url": "http://www.bbc.co.uk/news/world-latin-america-19888936",
+  "region": "world-latin-america",
+  "id": 19888936,
+  "shape": "modern",
+  "profileUrl": "https://www.bbc.co.uk/news/world-latin-america-19888936",
+  "guideUrl": "https://www.bbc.co.uk/news/world-latin-america-19888939",
+  "status": 200
+ },
+ "PLW": {
+  "label": "Palau",
+  "url": "http://news.bbc.co.uk/1/hi/world/asia-pacific/country_profiles/2693697.stm",
+  "region": "asia-pacific",
+  "id": 2693697,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-middle-east-15446659",
+  "guideUrl": "https://www.bbc.co.uk/news/world-middle-east-15446662",
+  "status": 200
+ },
+ "PNG": {
+  "label": "Papua New Guinea",
+  "url": "http://news.bbc.co.uk/1/hi/world/asia-pacific/country_profiles/1246074.stm",
+  "region": "asia-pacific",
+  "id": 1246074,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-asia-pacific-15436981",
+  "guideUrl": "https://www.bbc.co.uk/news/world-asia-pacific-67763167",
+  "status": 200
+ },
+ "PRI": {
+  "label": "Puerto Rico",
+  "url": "http://www.bbc.co.uk/news/world-us-canada-17139243",
+  "region": "world-us-canada",
+  "id": 17139243,
+  "shape": "modern",
+  "profileUrl": "https://www.bbc.co.uk/news/world-us-canada-17139243",
+  "guideUrl": "https://www.bbc.co.uk/news/world-us-canada-17140680",
+  "status": 200
+ },
+ "PRK": {
+  "label": "North Korea",
+  "url": "http://news.bbc.co.uk/1/hi/world/asia-pacific/country_profiles/1131421.stm",
+  "region": "asia-pacific",
+  "id": 1131421,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-asia-pacific-15256929",
+  "guideUrl": "https://www.bbc.co.uk/news/world-asia-pacific-15259016",
+  "status": 200
+ },
+ "PRY": {
+  "label": "Paraguay",
+  "url": "http://www.bbc.co.uk/news/world-latin-america-19978115",
+  "region": "world-latin-america",
+  "id": 19978115,
+  "shape": "modern",
+  "profileUrl": "https://www.bbc.co.uk/news/world-latin-america-19978115",
+  "guideUrl": "https://www.bbc.co.uk/news/world-latin-america-19968174",
+  "status": 200
+ },
+ "PSE": {
+  "label": "Palestinian area",
+  "url": "http://www.bbc.co.uk/news/world-middle-east-14630174",
+  "region": "world-middle-east",
+  "id": 14630174,
+  "shape": "modern",
+  "profileUrl": "https://www.bbc.co.uk/news/world-middle-east-14630174",
+  "guideUrl": null,
+  "status": 200
+ },
+ "PYF": {
+  "label": "French Polynesia",
+  "url": "http://news.bbc.co.uk/1/hi/world/asia-pacific/country_profiles/3826525.stm",
+  "region": "asia-pacific",
+  "id": 3826525,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-asia-16492623",
+  "guideUrl": null,
+  "status": 200
+ },
+ "QAT": {
+  "label": "Qatar",
+  "url": "http://news.bbc.co.uk/1/hi/world/middle_east/country_profiles/791921.stm",
+  "region": "middle_east",
+  "id": 791921,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-middle-east-14702226",
+  "guideUrl": "https://www.bbc.co.uk/news/world-middle-east-14702519",
+  "status": 200
+ },
+ "RUS": {
+  "label": "Russia",
+  "url": "http://www.bbc.co.uk/news/world-europe-17839672",
+  "region": "world-europe",
+  "id": 17839672,
+  "shape": "modern",
+  "profileUrl": "https://www.bbc.co.uk/news/world-europe-17839672",
+  "guideUrl": "https://www.bbc.co.uk/news/world-europe-17840134",
+  "status": 200
+ },
+ "RWA": {
+  "label": "Rwanda",
+  "url": "http://news.bbc.co.uk/1/hi/world/africa/country_profiles/1070265.stm",
+  "region": "africa",
+  "id": 1070265,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-africa-14093238",
+  "guideUrl": "https://www.bbc.co.uk/news/world-africa-14093244",
+  "status": 200
+ },
+ "SAU": {
+  "label": "Saudi Arabia",
+  "url": "http://news.bbc.co.uk/1/hi/world/middle_east/country_profiles/791936.stm",
+  "region": "middle_east",
+  "id": 791936,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-middle-east-14702705",
+  "guideUrl": "https://www.bbc.co.uk/news/world-middle-east-14703480",
+  "status": 200
+ },
+ "SDN": {
+  "label": "Sudan",
+  "url": "http://news.bbc.co.uk/1/hi/world/africa/country_profiles/820864.stm",
+  "region": "africa",
+  "id": 820864,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-africa-14094995",
+  "guideUrl": "https://www.bbc.co.uk/news/world-africa-14095119",
+  "status": 200
+ },
+ "SEN": {
+  "label": "Senegal",
+  "url": "http://news.bbc.co.uk/1/hi/world/africa/country_profiles/1064496.stm",
+  "region": "africa",
+  "id": 1064496,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-africa-14093674",
+  "guideUrl": "https://www.bbc.co.uk/news/world-africa-14093758",
+  "status": 200
+ },
+ "SLB": {
+  "label": "Solomon Islands",
+  "url": "http://news.bbc.co.uk/1/hi/world/asia-pacific/country_profiles/1249307.stm",
+  "region": "asia-pacific",
+  "id": 1249307,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-asia-15896396",
+  "guideUrl": "https://www.bbc.co.uk/news/world-asia-15897579",
+  "status": 200
+ },
+ "SLE": {
+  "label": "Sierra Leone",
+  "url": "http://news.bbc.co.uk/1/hi/world/africa/country_profiles/1061561.stm",
+  "region": "africa",
+  "id": 1061561,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-africa-14094194",
+  "guideUrl": "https://www.bbc.co.uk/news/world-africa-14094381",
+  "status": 200
+ },
+ "SLV": {
+  "label": "El Salvador",
+  "url": "http://www.bbc.co.uk/news/world-latin-america-19401932",
+  "region": "world-latin-america",
+  "id": 19401932,
+  "shape": "modern",
+  "profileUrl": "https://www.bbc.co.uk/news/world-latin-america-19401932",
+  "guideUrl": "https://www.bbc.co.uk/news/world-latin-america-19401935",
+  "status": 200
+ },
+ "SMR": {
+  "label": "San Marino",
+  "url": "http://www.bbc.co.uk/news/world-europe-17842338",
+  "region": "world-europe",
+  "id": 17842338,
+  "shape": "modern",
+  "profileUrl": "https://www.bbc.co.uk/news/world-europe-17842338",
+  "guideUrl": null,
+  "status": 200
+ },
+ "SOM": {
+  "label": "Somalia",
+  "url": "http://news.bbc.co.uk/1/hi/world/africa/country_profiles/1072592.stm",
+  "region": "africa",
+  "id": 1072592,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-africa-14094503",
+  "guideUrl": "https://www.bbc.co.uk/news/world-africa-14094550",
+  "status": 200
+ },
+ "SSD": {
+  "label": "South Sudan",
+  "url": "http://www.bbc.co.uk/news/world-africa-14069082",
+  "region": "world-africa",
+  "id": 14069082,
+  "shape": "modern",
+  "profileUrl": "https://www.bbc.co.uk/news/world-africa-14069082",
+  "guideUrl": "https://www.bbc.co.uk/news/world-africa-14019206",
+  "status": 200
+ },
+ "STP": {
+  "label": "Sao Tome/Princip",
+  "url": "http://news.bbc.co.uk/1/hi/world/africa/country_profiles/1064541.stm",
+  "region": "africa",
+  "id": 1064541,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-africa-14093493",
+  "guideUrl": null,
+  "status": 200
+ },
+ "SUR": {
+  "label": "Suriname",
+  "url": "http://www.bbc.co.uk/news/world-latin-america-19997673",
+  "region": "world-latin-america",
+  "id": 19997673,
+  "shape": "modern",
+  "profileUrl": "https://www.bbc.co.uk/news/world-latin-america-19997673",
+  "guideUrl": "https://www.bbc.co.uk/news/world-latin-america-19998034",
+  "status": 200
+ },
+ "SWZ": {
+  "label": "Swaziland",
+  "url": "http://news.bbc.co.uk/1/hi/world/africa/country_profiles/1069035.stm",
+  "region": "africa",
+  "id": 1069035,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-africa-14095303",
+  "guideUrl": "https://www.bbc.co.uk/news/world-africa-14095706",
+  "status": 200
+ },
+ "SYC": {
+  "label": "Seychelles",
+  "url": "http://news.bbc.co.uk/1/hi/world/africa/country_profiles/1070461.stm",
+  "region": "africa",
+  "id": 1070461,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-africa-14093816",
+  "guideUrl": "https://www.bbc.co.uk/news/world-africa-14094089",
+  "status": 200
+ },
+ "SYR": {
+  "label": "Syria",
+  "url": "http://news.bbc.co.uk/1/hi/world/middle_east/country_profiles/801669.stm",
+  "region": "middle_east",
+  "id": 801669,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-middle-east-14703856",
+  "guideUrl": "https://www.bbc.co.uk/news/world-middle-east-14703914",
+  "status": 200
+ },
+ "TCD": {
+  "label": "Chad",
+  "url": "http://news.bbc.co.uk/1/hi/world/africa/country_profiles/1068700.stm",
+  "region": "africa",
+  "id": 1068700,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-africa-13164686",
+  "guideUrl": "https://www.bbc.co.uk/news/world-africa-13164689",
+  "status": 200
+ },
+ "TGO": {
+  "label": "Togo",
+  "url": "http://news.bbc.co.uk/1/hi/world/africa/country_profiles/1064470.stm",
+  "region": "africa",
+  "id": 1064470,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-africa-14106781",
+  "guideUrl": "https://www.bbc.co.uk/news/world-africa-14106789",
+  "status": 200
+ },
+ "TJK": {
+  "label": "Tajikistan",
+  "url": "http://news.bbc.co.uk/1/hi/world/asia-pacific/country_profiles/1296639.stm",
+  "region": "asia-pacific",
+  "id": 1296639,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-asia-16201032",
+  "guideUrl": "https://www.bbc.co.uk/news/world-asia-16201088",
+  "status": 200
+ },
+ "TKM": {
+  "label": "Turkmenistan",
+  "url": "http://news.bbc.co.uk/1/hi/world/asia-pacific/country_profiles/1298497.stm",
+  "region": "asia-pacific",
+  "id": 1298497,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-asia-16094646",
+  "guideUrl": "https://www.bbc.co.uk/news/world-asia-16095369",
+  "status": 200
+ },
+ "TLS": {
+  "label": "East Timor",
+  "url": "http://news.bbc.co.uk/1/hi/world/asia-pacific/country_profiles/1508119.stm",
+  "region": "asia-pacific",
+  "id": 1508119,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-asia-pacific-14919009",
+  "guideUrl": "https://www.bbc.co.uk/news/world-asia-pacific-14952882",
+  "status": 200
+ },
+ "TON": {
+  "label": "Tonga",
+  "url": "http://news.bbc.co.uk/1/hi/world/asia-pacific/country_profiles/1300742.stm",
+  "region": "asia-pacific",
+  "id": 1300742,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-asia-pacific-16197014",
+  "guideUrl": "https://www.bbc.co.uk/news/world-asia-pacific-16198226",
+  "status": 200
+ },
+ "TTO": {
+  "label": "Trinidad/Tobago",
+  "url": "http://www.bbc.co.uk/news/world-latin-america-20072231",
+  "region": "world-latin-america",
+  "id": 20072231,
+  "shape": "modern",
+  "profileUrl": "https://www.bbc.co.uk/news/world-latin-america-20072231",
+  "guideUrl": "https://www.bbc.co.uk/news/world-latin-america-20073045",
+  "status": 200
+ },
+ "TUN": {
+  "label": "Tunisia",
+  "url": "http://news.bbc.co.uk/1/hi/world/middle_east/country_profiles/791969.stm",
+  "region": "middle_east",
+  "id": 791969,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-africa-14107241",
+  "guideUrl": "https://www.bbc.co.uk/news/world-africa-14107557",
+  "status": 200
+ },
+ "TUV": {
+  "label": "Tuvalu",
+  "url": "http://news.bbc.co.uk/1/hi/world/asia-pacific/country_profiles/1249549.stm",
+  "region": "asia-pacific",
+  "id": 1249549,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-asia-pacific-16340072",
+  "guideUrl": "https://www.bbc.co.uk/news/world-asia-pacific-16429892",
+  "status": 200
+ },
+ "TZA": {
+  "label": "Tanzania",
+  "url": "http://news.bbc.co.uk/1/hi/world/africa/country_profiles/1072330.stm",
+  "region": "africa",
+  "id": 1072330,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-africa-14095776",
+  "guideUrl": "https://www.bbc.co.uk/news/world-africa-14095831",
+  "status": 200
+ },
+ "UGA": {
+  "label": "Uganda",
+  "url": "http://news.bbc.co.uk/1/hi/world/africa/country_profiles/1069166.stm",
+  "region": "africa",
+  "id": 1069166,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-africa-14107906",
+  "guideUrl": "https://www.bbc.co.uk/news/world-africa-14112301",
+  "status": 200
+ },
+ "UKR": {
+  "label": "Ukraine",
+  "url": "http://www.bbc.co.uk/news/world-europe-18018002",
+  "region": "world-europe",
+  "id": 18018002,
+  "shape": "modern",
+  "profileUrl": "https://www.bbc.co.uk/news/world-europe-18018002",
+  "guideUrl": "https://www.bbc.co.uk/news/world-europe-18006248",
+  "status": 200
+ },
+ "URY": {
+  "label": "Uruguay",
+  "url": "http://www.bbc.co.uk/news/world-latin-america-20041847",
+  "region": "world-latin-america",
+  "id": 20041847,
+  "shape": "modern",
+  "profileUrl": "https://www.bbc.co.uk/news/world-latin-america-20041847",
+  "guideUrl": "https://www.bbc.co.uk/news/world-latin-america-20041850",
+  "status": 200
+ },
+ "UZB": {
+  "label": "Uzbekistan",
+  "url": "http://news.bbc.co.uk/1/hi/world/asia-pacific/country_profiles/1238242.stm",
+  "region": "asia-pacific",
+  "id": 1238242,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-asia-16218112",
+  "guideUrl": null,
+  "status": 200
+ },
+ "VAT": {
+  "label": "Vatican",
+  "url": "http://www.bbc.co.uk/news/world-europe-17994868",
+  "region": "world-europe",
+  "id": 17994868,
+  "shape": "modern",
+  "profileUrl": "https://www.bbc.co.uk/news/world-europe-17994868",
+  "guideUrl": "https://www.bbc.co.uk/news/world-europe-17997430",
+  "status": 200
+ },
+ "VCT": {
+  "label": "St Vincent/Grena",
+  "url": "http://www.bbc.co.uk/news/world-latin-america-20006734",
+  "region": "world-latin-america",
+  "id": 20006734,
+  "shape": "modern",
+  "profileUrl": "https://www.bbc.co.uk/news/world-latin-america-20006734",
+  "guideUrl": null,
+  "status": 200
+ },
+ "VEN": {
+  "label": "Venezuela",
+  "url": "http://www.bbc.co.uk/news/world-latin-america-19649648",
+  "region": "world-latin-america",
+  "id": 19649648,
+  "shape": "modern",
+  "profileUrl": "https://www.bbc.co.uk/news/world-latin-america-19649648",
+  "guideUrl": "https://www.bbc.co.uk/news/world-latin-america-19649652",
+  "status": 200
+ },
+ "VNM": {
+  "label": "Vietnam",
+  "url": "http://news.bbc.co.uk/1/hi/world/asia-pacific/country_profiles/1243338.stm",
+  "region": "asia-pacific",
+  "id": 1243338,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-asia-pacific-16567315",
+  "guideUrl": "https://www.bbc.co.uk/news/world-asia-pacific-16567840",
+  "status": 200
+ },
+ "VUT": {
+  "label": "Vanuatu",
+  "url": "http://news.bbc.co.uk/1/hi/world/asia-pacific/country_profiles/1249790.stm",
+  "region": "asia-pacific",
+  "id": 1249790,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-asia-16426193",
+  "guideUrl": "https://www.bbc.co.uk/news/world-asia-16426202",
+  "status": 200
+ },
+ "WSM": {
+  "label": "Samoa",
+  "url": "http://news.bbc.co.uk/1/hi/world/asia-pacific/country_profiles/1300802.stm",
+  "region": "asia-pacific",
+  "id": 1300802,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-asia-15655855",
+  "guideUrl": "https://www.bbc.co.uk/news/world-asia-15663100",
+  "status": 200
+ },
+ "XKX": {
+  "label": "Kosovo",
+  "url": "http://www.bbc.co.uk/news/world-europe-18328859",
+  "region": "world-europe",
+  "id": 18328859,
+  "shape": "modern",
+  "profileUrl": "https://www.bbc.co.uk/news/world-europe-18328859",
+  "guideUrl": "https://www.bbc.co.uk/news/world-europe-18328868",
+  "status": 200
+ },
+ "XSL": {
+  "label": "Somaliland",
+  "url": "http://news.bbc.co.uk/1/hi/world/africa/country_profiles/3794847.stm",
+  "region": "africa",
+  "id": 3794847,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-africa-14115069",
+  "guideUrl": "https://www.bbc.co.uk/news/world-africa-14115072",
+  "status": 200
+ },
+ "YEM": {
+  "label": "Yemen",
+  "url": "http://news.bbc.co.uk/1/hi/world/middle_east/country_profiles/784383.stm",
+  "region": "middle_east",
+  "id": 784383,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-middle-east-14704852",
+  "guideUrl": "https://www.bbc.co.uk/news/world-middle-east-14704901",
+  "status": 200
+ },
+ "ZMB": {
+  "label": "Zambia",
+  "url": "http://news.bbc.co.uk/1/hi/world/africa/country_profiles/1069294.stm",
+  "region": "africa",
+  "id": 1069294,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-africa-14112449",
+  "guideUrl": "https://www.bbc.co.uk/news/world-africa-14112924",
+  "status": 200
+ },
+ "ZWE": {
+  "label": "Zimbabwe",
+  "url": "http://news.bbc.co.uk/1/hi/world/africa/country_profiles/1064589.stm",
+  "region": "africa",
+  "id": 1064589,
+  "shape": "legacy",
+  "profileUrl": "https://www.bbc.co.uk/news/world-africa-14113249",
+  "guideUrl": "https://www.bbc.co.uk/news/world-africa-14113511",
+  "status": 200
+ }
+}

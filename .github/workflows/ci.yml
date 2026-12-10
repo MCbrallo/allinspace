@@ -1,0 +1,117 @@
+# CI: typecheck, lint ratchet, data contracts, build and page checks.
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  ci:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install
+        run: npm ci
+
+      - name: Typecheck
+        run: npx tsc --noEmit
+
+      # Fails if the eslint error count rises above ci/eslint-baseline.json.
+      - name: Eslint ratchet
+        run: node scripts/eslint_ratchet.mjs
+
+      # Fails on double-encoded UTF-8 in source labels.
+      - name: Encoding integrity
+        run: node scripts/scan_mojibake.mjs
+
+      # Every ink tier must pass WCAG AA against every ground it is drawn on.
+      - name: Colour contrast
+        run: node scripts/check_contrast.mjs
+
+      # Jurisdiction cells may only rest on the source kinds the methodology allows.
+      - name: Jurisdiction source tiers
+        run: node scripts/check_source_tiers.mjs --ci
+
+      # Fails on a newly dead source link. Known dead links are listed in ci/dead-links.json.
+      - name: Source links
+        run: node scripts/check_source_links.mjs
+
+      # Fails when a news feed that should work stops returning items.
+      - name: News feeds live
+        run: node scripts/check_news_feeds.mjs --ci
+
+      # The precomputed ground-station index must match its inputs.
+      - name: Ground station index fresh
+        run: node scripts/build_ground_station_index.mjs --check
+
+      # The generated company logo index must match the company list.
+      - name: Company logo index fresh
+        run: node scripts/build_company_logos.mjs --check
+
+      # Fails on a national satellite count that cannot be explained by scope.
+      - name: Satellite counts
+        run: node scripts/check_satellite_counts.mjs --ci
+
+      # docs/DATA-MAP.md is generated and must match the repository.
+      - name: Data map fresh
+        run: node scripts/build_data_map.mjs --check
+
+      # The /sources index must match the dossier corpus.
+      - name: Dossier source index fresh
+        run: node scripts/build_dossier_sources.mjs --check
+
+      # Exits 1 on any contract violation in audited_dump.json.
+      - name: Dossier contract
+        run: node scripts/validate_dossier.js
+
+      # Data checks: no future-dated sources, sourced GDP, RSF tiers, source URL coverage.
+      - name: Data smoke test
+        run: node scripts/smoke_test.mjs
+
+      # The coverage badges must match coverage.json.
+      - name: Coverage ledger fresh
+        run: |
+          node scripts/coverage_ledger.mjs
+          if git diff -- src/lib/database/coverage.json \
+              | grep -E '^[+-]' | grep -vE '^[+-]{3} |"generatedAt"' | grep -q '^[+-]'; then
+            echo "::error::coverage.json is stale. Run 'node scripts/coverage_ledger.mjs' and commit the result."
+            git --no-pager diff -- src/lib/database/coverage.json
+            exit 1
+          fi
+          # Leave the working tree clean (drop any generatedAt-only change).
+          git checkout -- src/lib/database/coverage.json
+
+      # Firebase values are dummies here. Real values are set in Vercel.
+      - name: Build
+        env:
+          NEXT_PUBLIC_FIREBASE_API_KEY: ci-dummy-api-key
+          NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN: ci-dummy.firebaseapp.com
+          NEXT_PUBLIC_FIREBASE_PROJECT_ID: ci-dummy
+          NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET: ci-dummy.appspot.com
+          NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID: "000000000000"
+          NEXT_PUBLIC_FIREBASE_APP_ID: "1:000000000000:web:0000000000000000"
+        run: npm run build
+
+      # Every country dossier must be reachable by real links, and every public page must render.
+      - name: Link graph · no orphan dossiers
+        env:
+          NEXT_PUBLIC_FIREBASE_API_KEY: ci-dummy-api-key
+          NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN: ci-dummy.firebaseapp.com
+          NEXT_PUBLIC_FIREBASE_PROJECT_ID: ci-dummy
+          NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET: ci-dummy.appspot.com
+          NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID: "000000000000"
+          NEXT_PUBLIC_FIREBASE_APP_ID: "1:000000000000:web:0000000000000000"
+        run: |
+          npx next start -p 3210 &
+          for i in $(seq 1 30); do
+            curl -sf http://localhost:3210/sources > /dev/null && break
+            sleep 2
+          done
+          node scripts/check_link_graph.mjs --base http://localhost:3210 --ci
+          node scripts/check_pages.mjs --base http://localhost:3210

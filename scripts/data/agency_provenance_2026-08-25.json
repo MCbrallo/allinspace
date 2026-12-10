@@ -1,0 +1,686 @@
+[
+ {
+  "iso": "USA",
+  "kind": "sparql_root",
+  "ours": "NASA",
+  "unoosa": "National Aeronautics and Space Administration (NASA)",
+  "unoosaSite": "https://www.nasa.gov/",
+  "match": "agrees",
+  "url": "https://query.wikidata.org/sparql"
+ },
+ {
+  "iso": "GBR",
+  "kind": "sparql_root",
+  "ours": "UK Space Agency (UKSA)",
+  "unoosa": "UK Space Agency (UKSA)",
+  "unoosaSite": "http://www.gov.uk/government/organisations/uk-space-agency",
+  "match": "agrees",
+  "url": "https://query.wikidata.org/sparql"
+ },
+ {
+  "iso": "FRA",
+  "kind": "sparql_root",
+  "ours": "CNES",
+  "unoosa": "Centre national d'études spatiales (CNES)",
+  "unoosaSite": "http://www.cnes.fr",
+  "match": "agrees",
+  "url": "https://query.wikidata.org/sparql"
+ },
+ {
+  "iso": "IND",
+  "kind": "sparql_root",
+  "ours": "ISRO",
+  "unoosa": "Indian Space Research Organisation (ISRO)",
+  "unoosaSite": "http://www.isro.gov.in",
+  "match": "agrees",
+  "url": "https://query.wikidata.org/sparql"
+ },
+ {
+  "iso": "CHN",
+  "kind": "sparql_root",
+  "ours": "CNSA",
+  "unoosa": "China Manned Space Agency (CMSA)",
+  "unoosaSite": "http://www.cmse.gov.cn",
+  "match": "disagrees",
+  "url": "https://query.wikidata.org/sparql"
+ },
+ {
+  "iso": "JPN",
+  "kind": "sparql_root",
+  "ours": "JAXA",
+  "unoosa": "Japan Aerospace Exploration Agency (JAXA)",
+  "unoosaSite": "http://www.jaxa.jp/index_e.html",
+  "match": "agrees",
+  "url": "https://query.wikidata.org/sparql"
+ },
+ {
+  "iso": "BRA",
+  "kind": "sparql_root",
+  "ours": "Agência Espacial Brasileira (AEB)",
+  "unoosa": "Brazilian Space Agency (AEB)",
+  "unoosaSite": "http://www.aeb.gov.br",
+  "match": "agrees",
+  "url": "https://query.wikidata.org/sparql"
+ },
+ {
+  "iso": "ZAF",
+  "kind": "sparql_root",
+  "ours": "South African National Space Agency (SANSA)",
+  "unoosa": "South African Space Agency (SANSA)",
+  "unoosaSite": "http://www.sansa.org.za",
+  "match": "agrees",
+  "url": "https://query.wikidata.org/sparql"
+ },
+ {
+  "iso": "NGA",
+  "kind": "sparql_root",
+  "ours": "National Space Research and Development Agency (NASRDA)",
+  "unoosa": null,
+  "unoosaSite": null,
+  "match": "not_listed",
+  "url": "https://query.wikidata.org/sparql"
+ },
+ {
+  "iso": "RUS",
+  "kind": "sparql_root",
+  "ours": "Roscosmos",
+  "unoosa": "State Space Corporation \"Roscosmos\" (ROSCOSMOS)",
+  "unoosaSite": "https://www.roscosmos.ru",
+  "match": "agrees",
+  "url": "https://query.wikidata.org/sparql"
+ },
+ {
+  "iso": "KOR",
+  "kind": "sparql_root",
+  "ours": "KASA (Korea AeroSpace Administration), successor to KARI (1989)",
+  "unoosa": "Korea Aerospace Research Institute (KARI)",
+  "unoosaSite": "http://www.kari.re.kr/eng.do",
+  "match": "agrees",
+  "url": "https://query.wikidata.org/sparql"
+ },
+ {
+  "iso": "AUS",
+  "kind": "sparql_root",
+  "ours": "Australian Space Agency (ASA)",
+  "unoosa": "Australian Space Agency",
+  "unoosaSite": "http://www.space.gov.au",
+  "match": "agrees",
+  "url": "https://query.wikidata.org/sparql"
+ },
+ {
+  "iso": "ARG",
+  "kind": "sparql_root",
+  "ours": "Comisión Nacional de Actividades Espaciales (CONAE)",
+  "unoosa": "Comisión Nacional de Actividades Espaciales/National Commission on Space Activites (CONAE)",
+  "unoosaSite": "http://www.conae.gov.ar",
+  "match": "agrees",
+  "url": "https://query.wikidata.org/sparql"
+ },
+ {
+  "iso": "CAN",
+  "kind": "sparql_root",
+  "ours": "Canadian Space Agency (CSA)",
+  "unoosa": "Canadian Space Agency / Agence spatiale canadienne (CSA/ASC)",
+  "unoosaSite": "http://www.asc-csa.gc.ca",
+  "match": "agrees",
+  "url": "https://query.wikidata.org/sparql"
+ },
+ {
+  "iso": "ESP",
+  "kind": "sparql_root",
+  "ours": "AEE (Agencia Espacial Española)",
+  "unoosa": "Centro para el Desarrollo Tecnológico Industrial (CDTI)",
+  "unoosaSite": "http://www.cdti.es",
+  "match": "disagrees",
+  "url": "https://query.wikidata.org/sparql"
+ },
+ {
+  "iso": "ITA",
+  "kind": "sparql_root",
+  "ours": "ASI (Agenzia Spaziale Italiana)",
+  "unoosa": "Italian Space Agency (ASI)",
+  "unoosaSite": "http://www.asi.it",
+  "match": "agrees",
+  "url": "https://query.wikidata.org/sparql"
+ },
+ {
+  "iso": "SWE",
+  "kind": "sparql_root",
+  "ours": "SNSA (Swedish National Space Agency)",
+  "unoosa": null,
+  "unoosaSite": null,
+  "match": "not_listed",
+  "url": "https://query.wikidata.org/sparql"
+ },
+ {
+  "iso": "POL",
+  "kind": "sparql_root",
+  "ours": "POLSA (Polish Space Agency)",
+  "unoosa": null,
+  "unoosaSite": null,
+  "match": "not_listed",
+  "url": "https://query.wikidata.org/sparql"
+ },
+ {
+  "iso": "MEX",
+  "kind": "sparql_root",
+  "ours": "Agencia Espacial Mexicana (AEM)",
+  "unoosa": "Mexican Space Agency (AEM)",
+  "unoosaSite": "https://www.gob.mx/aem",
+  "match": "agrees",
+  "url": "https://query.wikidata.org/sparql"
+ },
+ {
+  "iso": "KEN",
+  "kind": "sparql_root",
+  "ours": "Kenya Space Agency (KSA)",
+  "unoosa": "Kenya Space Agency (KENSA)",
+  "unoosaSite": "https://ksa.go.ke/contact",
+  "match": "agrees",
+  "url": "https://query.wikidata.org/sparql"
+ },
+ {
+  "iso": "VEN",
+  "kind": "sparql_root",
+  "ours": "Agencia Bolivariana para Actividades Espaciales (ABAE)",
+  "unoosa": "Agencia Bolivariana para Actividades Espaciales",
+  "unoosaSite": "http://www.abae.gob.ve/",
+  "match": "agrees",
+  "url": "https://query.wikidata.org/sparql"
+ },
+ {
+  "iso": "BOL",
+  "kind": "sparql_root",
+  "ours": "Agencia Boliviana Espacial (ABE)",
+  "unoosa": null,
+  "unoosaSite": null,
+  "match": "not_listed",
+  "url": "https://query.wikidata.org/sparql"
+ },
+ {
+  "iso": "ECU",
+  "kind": "sparql_root",
+  "ours": "EXA (Civilian) / No dedicated state space agency",
+  "unoosa": null,
+  "unoosaSite": null,
+  "match": "not_listed",
+  "url": "https://query.wikidata.org/sparql"
+ },
+ {
+  "iso": "EGY",
+  "kind": "sparql_root",
+  "ours": "Egyptian Space Agency (EgSA)",
+  "unoosa": "Egyptian Space Agency (EgSA)",
+  "unoosaSite": "https://egsa.gov.eg/",
+  "match": "agrees",
+  "url": "https://query.wikidata.org/sparql"
+ },
+ {
+  "iso": "DZA",
+  "kind": "sparql_root",
+  "ours": "Algerian Space Agency (ASAL)",
+  "unoosa": "Algerian Space Agency (ASAL)",
+  "unoosaSite": "http://www.asal.dz/",
+  "match": "agrees",
+  "url": "https://query.wikidata.org/sparql"
+ },
+ {
+  "iso": "XSL",
+  "kind": "own_site_url",
+  "ours": "",
+  "unoosa": null,
+  "unoosaSite": null,
+  "match": "not_listed",
+  "url": "https://www.unoosa.org/oosa/en/ourwork/space-agencies.html"
+ },
+ {
+  "iso": "NZL",
+  "kind": "sparql_root",
+  "ours": "New Zealand Space Agency",
+  "unoosa": "New Zealand Space Agency (NZSA)",
+  "unoosaSite": "http://www.mbie.govt.nz/space",
+  "match": "agrees",
+  "url": "https://query.wikidata.org/sparql"
+ },
+ {
+  "iso": "IDN",
+  "kind": "sparql_root",
+  "ours": "BRIN (incorporating LAPAN)",
+  "unoosa": "National Institute of Aeronautics and Space (LAPAN)",
+  "unoosaSite": "http://www.lapan.go.id",
+  "match": "agrees",
+  "url": "https://query.wikidata.org/sparql"
+ },
+ {
+  "iso": "MYS",
+  "kind": "sparql_root",
+  "ours": "MYSA (Malaysian Space Agency)",
+  "unoosa": null,
+  "unoosaSite": null,
+  "match": "not_listed",
+  "url": "https://query.wikidata.org/sparql"
+ },
+ {
+  "iso": "PHL",
+  "kind": "sparql_root",
+  "ours": "PhilSA (Philippine Space Agency)",
+  "unoosa": "Philippine Space Agency (PhilSA)",
+  "unoosaSite": "https://philsa.gov.ph/",
+  "match": "agrees",
+  "url": "https://query.wikidata.org/sparql"
+ },
+ {
+  "iso": "THA",
+  "kind": "sparql_root",
+  "ours": "GISTDA",
+  "unoosa": null,
+  "unoosaSite": null,
+  "match": "not_listed",
+  "url": "https://query.wikidata.org/sparql"
+ },
+ {
+  "iso": "TWN",
+  "kind": "sparql_root",
+  "ours": "TASA (Taiwan Space Agency)",
+  "unoosa": null,
+  "unoosaSite": null,
+  "match": "not_listed",
+  "url": "https://query.wikidata.org/sparql"
+ },
+ {
+  "iso": "MNG",
+  "kind": "sparql_root",
+  "ours": "MNCRC (National Remote Sensing Center)",
+  "unoosa": null,
+  "unoosaSite": null,
+  "match": "not_listed",
+  "url": "https://query.wikidata.org/sparql"
+ },
+ {
+  "iso": "PAK",
+  "kind": "sparql_root",
+  "ours": "SUPARCO",
+  "unoosa": "Pakistan Space and Upper Atmosphere Research Commission (SUPARCO)",
+  "unoosaSite": "http://www.suparco.gov.pk",
+  "match": "agrees",
+  "url": "https://query.wikidata.org/sparql"
+ },
+ {
+  "iso": "KAZ",
+  "kind": "sparql_root",
+  "ours": "KazCosmos",
+  "unoosa": null,
+  "unoosaSite": null,
+  "match": "not_listed",
+  "url": "https://query.wikidata.org/sparql"
+ },
+ {
+  "iso": "PRK",
+  "kind": "sparql_root",
+  "ours": "NADA (National Aerospace Development Administration)",
+  "unoosa": null,
+  "unoosaSite": null,
+  "match": "not_listed",
+  "url": "https://query.wikidata.org/sparql"
+ },
+ {
+  "iso": "TKM",
+  "kind": "sparql_root",
+  "ours": "Government-controlled satellite operations",
+  "unoosa": null,
+  "unoosaSite": null,
+  "match": "not_listed",
+  "url": "https://query.wikidata.org/sparql"
+ },
+ {
+  "iso": "PRT",
+  "kind": "own_site_url",
+  "ours": "PT Space (Portuguese Space Agency)",
+  "unoosa": "Portugal Space",
+  "unoosaSite": "https://ptspace.pt/",
+  "match": "agrees",
+  "url": "https://ptspace.pt/"
+ },
+ {
+  "iso": "CHE",
+  "kind": "sparql_root",
+  "ours": "Swiss Space Office (SSO/SERI)",
+  "unoosa": null,
+  "unoosaSite": null,
+  "match": "not_listed",
+  "url": "https://query.wikidata.org/sparql"
+ },
+ {
+  "iso": "NLD",
+  "kind": "own_site_url",
+  "ours": "NSO (Netherlands Space Office)",
+  "unoosa": "Netherlands",
+  "unoosaSite": "http://www.spaceoffice.nl/en/",
+  "match": "agrees",
+  "url": "https://www.spaceoffice.nl/"
+ },
+ {
+  "iso": "BEL",
+  "kind": "own_site_url",
+  "ours": "BELSPO",
+  "unoosa": null,
+  "unoosaSite": null,
+  "match": "not_listed",
+  "url": "https://www.belspo.be/belspo/space/"
+ },
+ {
+  "iso": "AUT",
+  "kind": "sparql_root",
+  "ours": "FFG (Austrian Space Activities)",
+  "unoosa": null,
+  "unoosaSite": null,
+  "match": "not_listed",
+  "url": "https://query.wikidata.org/sparql"
+ },
+ {
+  "iso": "IRL",
+  "kind": "own_site_url",
+  "ours": "Enterprise Ireland (Space)",
+  "unoosa": null,
+  "unoosaSite": null,
+  "match": "not_listed",
+  "url": "https://www.enterprise-ireland.com/en/research-innovation/space/"
+ },
+ {
+  "iso": "NOR",
+  "kind": "sparql_root",
+  "ours": "NOSA (Norwegian Space Agency)",
+  "unoosa": "Norwegian Space Agency",
+  "unoosaSite": "http://www.romsenter.no/eng/",
+  "match": "agrees",
+  "url": "https://query.wikidata.org/sparql"
+ },
+ {
+  "iso": "ISL",
+  "kind": "own_site_url",
+  "ours": "Rannis / ESA Cooperating State",
+  "unoosa": null,
+  "unoosaSite": null,
+  "match": "not_listed",
+  "url": "https://en.rannis.is/"
+ },
+ {
+  "iso": "DNK",
+  "kind": "own_site_url",
+  "ours": "DTU Space / ESA Member",
+  "unoosa": "Danish Agency for Science and Higher Education (DASHE)",
+  "unoosaSite": "https://ufm.dk/en/research-and-innovation/political-priority-areas/space-and-denmark",
+  "match": "disagrees",
+  "url": "https://www.space.dtu.dk/english"
+ },
+ {
+  "iso": "FIN",
+  "kind": "own_site_url",
+  "ours": "ESA Member (Ministry of Economic Affairs)",
+  "unoosa": null,
+  "unoosaSite": null,
+  "match": "not_listed",
+  "url": "https://tem.fi/en/space-activities"
+ },
+ {
+  "iso": "CZE",
+  "kind": "sparql_root",
+  "ours": "Czech Space Office",
+  "unoosa": null,
+  "unoosaSite": null,
+  "match": "not_listed",
+  "url": "https://query.wikidata.org/sparql"
+ },
+ {
+  "iso": "ROU",
+  "kind": "sparql_root",
+  "ours": "ROSA (Romanian Space Agency)",
+  "unoosa": "The Romanian Space Agency (ROSA)",
+  "unoosaSite": "http://www2.rosa.ro/index.php/en/",
+  "match": "agrees",
+  "url": "https://query.wikidata.org/sparql"
+ },
+ {
+  "iso": "GRC",
+  "kind": "sparql_root",
+  "ours": "Hellenic Space Centre (HSC)",
+  "unoosa": null,
+  "unoosaSite": null,
+  "match": "not_listed",
+  "url": "https://query.wikidata.org/sparql"
+ },
+ {
+  "iso": "LUX",
+  "kind": "sparql_root",
+  "ours": "LSA (Luxembourg Space Agency)",
+  "unoosa": "Luxembourg Space Agency (LSA)",
+  "unoosaSite": "http://www.space-agency.lu",
+  "match": "agrees",
+  "url": "https://query.wikidata.org/sparql"
+ },
+ {
+  "iso": "HUN",
+  "kind": "own_site_url",
+  "ours": "Hungarian Space Office",
+  "unoosa": null,
+  "unoosaSite": null,
+  "match": "not_listed",
+  "url": "https://space.gov.hu/en"
+ },
+ {
+  "iso": "SVK",
+  "kind": "own_site_url",
+  "ours": "Slovak Space Office",
+  "unoosa": null,
+  "unoosaSite": null,
+  "match": "not_listed",
+  "url": "https://www.sario.sk/en/invest-in-slovakia/sector-profiles/space"
+ },
+ {
+  "iso": "SVN",
+  "kind": "own_site_url",
+  "ours": "SPACE-SI",
+  "unoosa": null,
+  "unoosaSite": null,
+  "match": "not_listed",
+  "url": "https://www.space.si/en/"
+ },
+ {
+  "iso": "HRV",
+  "kind": "own_site_url",
+  "ours": "Ministry of Science (ESA cooperation)",
+  "unoosa": null,
+  "unoosaSite": null,
+  "match": "not_listed",
+  "url": "https://www.irb.hr/eng"
+ },
+ {
+  "iso": "EST",
+  "kind": "own_site_url",
+  "ours": "Estonian Space Office",
+  "unoosa": null,
+  "unoosaSite": null,
+  "match": "not_listed",
+  "url": "https://kosmos.ut.ee/en"
+ },
+ {
+  "iso": "LVA",
+  "kind": "own_site_url",
+  "ours": "VIRAC / ESA cooperation",
+  "unoosa": null,
+  "unoosaSite": null,
+  "match": "not_listed",
+  "url": "https://www.virac.eu/en"
+ },
+ {
+  "iso": "LTU",
+  "kind": "own_site_url",
+  "ours": "Lithuanian Space Association / ESA Associate",
+  "unoosa": null,
+  "unoosaSite": null,
+  "match": "not_listed",
+  "url": "https://www.space.lt/en/"
+ },
+ {
+  "iso": "BGR",
+  "kind": "own_site_url",
+  "ours": "SRTI-BAS",
+  "unoosa": null,
+  "unoosaSite": null,
+  "match": "not_listed",
+  "url": "https://space.bas.bg/en/"
+ },
+ {
+  "iso": "MLT",
+  "kind": "own_site_url",
+  "ours": "MCST / ESA Cooperating State",
+  "unoosa": null,
+  "unoosaSite": null,
+  "match": "not_listed",
+  "url": "https://mcst.gov.mt/"
+ },
+ {
+  "iso": "CYP",
+  "kind": "own_site_url",
+  "ours": "CSRI / ERATOSTHENES CoE",
+  "unoosa": null,
+  "unoosaSite": null,
+  "match": "not_listed",
+  "url": "https://www.eratosthenes.org.cy/"
+ },
+ {
+  "iso": "SRB",
+  "kind": "own_site_url",
+  "ours": "Belgrade Astronomical Observatory",
+  "unoosa": null,
+  "unoosaSite": null,
+  "match": "not_listed",
+  "url": "https://www.aob.rs/en/"
+ },
+ {
+  "iso": "TUR",
+  "kind": "sparql_root",
+  "ours": "Turkish Space Agency (TUA)",
+  "unoosa": "Turkish Space Agency",
+  "unoosaSite": "https://tua.gov.tr/en",
+  "match": "agrees",
+  "url": "https://query.wikidata.org/sparql"
+ },
+ {
+  "iso": "UKR",
+  "kind": "sparql_root",
+  "ours": "SSAU",
+  "unoosa": "The State Space Agency of Ukraine (SSAU)",
+  "unoosaSite": "http://www.nkau.gov.ua",
+  "match": "agrees",
+  "url": "https://query.wikidata.org/sparql"
+ },
+ {
+  "iso": "BLR",
+  "kind": "sparql_root",
+  "ours": "NAS Belarus / Roscosmos cooperation",
+  "unoosa": null,
+  "unoosaSite": null,
+  "match": "not_listed",
+  "url": "https://query.wikidata.org/sparql"
+ },
+ {
+  "iso": "ARM",
+  "kind": "own_site_url",
+  "ours": "Byurakan Astrophysical Observatory / NAS Armenia",
+  "unoosa": null,
+  "unoosaSite": null,
+  "match": "not_listed",
+  "url": "https://www.bao.am/"
+ },
+ {
+  "iso": "AZE",
+  "kind": "sparql_root",
+  "ours": "Azercosmos (Azerbaijan Space Agency)",
+  "unoosa": "Space Agency of the Republic of Azerbaijan (Azercosmos)",
+  "unoosaSite": "https://azercosmos.az/en",
+  "match": "agrees",
+  "url": "https://query.wikidata.org/sparql"
+ },
+ {
+  "iso": "ARE",
+  "kind": "sparql_root",
+  "ours": "UAE Space Agency (UAESA) / Mohammed bin Rashid Space Centre",
+  "unoosa": "United Arab Emirates Space Agency",
+  "unoosaSite": "http://www.space.gov.ae/",
+  "match": "agrees",
+  "url": "https://query.wikidata.org/sparql"
+ },
+ {
+  "iso": "SAU",
+  "kind": "sparql_root",
+  "ours": "Saudi Space Agency (SSA)",
+  "unoosa": "Saudi Space Commission (SSC)",
+  "unoosaSite": "https://ssc.gov.sa/index-en.html",
+  "match": "agrees",
+  "url": "https://query.wikidata.org/sparql"
+ },
+ {
+  "iso": "ISR",
+  "kind": "sparql_root",
+  "ours": "Israel Space Agency (ISA)",
+  "unoosa": "Israel Space Agency (ISA)",
+  "unoosaSite": "http://www.space.gov.il/en",
+  "match": "agrees",
+  "url": "https://query.wikidata.org/sparql"
+ },
+ {
+  "iso": "JOR",
+  "kind": "own_site_url",
+  "ours": "Royal Jordanian Geographic Centre (RJGC)",
+  "unoosa": null,
+  "unoosaSite": null,
+  "match": "not_listed",
+  "url": "https://www.jsa.jo/"
+ },
+ {
+  "iso": "LBN",
+  "kind": "own_site_url",
+  "ours": "No formal space agency — LAU/AUB academic space activities",
+  "unoosa": null,
+  "unoosaSite": null,
+  "match": "not_listed",
+  "url": "https://www.unoosa.org/oosa/en/ourwork/space-agencies.html"
+ },
+ {
+  "iso": "IRQ",
+  "kind": "own_site_url",
+  "ours": "Communications and Media Commission (CMC)",
+  "unoosa": null,
+  "unoosaSite": null,
+  "match": "not_listed",
+  "url": "https://www.unoosa.org/oosa/en/ourwork/space-agencies.html"
+ },
+ {
+  "iso": "IRN",
+  "kind": "sparql_root",
+  "ours": "Iranian Space Agency (ISA)",
+  "unoosa": "Iranian Space Agency",
+  "unoosaSite": "https://isa.ir/",
+  "match": "agrees",
+  "url": "https://query.wikidata.org/sparql"
+ },
+ {
+  "iso": "BHR",
+  "kind": "own_site_url",
+  "ours": "Bahrain Space Agency (BSA)",
+  "unoosa": "Bahrain National Space Science Agency",
+  "unoosaSite": "https://www.nssa.gov.bh/",
+  "match": "agrees",
+  "url": "https://www.bsa.bh/"
+ },
+ {
+  "iso": "SYR",
+  "kind": "sparql_root",
+  "ours": "No functional space programme (conflict-suspended)",
+  "unoosa": null,
+  "unoosaSite": null,
+  "match": "not_listed",
+  "url": "https://query.wikidata.org/sparql"
+ }
+]

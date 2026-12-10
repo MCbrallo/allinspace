@@ -1,0 +1,675 @@
+{
+  "region": "Americas + Pacific + other small territories",
+  "compiled_from": "Reuters Institute Digital News Report + national broadcasters + ITU + Pacific Community",
+  "compiled_at": "2026-05",
+  "countries": {
+    "USA": {
+      "public_broadcaster": { "name": "PBS (Public Broadcasting Service) + NPR", "reach_pct": 10, "url": "https://www.pbs.org/" },
+      "top_newspapers": [
+        { "name": "The New York Times", "reach_pct": 21 },
+        { "name": "CNN online", "reach_pct": 25 },
+        { "name": "Fox News online", "reach_pct": 21 }
+      ],
+      "dominant_social_platform": "Facebook (older) / TikTok (younger)",
+      "mobile_penetration_pct": 110,
+      "note": "Highly polarized media landscape with strong partisan brands. Reuters Institute tracks Facebook for older users and TikTok rising among under 25s.",
+      "confidence": "high"
+    },
+    "CAN": {
+      "public_broadcaster": { "name": "CBC / Radio-Canada", "reach_pct": 28, "url": "https://www.cbc.ca/" },
+      "top_newspapers": [
+        { "name": "CBC News online", "reach_pct": 28 },
+        { "name": "CTV News online", "reach_pct": 23 },
+        { "name": "The Globe and Mail", "reach_pct": 12 }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 92,
+      "note": "CBC/Radio-Canada is a strong dual language public broadcaster. Facebook remains the leading news platform with TikTok and Instagram growing.",
+      "confidence": "high"
+    },
+    "MEX": {
+      "public_broadcaster": { "name": "Sistema Público de Radiodifusión + Canal Once (IPN)", "reach_pct": 6, "url": "https://www.spr.gob.mx/" },
+      "top_newspapers": [
+        { "name": "Milenio", "reach_pct": 19 },
+        { "name": "El Universal", "reach_pct": 18 },
+        { "name": "Reforma", "reach_pct": 10 }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 96,
+      "note": "Televisa and TV Azteca dominate commercial TV. WhatsApp is the leading news sharing channel and a known disinformation vector.",
+      "confidence": "high"
+    },
+    "GTM": {
+      "public_broadcaster": { "name": "TGW (Radio Nacional) + Canal de Gobierno TV", "reach_pct": 4, "url": "https://radiotgw.gob.gt/" },
+      "top_newspapers": [
+        { "name": "Prensa Libre", "reach_pct": 22 },
+        { "name": "Nuestro Diario", "reach_pct": 18 },
+        { "name": "elPeriódico (online archive)", "reach_pct": 6 }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 124,
+      "note": "Highly concentrated private TV market under Albavisión. Press freedom has deteriorated; several outlets have closed or relocated.",
+      "confidence": "moderate"
+    },
+    "BLZ": {
+      "public_broadcaster": { "name": "Government Information Service (no full public broadcaster)", "reach_pct": 3, "url": "https://www.belize.gov.bz/" },
+      "top_newspapers": [
+        { "name": "Amandala", "reach_pct": 20 },
+        { "name": "The Reporter", "reach_pct": 14 },
+        { "name": "Channel 5 Belize News", "reach_pct": 25 }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 73,
+      "note": "Small market with no full national public broadcaster. Channel 5 and Channel 7 dominate TV news. Facebook is the main online news platform.",
+      "confidence": "limited"
+    },
+    "SLV": {
+      "public_broadcaster": { "name": "Canal 10 (Televisión de El Salvador) + Radio Nacional", "reach_pct": 4, "url": "https://www.canal10.gob.sv/" },
+      "top_newspapers": [
+        { "name": "La Prensa Gráfica", "reach_pct": 23 },
+        { "name": "El Diario de Hoy", "reach_pct": 18 },
+        { "name": "El Faro (digital)", "reach_pct": 8 }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 165,
+      "note": "Independent outlet El Faro relocated operations abroad due to government pressure. TCS dominates commercial TV.",
+      "confidence": "moderate"
+    },
+    "HND": {
+      "public_broadcaster": { "name": "Canal 8 (Sistema Nacional de Radio y Televisión)", "reach_pct": 3, "url": "https://www.canal8.hn/" },
+      "top_newspapers": [
+        { "name": "La Prensa", "reach_pct": 21 },
+        { "name": "El Heraldo", "reach_pct": 18 },
+        { "name": "Diario Tiempo", "reach_pct": 9 }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 76,
+      "note": "Concentrated ownership in private TV. Honduras ranks among the most dangerous countries for journalists in the region.",
+      "confidence": "moderate"
+    },
+    "NIC": {
+      "public_broadcaster": { "name": "Canal 6 (Sistema Nacional de Televisión)", "reach_pct": 5, "url": "https://canal6.com.ni/" },
+      "top_newspapers": [
+        { "name": "La Prensa (in exile)", "reach_pct": 18 },
+        { "name": "El Nuevo Diario (archive)", "reach_pct": 7 },
+        { "name": "Confidencial (digital, in exile)", "reach_pct": 10 }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 92,
+      "note": "Independent media operate largely from exile after government crackdowns. Most domestic TV is state aligned or family owned by the ruling circle.",
+      "confidence": "moderate"
+    },
+    "CRI": {
+      "public_broadcaster": { "name": "SINART (Sistema Nacional de Radio y Televisión) — Canal 13", "reach_pct": 4, "url": "https://www.sinart.go.cr/" },
+      "top_newspapers": [
+        { "name": "La Nación", "reach_pct": 28 },
+        { "name": "Teletica.com", "reach_pct": 35 },
+        { "name": "CRHoy", "reach_pct": 22 }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 152,
+      "note": "Relatively pluralistic media environment. Teletica (Channel 7) leads broadcast and online news.",
+      "confidence": "moderate"
+    },
+    "PAN": {
+      "public_broadcaster": { "name": "SERTV (Sistema Estatal de Radio y Televisión)", "reach_pct": 4, "url": "https://www.sertv.gob.pa/" },
+      "top_newspapers": [
+        { "name": "La Prensa", "reach_pct": 25 },
+        { "name": "TVN Noticias", "reach_pct": 32 },
+        { "name": "Telemetro Reporta", "reach_pct": 28 }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 137,
+      "note": "TVN and Telemetro lead commercial TV. La Prensa is the leading print and digital newspaper.",
+      "confidence": "moderate"
+    },
+    "JAM": {
+      "public_broadcaster": { "name": "PBCJ (Public Broadcasting Corporation of Jamaica)", "reach_pct": 5, "url": "https://pbcjamaica.org/" },
+      "top_newspapers": [
+        { "name": "The Gleaner", "reach_pct": 32 },
+        { "name": "Jamaica Observer", "reach_pct": 22 },
+        { "name": "Loop Jamaica", "reach_pct": 18 }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 102,
+      "note": "TVJ and CVM lead commercial TV. The Gleaner is the dominant historical newspaper brand with strong online presence.",
+      "confidence": "moderate"
+    },
+    "CUB": {
+      "public_broadcaster": { "name": "ICRT (Instituto Cubano de Radio y Televisión)", "reach_pct": 60, "url": "https://www.icrt.cu/" },
+      "top_newspapers": [
+        { "name": "Granma", "reach_pct": 35 },
+        { "name": "Juventud Rebelde", "reach_pct": 18 },
+        { "name": "14ymedio (independent, blocked domestically)", "reach_pct": 6 }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 67,
+      "note": "State controls all licensed broadcasting and main press. Independent outlets like 14ymedio operate online and are often blocked domestically.",
+      "confidence": "moderate"
+    },
+    "HTI": {
+      "public_broadcaster": { "name": "Télévision Nationale d'Haïti (TNH) + Radio Nationale", "reach_pct": 6, "url": "https://www.tnh.ht/" },
+      "top_newspapers": [
+        { "name": "Le Nouvelliste", "reach_pct": 18 },
+        { "name": "Le National", "reach_pct": 9 },
+        { "name": "Radio Caraïbes FM (news site)", "reach_pct": 22 }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 62,
+      "note": "Radio remains the dominant medium given low literacy and frequent power outages. Security crisis severely affects newsroom operations.",
+      "confidence": "limited"
+    },
+    "DOM": {
+      "public_broadcaster": { "name": "CERTV (Corporación Estatal de Radio y Televisión)", "reach_pct": 5, "url": "https://www.certv.gob.do/" },
+      "top_newspapers": [
+        { "name": "Listín Diario", "reach_pct": 22 },
+        { "name": "Diario Libre", "reach_pct": 19 },
+        { "name": "El Nacional", "reach_pct": 12 }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 90,
+      "note": "Telesistema and Color Visión lead commercial TV. Diario Libre is a leading free daily with strong digital reach.",
+      "confidence": "moderate"
+    },
+    "PRI": {
+      "public_broadcaster": { "name": "WIPR-TV (Puerto Rico Public Broadcasting Corporation)", "reach_pct": 4, "url": "https://wipr.pr/" },
+      "top_newspapers": [
+        { "name": "El Nuevo Día", "reach_pct": 38 },
+        { "name": "Primera Hora", "reach_pct": 22 },
+        { "name": "El Vocero", "reach_pct": 16 }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 95,
+      "note": "GFR Media owns the two largest dailies. Telemundo and WAPA-TV are dominant TV brands. US federal regulatory framework applies.",
+      "confidence": "moderate"
+    },
+    "BHS": {
+      "public_broadcaster": { "name": "ZNS (Broadcasting Corporation of The Bahamas)", "reach_pct": 8, "url": "https://www.bahamas.gov.bs/" },
+      "top_newspapers": [
+        { "name": "The Tribune", "reach_pct": 32 },
+        { "name": "The Nassau Guardian", "reach_pct": 28 },
+        { "name": "Eyewitness News", "reach_pct": 18 }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 116,
+      "note": "Small but pluralistic media. ZNS provides national public radio and TV. Facebook drives most news sharing.",
+      "confidence": "limited"
+    },
+    "BRB": {
+      "public_broadcaster": { "name": "CBC (Caribbean Broadcasting Corporation)", "reach_pct": 12, "url": "https://www.cbc.bb/" },
+      "top_newspapers": [
+        { "name": "Barbados Today", "reach_pct": 30 },
+        { "name": "Nation News", "reach_pct": 28 },
+        { "name": "Barbados Advocate", "reach_pct": 12 }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 113,
+      "note": "CBC is the sole national public broadcaster (TV and radio). Nation News and Barbados Today lead print and digital.",
+      "confidence": "limited"
+    },
+    "TTO": {
+      "public_broadcaster": { "name": "Caribbean New Media Group (CNMG)", "reach_pct": 6, "url": "https://www.cnmgtt.com/" },
+      "top_newspapers": [
+        { "name": "Trinidad Express", "reach_pct": 24 },
+        { "name": "Trinidad and Tobago Guardian", "reach_pct": 20 },
+        { "name": "Newsday", "reach_pct": 18 }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 152,
+      "note": "Competitive private TV market with TV6 and CNC3 leading. WhatsApp groups drive much community news sharing.",
+      "confidence": "moderate"
+    },
+    "ATG": {
+      "public_broadcaster": { "name": "ABS TV/Radio (Antigua and Barbuda Broadcasting Service)", "reach_pct": 15, "url": "https://abstvradio.com/" },
+      "top_newspapers": [
+        { "name": "Antigua Observer", "reach_pct": 30 },
+        { "name": "Daily Observer", "reach_pct": 22 },
+        { "name": "Antigua News Room", "reach_pct": 18 }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 191,
+      "note": "Small market dominated by ABS for broadcast and Observer Media Group for print and digital.",
+      "confidence": "limited"
+    },
+    "DMA": {
+      "public_broadcaster": { "name": "DBS (Dominica Broadcasting Service / DBS Radio)", "reach_pct": 25, "url": "https://www.dbcradio.net/" },
+      "top_newspapers": [
+        { "name": "The Sun (Dominica)", "reach_pct": 20 },
+        { "name": "Dominica News Online", "reach_pct": 35 },
+        { "name": "The Chronicle", "reach_pct": 15 }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 105,
+      "note": "Radio remains very influential. Dominica News Online is the leading native digital outlet. No daily newspaper currently published.",
+      "confidence": "limited"
+    },
+    "GRD": {
+      "public_broadcaster": { "name": "GBN (Grenada Broadcasting Network)", "reach_pct": 18, "url": "https://www.gbn.gd/" },
+      "top_newspapers": [
+        { "name": "NOW Grenada", "reach_pct": 30 },
+        { "name": "The Grenadian Voice", "reach_pct": 14 },
+        { "name": "Grenada Informer", "reach_pct": 12 }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 102,
+      "note": "GBN dominates broadcast. NOW Grenada is the leading digital news outlet. Small print market.",
+      "confidence": "limited"
+    },
+    "KNA": {
+      "public_broadcaster": { "name": "ZIZ Broadcasting Corporation", "reach_pct": 22, "url": "https://zizonline.com/" },
+      "top_newspapers": [
+        { "name": "SKN Vibes", "reach_pct": 28 },
+        { "name": "The Observer (St Kitts)", "reach_pct": 18 },
+        { "name": "The Labour Spokesman", "reach_pct": 10 }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 128,
+      "note": "ZIZ is the national public broadcaster for TV and radio. Print market is small and partisan; digital outlets lead news consumption.",
+      "confidence": "limited"
+    },
+    "LCA": {
+      "public_broadcaster": { "name": "NTN (National Television Network) + Radio Saint Lucia (limited)", "reach_pct": 10, "url": "https://www.govt.lc/" },
+      "top_newspapers": [
+        { "name": "St. Lucia Times", "reach_pct": 32 },
+        { "name": "The Voice", "reach_pct": 18 },
+        { "name": "Loop St. Lucia", "reach_pct": 20 }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 100,
+      "note": "Public broadcasting capacity is limited; commercial DBS and HTS dominate TV. St. Lucia Times leads digital news.",
+      "confidence": "limited"
+    },
+    "VCT": {
+      "public_broadcaster": { "name": "NBC Radio (National Broadcasting Corporation) / SVGTV", "reach_pct": 20, "url": "https://www.gov.vc/" },
+      "top_newspapers": [
+        { "name": "Searchlight", "reach_pct": 28 },
+        { "name": "The Vincentian", "reach_pct": 18 },
+        { "name": "iWitness News", "reach_pct": 22 }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 100,
+      "note": "Radio is the dominant medium. iWitness News and Searchlight lead online and weekly print respectively.",
+      "confidence": "limited"
+    },
+    "COL": {
+      "public_broadcaster": { "name": "RTVC (Sistema de Medios Públicos) — Señal Colombia, Radio Nacional", "reach_pct": 6, "url": "https://www.rtvc.gov.co/" },
+      "top_newspapers": [
+        { "name": "El Tiempo", "reach_pct": 32 },
+        { "name": "Semana", "reach_pct": 24 },
+        { "name": "El Espectador", "reach_pct": 19 }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 137,
+      "note": "Caracol and RCN dominate commercial TV. WhatsApp leads news sharing. Reuters Institute reports growing distrust in media.",
+      "confidence": "high"
+    },
+    "VEN": {
+      "public_broadcaster": { "name": "VTV (Venezolana de Televisión) + Sistema Nacional de Medios Públicos", "reach_pct": 25, "url": "https://www.vtv.gob.ve/" },
+      "top_newspapers": [
+        { "name": "El Nacional (digital only)", "reach_pct": 16 },
+        { "name": "El Universal", "reach_pct": 12 },
+        { "name": "Efecto Cocuyo (digital)", "reach_pct": 10 }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 60,
+      "note": "Heavy state control of broadcasting. Many independent outlets operate digitally or from exile. Internet access is constrained.",
+      "confidence": "moderate"
+    },
+    "GUY": {
+      "public_broadcaster": { "name": "NCN (National Communications Network)", "reach_pct": 18, "url": "https://ncnguyana.com/" },
+      "top_newspapers": [
+        { "name": "Stabroek News", "reach_pct": 30 },
+        { "name": "Guyana Chronicle", "reach_pct": 18 },
+        { "name": "Kaieteur News", "reach_pct": 26 }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 87,
+      "note": "NCN is state owned. Stabroek News and Kaieteur News are leading independent dailies. Oil boom expanding media market.",
+      "confidence": "limited"
+    },
+    "SUR": {
+      "public_broadcaster": { "name": "STVS (Surinaamse Televisie Stichting) + SRS Radio", "reach_pct": 15, "url": "https://www.stvs.sr/" },
+      "top_newspapers": [
+        { "name": "De Ware Tijd", "reach_pct": 25 },
+        { "name": "Times of Suriname", "reach_pct": 20 },
+        { "name": "Starnieuws", "reach_pct": 28 }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 138,
+      "note": "Dutch-language dailies and Starnieuws (digital) dominate. STVS provides national public TV alongside several commercial stations.",
+      "confidence": "limited"
+    },
+    "GUF": {
+      "public_broadcaster": { "name": "Guyane La 1ère (France Télévisions overseas network)", "reach_pct": 35, "url": "https://la1ere.francetvinfo.fr/guyane/" },
+      "top_newspapers": [
+        { "name": "France-Guyane", "reach_pct": 30 },
+        { "name": "Guyaweb", "reach_pct": 18 },
+        { "name": "Kaz'Infos", "reach_pct": 10 }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 95,
+      "note": "French overseas department; broadcasting inherits from France Télévisions. France-Guyane is the main daily newspaper.",
+      "confidence": "limited"
+    },
+    "ECU": {
+      "public_broadcaster": { "name": "RTVEcuador (Empresa Pública de Medios Públicos)", "reach_pct": 5, "url": "https://www.medios.gob.ec/" },
+      "top_newspapers": [
+        { "name": "El Universo", "reach_pct": 28 },
+        { "name": "El Comercio", "reach_pct": 22 },
+        { "name": "Primicias (digital)", "reach_pct": 14 }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 88,
+      "note": "Teleamazonas and Ecuavisa lead commercial TV. WhatsApp is dominant for news sharing. Security crisis affecting journalism.",
+      "confidence": "moderate"
+    },
+    "PER": {
+      "public_broadcaster": { "name": "IRTP (Instituto Nacional de Radio y Televisión del Perú) — TV Perú", "reach_pct": 6, "url": "https://www.tvperu.gob.pe/" },
+      "top_newspapers": [
+        { "name": "El Comercio", "reach_pct": 24 },
+        { "name": "La República", "reach_pct": 19 },
+        { "name": "RPP (Radio Programas del Perú)", "reach_pct": 35 }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 130,
+      "note": "Grupo El Comercio dominates print and online. RPP leads radio news. WhatsApp is the leading messaging news channel per Reuters Institute.",
+      "confidence": "high"
+    },
+    "BRA": {
+      "public_broadcaster": { "name": "EBC (Empresa Brasil de Comunicação) — TV Brasil", "reach_pct": 5, "url": "https://www.ebc.com.br/" },
+      "top_newspapers": [
+        { "name": "Folha de S.Paulo", "reach_pct": 14 },
+        { "name": "G1 (Globo online)", "reach_pct": 56 },
+        { "name": "Estadão", "reach_pct": 9 }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 99,
+      "note": "WhatsApp is the principal news distribution channel in Brazil and a known disinformation vector; the Globo media group (G1, Globo TV) dominates national reach.",
+      "confidence": "high"
+    },
+    "BOL": {
+      "public_broadcaster": { "name": "Bolivia TV + Radio Illimani (Red Patria Nueva)", "reach_pct": 8, "url": "https://www.boliviatv.bo/" },
+      "top_newspapers": [
+        { "name": "El Deber", "reach_pct": 22 },
+        { "name": "Página Siete (closed 2023, archive)", "reach_pct": 8 },
+        { "name": "Los Tiempos", "reach_pct": 14 }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 109,
+      "note": "Several traditional dailies have closed or moved fully digital. El Deber leads independent print and online. WhatsApp dominates news sharing.",
+      "confidence": "moderate"
+    },
+    "CHL": {
+      "public_broadcaster": { "name": "TVN (Televisión Nacional de Chile)", "reach_pct": 12, "url": "https://www.tvn.cl/" },
+      "top_newspapers": [
+        { "name": "El Mercurio", "reach_pct": 18 },
+        { "name": "La Tercera", "reach_pct": 22 },
+        { "name": "BioBioChile", "reach_pct": 30 }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 135,
+      "note": "TVN is the public broadcaster but operates commercially. BioBioChile leads digital news per Reuters Institute. WhatsApp dominates sharing.",
+      "confidence": "high"
+    },
+    "ARG": {
+      "public_broadcaster": { "name": "Televisión Pública (TV Pública) + Radio Nacional", "reach_pct": 6, "url": "https://www.tvpublica.com.ar/" },
+      "top_newspapers": [
+        { "name": "Clarín", "reach_pct": 26 },
+        { "name": "La Nación", "reach_pct": 22 },
+        { "name": "Infobae", "reach_pct": 40 }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 122,
+      "note": "Infobae is the leading digital brand per Reuters Institute. Grupo Clarín dominates legacy media. WhatsApp leads news sharing.",
+      "confidence": "high"
+    },
+    "PRY": {
+      "public_broadcaster": { "name": "Paraguay TV (Sistema Nacional de Televisión)", "reach_pct": 5, "url": "https://www.paraguay.tv/" },
+      "top_newspapers": [
+        { "name": "ABC Color", "reach_pct": 32 },
+        { "name": "Última Hora", "reach_pct": 22 },
+        { "name": "La Nación", "reach_pct": 15 }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 116,
+      "note": "ABC Color is the dominant national daily with strong online presence. Telefuturo and SNT lead commercial TV.",
+      "confidence": "moderate"
+    },
+    "URY": {
+      "public_broadcaster": { "name": "TNU (Televisión Nacional Uruguay) + Radio Uruguay", "reach_pct": 6, "url": "https://www.tnu.com.uy/" },
+      "top_newspapers": [
+        { "name": "El País", "reach_pct": 28 },
+        { "name": "El Observador", "reach_pct": 22 },
+        { "name": "La Diaria", "reach_pct": 12 }
+      ],
+      "dominant_social_platform": "WhatsApp",
+      "mobile_penetration_pct": 138,
+      "note": "El País and El Observador dominate print and online. La Diaria is a notable subscriber-funded daily. Channels 4, 10 and 12 lead commercial TV.",
+      "confidence": "moderate"
+    },
+    "NZL": {
+      "public_broadcaster": { "name": "TVNZ + Radio New Zealand (RNZ)", "reach_pct": 26, "url": "https://www.tvnz.co.nz/" },
+      "top_newspapers": [
+        { "name": "NZ Herald", "reach_pct": 38 },
+        { "name": "Stuff", "reach_pct": 42 },
+        { "name": "RNZ online", "reach_pct": 26 }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 130,
+      "note": "Stuff and NZ Herald lead digital news per Reuters Institute. TVNZ and RNZ are the main public broadcasters. Facebook leads news sharing.",
+      "confidence": "high"
+    },
+    "AUS": {
+      "public_broadcaster": { "name": "ABC (Australian Broadcasting Corporation) + SBS", "reach_pct": 38, "url": "https://www.abc.net.au/" },
+      "top_newspapers": [
+        { "name": "ABC News online", "reach_pct": 38 },
+        { "name": "news.com.au", "reach_pct": 31 },
+        { "name": "The Sydney Morning Herald", "reach_pct": 18 }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 110,
+      "note": "ABC online is the leading news brand per Reuters Institute. News Corp and Nine Entertainment dominate commercial media. Facebook still leads news sharing.",
+      "confidence": "high"
+    },
+    "PNG": {
+      "public_broadcaster": { "name": "NBC (National Broadcasting Corporation of Papua New Guinea)", "reach_pct": 28, "url": "https://www.nbc.com.pg/" },
+      "top_newspapers": [
+        { "name": "Post-Courier", "reach_pct": 30 },
+        { "name": "The National", "reach_pct": 26 },
+        { "name": "EMTV News", "reach_pct": 32 }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 53,
+      "note": "Radio is critical for rural reach. NBC operates national radio and TV. Facebook dominates online news, often via zero-rated mobile bundles.",
+      "confidence": "moderate"
+    },
+    "FJI": {
+      "public_broadcaster": { "name": "FBC (Fiji Broadcasting Corporation)", "reach_pct": 32, "url": "https://www.fbcnews.com.fj/" },
+      "top_newspapers": [
+        { "name": "Fiji Times", "reach_pct": 38 },
+        { "name": "Fiji Sun", "reach_pct": 28 },
+        { "name": "FBC News online", "reach_pct": 30 }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 117,
+      "note": "Fiji Times is the oldest English daily in the Pacific. Press freedom improved after the 2022 election with repeal of the Media Industry Development Act.",
+      "confidence": "moderate"
+    },
+    "WSM": {
+      "public_broadcaster": { "name": "Samoa Broadcasting Corporation (Radio 2AP) — Savali News for government", "reach_pct": 25, "url": "https://www.samoagovt.ws/" },
+      "top_newspapers": [
+        { "name": "Samoa Observer", "reach_pct": 45 },
+        { "name": "Talamua Online", "reach_pct": 20 },
+        { "name": "Savali News (government)", "reach_pct": 15 }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 70,
+      "note": "Samoa Observer is the leading independent daily. Radio 2AP retains wide reach. Facebook is the dominant news sharing platform.",
+      "confidence": "limited"
+    },
+    "VUT": {
+      "public_broadcaster": { "name": "VBTC (Vanuatu Broadcasting and Television Corporation)", "reach_pct": 30, "url": "https://www.vbtc.vu/" },
+      "top_newspapers": [
+        { "name": "Vanuatu Daily Post", "reach_pct": 35 },
+        { "name": "Vanuatu Independent", "reach_pct": 14 },
+        { "name": "Buzz FM 96 (news)", "reach_pct": 22 }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 84,
+      "note": "Daily Post is the main national newspaper. Radio remains essential across the archipelago. Facebook dominates online news.",
+      "confidence": "limited"
+    },
+    "SLB": {
+      "public_broadcaster": { "name": "SIBC (Solomon Islands Broadcasting Corporation)", "reach_pct": 40, "url": "https://www.sibconline.com.sb/" },
+      "top_newspapers": [
+        { "name": "Solomon Star", "reach_pct": 30 },
+        { "name": "Island Sun", "reach_pct": 22 },
+        { "name": "Solomon Times Online", "reach_pct": 20 }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 75,
+      "note": "SIBC radio is essential for outer islands. Solomon Star is the leading daily. Concerns over Chinese influence in media following 2019 diplomatic switch.",
+      "confidence": "limited"
+    },
+    "TON": {
+      "public_broadcaster": { "name": "Tonga Broadcasting Commission (Radio Tonga + Television Tonga)", "reach_pct": 45, "url": "https://www.tonga-broadcasting.net/" },
+      "top_newspapers": [
+        { "name": "Matangi Tonga Online", "reach_pct": 32 },
+        { "name": "Kaniva Tonga", "reach_pct": 22 },
+        { "name": "Taimi 'o Tonga", "reach_pct": 18 }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 70,
+      "note": "Tonga Broadcasting Commission runs the only national TV and main radio. Matangi Tonga is the leading independent online news source.",
+      "confidence": "limited"
+    },
+    "KIR": {
+      "public_broadcaster": { "name": "BPA (Broadcasting and Publications Authority) — Radio Kiribati", "reach_pct": 55, "url": "https://www.president.gov.ki/" },
+      "top_newspapers": [
+        { "name": "Te Uekera", "reach_pct": 28 },
+        { "name": "Kiribati Newstar", "reach_pct": 15 },
+        { "name": "Te Mauri (church bulletin)", "reach_pct": 10 }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 47,
+      "note": "Radio is overwhelmingly dominant; print circulation is very small across dispersed atolls. Internet access remains limited.",
+      "confidence": "limited"
+    },
+    "TUV": {
+      "public_broadcaster": { "name": "TMC (Tuvalu Media Corporation) — Radio Tuvalu", "reach_pct": 70, "url": "https://www.tuvalu.tv/" },
+      "top_newspapers": [
+        { "name": "Sikuleo o Tuvalu (Tuvalu Echoes, government)", "reach_pct": 25 },
+        { "name": "Fenui News (digital)", "reach_pct": 18 },
+        { "name": "Tuvalu Paradise (occasional)", "reach_pct": 8 }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 70,
+      "note": "Radio Tuvalu is the principal medium. Fenui News provides daily Facebook-distributed news. Very small media market.",
+      "confidence": "limited"
+    },
+    "NRU": {
+      "public_broadcaster": { "name": "Nauru Media Bureau (Radio Nauru + Nauru Television)", "reach_pct": 65, "url": "https://www.naurugov.nr/" },
+      "top_newspapers": [
+        { "name": "Nauru Bulletin (government)", "reach_pct": 30 },
+        { "name": "Nauru Now (Facebook page)", "reach_pct": 25 },
+        { "name": "Mwinen Ko (occasional)", "reach_pct": 8 }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 95,
+      "note": "Single state-run broadcaster and government bulletin. Independent journalism is minimal; Facebook is the de facto news platform.",
+      "confidence": "limited"
+    },
+    "PLW": {
+      "public_broadcaster": { "name": "Palau National Communications Corporation (PNCC) + WWFM (state radio)", "reach_pct": 40, "url": "https://www.palaugov.pw/" },
+      "top_newspapers": [
+        { "name": "Tia Belau", "reach_pct": 30 },
+        { "name": "Island Times", "reach_pct": 28 },
+        { "name": "Palau Horizon (occasional)", "reach_pct": 10 }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 130,
+      "note": "Tia Belau and Island Times are the main weeklies. Strong US-influenced media tradition. Facebook is the main online news platform.",
+      "confidence": "limited"
+    },
+    "MHL": {
+      "public_broadcaster": { "name": "V7AB (Radio Marshalls) + Marshall Islands Broadcasting Company", "reach_pct": 50, "url": "https://rmigov.com/" },
+      "top_newspapers": [
+        { "name": "Marshall Islands Journal", "reach_pct": 35 },
+        { "name": "Kwajalein Hourglass", "reach_pct": 12 },
+        { "name": "RMI Government bulletins", "reach_pct": 15 }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 50,
+      "note": "Marshall Islands Journal is the only national newspaper. Radio remains essential for atolls. Limited connectivity outside Majuro and Ebeye.",
+      "confidence": "limited"
+    },
+    "FSM": {
+      "public_broadcaster": { "name": "FSM Information Services (state radio in each state)", "reach_pct": 30, "url": "https://gov.fm/" },
+      "top_newspapers": [
+        { "name": "Kaselehlie Press", "reach_pct": 22 },
+        { "name": "The FSM Telegraph", "reach_pct": 15 },
+        { "name": "Pohnpei state bulletins", "reach_pct": 12 }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 24,
+      "note": "Federation with separate state broadcasters. Low mobile penetration; radio dominates outer islands. Kaselehlie Press is the main national newspaper.",
+      "confidence": "limited"
+    },
+    "MAC": {
+      "public_broadcaster": { "name": "TDM (Teledifusão de Macau)", "reach_pct": 35, "url": "https://www.tdm.com.mo/" },
+      "top_newspapers": [
+        { "name": "Macao Daily News", "reach_pct": 40 },
+        { "name": "Jornal Tribuna de Macau", "reach_pct": 14 },
+        { "name": "Macau Business", "reach_pct": 10 }
+      ],
+      "dominant_social_platform": "WeChat",
+      "mobile_penetration_pct": 314,
+      "note": "TDM operates Chinese and Portuguese channels. Macao Daily News leads Chinese-language print. Press freedom has narrowed under Beijing's regulatory framework.",
+      "confidence": "moderate"
+    },
+    "GRL": {
+      "public_broadcaster": { "name": "KNR (Kalaallit Nunaata Radioa)", "reach_pct": 60, "url": "https://knr.gl/" },
+      "top_newspapers": [
+        { "name": "Sermitsiaq", "reach_pct": 40 },
+        { "name": "Atuagagdliutit / Grønlandsposten (AG)", "reach_pct": 35 },
+        { "name": "KNR online", "reach_pct": 55 }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 110,
+      "note": "KNR is the dominant public broadcaster in Greenlandic and Danish. Sermitsiaq and AG share ownership and lead print and online news.",
+      "confidence": "limited"
+    },
+    "ATA": {
+      "public_broadcaster": { "name": "None (no permanent population)", "reach_pct": 0, "url": "" },
+      "top_newspapers": [],
+      "dominant_social_platform": "None",
+      "mobile_penetration_pct": 0,
+      "note": "No permanent population and no national media. All communications are provided by national Antarctic programs from operating countries.",
+      "confidence": "limited"
+    },
+    "NCL": {
+      "public_broadcaster": { "name": "NC La 1ère (France Télévisions overseas network)", "reach_pct": 40, "url": "https://la1ere.francetvinfo.fr/nouvellecaledonie/" },
+      "top_newspapers": [
+        { "name": "Les Nouvelles Calédoniennes", "reach_pct": 38 },
+        { "name": "NC La 1ère online", "reach_pct": 42 },
+        { "name": "Caledonia (private TV)", "reach_pct": 22 }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 95,
+      "note": "French overseas territory; broadcasting inherits from France Télévisions. Les Nouvelles Calédoniennes is the main daily newspaper.",
+      "confidence": "limited"
+    },
+    "PYF": {
+      "public_broadcaster": { "name": "Polynésie La 1ère (France Télévisions overseas network)", "reach_pct": 45, "url": "https://la1ere.francetvinfo.fr/polynesie/" },
+      "top_newspapers": [
+        { "name": "Tahiti Infos", "reach_pct": 38 },
+        { "name": "La Dépêche de Tahiti", "reach_pct": 30 },
+        { "name": "Polynésie La 1ère online", "reach_pct": 40 }
+      ],
+      "dominant_social_platform": "Facebook",
+      "mobile_penetration_pct": 105,
+      "note": "French overseas collectivity; broadcasting inherits from France Télévisions. Tahiti Infos and La Dépêche de Tahiti lead print and digital news.",
+      "confidence": "limited"
+    }
+  }
+}

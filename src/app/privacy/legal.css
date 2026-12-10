@@ -1,0 +1,182 @@
+/* ── Legal pages · shared layout (/privacy /terms /cookies) ───────
+   Follows the /sources public page idiom · scoped tokens, light
+   editorial layout, no dependence on the .ws workspace scope. */
+
+.lgl-page {
+    --lgl-bg: #F8F7F5;
+    --lgl-panel: #FFFFFF;
+    --lgl-line: #E4E2DC;
+    --lgl-line-soft: #EFEDE8;
+    --lgl-ink: #1E293B;
+    --lgl-ink-dim: #475569;
+    --lgl-ink-faint: #94A1B5;
+    --lgl-accent: #1A2233;
+    --lgl-accent-soft: #EBE9E3;
+
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow-y: auto;
+    background: var(--lgl-bg);
+    color: var(--lgl-ink);
+    font-family: var(--font-inter), 'Inter', system-ui, sans-serif;
+}
+
+/* ── Hero ─────────────────────────────────────────────────────────── */
+
+.lgl-hero {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 56px 32px 8px;
+}
+/* See the note on `.src-back` · appearance is the shared `.a-back`
+   idiom, only the spacing is local. */
+.lgl-back { margin-bottom: 24px; }
+
+.lgl-title {
+    margin: 0 0 12px;
+    font-size: 40px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: var(--lgl-ink);
+}
+.lgl-lead {
+    margin: 0 0 8px;
+    font-size: 14.5px;
+    line-height: 1.65;
+    color: var(--lgl-ink-dim);
+}
+.lgl-updated {
+    margin: 0;
+    font-size: 11.5px;
+    color: var(--lgl-ink-faint);
+}
+
+/* ── Operator identity block ──────────────────────────────────────── */
+
+.lgl-operator {
+    max-width: 760px;
+    margin: 20px auto 0;
+    padding: 0 32px;
+}
+.lgl-operator-inner {
+    padding: 12px 16px;
+    font-size: 12.5px;
+    color: var(--lgl-ink-dim);
+    background: var(--lgl-panel);
+    border: 1px solid var(--lgl-line);
+    border-radius: 8px;
+}
+
+/* ── Body ─────────────────────────────────────────────────────────── */
+
+.lgl-body {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 8px 32px 64px;
+}
+.lgl-body h2 {
+    margin: 32px 0 8px;
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    color: var(--lgl-ink);
+}
+.lgl-body p {
+    margin: 0 0 10px;
+    font-size: 13.5px;
+    line-height: 1.7;
+    color: var(--lgl-ink-dim);
+}
+.lgl-body ul {
+    margin: 0 0 10px;
+    padding-left: 20px;
+}
+.lgl-body li {
+    margin: 0 0 6px;
+    font-size: 13.5px;
+    line-height: 1.65;
+    color: var(--lgl-ink-dim);
+}
+.lgl-body a {
+    color: var(--lgl-accent);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+.lgl-body a:hover { color: var(--lgl-ink); }
+.lgl-body code {
+    padding: 1px 5px;
+    background: var(--lgl-accent-soft);
+    color: var(--lgl-ink-dim);
+    border-radius: 3px;
+    font-size: 12px;
+}
+
+/* ── Cookie table ─────────────────────────────────────────────────── */
+
+.lgl-table {
+    width: 100%;
+    margin: 4px 0 12px;
+    border-collapse: collapse;
+    background: var(--lgl-panel);
+    border: 1px solid var(--lgl-line);
+    border-radius: 8px;
+    overflow: hidden;
+    font-size: 12.5px;
+}
+.lgl-table th {
+    padding: 9px 12px;
+    text-align: left;
+    font-size: 10.5px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--lgl-ink-faint);
+    border-bottom: 1px solid var(--lgl-line);
+}
+.lgl-table td {
+    padding: 9px 12px;
+    color: var(--lgl-ink-dim);
+    border-bottom: 1px solid var(--lgl-line-soft);
+    vertical-align: top;
+    line-height: 1.5;
+}
+.lgl-table tr:last-child td { border-bottom: none; }
+.lgl-table td:first-child {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    white-space: nowrap;
+    color: var(--lgl-ink);
+}
+
+/* ── Foot nav · cross links between the legal pages and /sources ── */
+
+.lgl-footnav {
+    margin: 36px 0 0;
+    padding-top: 14px;
+    border-top: 1px solid var(--lgl-line-soft);
+    font-size: 12px;
+    color: var(--lgl-ink-faint);
+}
+.lgl-footnav a {
+    color: var(--lgl-ink-dim);
+    text-decoration: none;
+}
+.lgl-footnav a:hover { color: var(--lgl-ink); }
+
+/* ── Mobile ──────────────────────────────────────────────────────── */
+
+@media (max-width: 640px) {
+    .lgl-hero { padding: 32px 18px 6px; }
+    .lgl-title { font-size: 30px; }
+    .lgl-operator { padding: 0 18px; }
+    .lgl-body { padding: 6px 18px 48px; }
+    .lgl-table { display: block; overflow-x: auto; }
+}
+
+/* The shared back idiom (globals.css), in this page's palette. */
+.lgl-back.a-back {
+    --back-ink: var(--lgl-ink-dim);
+    --back-ink-strong: var(--lgl-ink);
+    --back-line: var(--lgl-line);
+    --back-plate: var(--lgl-panel);
+    --back-accent: var(--lgl-accent);
+}

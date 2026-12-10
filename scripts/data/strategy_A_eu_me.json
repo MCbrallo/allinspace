@@ -1,0 +1,595 @@
+{
+  "region": "Europe + Middle East",
+  "compiled_from": "Official government publications + space agency strategic plans",
+  "compiled_at": "2026-05",
+  "countries": {
+    "GBR": {
+      "status": "present",
+      "document_title": "National Space Strategy in Action",
+      "publication_year": 2023,
+      "url": "https://assets.publishing.service.gov.uk/media/64b7f7dd2059dc00125d25da/national_space_strategy_in_action.pdf",
+      "next_review": 2026,
+      "summary_one_line": "Implementation roadmap for the 2021 National Space Strategy moving from Ignition to Thrust phase",
+      "confidence": "high",
+      "note": "Builds on the original National Space Strategy (Sept 2021)"
+    },
+    "FRA": {
+      "status": "present",
+      "document_title": "France 2030 - Volet Spatial / Stratégie spatiale française",
+      "publication_year": 2021,
+      "url": "https://www.entreprises.gouv.fr/priorites-et-actions/autonomie-strategique/soutenir-linnovation-dans-les-secteurs-strategiques-17",
+      "next_review": 2030,
+      "summary_one_line": "EUR 1.5 billion investment plan structured around five axes covering autonomous access, constellations, sovereignty and research",
+      "confidence": "high",
+      "note": "Complemented by CNES Contrat d'Objectifs et de Performance 2022-2025 and the Stratégie Spatiale de Défense (2019)"
+    },
+    "DEU": {
+      "status": "present",
+      "document_title": "Raumfahrtstrategie der Bundesregierung",
+      "publication_year": 2023,
+      "url": "https://www.bmwk.de/Redaktion/DE/Publikationen/Technologie/20230927-raumfahrtstrategie-breg.html",
+      "next_review": 2030,
+      "summary_one_line": "Federal government strategy positioning space as critical infrastructure for climate, security and sovereignty, replacing the 2010 strategy",
+      "confidence": "high"
+    },
+    "RUS": {
+      "status": "present",
+      "document_title": "Federal Space Programme of Russia 2016-2025 (FKP-2025)",
+      "publication_year": 2016,
+      "url": "http://government.ru/en/docs/22645/",
+      "next_review": 2026,
+      "summary_one_line": "Ten-year federal space programme worth RUB 1.4 trillion covering communications, navigation, science and crewed flight",
+      "confidence": "high",
+      "note": "Complemented by the Federal Targeted Programme on Spaceports 2017-2025 and the Strategy of Development of Roscosmos to 2030"
+    },
+    "ESP": {
+      "status": "present",
+      "document_title": "Estrategia Espacial de España (en elaboración por la AEE)",
+      "publication_year": 2024,
+      "url": "https://www.aee.gob.es/AgenciaEspacial/MisionOrganizacion.html",
+      "next_review": 2028,
+      "summary_one_line": "Coordinated national strategy under the new Spanish Space Agency (AEE), supported by PEICTI 2024-2027 with EUR 2.4 billion in space funding",
+      "confidence": "medium",
+      "note": "Strategy is being developed by the AEE Security and Planning Directorate; PEICTI 2024-2027 already approved as funding framework"
+    },
+    "ITA": {
+      "status": "present",
+      "document_title": "Documento Strategico di Politica Spaziale Nazionale (DSPSN)",
+      "publication_year": 2026,
+      "url": "https://www.ufficiopolitichespaziali.gov.it/home/upsa-e-lo-spazio/documenti-della-strategia/",
+      "next_review": 2028,
+      "summary_one_line": "Four-pillar national strategy approved by COMINT mobilising EUR 7.8 billion through 2028 across access, EO, telecoms, navigation, exploration and in-orbit services",
+      "confidence": "high",
+      "note": "Approved by COMINT 29 chaired by PM Meloni in May 2026, building on November 2024 guidelines"
+    },
+    "SWE": {
+      "status": "present",
+      "document_title": "En strategi för svensk rymdverksamhet (A strategy for Swedish space activities), Skr. 2017/18:259",
+      "publication_year": 2018,
+      "url": "https://www.government.se/contentassets/ea187b8c0a814ac09c36b8a43154eb49/a-strategy-for-swedish-space-activities.pdf",
+      "next_review": 2028,
+      "summary_one_line": "Government communication setting long-term priorities for sustainable space use, industrial competitiveness and research",
+      "confidence": "high",
+      "note": "Complemented by the Defence and Security Space Strategy published July 2024"
+    },
+    "POL": {
+      "status": "present",
+      "document_title": "Polska Strategia Kosmiczna (Polish Space Strategy)",
+      "publication_year": 2017,
+      "url": "https://polsa.gov.pl/en/about-us/legal-acts-and-regulations/",
+      "next_review": 2030,
+      "summary_one_line": "Strategy adopted by Council of Ministers targeting a 3% Polish share of the European space market by 2030, implemented through the National Space Programme",
+      "confidence": "high"
+    },
+    "PRT": {
+      "status": "present",
+      "document_title": "Estratégia Portugal Espaço 2030",
+      "publication_year": 2018,
+      "url": "https://ptspace.pt/wp-content/uploads/2020/08/PortugalSpace2030_EN_web.pdf",
+      "next_review": 2030,
+      "summary_one_line": "Research, innovation and growth strategy targeting EUR 500 million annual turnover and 1,000 skilled jobs by 2030",
+      "confidence": "high",
+      "note": "Complemented by Estratégia da Defesa Nacional para o Espaço 2020|2030"
+    },
+    "CHE": {
+      "status": "present",
+      "document_title": "Schweizer Weltraumpolitik 2023 (Swiss Space Policy 2023)",
+      "publication_year": 2023,
+      "url": "https://www.sbfi.admin.ch/sbfi/en/home/services/publications/data-base-publications/federal-space-policy-2023.html",
+      "next_review": 2027,
+      "summary_one_line": "Federal Council policy defining strategic priorities, sustainability and a forthcoming national space law",
+      "confidence": "high"
+    },
+    "NLD": {
+      "status": "present",
+      "document_title": "Langetermijn Ruimtevaartagenda / Nederlandse Ruimtevaartstrategie",
+      "publication_year": 2024,
+      "url": "https://www.rijksoverheid.nl/onderwerpen/ruimtevaart/documenten",
+      "next_review": 2030,
+      "summary_one_line": "Long-term space agenda toward 2035 across six missions in security, climate, science, satellite data, earning capacity and international frameworks",
+      "confidence": "high",
+      "note": "Response to the Van der Hoeven Steering Committee report 'Vanuit de ruimte, voor de aarde' (24 January 2024)"
+    },
+    "BEL": {
+      "status": "present",
+      "document_title": "Belgian Federal Space Policy (Belspo)",
+      "publication_year": 2019,
+      "url": "https://www.belspo.be/belspo/space/bepolicy_en.stm",
+      "next_review": 2030,
+      "summary_one_line": "Federal space policy structured around scientific research, social utility, industrial development and economic interest",
+      "confidence": "medium",
+      "note": "Updated by Council of Ministers decision of 22 November 2019; defence space dimension covered by the STAR Plan to 2030"
+    },
+    "AUT": {
+      "status": "present",
+      "document_title": "Österreichische Weltraumstrategie 2030+ (Austrian Space Strategy 2030+)",
+      "publication_year": 2021,
+      "url": "https://austria-in-space.at/resources/pdf/V4_EN_Austrian-Space-Strategy-2030_0803_taggedv6_PAC2021Approved.pdf",
+      "next_review": 2030,
+      "summary_one_line": "BMK-led strategy 'People, Climate and Economy' pursuing six goals from sustainable development to scientific excellence",
+      "confidence": "high"
+    },
+    "IRL": {
+      "status": "present",
+      "document_title": "National Space Strategy for Enterprise 2019-2025",
+      "publication_year": 2019,
+      "url": "https://enterprise.gov.ie/en/publications/publication-files/national-space-strategy-for-enterprise-2019-2025.pdf",
+      "next_review": 2026,
+      "summary_one_line": "Five-pillar enterprise-focused strategy targeting a 50% increase in ESA investment by 2025",
+      "confidence": "high"
+    },
+    "NOR": {
+      "status": "present",
+      "document_title": "Meld. St. 10 (2019-2020) Høytflyvende satellitter - jordnære formål: en strategi for norsk romvirksomhet",
+      "publication_year": 2020,
+      "url": "https://www.regjeringen.no/no/dokumenter/meld.-st.-10-20192020/id2682677/",
+      "next_review": 2027,
+      "summary_one_line": "White paper to the Storting setting national space strategy emphasising Arctic operations, security and downstream services",
+      "confidence": "high"
+    },
+    "ISL": {
+      "status": "embedded",
+      "document_title": "No standalone national space strategy; space activities covered through ESA PECS roadmap and Ministry of Culture and Innovation",
+      "publication_year": null,
+      "url": "https://www.stjornarradid.is/raduneyti/menningar-og-vidskiptaraduneytid/",
+      "next_review": null,
+      "summary_one_line": "Iceland is pursuing ESA cooperation via PECS; no national space strategy document yet published",
+      "confidence": "high",
+      "note": "Iceland Space Agency (private) and IRISS (state-supported, 2025) exist but no government-published strategy"
+    },
+    "DNK": {
+      "status": "present",
+      "document_title": "Denmark's National Space Strategy",
+      "publication_year": 2016,
+      "url": "https://ufm.dk/en/publications/2016/files/space-strategy-2016.pdf",
+      "next_review": 2026,
+      "summary_one_line": "First national space strategy outlining 46 cross-ministerial initiatives backed by DKK 350 million in space investment",
+      "confidence": "high",
+      "note": "Complemented by the November 2024 Strategy for Space Research and Innovation"
+    },
+    "FIN": {
+      "status": "present",
+      "document_title": "Suomen avaruusstrategia (Finland's National Space Strategy)",
+      "publication_year": 2025,
+      "url": "https://tem.fi/en/the-national-strategy-for-finlands-space-activities",
+      "next_review": 2030,
+      "summary_one_line": "Updated strategy focusing on space sector development, geopolitical resilience and international cooperation",
+      "confidence": "high",
+      "note": "Updates the 2018 strategy; reform process launched December 2023, adopted 2025"
+    },
+    "CZE": {
+      "status": "present",
+      "document_title": "Národní kosmický plán 2020-2025 (National Space Plan)",
+      "publication_year": 2019,
+      "url": "https://www.czechspaceportal.cz/wp-content/uploads/2020/08/NSP2020-2025_EN.pdf",
+      "next_review": 2026,
+      "summary_one_line": "Government-approved plan led by the Ministry of Transport coordinating industrial, research and ESA participation goals",
+      "confidence": "high"
+    },
+    "ROU": {
+      "status": "present",
+      "document_title": "Strategia Națională pentru Dezvoltarea Sectorului Spațial și Domeniilor Conexe (SNDS)",
+      "publication_year": 2022,
+      "url": "https://rosa.ro/national-strategy-for-space-and-related-fields-snds/",
+      "next_review": 2030,
+      "summary_one_line": "ROSA-led national strategy for space and related fields aligning Romanian capacities with ESA and EU programmes",
+      "confidence": "medium",
+      "note": "Complemented by the STAR Programme (Law 262/2011) for ESA participation"
+    },
+    "GRC": {
+      "status": "present",
+      "document_title": "National Space Policy and Strategic Action Plan",
+      "publication_year": 2024,
+      "url": "https://hsc.gov.gr/en/national-space-policy-and-strategic-action-plan/",
+      "next_review": 2030,
+      "summary_one_line": "HSC-prepared proposal to the Ministry of Digital Governance setting Greece's space policy and action plan",
+      "confidence": "medium",
+      "note": "Linked to the EUR 200 million Greek National Satellite Space Project (GNSSP)"
+    },
+    "LUX": {
+      "status": "present",
+      "document_title": "Luxembourg Space Sector Strategy 2023-2027 / SpaceResources.lu Initiative",
+      "publication_year": 2023,
+      "url": "https://space-agency.public.lu/en/agency.html",
+      "next_review": 2027,
+      "summary_one_line": "LSA-led sectoral strategy continuing the SpaceResources.lu initiative (2016) and diversifying the economy through space",
+      "confidence": "high"
+    },
+    "HUN": {
+      "status": "present",
+      "document_title": "Magyarország Űrstratégiája (Hungary's Space Strategy)",
+      "publication_year": 2021,
+      "url": "https://magyarkozlony.hu/dokumentumok/63d6ed0a02898c7088b8a14d97a4a4dca6a1b015/megtekintes",
+      "next_review": 2030,
+      "summary_one_line": "First national space strategy adopted by Government Resolution 1606/2021 (VIII.18.) built around three strategic pillars",
+      "confidence": "high"
+    },
+    "SVK": {
+      "status": "embedded",
+      "document_title": "Slovak Space Office activities under SARIO and the Ministry of Education, Research, Development and Youth",
+      "publication_year": null,
+      "url": "https://www.sario.sk/en/about-us/slovak-space-office",
+      "next_review": null,
+      "summary_one_line": "No standalone published national space strategy; coordinated through Slovak Space Office at SARIO and ESA cooperation framework",
+      "confidence": "medium",
+      "note": "Space goals embedded in Slovak RIS3 smart specialisation and ESA Cooperating State agreement"
+    },
+    "SVN": {
+      "status": "present",
+      "document_title": "Slovenska vesoljska strategija 2030 (Slovenian Space Strategy 2030)",
+      "publication_year": 2023,
+      "url": "https://www.gov.si/assets/vlada/Seja-vlade-SZJ/2023/11-2023/Slovenian-space-strategy-2030.pdf",
+      "next_review": 2030,
+      "summary_one_line": "First national space strategy 'Small on Earth, Big in Space' supporting full ESA membership and competitiveness",
+      "confidence": "high"
+    },
+    "HRV": {
+      "status": "embedded",
+      "document_title": "National Development Strategy 2030 (Nacionalna razvojna strategija 2030) - space activities aligned with ESA Cooperating State agreement (2023)",
+      "publication_year": 2021,
+      "url": "https://hrvatska2030.hr/wp-content/uploads/2021/02/Nacionalna-razvojna-strategija-RH-do-2030.pdf",
+      "next_review": 2030,
+      "summary_one_line": "Standalone Croatian space strategy under preparation; current goals embedded in national development strategy and ESA cooperation",
+      "confidence": "medium",
+      "note": "Ministry of Science, Education and Youth coordinates ESA implementation since August 2023"
+    },
+    "EST": {
+      "status": "present",
+      "document_title": "Estonian Space Policy and Programme 2020-2027",
+      "publication_year": 2020,
+      "url": "https://mkm.ee/majandusareng-ja-tehnoloogia/kosmosepoliitika",
+      "next_review": 2027,
+      "summary_one_line": "Ministry of Economic Affairs and Communications programme focused on e-government applications, cybersecurity and AI in space",
+      "confidence": "medium"
+    },
+    "LVA": {
+      "status": "present",
+      "document_title": "Latvijas Kosmosa Stratēģija 2021-2027 (Space Strategy of Latvia 2021-2027)",
+      "publication_year": 2020,
+      "url": "https://www.em.gov.lv/sites/em/files/media_file/the-space-strategy-of-latvia-2021-2027.pdf",
+      "next_review": 2027,
+      "summary_one_line": "Joint Ministry of Education and Science / Ministry of Economics strategy on industrial development and ESA participation",
+      "confidence": "high",
+      "note": "Revised in 2024 to reflect rapid sector development"
+    },
+    "LTU": {
+      "status": "present",
+      "document_title": "Lithuania Space Sector Development Concept 2022-2027",
+      "publication_year": 2022,
+      "url": "https://eimin.lrv.lt/en/sector-activities/innovation/space-policy/",
+      "next_review": 2027,
+      "summary_one_line": "Ministry of Economy and Innovation concept targeting 1% of GDP from the space sector by 2027",
+      "confidence": "high"
+    },
+    "BGR": {
+      "status": "embedded",
+      "document_title": "Innovation Strategy for Smart Specialisation 2021-2027 and ESA Cooperation Programme",
+      "publication_year": 2022,
+      "url": "https://www.mi.government.bg/en/themes/national-innovation-strategy-for-smart-specialization/",
+      "next_review": 2027,
+      "summary_one_line": "No standalone national space strategy; space activities embedded in smart specialisation and SRTI-BAS scientific programmes",
+      "confidence": "medium"
+    },
+    "MLT": {
+      "status": "present",
+      "document_title": "Malta National Space Strategy 2022-2027",
+      "publication_year": 2022,
+      "url": "https://mcst.gov.mt/space-directorate/national-space-policy/",
+      "next_review": 2027,
+      "summary_one_line": "MCST-led strategy built on five pillars including ecosystem development, regulation and emerging technologies, building on the 2017 National Space Policy",
+      "confidence": "high"
+    },
+    "CYP": {
+      "status": "present",
+      "document_title": "Cyprus National Space Strategy",
+      "publication_year": 2023,
+      "url": "https://www.dec.gov.cy/dec/dec.nsf/index_en/index_en?openform",
+      "next_review": 2030,
+      "summary_one_line": "National strategy adopted in 2023 by the Deputy Ministry of Research, Innovation and Digital Policy alongside a new national space law",
+      "confidence": "medium"
+    },
+    "SRB": {
+      "status": "embedded",
+      "document_title": "Strategy of Scientific and Technological Development of the Republic of Serbia 2021-2025 ('Power of Knowledge')",
+      "publication_year": 2021,
+      "url": "https://www.mpn.gov.rs/wp-content/uploads/2021/03/Strategija-naucnog-i-tehnoloskog-razvoja-2021-2025.pdf",
+      "next_review": 2025,
+      "summary_one_line": "No standalone national space strategy; space-related R&D embedded in scientific and technological development strategy",
+      "confidence": "medium",
+      "note": "Non-governmental SERBSPACE and Serbian Case for Space Foundation advocate for a future national strategy"
+    },
+    "BIH": {
+      "status": "embedded",
+      "document_title": "No standalone national space strategy; ICT and innovation activities under the Council of Ministers Strategy of Science and Technology",
+      "publication_year": null,
+      "url": "https://www.mcp.gov.ba/",
+      "next_review": null,
+      "summary_one_line": "Bosnia and Herzegovina has no published national space strategy; limited engagement via academic and ESA outreach activities",
+      "confidence": "medium"
+    },
+    "MNE": {
+      "status": "embedded",
+      "document_title": "Smart Specialisation Strategy of Montenegro 2019-2024",
+      "publication_year": 2019,
+      "url": "https://www.gov.me/dokumenta/c4dc99fc-c684-46e4-b389-fb5ca38d8b88",
+      "next_review": 2025,
+      "summary_one_line": "No standalone national space strategy; space-related ICT and EO activities embedded in smart specialisation",
+      "confidence": "medium"
+    },
+    "MKD": {
+      "status": "embedded",
+      "document_title": "Innovation Strategy of North Macedonia 2022-2027",
+      "publication_year": 2022,
+      "url": "https://www.economy.gov.mk/",
+      "next_review": 2027,
+      "summary_one_line": "No standalone national space strategy; space ambitions limited to academic CubeSat projects and ESA outreach",
+      "confidence": "medium"
+    },
+    "ALB": {
+      "status": "embedded",
+      "document_title": "National Strategy for Scientific Research, Technology and Innovation 2023-2030",
+      "publication_year": 2023,
+      "url": "https://arsh.gov.al/",
+      "next_review": 2030,
+      "summary_one_line": "No standalone national space strategy; nascent space activities embedded in research and innovation strategy",
+      "confidence": "medium"
+    },
+    "TUR": {
+      "status": "present",
+      "document_title": "Milli Uzay Programı (National Space Programme)",
+      "publication_year": 2021,
+      "url": "https://tua.gov.tr/en/national-space-program",
+      "next_review": 2030,
+      "summary_one_line": "Ten-year programme announced by President Erdoğan in February 2021 with ten strategic goals including a lunar mission",
+      "confidence": "high"
+    },
+    "UKR": {
+      "status": "present",
+      "document_title": "Concept of the National Targeted Scientific and Technical Space Programme of Ukraine 2021-2025",
+      "publication_year": 2021,
+      "url": "https://www.kmu.gov.ua/npas/pro-shvalennya-koncepciyi-zagalnoderzhavnoyi-cilovoyi-naukovo-tehnichnoyi-kosmichnoyi-programi-ukrayini-na-20212025-i101220-1245",
+      "next_review": 2026,
+      "summary_one_line": "Cabinet of Ministers approved concept for the national space programme covering EO, telecommunications and launch capability",
+      "confidence": "medium",
+      "note": "Adopted concept; full programme law implementation delayed by Russian invasion"
+    },
+    "BLR": {
+      "status": "embedded",
+      "document_title": "Union State Programmes on Space Activities and NASB National Space Research Agency programme",
+      "publication_year": 2015,
+      "url": "https://nasb.gov.by/",
+      "next_review": null,
+      "summary_one_line": "No standalone national space strategy; space activities embedded in joint Russia-Belarus Union State programmes coordinated by NASB",
+      "confidence": "medium"
+    },
+    "MDA": {
+      "status": "embedded",
+      "document_title": "Strategy 'Moldova European 2030' and UNOOSA/MBRSC capacity-building partnership",
+      "publication_year": 2022,
+      "url": "https://mec.gov.md/",
+      "next_review": 2030,
+      "summary_one_line": "No standalone national space strategy; emerging space activities supported through UNOOSA and bilateral partnerships",
+      "confidence": "medium"
+    },
+    "AND": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "next_review": null,
+      "summary_one_line": "Andorra has no national space programme or agency",
+      "confidence": "high",
+      "note": "European microstate without space activities"
+    },
+    "MCO": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "next_review": null,
+      "summary_one_line": "Monaco has no national space programme or agency, although it hosts ITU-coordinated satellite filings",
+      "confidence": "high",
+      "note": "European microstate; satellite filings administered through the Direction des Communications Electroniques"
+    },
+    "SMR": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "next_review": null,
+      "summary_one_line": "San Marino has no national space programme or agency",
+      "confidence": "high",
+      "note": "European microstate; party to the Outer Space Treaty"
+    },
+    "VAT": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "next_review": null,
+      "summary_one_line": "Vatican City has no national space programme; Vatican Observatory operates as a scientific institution",
+      "confidence": "high"
+    },
+    "XKX": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "next_review": null,
+      "summary_one_line": "Kosovo has no national space programme or agency",
+      "confidence": "high",
+      "note": "Limited recognition; not party to UN space treaties"
+    },
+    "LIE": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "next_review": null,
+      "summary_one_line": "Liechtenstein has no national space programme or agency",
+      "confidence": "high",
+      "note": "European microstate without space activities"
+    },
+    "GIB": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "next_review": null,
+      "summary_one_line": "Gibraltar is a British Overseas Territory covered by the UK National Space Strategy",
+      "confidence": "high",
+      "note": "Not a sovereign state; UK strategy applies"
+    },
+    "ARE": {
+      "status": "present",
+      "document_title": "National Space Strategy 2030",
+      "publication_year": 2019,
+      "url": "https://u.ae/en/about-the-uae/strategies-initiatives-and-awards/strategies-plans-and-visions/industry-science-and-technology/national-space-strategy-2030",
+      "next_review": 2030,
+      "summary_one_line": "Cabinet-approved strategy with six goals delivered through 20+ programmes and 80 initiatives, complemented by the National Space Investment Plan",
+      "confidence": "high"
+    },
+    "SAU": {
+      "status": "present",
+      "document_title": "Saudi National Space Strategy 2040",
+      "publication_year": 2024,
+      "url": "https://www.cst.gov.sa/en",
+      "next_review": 2030,
+      "summary_one_line": "Supreme Space Council-approved strategy aligning the sector with Vision 2030, projecting 0.5% GDP contribution by 2030",
+      "confidence": "medium",
+      "note": "Approved by Supreme Space Council (established Nov 2022); operationalised through CST regulations and the Neo Space Group (2024)"
+    },
+    "ISR": {
+      "status": "present",
+      "document_title": "Strategic Plan for Advancing the Israeli Civilian Space Industry",
+      "publication_year": 2022,
+      "url": "https://www.space.gov.il/en/news-space/132822",
+      "next_review": 2027,
+      "summary_one_line": "Five-year ISA/MOST plan investing ILS 600 million to double space companies to 120+ and quadruple employment to 10,000",
+      "confidence": "high"
+    },
+    "QAT": {
+      "status": "embedded",
+      "document_title": "Qatar National Vision 2030 and CRA Space Sector Regulatory Framework",
+      "publication_year": 2008,
+      "url": "https://hukoomi.gov.qa/en/qatar-national-vision-2030",
+      "next_review": 2030,
+      "summary_one_line": "No standalone national space strategy; space activities embedded in National Vision 2030 and led by Es'hailSat and the Communications Regulatory Authority",
+      "confidence": "medium",
+      "note": "CRA Space Radio Monitoring Center launched 2024; NASA cooperation for an environmental satellite"
+    },
+    "JOR": {
+      "status": "embedded",
+      "document_title": "RJGC National Strategy for Geospatial Information and Regional Centre for Space Science and Technology Education for West Asia",
+      "publication_year": null,
+      "url": "https://rjgc.gov.jo/en",
+      "next_review": null,
+      "summary_one_line": "No standalone national space strategy; space-related geospatial work coordinated by the Royal Jordanian Geographic Centre",
+      "confidence": "medium"
+    },
+    "LBN": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "next_review": null,
+      "summary_one_line": "Lebanon has no national space agency or current space programme; historical Lebanese Rocket Society ceased in 1966",
+      "confidence": "high",
+      "note": "Member of the Arab Space Cooperation Group (2019) but no national strategy"
+    },
+    "IRQ": {
+      "status": "embedded",
+      "document_title": "Proposal for the Iraqi National Aeronautics and Space Office (INASO)",
+      "publication_year": 2019,
+      "url": "https://www.most.gov.iq/",
+      "next_review": null,
+      "summary_one_line": "No standalone national space strategy; INASO proposal under development since 2019",
+      "confidence": "low"
+    },
+    "IRN": {
+      "status": "present",
+      "document_title": "10-Year Strategic Plan of the Iranian Space Agency / Article 9 of the Law for Tasks and Authorizations of the Ministry of ICT",
+      "publication_year": 2004,
+      "url": "https://www.isa.ir/",
+      "next_review": null,
+      "summary_one_line": "Iranian Space Agency operates under statutory mandate covering launch capability, EO and communications, with multi-year programmatic plans",
+      "confidence": "medium",
+      "note": "No single published consolidated strategy; programmatic goals announced annually by ISA"
+    },
+    "BHR": {
+      "status": "present",
+      "document_title": "Bahrain National Space Science Agency Strategic Plan and Space Sector Policy",
+      "publication_year": 2019,
+      "url": "https://www.nssa.gov.bh/",
+      "next_review": 2030,
+      "summary_one_line": "NSSA strategic plan aligned with Bahrain Economic Vision 2030, covering satellite development, ground infrastructure and capacity building",
+      "confidence": "medium"
+    },
+    "KWT": {
+      "status": "embedded",
+      "document_title": "Kuwait New Vision 2035 (Kuwait National Development Plan) and KFAS-led KuwaitSat programme",
+      "publication_year": 2017,
+      "url": "https://www.scpd.gov.kw/",
+      "next_review": 2035,
+      "summary_one_line": "No standalone national space strategy; space activities embedded in Vision 2035 and KFAS-funded satellite programmes (KuwaitSat-1, KuwaitSat-2)",
+      "confidence": "medium"
+    },
+    "OMN": {
+      "status": "present",
+      "document_title": "Oman Space Policy and Executive Programme 2023-2033",
+      "publication_year": 2023,
+      "url": "https://mtcit.gov.om/sectors/space/oman-national-space-program",
+      "next_review": 2033,
+      "summary_one_line": "Ten-year MTCIT-led policy covering capability building, satellite communications and the OmanSat-1 mission",
+      "confidence": "high"
+    },
+    "PSE": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "next_review": null,
+      "summary_one_line": "Palestine has no national space agency or published space strategy",
+      "confidence": "high"
+    },
+    "YEM": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "next_review": null,
+      "summary_one_line": "Yemen has no national space agency or published space strategy; ongoing conflict precludes a national programme",
+      "confidence": "high"
+    },
+    "SYR": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "next_review": null,
+      "summary_one_line": "Syria has no published national space strategy; the General Organization of Remote Sensing handles EO data use",
+      "confidence": "medium",
+      "note": "GORS (Damascus) conducts limited remote sensing activities but no overarching space strategy"
+    }
+  }
+}

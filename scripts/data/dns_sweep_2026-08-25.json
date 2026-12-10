@@ -1,0 +1,1811 @@
+[
+ {
+  "host": "hcoc.at",
+  "verdict": "does_not_exist",
+  "code": "ENODATA",
+  "citations": 417,
+  "countries": [
+   "USA",
+   "GBR",
+   "FRA",
+   "DEU",
+   "IND",
+   "CHN",
+   "JPN",
+   "BRA",
+   "ZAF",
+   "NGA",
+   "RUS",
+   "KOR",
+   "AUS",
+   "ARG",
+   "CAN",
+   "ESP",
+   "ITA",
+   "SWE",
+   "POL",
+   "MEX",
+   "KEN",
+   "BWA",
+   "ETH",
+   "CHL",
+   "COL",
+   "PER",
+   "VEN",
+   "BOL",
+   "ECU",
+   "PRY",
+   "URY",
+   "GUY",
+   "SUR",
+   "CRI",
+   "PAN",
+   "GTM",
+   "HND",
+   "SLV",
+   "NIC",
+   "BLZ",
+   "CUB",
+   "DOM",
+   "HTI",
+   "PRI",
+   "GUF",
+   "EGY",
+   "DZA",
+   "MAR",
+   "GHA",
+   "TZA",
+   "UGA",
+   "RWA",
+   "DJI",
+   "SDN",
+   "SOM",
+   "SSD",
+   "ERI",
+   "BDI",
+   "MOZ",
+   "ZWE",
+   "ZMB",
+   "SWZ",
+   "LSO",
+   "MDG",
+   "MWI",
+   "COM",
+   "SYC",
+   "CMR",
+   "CAF",
+   "TCD",
+   "COG",
+   "COD",
+   "GNQ",
+   "GAB",
+   "STP",
+   "LBY",
+   "ESH",
+   "BEN",
+   "BFA",
+   "CPV",
+   "CIV",
+   "GMB",
+   "GIN",
+   "GNB",
+   "LBR",
+   "MLI",
+   "MRT",
+   "NER",
+   "SEN",
+   "SLE",
+   "TGO",
+   "TUN",
+   "MUS",
+   "NAM",
+   "AGO",
+   "XSL",
+   "JAM",
+   "TTO",
+   "BRB",
+   "BHS",
+   "ATG",
+   "DMA",
+   "GRD",
+   "KNA",
+   "LCA",
+   "VCT",
+   "NZL",
+   "IDN",
+   "MYS",
+   "PHL",
+   "SGP",
+   "THA",
+   "VNM",
+   "TWN",
+   "HKG",
+   "MNG",
+   "PAK",
+   "BGD",
+   "LKA",
+   "NPL",
+   "KAZ",
+   "UZB",
+   "AFG",
+   "BTN",
+   "BRN",
+   "KHM",
+   "LAO",
+   "MDV",
+   "MMR",
+   "PRK",
+   "KGZ",
+   "TJK",
+   "TKM",
+   "TLS",
+   "PNG",
+   "FJI",
+   "WSM",
+   "VUT",
+   "SLB",
+   "TON",
+   "KIR",
+   "TUV",
+   "NRU",
+   "PLW",
+   "MHL",
+   "FSM",
+   "NCL",
+   "PYF",
+   "MAC",
+   "PRT",
+   "CHE",
+   "NLD",
+   "BEL",
+   "AUT",
+   "IRL",
+   "NOR",
+   "ISL",
+   "DNK",
+   "FIN",
+   "CZE",
+   "ROU",
+   "GRC",
+   "LUX",
+   "HUN",
+   "SVK",
+   "SVN",
+   "HRV",
+   "EST",
+   "LVA",
+   "LTU",
+   "BGR",
+   "MLT",
+   "CYP",
+   "SRB",
+   "BIH",
+   "MNE",
+   "MKD",
+   "ALB",
+   "TUR",
+   "UKR",
+   "BLR",
+   "MDA",
+   "AND",
+   "MCO",
+   "SMR",
+   "VAT",
+   "XKX",
+   "LIE",
+   "GEO",
+   "ARM",
+   "AZE",
+   "GIB",
+   "ARE",
+   "SAU",
+   "ISR",
+   "QAT",
+   "JOR",
+   "LBN",
+   "IRQ",
+   "IRN",
+   "BHR",
+   "KWT",
+   "OMN",
+   "PSE",
+   "YEM",
+   "SYR",
+   "GRL",
+   "ATA"
+  ],
+  "titles": [
+   "Hague Code of Conduct against Ballistic Missile Proliferation — subscr",
+   "HCoC official list of subscribing states"
+  ],
+  "paths": [
+   "sources",
+   "legal_framework.sources"
+  ]
+ },
+ {
+  "host": "isro.gov.in",
+  "verdict": "does_not_exist",
+  "code": "ENODATA",
+  "citations": 13,
+  "countries": [
+   "IND"
+  ],
+  "titles": [
+   "ISRO Official Website",
+   "Chandrayaan-3 media analysis",
+   "ISRO History",
+   "Gaganyaan Programme"
+  ],
+  "paths": [
+   "space_culture.sources",
+   "space_support.sources",
+   "country_enrichments.source",
+   "sources"
+  ]
+ },
+ {
+  "host": "cnsa.gov.cn",
+  "verdict": "does_not_exist",
+  "code": "ENODATA",
+  "citations": 12,
+  "countries": [
+   "CHN",
+   "NIC"
+  ],
+  "titles": [
+   "CNSA Official Website",
+   "CNSA Tiangong Programme",
+   "China National Space Administration (CNSA)",
+   "国家航天局发布嫦娥八号任务合作项目遴选结果 (CNSA releases the selection results for Chang'e"
+  ],
+  "paths": [
+   "space_culture.sources",
+   "country_enrichments.source",
+   "sources",
+   "people.sources"
+  ]
+ },
+ {
+  "host": "asi.it",
+  "verdict": "does_not_exist",
+  "code": "ENODATA",
+  "citations": 10,
+  "countries": [
+   "ITA",
+   "KEN"
+  ],
+  "titles": [
+   "ASI",
+   "PRISMA and AGILE — Italian Gamma-Ray and Hyperspectral Excellence",
+   "ASI — The President (Teodoro Valente)",
+   "Agenzia Spaziale Italiana (ASI)"
+  ],
+  "paths": [
+   "space_culture.sources",
+   "space_capability.source",
+   "country_enrichments.source",
+   "sources"
+  ]
+ },
+ {
+  "host": "space.gov.hu",
+  "verdict": "does_not_exist",
+  "code": "ENOTFOUND",
+  "citations": 7,
+  "countries": [
+   "HUN"
+  ],
+  "titles": [
+   "Hungarian Space Office",
+   "audited_dump.json space_capability.agency_name (curated, per-field sou",
+   "Bertalan Farkas — Hungarian Cosmonaut",
+   "HUNSAT — Hungarian Satellite Programme"
+  ],
+  "paths": [
+   "space_culture.sources",
+   "space_capability.source",
+   "space_capability.agency_source",
+   "country_enrichments.source"
+  ]
+ },
+ {
+  "host": "bsa.bh",
+  "verdict": "does_not_exist",
+  "code": "ENODATA",
+  "citations": 5,
+  "countries": [
+   "BHR"
+  ],
+  "titles": [
+   "Bahrain Space Agency",
+   "audited_dump.json space_capability.agency_name (curated, per-field sou"
+  ],
+  "paths": [
+   "space_culture.sources",
+   "space_support.sources",
+   "space_capability.source",
+   "space_capability.agency_source"
+  ]
+ },
+ {
+  "host": "gob.pe",
+  "verdict": "does_not_exist",
+  "code": "ENODATA",
+  "citations": 4,
+  "countries": [
+   "PER"
+  ],
+  "titles": [
+   "CONIDA",
+   "CONIDA PerúSAT-1"
+  ],
+  "paths": [
+   "space_culture.sources",
+   "country_enrichments.source",
+   "sources",
+   "national_strategy"
+  ]
+ },
+ {
+  "host": "kazcosmos.gov.kz",
+  "verdict": "does_not_exist",
+  "code": "ENOTFOUND",
+  "citations": 4,
+  "countries": [
+   "KAZ"
+  ],
+  "titles": [
+   "KazCosmos",
+   "Baikonur Cosmodrome"
+  ],
+  "paths": [
+   "space_culture.sources",
+   "country_enrichments.source",
+   "sources",
+   "national_strategy"
+  ]
+ },
+ {
+  "host": "kisr.edu.kw",
+  "verdict": "does_not_exist",
+  "code": "ENODATA",
+  "citations": 4,
+  "countries": [
+   "KWT"
+  ],
+  "titles": [
+   "Kuwait Institute for Scientific Research",
+   "KISR Kuwait",
+   "Kuwait Institute for Scientific Research (KISR)"
+  ],
+  "paths": [
+   "space_culture.sources",
+   "space_support.sources",
+   "space_capability.agency_source",
+   "sources"
+  ]
+ },
+ {
+  "host": "mysa.gov.my",
+  "verdict": "does_not_exist",
+  "code": "ENODATA",
+  "citations": 4,
+  "countries": [
+   "MYS"
+  ],
+  "titles": [
+   "MYSA Space Programme",
+   "MYSA"
+  ],
+  "paths": [
+   "space_culture.sources",
+   "space_support.sources",
+   "sources",
+   "national_strategy"
+  ]
+ },
+ {
+  "host": "ssau.gov.ua",
+  "verdict": "does_not_exist",
+  "code": "ENOTFOUND",
+  "citations": 4,
+  "countries": [
+   "UKR"
+  ],
+  "titles": [
+   "SSAU"
+  ],
+  "paths": [
+   "space_culture.sources",
+   "space_capability.source",
+   "sources"
+  ]
+ },
+ {
+  "host": "vki.ac.be",
+  "verdict": "does_not_exist",
+  "code": "ENODATA",
+  "citations": 4,
+  "countries": [
+   "BEL",
+   "HUN"
+  ],
+  "titles": [
+   "von Karman Institute for Fluid Dynamics",
+   "Von Karman — Aerospace Pioneer from Hungary"
+  ],
+  "paths": [
+   "country_enrichments.source",
+   "sources"
+  ]
+ },
+ {
+  "host": "agenciaespacial.es",
+  "verdict": "does_not_exist",
+  "code": "ENOTFOUND",
+  "citations": 3,
+  "countries": [
+   "ESP"
+  ],
+  "titles": [
+   "AEE"
+  ],
+  "paths": [
+   "space_culture.sources",
+   "space_capability.source",
+   "sources"
+  ]
+ },
+ {
+  "host": "accimt.ac.lk",
+  "verdict": "does_not_exist",
+  "code": "ENODATA",
+  "citations": 3,
+  "countries": [
+   "LKA"
+  ],
+  "titles": [
+   "ACCIMT",
+   "Arthur C. Clarke and Sri Lanka"
+  ],
+  "paths": [
+   "space_culture.sources",
+   "country_enrichments.source",
+   "sources"
+  ]
+ },
+ {
+  "host": "digestyc.gob.sv",
+  "verdict": "does_not_exist",
+  "code": "ENOTFOUND",
+  "citations": 3,
+  "countries": [
+   "SLV"
+  ],
+  "titles": [
+   "El Salvador Census",
+   "DIGESTYC"
+  ],
+  "paths": [
+   "languages.source",
+   "communities.sources",
+   "sources"
+  ]
+ },
+ {
+  "host": "ecuadorencifras.gob.pe",
+  "verdict": "does_not_exist",
+  "code": "ENOTFOUND",
+  "citations": 3,
+  "countries": [
+   "ECU"
+  ],
+  "titles": [
+   "INEC Ecuador",
+   "INEC Census 2022"
+  ],
+  "paths": [
+   "languages.source",
+   "communities.sources",
+   "sources"
+  ]
+ },
+ {
+  "host": "ine.gov.py",
+  "verdict": "does_not_exist",
+  "code": "ENODATA",
+  "citations": 3,
+  "countries": [
+   "PRY"
+  ],
+  "titles": [
+   "DGEEC",
+   "INE Paraguay"
+  ],
+  "paths": [
+   "languages.source",
+   "communities.sources",
+   "sources"
+  ]
+ },
+ {
+  "host": "inei.gob.pe",
+  "verdict": "does_not_exist",
+  "code": "ENODATA",
+  "citations": 3,
+  "countries": [
+   "PER"
+  ],
+  "titles": [
+   "INEI Census",
+   "INEI Census 2017"
+  ],
+  "paths": [
+   "languages.source",
+   "communities.sources",
+   "sources"
+  ]
+ },
+ {
+  "host": "mikmawmoons.com",
+  "verdict": "does_not_exist",
+  "code": "ENOTFOUND",
+  "citations": 3,
+  "countries": [
+   "CAN"
+  ],
+  "titles": [
+   "Mi'kmaw Moons Project",
+   "Mi'kmaw Moons Education"
+  ],
+  "paths": [
+   "space_culture.sources",
+   "country_enrichments.source",
+   "sources"
+  ]
+ },
+ {
+  "host": "muzejnm.mk",
+  "verdict": "does_not_exist",
+  "code": "ENOTFOUND",
+  "citations": 3,
+  "countries": [
+   "MKD"
+  ],
+  "titles": [
+   "Kokino Observatory",
+   "Kokino Megalithic Observatory"
+  ],
+  "paths": [
+   "space_culture.sources",
+   "country_enrichments.source",
+   "sources"
+  ]
+ },
+ {
+  "host": "noa.gr",
+  "verdict": "does_not_exist",
+  "code": "ENODATA",
+  "citations": 3,
+  "countries": [
+   "GRC"
+  ],
+  "titles": [
+   "National Observatory of Athens (1842) — Southeastern Europe Oldest",
+   "Aristarchos Telescope — Greece Largest"
+  ],
+  "paths": [
+   "country_enrichments.source",
+   "sources"
+  ]
+ },
+ {
+  "host": "stats.gov.cn",
+  "verdict": "does_not_exist",
+  "code": "ENODATA",
+  "citations": 3,
+  "countries": [
+   "CHN"
+  ],
+  "titles": [
+   "China National Bureau of Statistics Census 2020",
+   "NBS Population Census 2020"
+  ],
+  "paths": [
+   "languages.source",
+   "communities.sources",
+   "sources"
+  ]
+ },
+ {
+  "host": "astro.uu.se",
+  "verdict": "does_not_exist",
+  "code": "ENODATA",
+  "citations": 2,
+  "countries": [
+   "SWE"
+  ],
+  "titles": [
+   "Anders Celsius and Swedish Astronomical Heritage"
+  ],
+  "paths": [
+   "country_enrichments.source",
+   "sources"
+  ]
+ },
+ {
+  "host": "bleekandlloyd.ac.za",
+  "verdict": "does_not_exist",
+  "code": "ENOTFOUND",
+  "citations": 2,
+  "countries": [
+   "ZAF"
+  ],
+  "titles": [
+   "Bleek-Lloyd Archive / San Astronomical Heritage"
+  ],
+  "paths": [
+   "country_enrichments.source",
+   "sources"
+  ]
+ },
+ {
+  "host": "businessincameroon.com",
+  "verdict": "does_not_exist",
+  "code": "ENOTFOUND",
+  "citations": 2,
+  "countries": [
+   "CMR"
+  ],
+  "titles": [
+   "Business in Cameroon, Cameroon launches feasibility studies for a spac"
+  ],
+  "paths": [
+   "space_capability.sources",
+   "people.sources"
+  ]
+ },
+ {
+  "host": "csm.mc",
+  "verdict": "does_not_exist",
+  "code": "ENODATA",
+  "citations": 2,
+  "countries": [
+   "MCO"
+  ],
+  "titles": [
+   "Monaco Scientific Centre — Mediterranean Observation"
+  ],
+  "paths": [
+   "country_enrichments.source",
+   "sources"
+  ]
+ },
+ {
+  "host": "cenacarta.gov.mz",
+  "verdict": "does_not_exist",
+  "code": "ENOTFOUND",
+  "citations": 2,
+  "countries": [
+   "MOZ"
+  ],
+  "titles": [
+   "CENACARTA"
+  ],
+  "paths": [
+   "sources",
+   "country_enrichments.source"
+  ]
+ },
+ {
+  "host": "gibraltarastro.com",
+  "verdict": "does_not_exist",
+  "code": "ENOTFOUND",
+  "citations": 2,
+  "countries": [
+   "GIB"
+  ],
+  "titles": [
+   "Gibraltar Astronomical Society — Outpost Stargazing"
+  ],
+  "paths": [
+   "country_enrichments.source",
+   "sources"
+  ]
+ },
+ {
+  "host": "gtc.iac.es",
+  "verdict": "does_not_exist",
+  "code": "ENODATA",
+  "citations": 2,
+  "countries": [
+   "ESP"
+  ],
+  "titles": [
+   "GTC"
+  ],
+  "paths": [
+   "country_enrichments.source",
+   "sources"
+  ]
+ },
+ {
+  "host": "hazu.hr",
+  "verdict": "does_not_exist",
+  "code": "ENODATA",
+  "citations": 2,
+  "countries": [
+   "HRV"
+  ],
+  "titles": [
+   "Tesla-Boskovic Heritage — Dual Scientific Pillars"
+  ],
+  "paths": [
+   "country_enrichments.source",
+   "sources"
+  ]
+ },
+ {
+  "host": "iga.cu",
+  "verdict": "does_not_exist",
+  "code": "ENODATA",
+  "citations": 2,
+  "countries": [
+   "CUB"
+  ],
+  "titles": [
+   "Instituto de Geofísica y Astronomía"
+  ],
+  "paths": [
+   "space_capability.source",
+   "space_capability.agency_source"
+  ]
+ },
+ {
+  "host": "imprentanacional.go.cr",
+  "verdict": "does_not_exist",
+  "code": "ENODATA",
+  "citations": 2,
+  "countries": [
+   "CRI"
+  ],
+  "titles": [
+   "Agencia Espacial Costarricense (AEC)"
+  ],
+  "paths": [
+   "space_capability.source",
+   "space_capability.agency_source"
+  ]
+ },
+ {
+  "host": "isas.jaxa.jp",
+  "verdict": "does_not_exist",
+  "code": "ENODATA",
+  "citations": 2,
+  "countries": [
+   "JPN"
+  ],
+  "titles": [
+   "Cultural Impact of Hayabusa"
+  ],
+  "paths": [
+   "country_enrichments.source",
+   "sources"
+  ]
+ },
+ {
+  "host": "ine.gov.ve",
+  "verdict": "resolver_error",
+  "code": "ESERVFAIL",
+  "citations": 2,
+  "countries": [
+   "VEN"
+  ],
+  "titles": [
+   "INE"
+  ],
+  "paths": [
+   "languages.source",
+   "sources"
+  ]
+ },
+ {
+  "host": "jakim.gov.my",
+  "verdict": "does_not_exist",
+  "code": "ENODATA",
+  "citations": 2,
+  "countries": [
+   "MYS"
+  ],
+  "titles": [
+   "Islamic Guidelines for Space — Worlds First"
+  ],
+  "paths": [
+   "country_enrichments.source",
+   "sources"
+  ]
+ },
+ {
+  "host": "kuwaitastronomy.com",
+  "verdict": "does_not_exist",
+  "code": "ENOTFOUND",
+  "citations": 2,
+  "countries": [
+   "KWT"
+  ],
+  "titles": [
+   "Kuwait Astronomical Society"
+  ],
+  "paths": [
+   "country_enrichments.source",
+   "sources"
+  ]
+ },
+ {
+  "host": "korolyov.org.ua",
+  "verdict": "does_not_exist",
+  "code": "ENOTFOUND",
+  "citations": 2,
+  "countries": [
+   "UKR"
+  ],
+  "titles": [
+   "Korolyov — Father of Soviet Space from Ukraine"
+  ],
+  "paths": [
+   "country_enrichments.source",
+   "sources"
+  ]
+ },
+ {
+  "host": "mcw.gov.cy",
+  "verdict": "does_not_exist",
+  "code": "ENODATA",
+  "citations": 2,
+  "countries": [
+   "CYP"
+  ],
+  "titles": [
+   "Aphrodite-Venus Connection — Cyprus Mythological Space Narrative"
+  ],
+  "paths": [
+   "country_enrichments.source",
+   "sources"
+  ]
+ },
+ {
+  "host": "mcit.gov.ir",
+  "verdict": "does_not_exist",
+  "code": "ENOTFOUND",
+  "citations": 2,
+  "countries": [
+   "IRN"
+  ],
+  "titles": [
+   "MCIT Iran"
+  ],
+  "paths": [
+   "communication_environment.sources",
+   "sources"
+  ]
+ },
+ {
+  "host": "mhc.gov.om",
+  "verdict": "does_not_exist",
+  "code": "ENOTFOUND",
+  "citations": 2,
+  "countries": [
+   "OMN"
+  ],
+  "titles": [
+   "Oman Maritime Heritage"
+  ],
+  "paths": [
+   "country_enrichments.source",
+   "sources"
+  ]
+ },
+ {
+  "host": "minedu.sk",
+  "verdict": "does_not_exist",
+  "code": "ENODATA",
+  "citations": 2,
+  "countries": [
+   "SVK"
+  ],
+  "titles": [
+   "Slovak Space Office"
+  ],
+  "paths": [
+   "space_culture.sources",
+   "sources"
+  ]
+ },
+ {
+  "host": "most.gov.et",
+  "verdict": "does_not_exist",
+  "code": "ENOTFOUND",
+  "citations": 2,
+  "countries": [
+   "ETH"
+  ],
+  "titles": [
+   "Ethiopian Space Science and Geospatial Institute"
+  ],
+  "paths": [
+   "country_enrichments.source",
+   "sources"
+  ]
+ },
+ {
+  "host": "moj.go.jp",
+  "verdict": "does_not_exist",
+  "code": "ENODATA",
+  "citations": 2,
+  "countries": [
+   "JPN"
+  ],
+  "titles": [
+   "Ministry of Justice Foreign Residents 2022"
+  ],
+  "paths": [
+   "communities.sources",
+   "sources"
+  ]
+ },
+ {
+  "host": "mpi-hd.mpg.de",
+  "verdict": "does_not_exist",
+  "code": "ENODATA",
+  "citations": 2,
+  "countries": [
+   "NAM"
+  ],
+  "titles": [
+   "H.E.S.S. Observatory Namibia"
+  ],
+  "paths": [
+   "country_enrichments.source",
+   "sources"
+  ]
+ },
+ {
+  "host": "mptc.gov.la",
+  "verdict": "does_not_exist",
+  "code": "ENOTFOUND",
+  "citations": 2,
+  "countries": [
+   "LAO"
+  ],
+  "titles": [
+   "LaoSat-1"
+  ],
+  "paths": [
+   "country_enrichments.source",
+   "sources"
+  ]
+ },
+ {
+  "host": "obt.inpe.br",
+  "verdict": "does_not_exist",
+  "code": "ENODATA",
+  "citations": 2,
+  "countries": [
+   "BRA"
+  ],
+  "titles": [
+   "INPE Earth Observation"
+  ],
+  "paths": [
+   "country_enrichments.source",
+   "sources"
+  ]
+ },
+ {
+  "host": "omanas.org",
+  "verdict": "does_not_exist",
+  "code": "ENOTFOUND",
+  "citations": 2,
+  "countries": [
+   "OMN"
+  ],
+  "titles": [
+   "Oman Astronomical Society"
+  ],
+  "paths": [
+   "country_enrichments.source",
+   "sources"
+  ]
+ },
+ {
+  "host": "pas.va",
+  "verdict": "does_not_exist",
+  "code": "ENODATA",
+  "citations": 2,
+  "countries": [
+   "VAT"
+  ],
+  "titles": [
+   "Pontifical Academy of Sciences — Faith Meets Cosmos"
+  ],
+  "paths": [
+   "country_enrichments.source",
+   "sources"
+  ]
+ },
+ {
+  "host": "planetarium.gov.my",
+  "verdict": "does_not_exist",
+  "code": "ENOTFOUND",
+  "citations": 2,
+  "countries": [
+   "MYS"
+  ],
+  "titles": [
+   "National Planetarium Kuala Lumpur"
+  ],
+  "paths": [
+   "country_enrichments.source",
+   "sources"
+  ]
+ },
+ {
+  "host": "psa.gov.qa",
+  "verdict": "does_not_exist",
+  "code": "ENODATA",
+  "citations": 2,
+  "countries": [
+   "QAT"
+  ],
+  "titles": [
+   "PSA Qatar Planning and Statistics Authority"
+  ],
+  "paths": [
+   "communities.sources",
+   "sources"
+  ]
+ },
+ {
+  "host": "seychelles.gov.sc",
+  "verdict": "does_not_exist",
+  "code": "ENOTFOUND",
+  "citations": 2,
+  "countries": [
+   "SYC"
+  ],
+  "titles": [
+   "Seychelles EEZ Management"
+  ],
+  "paths": [
+   "country_enrichments.source",
+   "sources"
+  ]
+ },
+ {
+  "host": "sntc.org.sz",
+  "verdict": "does_not_exist",
+  "code": "ENOTFOUND",
+  "citations": 2,
+  "countries": [
+   "SWZ"
+  ],
+  "titles": [
+   "Swazi Cultural Heritage"
+  ],
+  "paths": [
+   "country_enrichments.source",
+   "sources"
+  ]
+ },
+ {
+  "host": "spaceforce.mil",
+  "verdict": "does_not_exist",
+  "code": "ENODATA",
+  "citations": 2,
+  "countries": [
+   "GRL"
+  ],
+  "titles": [
+   "Pituffik Space Base Factsheet"
+  ],
+  "paths": [
+   "country_enrichments.source",
+   "sources"
+  ]
+ },
+ {
+  "host": "srt.inaf.it",
+  "verdict": "does_not_exist",
+  "code": "ENODATA",
+  "citations": 2,
+  "countries": [
+   "ITA"
+  ],
+  "titles": [
+   "Sardinia Radio Telescope — Mediterranean Deep Space Listening"
+  ],
+  "paths": [
+   "country_enrichments.source",
+   "sources"
+  ]
+ },
+ {
+  "host": "stat.go.jp",
+  "verdict": "does_not_exist",
+  "code": "ENODATA",
+  "citations": 2,
+  "countries": [
+   "JPN"
+  ],
+  "titles": [
+   "Statistics Bureau of Japan Census 2020"
+  ],
+  "paths": [
+   "languages.source",
+   "sources"
+  ]
+ },
+ {
+  "host": "tasa.org.tw",
+  "verdict": "does_not_exist",
+  "code": "ENODATA",
+  "citations": 2,
+  "countries": [
+   "TWN"
+  ],
+  "titles": [
+   "Taiwan Space Agency"
+  ],
+  "paths": [
+   "national_strategy",
+   "launch_centres.centres.source"
+  ]
+ },
+ {
+  "host": "vaticanlibrary.va",
+  "verdict": "does_not_exist",
+  "code": "ENODATA",
+  "citations": 2,
+  "countries": [
+   "VAT"
+  ],
+  "titles": [
+   "Gregorian Calendar — Astronomy Shaping Civilisation"
+  ],
+  "paths": [
+   "country_enrichments.source",
+   "sources"
+  ]
+ },
+ {
+  "host": "wkfl.li",
+  "verdict": "does_not_exist",
+  "code": "ENOTFOUND",
+  "citations": 2,
+  "countries": [
+   "LIE"
+  ],
+  "titles": [
+   "Liechtenstein Precision Engineering Heritage"
+  ],
+  "paths": [
+   "country_enrichments.source",
+   "sources"
+  ]
+ },
+ {
+  "host": "arsh.gov.al",
+  "verdict": "does_not_exist",
+  "code": "ENOTFOUND",
+  "citations": 1,
+  "countries": [
+   "ALB"
+  ],
+  "titles": [],
+  "paths": [
+   "national_strategy"
+  ]
+ },
+ {
+  "host": "bahrainmedia.bh",
+  "verdict": "does_not_exist",
+  "code": "ENOTFOUND",
+  "citations": 1,
+  "countries": [
+   "BHR"
+  ],
+  "titles": [],
+  "paths": [
+   "media_landscape.public_broadcaster"
+  ]
+ },
+ {
+  "host": "aeronautica.difesa.it",
+  "verdict": "does_not_exist",
+  "code": "ENODATA",
+  "citations": 1,
+  "countries": [
+   "ITA"
+  ],
+  "titles": [
+   "Aeronautica Militare (Italian Air Force), Ministero della Difesa"
+  ],
+  "paths": [
+   "launch_centres.centres.source"
+  ]
+ },
+ {
+  "host": "aget.ga",
+  "verdict": "does_not_exist",
+  "code": "ENOTFOUND",
+  "citations": 1,
+  "countries": [
+   "GAB"
+  ],
+  "titles": [],
+  "paths": [
+   "national_strategy"
+  ]
+ },
+ {
+  "host": "btv.gov.bw",
+  "verdict": "does_not_exist",
+  "code": "ENODATA",
+  "citations": 1,
+  "countries": [
+   "BWA"
+  ],
+  "titles": [],
+  "paths": [
+   "media_landscape.public_broadcaster"
+  ]
+ },
+ {
+  "host": "boliviatv.bo",
+  "verdict": "does_not_exist",
+  "code": "ENODATA",
+  "citations": 1,
+  "countries": [
+   "BOL"
+  ],
+  "titles": [],
+  "paths": [
+   "media_landscape.public_broadcaster"
+  ]
+ },
+ {
+  "host": "canal8.hn",
+  "verdict": "does_not_exist",
+  "code": "ENOTFOUND",
+  "citations": 1,
+  "countries": [
+   "HND"
+  ],
+  "titles": [],
+  "paths": [
+   "media_landscape.public_broadcaster"
+  ]
+ },
+ {
+  "host": "canal10.gob.sv",
+  "verdict": "does_not_exist",
+  "code": "ENOTFOUND",
+  "citations": 1,
+  "countries": [
+   "SLV"
+  ],
+  "titles": [],
+  "paths": [
+   "media_landscape.public_broadcaster"
+  ]
+ },
+ {
+  "host": "ciencia.gob.es",
+  "verdict": "does_not_exist",
+  "code": "ENODATA",
+  "citations": 1,
+  "countries": [
+   "ESP"
+  ],
+  "titles": [
+   "Ministerio de Ciencia — El Consejo Rector de la AEE nombra director a "
+  ],
+  "paths": [
+   "people.sources"
+  ]
+ },
+ {
+  "host": "cnmgtt.com",
+  "verdict": "does_not_exist",
+  "code": "ENOTFOUND",
+  "citations": 1,
+  "countries": [
+   "TTO"
+  ],
+  "titles": [],
+  "paths": [
+   "media_landscape.public_broadcaster"
+  ]
+ },
+ {
+  "host": "dec.gov.cy",
+  "verdict": "does_not_exist",
+  "code": "ENODATA",
+  "citations": 1,
+  "countries": [
+   "CYP"
+  ],
+  "titles": [],
+  "paths": [
+   "national_strategy"
+  ]
+ },
+ {
+  "host": "cce.gov.co",
+  "verdict": "does_not_exist",
+  "code": "ENODATA",
+  "citations": 1,
+  "countries": [
+   "COL"
+  ],
+  "titles": [],
+  "paths": [
+   "national_strategy"
+  ]
+ },
+ {
+  "host": "cmse.gov.cn",
+  "verdict": "does_not_exist",
+  "code": "ENODATA",
+  "citations": 1,
+  "countries": [
+   "CHN"
+  ],
+  "titles": [
+   "China Manned Space Agency (China Manned Space Engineering Office)"
+  ],
+  "paths": [
+   "launch_centres.centres.source"
+  ]
+ },
+ {
+  "host": "icrt.cu",
+  "verdict": "does_not_exist",
+  "code": "ENODATA",
+  "citations": 1,
+  "countries": [
+   "CUB"
+  ],
+  "titles": [],
+  "paths": [
+   "media_landscape.public_broadcaster"
+  ]
+ },
+ {
+  "host": "gabontelevisions.com",
+  "verdict": "does_not_exist",
+  "code": "ENOTFOUND",
+  "citations": 1,
+  "countries": [
+   "GAB"
+  ],
+  "titles": [],
+  "paths": [
+   "media_landscape.public_broadcaster"
+  ]
+ },
+ {
+  "host": "eppcgs.org",
+  "verdict": "resolver_error",
+  "code": "ESERVFAIL",
+  "citations": 1,
+  "countries": [
+   "MAC"
+  ],
+  "titles": [
+   "Earth and Planetary Physics — geomagnetic storms observed by Macau Sci"
+  ],
+  "paths": [
+   "country_enrichments.source"
+  ]
+ },
+ {
+  "host": "innospc.com",
+  "verdict": "does_not_exist",
+  "code": "ENODATA",
+  "citations": 1,
+  "countries": [
+   "BRA"
+  ],
+  "titles": [
+   "INNOSPACE Identifies Cause of HANBIT-Nano Mission Termination Through "
+  ],
+  "paths": [
+   "space_capability.sources"
+  ]
+ },
+ {
+  "host": "kmu.gov.ua",
+  "verdict": "does_not_exist",
+  "code": "ENODATA",
+  "citations": 1,
+  "countries": [
+   "UKR"
+  ],
+  "titles": [],
+  "paths": [
+   "national_strategy"
+  ]
+ },
+ {
+  "host": "lbsliberia.com",
+  "verdict": "does_not_exist",
+  "code": "ENOTFOUND",
+  "citations": 1,
+  "countries": [
+   "LBR"
+  ],
+  "titles": [],
+  "paths": [
+   "media_landscape.public_broadcaster"
+  ]
+ },
+ {
+  "host": "medios.gob.ec",
+  "verdict": "does_not_exist",
+  "code": "ENOTFOUND",
+  "citations": 1,
+  "countries": [
+   "ECU"
+  ],
+  "titles": [],
+  "paths": [
+   "media_landscape.public_broadcaster"
+  ]
+ },
+ {
+  "host": "mes.tn",
+  "verdict": "does_not_exist",
+  "code": "ENODATA",
+  "citations": 1,
+  "countries": [
+   "TUN"
+  ],
+  "titles": [],
+  "paths": [
+   "national_strategy"
+  ]
+ },
+ {
+  "host": "mhesr.gov.sd",
+  "verdict": "does_not_exist",
+  "code": "ENOTFOUND",
+  "citations": 1,
+  "countries": [
+   "SDN"
+  ],
+  "titles": [],
+  "paths": [
+   "national_strategy"
+  ]
+ },
+ {
+  "host": "most.gov.iq",
+  "verdict": "resolver_error",
+  "code": "ESERVFAIL",
+  "citations": 1,
+  "countries": [
+   "IRQ"
+  ],
+  "titles": [],
+  "paths": [
+   "national_strategy"
+  ]
+ },
+ {
+  "host": "most.gov.la",
+  "verdict": "does_not_exist",
+  "code": "ENOTFOUND",
+  "citations": 1,
+  "countries": [
+   "LAO"
+  ],
+  "titles": [],
+  "paths": [
+   "national_strategy"
+  ]
+ },
+ {
+  "host": "mosttvt.gov.zm",
+  "verdict": "does_not_exist",
+  "code": "ENOTFOUND",
+  "citations": 1,
+  "countries": [
+   "ZMB"
+  ],
+  "titles": [],
+  "paths": [
+   "national_strategy"
+  ]
+ },
+ {
+  "host": "nhk.or.jp",
+  "verdict": "does_not_exist",
+  "code": "ENODATA",
+  "citations": 1,
+  "countries": [
+   "JPN"
+  ],
+  "titles": [],
+  "paths": [
+   "media_landscape.public_broadcaster"
+  ]
+ },
+ {
+  "host": "naurugov.nr",
+  "verdict": "does_not_exist",
+  "code": "ENODATA",
+  "citations": 1,
+  "countries": [
+   "NRU"
+  ],
+  "titles": [],
+  "paths": [
+   "media_landscape.public_broadcaster"
+  ]
+ },
+ {
+  "host": "omantv.om",
+  "verdict": "does_not_exist",
+  "code": "ENOTFOUND",
+  "citations": 1,
+  "countries": [
+   "OMN"
+  ],
+  "titles": [],
+  "paths": [
+   "media_landscape.public_broadcaster"
+  ]
+ },
+ {
+  "host": "ortc.td",
+  "verdict": "does_not_exist",
+  "code": "ENOTFOUND",
+  "citations": 1,
+  "countries": [
+   "TCD"
+  ],
+  "titles": [],
+  "paths": [
+   "media_landscape.public_broadcaster"
+  ]
+ },
+ {
+  "host": "patrick.spaceforce.mil",
+  "verdict": "does_not_exist",
+  "code": "ENODATA",
+  "citations": 1,
+  "countries": [
+   "USA"
+  ],
+  "titles": [
+   "Space Launch Delta 45, United States Space Force"
+  ],
+  "paths": [
+   "launch_centres.centres.source"
+  ]
+ },
+ {
+  "host": "pts.org.tw",
+  "verdict": "does_not_exist",
+  "code": "ENODATA",
+  "citations": 1,
+  "countries": [
+   "TWN"
+  ],
+  "titles": [],
+  "paths": [
+   "media_landscape.public_broadcaster"
+  ]
+ },
+ {
+  "host": "plan.gouv.cg",
+  "verdict": "resolver_error",
+  "code": "ESERVFAIL",
+  "citations": 1,
+  "countries": [
+   "COG"
+  ],
+  "titles": [],
+  "paths": [
+   "national_strategy"
+  ]
+ },
+ {
+  "host": "qatartv.net",
+  "verdict": "does_not_exist",
+  "code": "ENOTFOUND",
+  "citations": 1,
+  "countries": [
+   "QAT"
+  ],
+  "titles": [],
+  "paths": [
+   "media_landscape.public_broadcaster"
+  ]
+ },
+ {
+  "host": "rtm.gov.my",
+  "verdict": "does_not_exist",
+  "code": "ENODATA",
+  "citations": 1,
+  "countries": [
+   "MYS"
+  ],
+  "titles": [],
+  "paths": [
+   "media_landscape.public_broadcaster"
+  ]
+ },
+ {
+  "host": "rta.org.af",
+  "verdict": "does_not_exist",
+  "code": "ENOTFOUND",
+  "citations": 1,
+  "countries": [
+   "AFG"
+  ],
+  "titles": [],
+  "paths": [
+   "media_landscape.public_broadcaster"
+  ]
+ },
+ {
+  "host": "radiocentrafrique.org",
+  "verdict": "resolver_error",
+  "code": "ESERVFAIL",
+  "citations": 1,
+  "countries": [
+   "CAF"
+  ],
+  "titles": [],
+  "paths": [
+   "media_landscape.public_broadcaster"
+  ]
+ },
+ {
+  "host": "slbc.sl",
+  "verdict": "resolver_error",
+  "code": "ESERVFAIL",
+  "citations": 1,
+  "countries": [
+   "SLE"
+  ],
+  "titles": [],
+  "paths": [
+   "media_landscape.public_broadcaster"
+  ]
+ },
+ {
+  "host": "ssbc.sd",
+  "verdict": "does_not_exist",
+  "code": "ENOTFOUND",
+  "citations": 1,
+  "countries": [
+   "SSD"
+  ],
+  "titles": [],
+  "paths": [
+   "media_landscape.public_broadcaster"
+  ]
+ },
+ {
+  "host": "ssgi.gov.et",
+  "verdict": "does_not_exist",
+  "code": "ENOTFOUND",
+  "citations": 1,
+  "countries": [
+   "ETH"
+  ],
+  "titles": [],
+  "paths": [
+   "national_strategy"
+  ]
+ },
+ {
+  "host": "sudantv.sd",
+  "verdict": "resolver_error",
+  "code": "ESERVFAIL",
+  "citations": 1,
+  "countries": [
+   "SDN"
+  ],
+  "titles": [],
+  "paths": [
+   "media_landscape.public_broadcaster"
+  ]
+ },
+ {
+  "host": "tv.tj",
+  "verdict": "does_not_exist",
+  "code": "ENOTFOUND",
+  "citations": 1,
+  "countries": [
+   "TJK"
+  ],
+  "titles": [],
+  "paths": [
+   "media_landscape.public_broadcaster"
+  ]
+ },
+ {
+  "host": "tvm.mg",
+  "verdict": "does_not_exist",
+  "code": "ENOTFOUND",
+  "citations": 1,
+  "countries": [
+   "MDG"
+  ],
+  "titles": [],
+  "paths": [
+   "media_landscape.public_broadcaster"
+  ]
+ },
+ {
+  "host": "vandenberg.spaceforce.mil",
+  "verdict": "does_not_exist",
+  "code": "ENODATA",
+  "citations": 1,
+  "countries": [
+   "USA"
+  ],
+  "titles": [
+   "Space Launch Delta 30, United States Space Force"
+  ],
+  "paths": [
+   "launch_centres.centres.source"
+  ]
+ },
+ {
+  "host": "vtv.gob.ve",
+  "verdict": "does_not_exist",
+  "code": "ENODATA",
+  "citations": 1,
+  "countries": [
+   "VEN"
+  ],
+  "titles": [],
+  "paths": [
+   "media_landscape.public_broadcaster"
+  ]
+ },
+ {
+  "host": "watania.tn",
+  "verdict": "does_not_exist",
+  "code": "ENOTFOUND",
+  "citations": 1,
+  "countries": [
+   "TUN"
+  ],
+  "titles": [],
+  "paths": [
+   "media_landscape.public_broadcaster"
+  ]
+ },
+ {
+  "host": "yantai.gov.cn",
+  "verdict": "does_not_exist",
+  "code": "ENODATA",
+  "citations": 1,
+  "countries": [
+   "CHN"
+  ],
+  "titles": [
+   "烟台市人民政府 · Yantai Municipal People’s Government"
+  ],
+  "paths": [
+   "launch_centres.centres.source"
+  ]
+ }
+]

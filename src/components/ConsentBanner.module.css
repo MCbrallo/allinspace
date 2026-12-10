@@ -1,0 +1,142 @@
+/* ── Consent banner  ─────────────────────────────────────────
+   Renders in the root layout, OUTSIDE the .ws scope, so the workspace
+   custom properties are not available here. The values below are the
+   light theme tokens from explore.css, declared locally, with the
+   dark theme overrides keyed off html[data-theme='dark'] (the same
+   attribute the workspace store writes). */
+
+.banner {
+    --cb-glass: rgba(255, 255, 255, 0.92);
+    --cb-line: #E6E4EF;
+    --cb-ink: #211F33;
+    --cb-ink-dim: #5E5B74;
+    /* Darkened from #9794A8 (2.95:1, below AA) to clear WCAG 1.4.3. */
+    --cb-ink-faint: #757185;
+    --cb-accent: #7C5CE6;
+    --cb-accent-hover: #6B4AD7;
+    --cb-accent-soft: rgba(124, 92, 230, 0.10);
+    --cb-shadow: 0 7px 20px -9px rgba(38, 28, 74, 0.18);
+    --cb-sheen: rgba(255, 255, 255, 0.9);
+
+    position: fixed;
+    left: 50%;
+    bottom: 18px;
+    transform: translateX(-50%);
+    /* Above dossier modals (200) and drill-downs (220) · a consent prompt
+       must never be occluded by content the user opens before choosing. */
+    z-index: 1100;
+    width: min(520px, 100vw - 24px);
+    box-sizing: border-box;
+    padding: 14px 16px 13px;
+    background: var(--cb-glass);
+    -webkit-backdrop-filter: blur(22px) saturate(1.3);
+    backdrop-filter: blur(22px) saturate(1.3);
+    border: 1px solid var(--cb-line);
+    border-radius: 14px;
+    box-shadow: var(--cb-shadow), inset 0 1px 0 var(--cb-sheen);
+    color: var(--cb-ink);
+    font-family: var(--font-inter), 'Inter', system-ui, sans-serif;
+    animation: cb-rise 0.32s ease-out both;
+}
+
+:global(html[data-theme='dark']) .banner {
+    --cb-glass: rgba(22, 23, 52, 0.97);
+    --cb-line: rgba(255, 255, 255, 0.14);
+    --cb-ink: #EAE6F5;
+    --cb-ink-dim: #ADA8C4;
+    /* Lightened from #7E789B to clear AA on the dark panel. */
+    --cb-ink-faint: #948EAE;
+    --cb-accent: #9D7FFF;
+    --cb-accent-hover: #8C6BFF;
+    --cb-accent-soft: rgba(157, 127, 255, 0.16);
+    --cb-shadow: 0 10px 28px -10px rgba(0, 0, 0, 0.7);
+    --cb-sheen: rgba(255, 255, 255, 0.06);
+}
+
+@keyframes cb-rise {
+    from { opacity: 0; transform: translateX(-50%) translateY(12px); }
+    to   { opacity: 1; transform: translateX(-50%) translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .banner { animation: none; }
+}
+
+.eyebrow {
+    margin: 0 0 5px;
+    font-size: 9.5px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--cb-ink-faint);
+}
+
+.body {
+    margin: 0 0 6px;
+    font-size: 12px;
+    line-height: 1.55;
+    color: var(--cb-ink-dim);
+}
+
+.links {
+    margin: 0 0 11px;
+    font-size: 11.5px;
+    color: var(--cb-ink-faint);
+}
+.links a {
+    color: var(--cb-ink-dim);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+.links a:hover { color: var(--cb-ink); }
+.links a:focus-visible {
+    outline: 2px solid var(--cb-accent);
+    outline-offset: 2px;
+    border-radius: 3px;
+}
+
+/* Two choices with equal prominence · same size, same row, only the
+   fill differs. Declining must be as easy as accepting. */
+.actions {
+    display: flex;
+    gap: 8px;
+}
+.accept,
+.decline {
+    flex: 1 1 0;
+    padding: 8px 14px;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.16s, border-color 0.16s, color 0.16s;
+}
+.accept {
+    color: #FFFFFF;
+    background: var(--cb-accent);
+    border: 1px solid var(--cb-accent);
+}
+/* In dark, --cb-accent lightens to #9D7FFF and white drops to 3.04:1.
+   Flip to dark ink on the violet, matching the workspace CTA idiom. */
+:global(html[data-theme='dark']) .accept {
+    color: #14152A;
+}
+.accept:hover {
+    background: var(--cb-accent-hover);
+    border-color: var(--cb-accent-hover);
+}
+.decline {
+    color: var(--cb-ink-dim);
+    background: transparent;
+    border: 1px solid var(--cb-line);
+}
+.decline:hover {
+    color: var(--cb-ink);
+    background: var(--cb-accent-soft);
+}
+.accept:focus-visible,
+.decline:focus-visible {
+    outline: 2px solid var(--cb-accent);
+    outline-offset: 2px;
+}

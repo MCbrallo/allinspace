@@ -1,0 +1,702 @@
+[
+ {
+  "host": "aget.ga",
+  "citations": 1,
+  "countries": [
+   "GAB"
+  ],
+  "title": "",
+  "checks": [
+   "sweep-stripped-www",
+   "serial-recheck",
+   "as-written",
+   "other-form"
+  ]
+ },
+ {
+  "host": "arsh.gov.al",
+  "citations": 1,
+  "countries": [
+   "ALB"
+  ],
+  "title": "",
+  "checks": [
+   "sweep-stripped-www",
+   "serial-recheck",
+   "as-written",
+   "other-form"
+  ]
+ },
+ {
+  "host": "bleekandlloyd.ac.za",
+  "citations": 2,
+  "countries": [
+   "ZAF"
+  ],
+  "title": "Bleek-Lloyd Archive / San Astronomical Heritage",
+  "checks": [
+   "sweep-stripped-www",
+   "serial-recheck",
+   "as-written",
+   "other-form"
+  ]
+ },
+ {
+  "host": "kazcosmos.gov.kz",
+  "citations": 4,
+  "countries": [
+   "KAZ"
+  ],
+  "title": "KazCosmos",
+  "checks": [
+   "sweep-stripped-www",
+   "serial-recheck",
+   "as-written",
+   "other-form"
+  ]
+ },
+ {
+  "host": "korolyov.org.ua",
+  "citations": 2,
+  "countries": [
+   "UKR"
+  ],
+  "title": "Korolyov — Father of Soviet Space from Ukraine",
+  "checks": [
+   "sweep-stripped-www",
+   "serial-recheck",
+   "as-written",
+   "other-form"
+  ]
+ },
+ {
+  "host": "kuwaitastronomy.com",
+  "citations": 2,
+  "countries": [
+   "KWT"
+  ],
+  "title": "Kuwait Astronomical Society",
+  "checks": [
+   "sweep-stripped-www",
+   "serial-recheck",
+   "as-written",
+   "other-form"
+  ]
+ },
+ {
+  "host": "mikmawmoons.com",
+  "citations": 3,
+  "countries": [
+   "CAN"
+  ],
+  "title": "Mi'kmaw Moons Project",
+  "checks": [
+   "sweep-stripped-www",
+   "serial-recheck",
+   "as-written",
+   "other-form"
+  ]
+ },
+ {
+  "host": "space.gov.hu",
+  "citations": 7,
+  "countries": [
+   "HUN"
+  ],
+  "title": "Hungarian Space Office",
+  "checks": [
+   "sweep-stripped-www",
+   "serial-recheck",
+   "as-written",
+   "other-form"
+  ]
+ },
+ {
+  "host": "ssbc.sd",
+  "citations": 1,
+  "countries": [
+   "SSD"
+  ],
+  "title": "",
+  "checks": [
+   "sweep-stripped-www",
+   "serial-recheck",
+   "as-written",
+   "other-form"
+  ]
+ },
+ {
+  "host": "tv.tj",
+  "citations": 1,
+  "countries": [
+   "TJK"
+  ],
+  "title": "",
+  "checks": [
+   "sweep-stripped-www",
+   "serial-recheck",
+   "as-written",
+   "other-form"
+  ]
+ },
+ {
+  "host": "www.agenciaespacial.es",
+  "citations": 3,
+  "countries": [
+   "ESP"
+  ],
+  "title": "AEE",
+  "checks": [
+   "sweep-stripped-www",
+   "serial-recheck",
+   "as-written",
+   "other-form"
+  ]
+ },
+ {
+  "host": "www.bahrainmedia.bh",
+  "citations": 1,
+  "countries": [
+   "BHR"
+  ],
+  "title": "",
+  "checks": [
+   "sweep-stripped-www",
+   "serial-recheck",
+   "as-written",
+   "other-form"
+  ]
+ },
+ {
+  "host": "www.businessincameroon.com",
+  "citations": 2,
+  "countries": [
+   "CMR"
+  ],
+  "title": "Business in Cameroon, Cameroon launches feasibilit",
+  "checks": [
+   "sweep-stripped-www",
+   "serial-recheck",
+   "as-written",
+   "other-form"
+  ]
+ },
+ {
+  "host": "www.canal10.gob.sv",
+  "citations": 1,
+  "countries": [
+   "SLV"
+  ],
+  "title": "",
+  "checks": [
+   "sweep-stripped-www",
+   "serial-recheck",
+   "as-written",
+   "other-form"
+  ]
+ },
+ {
+  "host": "www.canal8.hn",
+  "citations": 1,
+  "countries": [
+   "HND"
+  ],
+  "title": "",
+  "checks": [
+   "sweep-stripped-www",
+   "serial-recheck",
+   "as-written",
+   "other-form"
+  ]
+ },
+ {
+  "host": "www.cce.gov.co",
+  "citations": 1,
+  "countries": [
+   "COL"
+  ],
+  "title": "",
+  "checks": [
+   "sweep-stripped-www",
+   "serial-recheck",
+   "as-written",
+   "other-form"
+  ]
+ },
+ {
+  "host": "www.cenacarta.gov.mz",
+  "citations": 2,
+  "countries": [
+   "MOZ"
+  ],
+  "title": "CENACARTA",
+  "checks": [
+   "sweep-stripped-www",
+   "serial-recheck",
+   "as-written",
+   "other-form"
+  ]
+ },
+ {
+  "host": "www.cnmgtt.com",
+  "citations": 1,
+  "countries": [
+   "TTO"
+  ],
+  "title": "",
+  "checks": [
+   "sweep-stripped-www",
+   "serial-recheck",
+   "as-written",
+   "other-form"
+  ]
+ },
+ {
+  "host": "www.csm.mc",
+  "citations": 2,
+  "countries": [
+   "MCO"
+  ],
+  "title": "Monaco Scientific Centre — Mediterranean Observati",
+  "checks": [
+   "sweep-stripped-www",
+   "serial-recheck",
+   "as-written",
+   "other-form"
+  ]
+ },
+ {
+  "host": "www.dec.gov.cy",
+  "citations": 1,
+  "countries": [
+   "CYP"
+  ],
+  "title": "",
+  "checks": [
+   "sweep-stripped-www",
+   "serial-recheck",
+   "as-written",
+   "other-form"
+  ]
+ },
+ {
+  "host": "www.digestyc.gob.sv",
+  "citations": 3,
+  "countries": [
+   "SLV"
+  ],
+  "title": "El Salvador Census",
+  "checks": [
+   "sweep-stripped-www",
+   "serial-recheck",
+   "as-written",
+   "other-form"
+  ]
+ },
+ {
+  "host": "www.ecuadorencifras.gob.pe",
+  "citations": 3,
+  "countries": [
+   "ECU"
+  ],
+  "title": "INEC Ecuador",
+  "checks": [
+   "sweep-stripped-www",
+   "serial-recheck",
+   "as-written",
+   "other-form"
+  ]
+ },
+ {
+  "host": "www.gabontelevisions.com",
+  "citations": 1,
+  "countries": [
+   "GAB"
+  ],
+  "title": "",
+  "checks": [
+   "sweep-stripped-www",
+   "serial-recheck",
+   "as-written",
+   "other-form"
+  ]
+ },
+ {
+  "host": "www.gibraltarastro.com",
+  "citations": 2,
+  "countries": [
+   "GIB"
+  ],
+  "title": "Gibraltar Astronomical Society — Outpost Stargazin",
+  "checks": [
+   "sweep-stripped-www",
+   "serial-recheck",
+   "as-written",
+   "other-form"
+  ]
+ },
+ {
+  "host": "www.jakim.gov.my",
+  "citations": 2,
+  "countries": [
+   "MYS"
+  ],
+  "title": "Islamic Guidelines for Space — Worlds First",
+  "checks": [
+   "sweep-stripped-www",
+   "serial-recheck",
+   "as-written",
+   "other-form"
+  ]
+ },
+ {
+  "host": "www.lbsliberia.com",
+  "citations": 1,
+  "countries": [
+   "LBR"
+  ],
+  "title": "",
+  "checks": [
+   "sweep-stripped-www",
+   "serial-recheck",
+   "as-written",
+   "other-form"
+  ]
+ },
+ {
+  "host": "www.mcit.gov.ir",
+  "citations": 2,
+  "countries": [
+   "IRN"
+  ],
+  "title": "MCIT Iran",
+  "checks": [
+   "sweep-stripped-www",
+   "serial-recheck",
+   "as-written",
+   "other-form"
+  ]
+ },
+ {
+  "host": "www.medios.gob.ec",
+  "citations": 1,
+  "countries": [
+   "ECU"
+  ],
+  "title": "",
+  "checks": [
+   "sweep-stripped-www",
+   "serial-recheck",
+   "as-written",
+   "other-form"
+  ]
+ },
+ {
+  "host": "www.mhc.gov.om",
+  "citations": 2,
+  "countries": [
+   "OMN"
+  ],
+  "title": "Oman Maritime Heritage",
+  "checks": [
+   "sweep-stripped-www",
+   "serial-recheck",
+   "as-written",
+   "other-form"
+  ]
+ },
+ {
+  "host": "www.mhesr.gov.sd",
+  "citations": 1,
+  "countries": [
+   "SDN"
+  ],
+  "title": "",
+  "checks": [
+   "sweep-stripped-www",
+   "serial-recheck",
+   "as-written",
+   "other-form"
+  ]
+ },
+ {
+  "host": "www.most.gov.et",
+  "citations": 2,
+  "countries": [
+   "ETH"
+  ],
+  "title": "Ethiopian Space Science and Geospatial Institute",
+  "checks": [
+   "sweep-stripped-www",
+   "serial-recheck",
+   "as-written",
+   "other-form"
+  ]
+ },
+ {
+  "host": "www.most.gov.la",
+  "citations": 1,
+  "countries": [
+   "LAO"
+  ],
+  "title": "",
+  "checks": [
+   "sweep-stripped-www",
+   "serial-recheck",
+   "as-written",
+   "other-form"
+  ]
+ },
+ {
+  "host": "www.mosttvt.gov.zm",
+  "citations": 1,
+  "countries": [
+   "ZMB"
+  ],
+  "title": "",
+  "checks": [
+   "sweep-stripped-www",
+   "serial-recheck",
+   "as-written",
+   "other-form"
+  ]
+ },
+ {
+  "host": "www.mptc.gov.la",
+  "citations": 2,
+  "countries": [
+   "LAO"
+  ],
+  "title": "LaoSat-1",
+  "checks": [
+   "sweep-stripped-www",
+   "serial-recheck",
+   "as-written",
+   "other-form"
+  ]
+ },
+ {
+  "host": "www.muzejnm.mk",
+  "citations": 3,
+  "countries": [
+   "MKD"
+  ],
+  "title": "Kokino Observatory",
+  "checks": [
+   "sweep-stripped-www",
+   "serial-recheck",
+   "as-written",
+   "other-form"
+  ]
+ },
+ {
+  "host": "www.naurugov.nr",
+  "citations": 1,
+  "countries": [
+   "NRU"
+  ],
+  "title": "",
+  "checks": [
+   "sweep-stripped-www",
+   "serial-recheck",
+   "as-written",
+   "other-form"
+  ]
+ },
+ {
+  "host": "www.omanas.org",
+  "citations": 2,
+  "countries": [
+   "OMN"
+  ],
+  "title": "Oman Astronomical Society",
+  "checks": [
+   "sweep-stripped-www",
+   "serial-recheck",
+   "as-written",
+   "other-form"
+  ]
+ },
+ {
+  "host": "www.omantv.om",
+  "citations": 1,
+  "countries": [
+   "OMN"
+  ],
+  "title": "",
+  "checks": [
+   "sweep-stripped-www",
+   "serial-recheck",
+   "as-written",
+   "other-form"
+  ]
+ },
+ {
+  "host": "www.ortc.td",
+  "citations": 1,
+  "countries": [
+   "TCD"
+  ],
+  "title": "",
+  "checks": [
+   "sweep-stripped-www",
+   "serial-recheck",
+   "as-written",
+   "other-form"
+  ]
+ },
+ {
+  "host": "www.planetarium.gov.my",
+  "citations": 2,
+  "countries": [
+   "MYS"
+  ],
+  "title": "National Planetarium Kuala Lumpur",
+  "checks": [
+   "sweep-stripped-www",
+   "serial-recheck",
+   "as-written",
+   "other-form"
+  ]
+ },
+ {
+  "host": "www.qatartv.net",
+  "citations": 1,
+  "countries": [
+   "QAT"
+  ],
+  "title": "",
+  "checks": [
+   "sweep-stripped-www",
+   "serial-recheck",
+   "as-written",
+   "other-form"
+  ]
+ },
+ {
+  "host": "www.rta.org.af",
+  "citations": 1,
+  "countries": [
+   "AFG"
+  ],
+  "title": "",
+  "checks": [
+   "sweep-stripped-www",
+   "serial-recheck",
+   "as-written",
+   "other-form"
+  ]
+ },
+ {
+  "host": "www.seychelles.gov.sc",
+  "citations": 2,
+  "countries": [
+   "SYC"
+  ],
+  "title": "Seychelles EEZ Management",
+  "checks": [
+   "sweep-stripped-www",
+   "serial-recheck",
+   "as-written",
+   "other-form"
+  ]
+ },
+ {
+  "host": "www.sntc.org.sz",
+  "citations": 2,
+  "countries": [
+   "SWZ"
+  ],
+  "title": "Swazi Cultural Heritage",
+  "checks": [
+   "sweep-stripped-www",
+   "serial-recheck",
+   "as-written",
+   "other-form"
+  ]
+ },
+ {
+  "host": "www.ssau.gov.ua",
+  "citations": 4,
+  "countries": [
+   "UKR"
+  ],
+  "title": "SSAU",
+  "checks": [
+   "sweep-stripped-www",
+   "serial-recheck",
+   "as-written",
+   "other-form"
+  ]
+ },
+ {
+  "host": "www.ssgi.gov.et",
+  "citations": 1,
+  "countries": [
+   "ETH"
+  ],
+  "title": "",
+  "checks": [
+   "sweep-stripped-www",
+   "serial-recheck",
+   "as-written",
+   "other-form"
+  ]
+ },
+ {
+  "host": "www.tvm.mg",
+  "citations": 1,
+  "countries": [
+   "MDG"
+  ],
+  "title": "",
+  "checks": [
+   "sweep-stripped-www",
+   "serial-recheck",
+   "as-written",
+   "other-form"
+  ]
+ },
+ {
+  "host": "www.vtv.gob.ve",
+  "citations": 1,
+  "countries": [
+   "VEN"
+  ],
+  "title": "",
+  "checks": [
+   "sweep-stripped-www",
+   "serial-recheck",
+   "as-written",
+   "other-form"
+  ]
+ },
+ {
+  "host": "www.watania.tn",
+  "citations": 1,
+  "countries": [
+   "TUN"
+  ],
+  "title": "",
+  "checks": [
+   "sweep-stripped-www",
+   "serial-recheck",
+   "as-written",
+   "other-form"
+  ]
+ },
+ {
+  "host": "www.wkfl.li",
+  "citations": 2,
+  "countries": [
+   "LIE"
+  ],
+  "title": "Liechtenstein Precision Engineering Heritage",
+  "checks": [
+   "sweep-stripped-www",
+   "serial-recheck",
+   "as-written",
+   "other-form"
+  ]
+ }
+]

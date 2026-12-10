@@ -1,0 +1,59 @@
+/* CoverageBadge · honest coverage primitive */
+
+.cov-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 10px;
+    margin: 0;
+    background: var(--panel-2, #F5F4FA);
+    border: 1px solid var(--line, #E6E4EF);
+    border-radius: 6px;
+    font-family: inherit;
+    color: var(--ink-dim, #5E5B74);
+    cursor: default;
+}
+button.cov-badge { cursor: pointer; }
+button.cov-badge:hover { background: var(--line, #E6E4EF); }
+
+.cov-numbers {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 2px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-weight: 700;
+    color: var(--ink, #211F33);
+    font-size: 12.5px;
+    line-height: 1;
+}
+.cov-sep { color: var(--ink-faint, #9794A8); font-weight: 400; }
+.cov-t   { color: var(--ink-dim, #5E5B74); font-weight: 600; }
+
+.cov-label {
+    font-size: 11px;
+    color: var(--ink-faint, #9794A8);
+    letter-spacing: 0.02em;
+}
+
+.cov-dots {
+    display: inline-flex;
+    gap: 3px;
+}
+.cov-dot {
+    width: 6px; height: 6px;
+    border-radius: 50%;
+    background: var(--line, #E6E4EF);
+}
+.cov-dot.is-on { background: currentColor; }
+
+/* Confidence colour drives the filled dot colour via currentColor */
+.cov-conf-high   { color: #1E9E5A; }   /* green */
+.cov-conf-medium { color: #B8860B; }   /* amber */
+.cov-conf-low    { color: #C2410C; }   /* rust */
+.cov-conf-gap    { color: #94A1B5; }   /* slate */
+
+/* Compact size */
+.cov-sm { padding: 4px 8px; gap: 6px; }
+.cov-sm .cov-numbers { font-size: 11.5px; }
+.cov-sm .cov-label { font-size: 10px; }
+.cov-sm .cov-dot { width: 5px; height: 5px; }

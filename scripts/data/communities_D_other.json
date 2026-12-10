@@ -1,0 +1,267 @@
+{
+  "region": "Caribbean + Pacific + other small territories",
+  "compiled_from": "Minority Rights Group International (https://minorityrights.org/country/) + national census references",
+  "compiled_at": "2026-05",
+  "countries": {
+    "JAM": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "The pre-Columbian Taino population was largely extinguished during Spanish colonisation; no group meets ILO 169 / UN DRIP criteria today (per MRG Jamaica profile)."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Afro-Jamaican majority (~92%, STATIN 2011 Census); mixed (~6%), with small East Indian, Chinese, Lebanese-Syrian and European-descent merchant communities."
+      }
+    },
+    "TTO": {
+      "indigenous": {
+        "status": "present",
+        "note": "The Santa Rosa First Peoples Community (Carib descendants, Arima) is officially recognised by the Government of Trinidad and Tobago since 1990; population in the low hundreds (per MRG profile)."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Indo-Trinidadian (~35.4%), Afro-Trinidadian (~34.2%), mixed (~22.8%); smaller Chinese, Syrian-Lebanese, Portuguese, and European communities (CSO 2011 Census)."
+      }
+    },
+    "BRB": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Pre-Columbian inhabitants (Kalinago, Arawak) were extinct by early colonisation; no recognised indigenous group today (per MRG profile)."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Afro-Barbadian majority (~92.4%, BSS 2010 Census); mixed (~3.1%), white-Bajan (~2.7%) and small Indo-Barbadian and Chinese minorities."
+      }
+    },
+    "BHS": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Lucayan Taino population was extinguished by early Spanish enslavement (16th century); no recognised indigenous group today."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Afro-Bahamian majority (~90.6%, Bahamas DoS 2010 Census); white (~4.7%), mixed (~2.1%), with small Haitian, Asian and Latin American communities."
+      }
+    },
+    "ATG": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Pre-Columbian Arawak and Kalinago populations were extinguished during colonisation; no recognised indigenous group today."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Afro-Antiguan majority (~87.3%, Statistics Division 2011 Census); mixed (~4.7%), Hispanic (~2.7%) and small white, East Indian and Syrian-Lebanese communities."
+      }
+    },
+    "DMA": {
+      "indigenous": {
+        "status": "present",
+        "note": "Kalinago (Carib) people in the Kalinago Territory (~3,000 people, 7 villages) — the largest surviving indigenous community in the Eastern Caribbean (per MRG and Dominica CSO 2011 Census)."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Afro-Dominican majority (~86.6%); mixed (~9.1%); Kalinago indigenous (~2.9%); small white-Creole and Syrian-Lebanese communities (CSO 2011 Census)."
+      }
+    },
+    "GRD": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Pre-Columbian Kalinago population was extinguished by 1654 (Sauteurs); no recognised indigenous group today."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Afro-Grenadian majority (~82.4%, CSO 2011 Census); mixed (~13.3%), East Indian (~2.2%) and small white-Creole and Syrian-Lebanese communities."
+      }
+    },
+    "KNA": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Pre-Columbian Kalinago population was extinguished during early colonisation; no recognised indigenous group today."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Afro-Kittitian majority (~92.5%, Statistics Department 2011 Census); mixed (~3.0%), white (~2.1%), with small East Indian and Lebanese communities."
+      }
+    },
+    "LCA": {
+      "indigenous": {
+        "status": "gap",
+        "note": "Small numbers of self-identified Kalinago descendants reportedly survive (notably in Choiseul), but no government-recognised territory or published census figure (per MRG profile)."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Afro-Saint Lucian majority (~85.3%, CSO 2010 Census); mixed (~10.9%), East Indian (~2.2%), with small white-Creole and Syrian-Lebanese communities."
+      }
+    },
+    "VCT": {
+      "indigenous": {
+        "status": "present",
+        "note": "Garifuna (Black Carib) and Kalinago descendants survive primarily in Sandy Bay, Owia and Fancy on the windward coast; no separate census category but recognised in cultural policy (per MRG profile)."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Afro-Vincentian majority (~71.2%, Statistical Office 2012 Census); mixed (~23.0%), Indigenous/Carib (~3.0%), East Indian (~1.1%), with small Portuguese and white communities."
+      }
+    },
+    "NZL": {
+      "indigenous": {
+        "status": "present",
+        "note": "Māori are the indigenous people of Aotearoa (~17.8%, Stats NZ 2023 Census). The Treaty of Waitangi (1840) is the founding constitutional document."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Māori (~17.8%), Asian (~17.3%), Pacific Peoples (~8.9%), MELAA (Middle Eastern / Latin American / African) (~2.1%); remainder European-descent (Stats NZ 2023 Census)."
+      }
+    },
+    "PNG": {
+      "indigenous": {
+        "status": "present",
+        "note": "Native Papuans and Melanesians constitute the great majority of the population, organised into more than 800 language groups; recognised as indigenous under PNG's customary land regime and UN DRIP (per IWGIA Yearbook 2024)."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Bougainvilleans, Highlanders, coastal Papuans and island groups; small Chinese, Australian and Filipino expatriate communities. No single dominant ethnolinguistic group (per NSO 2011 Census)."
+      }
+    },
+    "FJI": {
+      "indigenous": {
+        "status": "present",
+        "note": "iTaukei (indigenous Fijian) constitute ~56.8% of the population (Fiji Bureau of Statistics 2017 Census); recognised under the iTaukei Affairs Act and UN DRIP."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Indo-Fijian (~37.5%, descendants of indentured labourers); Rotuman (~1.2%); plus small Chinese, European, Banaban and other Pacific Islander communities (FBoS 2017 Census)."
+      }
+    },
+    "WSM": {
+      "indigenous": {
+        "status": "present",
+        "note": "Indigenous Samoans constitute ~96% of the population (Samoa Bureau of Statistics 2021 Census); fa'a Samoa customary land tenure covers ~81% of land."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Euronesian / part-Samoan (~2%), with small Chinese, European and other Pacific Islander communities (SBS 2021 Census)."
+      }
+    },
+    "VUT": {
+      "indigenous": {
+        "status": "present",
+        "note": "Ni-Vanuatu (indigenous Melanesians) constitute ~98% of the population (Vanuatu NSO 2020 Census); customary land tenure is constitutionally protected."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Small communities of other Pacific Islanders, Europeans (mainly French and Australian), Chinese and Vietnamese; together ~2% (VNSO 2020 Census)."
+      }
+    },
+    "SLB": {
+      "indigenous": {
+        "status": "present",
+        "note": "Indigenous Melanesians constitute ~95.3% of the population (Solomon Islands NSO 2019 Census); customary land covers ~87% of land area."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Polynesian (~3.1%, mainly Rennell, Bellona, Tikopia, Ontong Java), Micronesian (~1.2%, mainly Gilbertese resettlers), with small Chinese and European communities (SINSO 2019 Census)."
+      }
+    },
+    "TON": {
+      "indigenous": {
+        "status": "present",
+        "note": "Indigenous Tongans (Polynesian) constitute ~97% of the population (Tonga Statistics Department 2021 Census); land tenure is reserved to Tongan subjects under the 1875 Constitution."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Part-Tongan (~1.7%), with small Chinese, European, and other Pacific Islander communities (~1%) (Statistics Department 2021 Census)."
+      }
+    },
+    "KIR": {
+      "indigenous": {
+        "status": "present",
+        "note": "I-Kiribati (Micronesian) constitute ~96% of the population (Kiribati NSO 2020 Census); customary land tenure is recognised under the constitution."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Banaban community on Rabi (Fiji) and Banaba; small mixed I-Kiribati / European (~1.8%) and Tuvaluan, Chinese and other communities (KNSO 2020 Census)."
+      }
+    },
+    "TUV": {
+      "indigenous": {
+        "status": "present",
+        "note": "Indigenous Tuvaluans (Polynesian) constitute ~96% of the population (Tuvalu Central Statistics Division 2017 Census); customary land tenure is the dominant land regime."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Small I-Kiribati community on Nui (~1%), with very small mixed Tuvaluan-European and other Pacific Islander minorities (CSD 2017 Census)."
+      }
+    },
+    "NRU": {
+      "indigenous": {
+        "status": "present",
+        "note": "Indigenous Nauruans (Micronesian) constitute ~88.9% of the population (Nauru Bureau of Statistics 2021 Census); land is held under customary tenure restricted to Nauruan citizens."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Other Pacific Islanders (~6.6%, mainly I-Kiribati and Tuvaluan phosphate-era labour descendants), Chinese (~2%), and European (~1%) (Bureau of Statistics 2021 Census)."
+      }
+    },
+    "PLW": {
+      "indigenous": {
+        "status": "present",
+        "note": "Indigenous Palauans (Micronesian) constitute ~73% of the population (Palau Bureau of Budget and Planning 2020 Census); land ownership is constitutionally restricted to Palauan citizens."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Filipino (~16.3%, largely contract workers), Chinese (~1.6%), other Asian (~3.4%); small Carolinian (Sonsorolese, Tobian) indigenous minorities and Americans (BBP 2020 Census)."
+      }
+    },
+    "MHL": {
+      "indigenous": {
+        "status": "present",
+        "note": "Indigenous Marshallese (Micronesian) constitute ~92.1% of the population (RMI Economic Policy, Planning and Statistics Office 2021 Census); customary land tenure (alab/iroij/dri jerbal) is constitutionally recognised."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Mixed Marshallese (~5.9%), with small Filipino, American and other communities. Ri-Enewetak and Bikinian populations displaced by US nuclear testing remain a distinct constituency (EPPSO 2021 Census)."
+      }
+    },
+    "FSM": {
+      "indigenous": {
+        "status": "present",
+        "note": "Indigenous Micronesians (Chuukese, Pohnpeian, Kosraean, Yapese and outer-island groups) constitute ~96% of the population (FSM Statistics Office 2010 Census); land tenure is restricted to FSM citizens under the constitution."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Polynesian outliers (Kapingamarangi, Nukuoro on Pohnpei) and small Filipino, American and Asian communities. Inter-state ethnolinguistic diversity is the main internal division (FSM Statistics Office 2010 Census)."
+      }
+    },
+    "MAC": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Macau SAR has no population meeting ILO 169 / UN DRIP criteria; the territory was a Portuguese settlement from 1557 with no recognised pre-colonial indigenous group."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Han Chinese majority (~88.7%, mainly Cantonese, DSEC 2021 Census); Filipino (~4.6%), Vietnamese (~2.4%), Portuguese (~1.0%); the Macanese (Eurasian Portuguese-Chinese creole) community numbers in the low thousands."
+      }
+    },
+    "GRL": {
+      "indigenous": {
+        "status": "present",
+        "note": "Greenlandic Inuit (Kalaallit) constitute ~89% of the population (Statistics Greenland 2024); recognised as indigenous under the Danish Self-Government Act 2009 and UN DRIP."
+      },
+      "minorities": {
+        "status": "present",
+        "note": "Danish-born residents constitute ~10% of the population (Statistics Greenland 2024); very small Faroese, Thai-Greenlandic and other communities."
+      }
+    },
+    "ATA": {
+      "indigenous": {
+        "status": "not_applicable",
+        "note": "Antarctica has no permanent or indigenous population; under the 1959 Antarctic Treaty the continent is reserved for peaceful scientific use."
+      },
+      "minorities": {
+        "status": "not_applicable",
+        "note": "No permanent settled population; only rotating scientific station personnel from treaty parties (~1,000 in winter, ~5,000 in summer per COMNAP)."
+      }
+    }
+  }
+}

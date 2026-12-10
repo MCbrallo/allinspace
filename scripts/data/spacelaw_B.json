@@ -1,0 +1,123 @@
+{
+  "region": "SE Asia + Oceania + Caribbean + small territories",
+  "compiled_from": "UNOOSA National Space Legislation Database",
+  "compiled_at": "2026-05",
+  "countries": {
+    "IDN": {
+      "status": "present",
+      "note": "Law No. 21 of 2013 on Space Activities, a comprehensive national space act covering launch, registration, liability and remote sensing, originally administered by LAPAN and now under BRIN."
+    },
+    "MYS": {
+      "status": "partial",
+      "note": "No dedicated space act in force; the Malaysian Space Board operates under MOSTI and satellite activities are regulated through the Communications and Multimedia Act 1998. A Malaysian Space Board Act 2022 has been enacted to formalise the agency."
+    },
+    "PHL": {
+      "status": "present",
+      "note": "Republic Act No. 11363, the Philippine Space Act of 2019, establishing PhilSA and a comprehensive national space policy framework."
+    },
+    "SGP": {
+      "status": "present",
+      "note": "Space Activities Act 2023, a comprehensive licensing and liability regime administered by the Office for Space Technology and Industry under EDB."
+    },
+    "THA": {
+      "status": "partial",
+      "note": "Geo-Informatics and Space Technology Development Agency Act 2008 and the National Space Policy 2017 are in force; a comprehensive draft Space Activities Act has been under consideration but not yet enacted."
+    },
+    "VNM": {
+      "status": "partial",
+      "note": "No comprehensive dedicated space act; activities are regulated through the Law on Telecommunications, the Law on Radio Frequencies, and government decrees on satellite communications, alongside the National Space Strategy to 2030."
+    },
+    "BRN": {
+      "status": "not_applicable",
+      "note": "No dedicated national space legislation; no national space programme or domestic satellite operator. Telecommunications and satellite use fall under the Authority for Info-communications Technology Industry framework."
+    },
+    "KHM": {
+      "status": "not_applicable",
+      "note": "No dedicated national space law; Cambodia has no national space programme or operating satellite, with telecommunications and orbital filings handled under the Telecommunications Law 2015."
+    },
+    "LAO": {
+      "status": "partial",
+      "note": "No dedicated national space act; Lao operates the LaoSat-1 communications satellite under cooperative arrangements with China and regulates the sector through the Law on Telecommunications and a Prime Ministerial Decree on satellite services."
+    },
+    "MMR": {
+      "status": "not_applicable",
+      "note": "No dedicated national space law is recorded in UNOOSA; based on pre-2021 state, satellite use was governed by the Telecommunications Law 2013 with no comprehensive space act."
+    },
+    "TLS": {
+      "status": "not_applicable",
+      "note": "No national space legislation; Timor-Leste has no space programme or operator, and orbital and frequency matters are handled under general telecommunications regulation."
+    },
+    "NZL": {
+      "status": "present",
+      "note": "Outer Space and High-altitude Activities Act 2017, a comprehensive licensing regime administered by the Ministry of Business, Innovation and Employment, enabling Rocket Lab launches from Mahia."
+    },
+    "PNG": {
+      "status": "not_applicable",
+      "note": "No dedicated national space legislation; Papua New Guinea has no national space programme and satellite communications are regulated under the National Information and Communications Technology Act 2009."
+    },
+    "FJI": {
+      "status": "not_applicable",
+      "note": "No dedicated national space law; Fiji has no national space programme, and satellite and frequency matters are handled under the Telecommunications Promulgation 2008."
+    },
+    "WSM": {
+      "status": "not_applicable",
+      "note": "No national space legislation; Samoa has no space programme or operator and no need for dedicated space law."
+    },
+    "VUT": {
+      "status": "not_applicable",
+      "note": "No dedicated national space law; Vanuatu has no space programme. Telecommunications and orbital filings are regulated under the Telecommunications, Radiocommunications and Broadcasting Regulation Act."
+    },
+    "SLB": {
+      "status": "not_applicable",
+      "note": "No national space legislation; Solomon Islands has no space programme or operator."
+    },
+    "TON": {
+      "status": "partial",
+      "note": "No comprehensive dedicated space act, but Tonga has historically administered geostationary orbital slot filings through the Tongan Communications Corporation and the Communications Act, giving it a distinctive but limited space-regulatory footprint."
+    },
+    "PLW": {
+      "status": "not_applicable",
+      "note": "No national space legislation; Palau has no space programme or operator."
+    },
+    "FSM": {
+      "status": "not_applicable",
+      "note": "No national space legislation; the Federated States of Micronesia has no space programme or operator."
+    },
+    "NCL": {
+      "status": "not_applicable",
+      "note": "New Caledonia is a French overseas territory and does not legislate independently for space; the French Space Operations Act of 3 June 2008 (Loi relative aux operations spatiales) applies via metropolitan France."
+    },
+    "PYF": {
+      "status": "not_applicable",
+      "note": "French Polynesia is a French overseas collectivity and does not legislate independently for space; the French Space Operations Act of 3 June 2008 applies via metropolitan France."
+    },
+    "ATA": {
+      "status": "not_applicable",
+      "note": "Antarctica has no national legislature; activities are governed by the 1959 Antarctic Treaty system rather than national space law."
+    },
+    "KIR": {
+      "status": "not_applicable",
+      "note": "No national space legislation; Kiribati has no space programme or operator."
+    },
+    "TUV": {
+      "status": "not_applicable",
+      "note": "No national space legislation; Tuvalu has no space programme or operator."
+    },
+    "NRU": {
+      "status": "not_applicable",
+      "note": "No national space legislation; Nauru has no space programme or operator."
+    },
+    "MHL": {
+      "status": "not_applicable",
+      "note": "No dedicated national space law; the Marshall Islands hosts the US Reagan Test Site at Kwajalein under bilateral arrangements but has no domestic space legislation."
+    },
+    "GRL": {
+      "status": "not_applicable",
+      "note": "Greenland is part of the Kingdom of Denmark and does not legislate independently for space; the Danish Outer Space Act (Act No. 409 of 11 May 2016) on activities in outer space applies."
+    },
+    "MAC": {
+      "status": "not_applicable",
+      "note": "Macao is a Special Administrative Region of China; national space matters are covered by the Chinese national space law framework, including the Regulations on Registration of Objects Launched into Outer Space 2001 and related interim measures."
+    }
+  }
+}

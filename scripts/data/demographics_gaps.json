@@ -1,0 +1,49 @@
+{
+  "_meta": {
+    "what": "Vetted official values to fill the audit gaps #5 (GDP per capita), #6 (literacy), #7 (median age) in audited_dump.json. Every value is taken verbatim from the cited official/public-domain source; no value is converted, interpolated or estimated. Countries with no official value for a metric are intentionally ABSENT here (honest-empty in the dump).",
+    "collected": "2026-06-16",
+    "sourcing_discipline": "docs/DATA-COMPLETION-SOURCES.md G3.3 gate; no noai/non-redistributable sources",
+    "field_semantics": {
+      "gdp_per_capita": "NOMINAL GDP per capita in CURRENT US dollars (matches the existing World-Bank-nominal semantics of audited_dump.json gdp_per_capita; CIA Factbook PPP-2015$ figures are deliberately NOT used here because they are a different metric)",
+      "literacy_pct": "adult literacy rate, total population aged 15+ (%)",
+      "median_age": "median age of total population (years)"
+    }
+  },
+  "gdp_per_capita": {
+    "CUB": { "value": 9605.28, "dataDate": "2020-12-31", "confidence": "medium", "source": { "label": "World Bank Open Data · GDP per capita (current US$), NY.GDP.PCAP.CD (latest available: 2020)", "url": "https://api.worldbank.org/v2/country/CUB/indicator/NY.GDP.PCAP.CD?format=json&mrnev=1" } },
+    "SSD": { "value": 1080.15, "dataDate": "2015-12-31", "confidence": "medium", "source": { "label": "World Bank Open Data · GDP per capita (current US$), NY.GDP.PCAP.CD (latest available: 2015)", "url": "https://api.worldbank.org/v2/country/SSD/indicator/NY.GDP.PCAP.CD?format=json&mrnev=1" } },
+    "ERI": { "value": 688.68, "dataDate": "2011-12-31", "confidence": "medium", "source": { "label": "World Bank Open Data · GDP per capita (current US$), NY.GDP.PCAP.CD (latest available: 2011)", "url": "https://api.worldbank.org/v2/country/ERI/indicator/NY.GDP.PCAP.CD?format=json&mrnev=1" } },
+    "YEM": { "value": 633.89, "dataDate": "2018-12-31", "confidence": "medium", "source": { "label": "World Bank Open Data · GDP per capita (current US$), NY.GDP.PCAP.CD (latest available: 2018)", "url": "https://api.worldbank.org/v2/country/YEM/indicator/NY.GDP.PCAP.CD?format=json&mrnev=1" } },
+    "TWN": { "value": 34430, "dataDate": "2024-12-31", "confidence": "high", "source": { "label": "IMF World Economic Outlook (GDP per capita, current US$) as cited by the official Government Portal of the Republic of China (Taiwan) · two-source", "url": "https://www.taiwan.gov.tw/content_7.php" } }
+  },
+  "literacy_pct": {
+    "HTI": { "value": 68, "dataDate": "2017-12-31", "confidence": "medium", "source": { "label": "CIA World Factbook · Haiti · Literacy, total population (2017 est.) · US-federal public domain (factbook.json snapshot)", "url": "https://raw.githubusercontent.com/factbook/factbook.json/master/central-america-n-caribbean/ha.json" } },
+    "TKM": { "value": 99.9, "dataDate": "2022-12-31", "confidence": "medium", "source": { "label": "CIA World Factbook · Turkmenistan · Literacy, total population (2022 est.) · US-federal public domain (factbook.json snapshot)", "url": "https://raw.githubusercontent.com/factbook/factbook.json/master/central-asia/tx.json" } },
+    "MAC": { "value": 96.5, "dataDate": "2016-12-31", "confidence": "high", "source": { "label": "DSEC Macau · 2016 Population By-Census, literacy rate of population aged 15+ (96.5%) · official census, aligned with UNESCO UIS", "url": "https://www.dsec.gov.mo/getAttachment/e20c6bab-ada4-4f83-9349-e72605674a42/E_ICEN_PUB_2016_Y.aspx" } }
+  },
+  "median_age": {
+    "ESH": { "value": 21.8, "dataDate": "2025-12-31", "confidence": "medium", "source": { "label": "CIA World Factbook · Western Sahara · Median age, total population (2025 est.) · US-federal public domain (factbook.json snapshot)", "url": "https://raw.githubusercontent.com/factbook/factbook.json/master/africa/wi.json" } }
+  },
+  "honest_empty": {
+    "gdp_per_capita": {
+      "PRK": "No official nominal current-US$ figure (not a World Bank reporter; CIA gives only PPP-2015$, a different metric)",
+      "GIB": "No CIA Factbook real-GDP figure; not a World Bank reporter",
+      "GUF": "INSEE publishes GDP per capita for French Guiana in EUR only (≈15,600 EUR, 2022); converting to US$ would require an FX rate not present in the source — left empty rather than fabricate a conversion",
+      "ESH": "Disputed territory; CIA gives only PPP-2007$ ($2,500), a different metric and stale",
+      "XSL": "Somaliland — no internationally recognised official GDP-per-capita figure",
+      "VAT": "Holy See — no resident economy / no official GDP-per-capita figure",
+      "ATA": "Antarctica — no resident economy"
+    },
+    "literacy_pct": {
+      "GUF": "No GUF-specific official adult literacy rate published (France reports nationally, not per overseas department)",
+      "GIB": "No CIA Factbook literacy field for Gibraltar",
+      "ESH": "No CIA Factbook literacy field for Western Sahara",
+      "XSL": "Somaliland — no recognised official literacy figure",
+      "VAT": "Holy See — no resident-population literacy figure",
+      "ATA": "Antarctica — no resident population"
+    },
+    "median_age": {
+      "XSL": "Somaliland — no recognised official median-age figure"
+    }
+  }
+}

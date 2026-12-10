@@ -1,0 +1,2575 @@
+/* ── profile-viz · shared chrome for every dossier primitive ──
+   Imported once by CountryDetail (and the dev harness). Keeps the
+   tile look coherent across MetricTile / DonutTile / TierBadge /
+   etc. so the spec sheet reads as one designed surface. */
+
+/* Card chrome · flat editorial. Hairline border, no shadow at
+   rest. Slight border-color shift on hover. Restraint > decoration. */
+.pv-card {
+    position: relative;
+    display: flex; flex-direction: column;
+    gap: 6px;
+    padding: 14px 16px;
+    background: #FFFFFF;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    font-family: var(--sans);
+    color: var(--ink);
+    transition: border-color 140ms ease;
+}
+.pv-card[data-interactive='true'] { cursor: pointer; }
+.pv-card[data-interactive='true']:hover { border-color: var(--gold-line); }
+
+/* Eyebrow label · uppercase small caps above the value. The label
+   for what the tile is showing (e.g. "MEDIAN AGE"). */
+.pv-label {
+    font-size: 9.5px;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+    line-height: 1;
+}
+
+/* Big value · the headline number / word / phrase. Serif for the
+   editorial feel; the bento tiles in the rest of the workspace use
+   Newsreader for the same reason. */
+.pv-value {
+    font-family: var(--serif);
+    font-size: 22px;
+    font-weight: 500;
+    letter-spacing: -0.005em;
+    line-height: 1;
+    color: var(--navy);
+    font-variant-numeric: tabular-nums;
+}
+.pv-value-unit {
+    margin-left: 4px;
+    font-family: var(--sans);
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--ink-faint);
+    letter-spacing: 0.04em;
+    text-transform: lowercase;
+}
+
+/* Delta chip · "+2.6 vs region" sort of thing. Sits in a small
+   pill, gets a sign color. */
+.pv-delta {
+    display: inline-flex; align-items: center; gap: 3px;
+    padding: 1px 7px;
+    background: var(--panel-2);
+    border-radius: 999px;
+    font-size: 10px; font-weight: 700;
+    letter-spacing: 0.02em;
+    font-variant-numeric: tabular-nums;
+}
+.pv-delta[data-sign='positive'] {
+    background: rgba(30, 158, 90, 0.12);
+    color: #1E7A43;
+}
+.pv-delta[data-sign='negative'] {
+    background: rgba(194, 80, 46, 0.12);
+    color: #9F3F22;
+}
+.pv-delta[data-sign='neutral'] {
+    background: var(--panel-2);
+    color: var(--ink-faint);
+}
+.pv-delta svg { flex-shrink: 0; }
+
+/* Source line · italic caption underneath the tile. One line, no
+   wrap by default; ellipses on overflow with the full source as an
+   aria-label so the suppress-tooltips effect doesn't lose it. */
+.pv-source {
+    margin-top: auto;
+    font-family: var(--sans);
+    font-size: 9.5px;
+    font-weight: 500;
+    font-style: italic;
+    color: var(--ink-faint);
+    letter-spacing: 0.02em;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Empty state · one honest line, no animation. */
+.pv-empty {
+    margin: 0;
+    font-family: var(--sans);
+    font-size: 11px;
+    font-weight: 500;
+    font-style: italic;
+    color: var(--ink-faint);
+}
+
+/* Loading state · subtle pulsing shimmer block. */
+.pv-skel {
+    background: linear-gradient(
+        90deg,
+        rgba(0,0,0,0.04) 0%,
+        rgba(0,0,0,0.08) 50%,
+        rgba(0,0,0,0.04) 100%
+    );
+    background-size: 200% 100%;
+    border-radius: 6px;
+    animation: pv-shimmer 1.4s ease-in-out infinite;
+}
+@keyframes pv-shimmer {
+    0%   { background-position:  100% 0; }
+    100% { background-position: -100% 0; }
+}
+
+/* Inline row · MetricTile + Sparkline sit on one line. */
+.pv-row {
+    display: flex; align-items: baseline; gap: 8px;
+    flex-wrap: nowrap;
+}
+
+/* Reduced motion · accessibility primitive. */
+@media (prefers-reduced-motion: reduce) {
+    .pv-skel { animation: none; }
+}
+
+/* ── DonutTile ────────────────────────────────────────────────── */
+.pv-donut-row {
+    display: flex; align-items: center; gap: 12px;
+}
+.pv-donut-svg {
+    flex-shrink: 0;
+}
+.pv-donut-legend {
+    list-style: none; margin: 0; padding: 0;
+    display: flex; flex-direction: column;
+    gap: 4px;
+    min-width: 0; flex: 1;
+}
+.pv-donut-legend li {
+    display: grid;
+    grid-template-columns: 8px 1fr auto;
+    align-items: center;
+    gap: 6px;
+    font-size: 10.5px;
+    color: var(--ink);
+    line-height: 1.2;
+}
+.pv-donut-swatch {
+    width: 8px; height: 8px;
+    border-radius: 2px;
+    box-shadow: 0 0 0 1px rgba(38,28,74,0.10);
+}
+.pv-donut-legend-l {
+    font-weight: 500;
+    color: var(--ink-dim);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+.pv-donut-legend-v {
+    font-weight: 700;
+    color: var(--navy);
+    font-variant-numeric: tabular-nums;
+}
+.pv-donut-more {
+    grid-column: 1 / -1 !important;
+    font-size: 10px;
+    font-style: italic;
+    color: var(--ink-faint);
+    margin-top: 2px;
+}
+
+/* ── TierBadge ────────────────────────────────────────────────── */
+.pv-tierbadge-row {
+    display: flex; align-items: center; gap: 12px;
+}
+.pv-tierbadge-svg { flex-shrink: 0; }
+.pv-tierbadge-body {
+    display: flex; flex-direction: column;
+    gap: 6px;
+    min-width: 0; flex: 1;
+}
+.pv-tierbadge-label {
+    margin: 0;
+    font-family: var(--serif);
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--navy);
+    line-height: 1.2;
+}
+.pv-tierbadge-scale {
+    margin: 0;
+    display: inline-flex; align-items: center; gap: 4px;
+}
+.pv-tierbadge-pip {
+    display: inline-block;
+    width: 10px; height: 4px;
+    border-radius: 2px;
+    transition: transform 140ms ease;
+}
+.pv-tierbadge-pip[data-here='true'] {
+    transform: scaleY(1.6);
+}
+
+/* ── MatrixGrid ───────────────────────────────────────────────── */
+.pv-matrix-legend {
+    list-style: none; margin: 0 0 6px; padding: 0;
+    display: inline-flex; flex-wrap: wrap; gap: 4px 10px;
+    font-size: 10px;
+    color: var(--ink-dim);
+}
+.pv-matrix-legend li {
+    display: inline-flex; align-items: center; gap: 5px;
+}
+.pv-matrix-swatch {
+    display: inline-block;
+    width: 9px; height: 9px;
+    border-radius: 2px;
+    box-shadow: 0 0 0 1px rgba(38,28,74,0.10);
+}
+.pv-matrix-scroll {
+    overflow-x: auto;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(38,28,74,0.18) transparent;
+}
+.pv-matrix-head, .pv-matrix-row {
+    display: grid;
+    grid-template-columns: minmax(120px, 1fr) repeat(var(--cols, 8), 26px);
+    align-items: center;
+    gap: 4px;
+}
+.pv-matrix-head {
+    padding-bottom: 4px;
+    border-bottom: 1px solid var(--line-soft);
+}
+.pv-matrix-col {
+    font-size: 9.5px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+    text-align: center;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.pv-matrix-body {
+    display: flex; flex-direction: column;
+    gap: 4px;
+    padding-top: 4px;
+}
+.pv-matrix-rowlabel {
+    display: flex; flex-direction: column;
+    gap: 1px;
+    min-width: 0;
+}
+.pv-matrix-rowlabel-l {
+    font-size: 11.5px;
+    font-weight: 600;
+    color: var(--ink);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+.pv-matrix-rowlabel-sub {
+    font-size: 9.5px;
+    color: var(--ink-faint);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+.pv-matrix-cell-wrap, .pv-matrix-cell-link {
+    display: inline-flex;
+    justify-content: center;
+}
+.pv-matrix-cell-link {
+    text-decoration: none;
+}
+.pv-matrix-cell {
+    display: inline-block;
+    width: 22px; height: 22px;
+    border-radius: 4px;
+    box-shadow: 0 0 0 1px rgba(38,28,74,0.12);
+    transition: transform 140ms ease, box-shadow 140ms ease;
+}
+.pv-matrix-cell-wrap:hover .pv-matrix-cell,
+.pv-matrix-cell-link:hover .pv-matrix-cell {
+    transform: scale(1.12);
+    box-shadow: 0 0 0 2px var(--gold-soft), 0 0 0 1px rgba(38,28,74,0.20);
+}
+
+/* ── Timeline ─────────────────────────────────────────────────── */
+.pv-timeline-track {
+    position: relative;
+    margin-top: 8px;
+    padding: 0 8px;
+}
+.pv-timeline-axis {
+    position: absolute;
+    left: 8px; right: 8px;
+    top: 50%;
+    height: 1px;
+    background: var(--line);
+    transform: translateY(-0.5px);
+}
+.pv-timeline-tick {
+    position: absolute;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    display: flex; flex-direction: column; align-items: center;
+    pointer-events: none;
+}
+.pv-timeline-tick i {
+    width: 1px; height: 6px;
+    background: var(--line);
+    margin-bottom: 2px;
+}
+.pv-timeline-tick em {
+    font-style: normal;
+    font-size: 9px;
+    font-weight: 600;
+    color: var(--ink-faint);
+    font-variant-numeric: tabular-nums;
+}
+.pv-timeline-event {
+    position: absolute;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    display: flex; flex-direction: column; align-items: center;
+}
+.pv-timeline-event[data-above='true'] {
+    flex-direction: column-reverse;
+}
+.pv-timeline-dot {
+    width: 9px; height: 9px;
+    border-radius: 50%;
+    border: 1.5px solid #FFFFFF;
+    box-shadow:
+        0 0 0 1px rgba(38,28,74,0.25),
+        0 1px 2px rgba(38,28,74,0.30);
+    z-index: 2;
+}
+.pv-timeline-label {
+    margin-top: 6px;
+    padding: 3px 8px;
+    background: rgba(255, 255, 255, 0.95);
+    border: 1px solid var(--line);
+    border-radius: 5px;
+    font-size: 10px;
+    font-weight: 600;
+    color: var(--ink);
+    white-space: nowrap;
+    display: inline-flex; align-items: baseline; gap: 6px;
+    max-width: 130px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    transition: border-color 140ms ease, color 140ms ease, transform 140ms ease;
+    cursor: default;
+}
+.pv-timeline-event:hover .pv-timeline-label {
+    border-color: var(--gold);
+    color: var(--navy);
+    transform: translateY(-1px);
+}
+.pv-timeline-event[data-above='true'] .pv-timeline-label {
+    margin-top: 0;
+    margin-bottom: 4px;
+}
+.pv-timeline-label em {
+    font-style: normal;
+    font-size: 9px;
+    font-weight: 700;
+    color: var(--ink-faint);
+    font-variant-numeric: tabular-nums;
+}
+
+/* ── DotConstellation ─────────────────────────────────────────── */
+.pv-constellation-svg {
+    display: block;
+    width: 100%;
+    background: linear-gradient(180deg, rgba(38,28,74,0.04) 0%, rgba(38,28,74,0) 100%);
+    border-radius: 8px;
+}
+.pv-constellation-meta {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 8px;
+    margin-top: 4px;
+    font-size: 10px;
+    color: var(--ink-faint);
+    font-variant-numeric: tabular-nums;
+}
+.pv-constellation-legend {
+    list-style: none; margin: 0; padding: 0;
+    display: inline-flex; gap: 8px;
+}
+.pv-constellation-legend li {
+    display: inline-flex; align-items: center; gap: 4px;
+}
+.pv-constellation-swatch {
+    display: inline-block;
+    width: 8px; height: 8px;
+    border-radius: 50%;
+    box-shadow: 0 0 0 1px rgba(38,28,74,0.10);
+}
+
+/* ── LogoGrid ─────────────────────────────────────────────────── */
+.pv-logogrid-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(78px, 1fr));
+    gap: 6px;
+}
+.pv-logogrid-cell {
+    display: block;
+}
+.pv-logogrid-tile {
+    display: flex; flex-direction: column; align-items: center;
+    justify-content: center;
+    gap: 4px;
+    width: 100%;
+    aspect-ratio: 1.6 / 1;
+    padding: 6px;
+    background: rgba(255,255,255,0.86);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    text-decoration: none;
+    transition: transform 140ms ease, border-color 140ms ease, box-shadow 140ms ease;
+}
+a.pv-logogrid-tile:hover {
+    transform: translateY(-1px);
+    border-color: var(--gold-line);
+    box-shadow: 0 6px 14px -8px rgba(124,92,230,0.30);
+}
+.pv-logogrid-img {
+    max-width: 100%;
+    max-height: 32px;
+    object-fit: contain;
+}
+.pv-logogrid-mono {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 30px; height: 30px;
+    background: linear-gradient(150deg, var(--gold), #6B4AD7);
+    color: #FFFFFF;
+    border-radius: 6px;
+    font-family: var(--serif);
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+}
+.pv-logogrid-name {
+    font-size: 10px;
+    font-weight: 600;
+    color: var(--ink);
+    text-align: center;
+    line-height: 1.15;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    max-width: 100%;
+}
+.pv-logogrid-more {
+    display: inline-flex; flex-direction: column; align-items: center;
+    justify-content: center;
+    gap: 1px;
+    width: 100%;
+    aspect-ratio: 1.6 / 1;
+    background: linear-gradient(150deg, rgba(124,92,230,0.06), rgba(124,92,230,0.14));
+    border: 1px dashed var(--gold-line);
+    border-radius: 8px;
+    color: var(--gold);
+    font-family: var(--serif);
+    font-size: 17px;
+    font-weight: 500;
+    text-decoration: none;
+}
+.pv-logogrid-more em {
+    font-style: normal;
+    font-family: var(--sans);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+}
+a.pv-logogrid-more:hover {
+    background: linear-gradient(150deg, rgba(124,92,230,0.10), rgba(124,92,230,0.22));
+}
+
+/* ── Layout primitives (used by ProfileTabLayouts and beyond) ─── */
+.pv-layout {
+    display: flex; flex-direction: column;
+    gap: 10px;
+    padding: 14px 16px;
+    /* Inherit the modal's available height so the children can
+     * size against it · combined with `min-height: 0` and an
+     * `overflow-y` on the narrative column, narratives scroll
+     * gracefully when they overflow rather than clipping. */
+    height: 100%;
+    min-height: 0;
+}
+.pv-grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+.pv-grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+.pv-grid-4 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+/* ── Bento grid · the canonical Profile-tab layout ───────────────
+   4-column × 2-row grid that fills the available viewport. The
+   hero tile sits in the left two columns × two rows (1/2 the
+   width, full height). The remaining 4 slots take the right
+   half · two columns × two rows of compact tiles. Tight, dense,
+   premium, no scroll. */
+.pv-bento {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: 1fr 1fr;
+    gap: 12px;
+    height: 100%;
+    min-height: 0;
+}
+
+/* Hero tile · spans 2 rows. Editorial spec-sheet treatment ·
+   flat white card, hairline border, restrained shadow. The
+   hierarchy comes from typography (serif headline), not from
+   gradients or ribbons. */
+.pv-hero {
+    grid-column: span 2;
+    grid-row: span 2;
+    display: flex; flex-direction: column;
+    justify-content: space-between;
+    padding: 18px 20px 14px;
+    background: #FFFFFF;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    position: relative;
+    overflow: hidden;
+}
+.pv-hero-label {
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+    margin: 0 0 12px;
+}
+.pv-hero-value {
+    font-family: var(--serif);
+    font-size: 38px;
+    font-weight: 500;
+    line-height: 1.02;
+    color: var(--navy);
+    margin: 0;
+    letter-spacing: -0.012em;
+    font-variant-numeric: tabular-nums;
+}
+.pv-hero-unit {
+    font-family: var(--sans);
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--ink-faint);
+    margin-left: 6px;
+    letter-spacing: 0.02em;
+}
+.pv-hero-context {
+    margin: 14px 0 0;
+    font-family: var(--sans);
+    font-size: 11.5px;
+    font-weight: 500;
+    line-height: 1.5;
+    color: var(--ink-dim);
+    /* Cap at 4 lines so the source footer stays anchored. */
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical;
+}
+.pv-hero-footer {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 10px;
+    margin-top: 12px;
+    padding-top: 10px;
+    border-top: 1px solid var(--line-soft);
+    font-size: 9.5px;
+    color: var(--ink-faint);
+}
+.pv-hero-footer-source {
+    font-style: italic;
+    letter-spacing: 0.02em;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    flex: 1; min-width: 0;
+}
+
+/* Wide tile · spans the full row width (3 columns). Used for the
+   "Gender context" / similar wide narrative that benefits from a
+   horizontal layout. */
+.pv-wide { grid-column: 1 / -1; }
+.pv-span-2 { grid-column: span 2; }
+
+/* ── NarrativeTile · editorial card for blurb content ───────────
+   Flat white with 1px hairline border and a single-color 2px
+   stripe at the left edge marking the accent tone. No gradients,
+   no shadow. The body auto-clamps to the cell height so the bento
+   stays predictable. */
+.pv-ntile {
+    display: flex; flex-direction: column;
+    justify-content: flex-start;
+    gap: 6px;
+    padding: 12px 14px 12px 16px;
+    background: #FFFFFF;
+    border: 1px solid var(--line);
+    border-left-width: 2px;
+    border-left-color: var(--gold);
+    border-radius: 8px;
+    position: relative;
+    overflow: hidden;
+    min-height: 0;
+    transition: border-color 140ms ease;
+}
+.pv-ntile-eyebrow {
+    margin: 0;
+    font-family: var(--sans);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+}
+.pv-ntile-body {
+    margin: 0;
+    font-family: var(--sans);
+    font-size: 11.5px;
+    font-weight: 500;
+    line-height: 1.5;
+    color: var(--ink-dim);
+    overflow: hidden;
+    flex: 1; min-height: 0;
+    /* Clamp to whatever fits in the cell. The bento row sizing
+     * keeps the tile bounded so we choose graceful clip over
+     * pushing siblings down. */
+    display: -webkit-box;
+    -webkit-line-clamp: 5;
+    -webkit-box-orient: vertical;
+}
+.pv-ntile-sky     { border-left-color: #2D6CA8; }
+.pv-ntile-amber   { border-left-color: #C19A35; }
+.pv-ntile-emerald { border-left-color: #1E7A43; }
+.pv-ntile-violet  { border-left-color: #7C5CE6; }
+.pv-ntile-rose    { border-left-color: #EF4444; }
+.pv-ntile-slate   { border-left-color: var(--ink-faint); }
+
+/* ── Newspaper list tile · used by Media subtab. Compact list of
+   leading titles · name on the left, reach/circ on the right,
+   single hairline separator. */
+.pv-papers {
+    display: flex; flex-direction: column;
+    gap: 6px;
+    padding: 12px 14px;
+    min-height: 0;
+}
+.pv-papers-eyebrow {
+    margin: 0;
+    font-family: var(--sans);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+}
+.pv-papers-list {
+    margin: 4px 0 0;
+    padding: 0;
+    list-style: none;
+    display: flex; flex-direction: column;
+    flex: 1; min-height: 0;
+    overflow: hidden;
+}
+.pv-papers-item {
+    display: flex; align-items: baseline; justify-content: space-between;
+    gap: 8px;
+    padding: 5px 0;
+    border-bottom: 1px solid var(--line);
+    min-width: 0;
+}
+.pv-papers-item:last-child { border-bottom: 0; }
+.pv-papers-name {
+    font-family: var(--serif);
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--ink);
+    text-decoration: none;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    flex: 1; min-width: 0;
+    transition: color 120ms ease;
+}
+a.pv-papers-name:hover { color: var(--gold); }
+/* Reach cells that carry a reason instead of a number. See ReachCell.tsx
+ * and lib/mediaReach.ts: four different facts used to share one silence,
+ * and three of them were already researched.
+ *
+ * The label is a button, not a tooltip, because the workspace strips every
+ * `title` under `.ws` into an `aria-label`. A tooltip here would have been
+ * audible to a screen reader and invisible to everyone else. */
+.pv-reach-blank {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 3px;
+    padding: 0;
+    border: 0;
+    border-bottom: 1px dotted var(--line);
+    background: none;
+    font-family: var(--sans);
+    font-style: italic;
+    font-weight: 500;
+    color: var(--ink-faint);
+    cursor: pointer;
+    text-align: left;
+}
+.pv-reach-blank:hover { color: var(--ink-dim); border-bottom-color: var(--ink-faint); }
+.pv-reach-blank[data-kind='not-researched'] { opacity: 0.8; }
+.pv-reach-caret { font-size: 8px; font-style: normal; }
+
+.pv-reach-detail {
+    display: block;
+    margin: 5px 0 7px;
+    padding: 7px 9px;
+    border-left: 2px solid var(--line);
+    border-radius: 0 3px 3px 0;
+    background: var(--panel, rgba(0, 0, 0, 0.03));
+    font-family: var(--sans);
+    font-size: 10.5px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1.55;
+    color: var(--ink-dim);
+}
+.pv-reach-detail a { color: inherit; text-decoration: underline; }
+.pv-fact-reach, .pv-bulletlist-reach {
+    font-family: var(--sans);
+    font-size: 11px;
+    font-weight: 500;
+    color: var(--ink-faint);
+    margin-left: 4px;
+    letter-spacing: 0.02em;
+}
+.pv-hero-reach { font-family: var(--sans); }
+
+.pv-papers-meta {
+    font-family: var(--sans);
+    font-size: 10px;
+    font-weight: 500;
+    color: var(--ink-faint);
+    flex-shrink: 0;
+    letter-spacing: 0.02em;
+}
+.pv-papers-source {
+    margin: 4px 0 0;
+    font-family: var(--sans);
+    font-size: 9px;
+    font-style: italic;
+    color: var(--ink-faint);
+    letter-spacing: 0.02em;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+/* ── Editorial 62/38 spread · the expanded-modal Profile layout ────
+   Replaces the compact bento when the dossier renders inside
+   `.ev-modal`. Asymmetric two-column grid so that variable data
+   doesn't leave holes: the left column carries the lead figure +
+   editorial paragraph + optional table; the right rail stacks
+   metric tiles that simply shrink to nothing when absent.
+
+   The wrapper inherits the body height from `.ev-modal .ev-body`,
+   so no scroll is introduced inside the spread itself. Long copy
+   inside `.pv-lead-body` reaches the bottom and flows naturally. */
+.pv-spread {
+    display: grid;
+    grid-template-columns: minmax(0, 62fr) minmax(0, 38fr);
+    gap: 28px;
+    align-items: start;
+    min-height: 0;
+}
+
+/* ── Lead column · key figure + editorial body + optional table ──
+   The figure is the only place where serif typography is allowed
+   at scale. Body and table use sans for legibility. */
+.pv-lead {
+    display: flex; flex-direction: column;
+    gap: 22px;
+    min-width: 0;
+}
+.pv-lead-figure {
+    display: flex; flex-direction: column;
+    gap: 6px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--line);
+}
+.pv-lead-label {
+    margin: 0;
+    font-family: var(--sans);
+    font-size: 10px; font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+}
+.pv-lead-value {
+    margin: 4px 0 2px;
+    font-family: var(--serif);
+    font-size: 34px; font-weight: 500;
+    line-height: 1.05;
+    color: var(--navy);
+    letter-spacing: -0.005em;
+}
+.pv-lead-link {
+    text-decoration: none;
+    color: var(--navy);
+    transition: color 140ms ease;
+}
+.pv-lead-link:hover { color: var(--gold); }
+.pv-lead-unit {
+    font-family: var(--sans);
+    font-size: 14px; font-weight: 500;
+    color: var(--ink-faint);
+    margin-left: 8px;
+    letter-spacing: 0.02em;
+}
+.pv-lead-context {
+    margin: 0;
+    font-family: var(--sans);
+    font-size: 12.5px;
+    line-height: 1.45;
+    color: var(--ink-dim);
+}
+.pv-lead-context strong { color: var(--navy); font-weight: 700; }
+.pv-lead-source {
+    margin: 2px 0 0;
+    font-family: var(--sans);
+    font-size: 10px;
+    font-style: italic;
+    color: var(--ink-faint);
+    letter-spacing: 0.02em;
+}
+
+/* Editorial paragraph · the dossier prose that used to sit chopped
+   into three separate narrative tiles. Now flows as a single,
+   coherent body in serif-adjacent sans at 13.5 px, line-height
+   ~1.65 · close enough to a magazine column to read seriously. */
+.pv-lead-body {
+    margin: 0;
+    font-family: var(--sans);
+    font-size: 13.5px;
+    line-height: 1.65;
+    color: var(--ink);
+    /* No clamp · the parent's height bounds it; if it overflows the
+     * user can scroll the body. Serious dossiers prefer over-long
+     * to truncated. */
+}
+
+/* Optional supporting table · used in the Media spread for the
+   list of leading newspapers. Compact, hairline-divided, no card
+   chrome · sits as a continuation of the editorial column. */
+.pv-lead-table {
+    display: flex; flex-direction: column;
+    gap: 6px;
+}
+.pv-lead-table-eyebrow {
+    margin: 0 0 4px;
+    font-family: var(--sans);
+    font-size: 9px; font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+}
+.pv-lead-table ul {
+    list-style: none;
+    margin: 0; padding: 0;
+}
+.pv-lead-table li {
+    display: flex; align-items: baseline; justify-content: space-between;
+    gap: 12px;
+    padding: 7px 0;
+    border-bottom: 1px solid var(--line);
+}
+.pv-lead-table li:last-child { border-bottom: 0; }
+.pv-lead-table a,
+.pv-lead-table span:first-child {
+    font-family: var(--serif);
+    font-size: 14px; font-weight: 500;
+    color: var(--ink);
+    text-decoration: none;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    flex: 1; min-width: 0;
+    transition: color 120ms ease;
+}
+.pv-lead-table a:hover { color: var(--gold); }
+.pv-lead-table-meta {
+    font-family: var(--sans);
+    font-size: 10.5px; font-weight: 500;
+    color: var(--ink-faint);
+    flex-shrink: 0;
+    letter-spacing: 0.02em;
+}
+
+/* ── Side rail · stacked metric tiles. Adapts to available data ·
+   when there are 0 tiles the right column collapses to nothing
+   so the lead column gets the full width. */
+.pv-side {
+    display: flex; flex-direction: column;
+    gap: 14px;
+    min-width: 0;
+}
+.pv-side:empty { display: none; }
+.pv-side-tile {
+    display: flex; flex-direction: column;
+    gap: 4px;
+    padding: 14px 16px;
+    background: #FFFFFF;
+    border: 1px solid var(--line);
+    border-left: 2px solid var(--gold);
+    border-radius: 8px;
+}
+.pv-side-label {
+    margin: 0;
+    font-family: var(--sans);
+    font-size: 9px; font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+}
+.pv-side-value {
+    margin: 0;
+    font-family: var(--sans);
+    font-size: 16px; font-weight: 600;
+    line-height: 1.2;
+    color: var(--navy);
+    letter-spacing: -0.005em;
+    word-break: break-word;
+}
+.pv-side-sub {
+    margin: 2px 0 0;
+    font-family: var(--sans);
+    font-size: 11px;
+    color: var(--ink-faint);
+    line-height: 1.4;
+}
+
+/* When the modal is narrow (eg responsive shrink), collapse the
+   spread to a single column so the side rail moves below. */
+@media (max-width: 880px) {
+    .pv-spread {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   Dossier Design System v3 · 12-col grid + fact-first vocabulary
+
+   The canonical layout for every Profile / Capability / Economy /
+   Industry / Activity subtab inside the expanded modal. Every
+   component (FactCard, ComparisonBar, TierGauge, TimelineLane,
+   EntityList, MiniMap) declares a column span and drops onto the
+   same grid. Consistency is built by repetition, not by per-tab
+   invention.
+   ═══════════════════════════════════════════════════════════════ */
+
+.pv-grid12 {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: 14px;
+    align-items: start;
+    align-content: start;
+    min-height: 0;
+}
+
+/* ── Row stack · the canonical container when the body is composed
+   of horizontal rows separated by hairline dividers (FactCard /
+   NoteCard editorial layout). Each `.pv-row` is itself a 12-col
+   grid so children declare their span with `pv-c<N>` exactly as
+   they would on `pv-grid12`. The hairline lives on the row, not
+   on the children, so column boundaries stay clean. */
+.pv-rows {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    min-height: 0;
+}
+.pv-row {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    column-gap: 28px;
+    row-gap: 14px;
+    padding: 18px 0;
+    border-top: 1px solid var(--line);
+    align-items: start;
+    min-width: 0;
+}
+.pv-row:first-child { border-top: 0; padding-top: 6px; }
+.pv-row:last-child  { padding-bottom: 0; }
+
+/* Vertical hairline divider · used when a row pairs two sibling
+   block-lists (mission lines + milestones, etc.) so they read as
+   two distinct sections instead of one merged column. Apply to
+   the SECOND cell of the pair via `pv-divide-l`. */
+.pv-divide-l {
+    padding-left: 28px;
+    border-left: 1px solid var(--line);
+}
+/* When a row sits inside a tight viewport the inner cells should
+   still respect col spans; the column count comes from `pv-c<N>`. */
+
+/* ── Primitives inside the v3 grid · stripped of their default
+   card chrome so they read as part of the editorial flow rather
+   than as a floating card. Affects TierBadge / Timeline /
+   MatrixGrid / LogoGrid / DonutTile / DotConstellation when
+   wrapped in `.pv-row`. Their internal typography and SVG stay
+   intact · only the outer background / border / padding go. */
+.pv-row .pv-card,
+.pv-row > .pv-card {
+    background: transparent !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    padding: 0 !important;
+    box-shadow: none !important;
+}
+.pv-row .pv-card:hover { border-color: transparent !important; }
+
+/* Span helper · wrap a primitive in `<div className="pv-cN">…` to
+   place it on the grid. Direct children of `.pv-row` already pick
+   up `pv-c<N>` via their own className when authored that way; the
+   wrappers here let any third-party / existing component drop in
+   without modification. */
+.pv-row > .pv-c-wrap {
+    min-width: 0;
+}
+
+/* Span helpers · `pv-c<N>` = `grid-column: span N`. Used by every
+   component to declare its size on the canonical 12-col grid. */
+.pv-c2  { grid-column: span 2; }
+.pv-c3  { grid-column: span 3; }
+.pv-c4  { grid-column: span 4; }
+.pv-c5  { grid-column: span 5; }
+.pv-c6  { grid-column: span 6; }
+.pv-c7  { grid-column: span 7; }
+.pv-c8  { grid-column: span 8; }
+.pv-c9  { grid-column: span 9; }
+.pv-c12 { grid-column: span 12; }
+
+/* RC-D #7/#8 · phone collapse. At 390 the 12-col grid kept 4× pv-c3
+   cards on one row (Context briefing band) and the FactCard values
+   overflowed +35/56px ('Long March' clipped). Below 420 collapse the
+   canonical grid AND the row stack to two columns and force every span
+   helper down to a single column, so every consumer (.ev-body context
+   band AND the .pv-detail-body overlay) folds to 2-up cleanly. Keyed on
+   the grid classes themselves so it is container-independent. */
+@media (max-width: 420px) {
+    .pv-grid12,
+    .pv-row {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .pv-c2,
+    .pv-c3,
+    .pv-c4,
+    .pv-c5,
+    .pv-c6,
+    .pv-c7,
+    .pv-c8,
+    .pv-c9,
+    .pv-c12 {
+        grid-column: span 1;
+    }
+    /* Let long fact values (e.g. "1 · Leading") wrap inside the narrow
+       2-up cell instead of pushing intrinsic width past the cell. */
+    .pv-fact-value {
+        font-size: 17px;
+        overflow-wrap: anywhere;
+    }
+}
+
+/* ── FactCard · the building block. Eyebrow + value + delta + caption.
+   Boxless editorial treatment · the content sits directly on the
+   page, separated from neighbours by the parent row's hairline.
+   Never holds more than 5 words of caption · longer copy belongs
+   in a different component. */
+.pv-fact {
+    display: flex; flex-direction: column;
+    gap: 4px;
+    padding: 0;
+    background: transparent;
+    border: 0;
+    border-radius: 0;
+    min-width: 0;
+    text-align: left;
+    font-family: inherit;
+}
+
+/* Interactive variant · used when the card has an onClick handler
+   (eg "Ground stations" opens a map overlay). Adds a cursor and a
+   subtle hover state so the affordance is discoverable without
+   adding a button-looking visual that would break the editorial
+   rhythm. */
+.pv-fact-interactive {
+    cursor: pointer;
+    margin: -6px -10px;
+    padding: 6px 10px;
+    border-radius: 6px;
+    transition: background 140ms ease;
+}
+.pv-fact-interactive:hover {
+    background: rgba(124, 92, 230, 0.05);
+}
+.pv-fact-interactive:hover .pv-fact-value,
+.pv-fact-interactive:hover .pv-fact-eyebrow {
+    color: var(--gold);
+}
+.pv-fact-interactive:focus-visible {
+    outline: 2px solid var(--gold);
+    outline-offset: 2px;
+}
+.pv-fact-hint {
+    margin: 6px 0 0;
+    font-family: var(--sans);
+    font-size: 10px; font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--gold);
+}
+.pv-fact-eyebrow {
+    margin: 0;
+    font-family: var(--sans);
+    font-size: 9.5px; font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--ink-dim);
+}
+.pv-fact-value-row {
+    display: flex; align-items: baseline;
+    gap: 8px;
+    margin: 2px 0 0;
+    min-width: 0;
+}
+.pv-fact-value {
+    font-family: var(--serif);
+    font-size: 19px; font-weight: 500;
+    line-height: 1.15;
+    color: var(--navy);
+    letter-spacing: -0.005em;
+    font-variant-numeric: tabular-nums;
+}
+.pv-fact-unit {
+    font-family: var(--sans);
+    font-size: 11px; font-weight: 500;
+    color: var(--ink-faint);
+    letter-spacing: 0.02em;
+}
+.pv-fact-delta {
+    font-family: var(--sans);
+    font-size: 10px; font-weight: 700;
+    letter-spacing: 0.02em;
+    font-variant-numeric: tabular-nums;
+}
+.pv-fact-delta[data-dir='up']   { color: #1E7A43; }
+.pv-fact-delta[data-dir='down'] { color: #9F3F22; }
+.pv-fact-delta[data-dir='flat'] { color: var(--ink-faint); }
+.pv-fact-caption {
+    margin: 4px 0 0;
+    font-family: var(--sans);
+    font-size: 10.5px;
+    line-height: 1.4;
+    color: var(--ink-dim);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+}
+.pv-fact-source {
+    margin: 4px 0 0;
+    font-family: var(--sans);
+    font-size: 9.5px;
+    font-style: italic;
+    color: var(--ink-faint);
+    letter-spacing: 0.02em;
+    /* Wrap to a second line if needed · the previous nowrap+ellipsis
+     * truncated source attributions in narrow columns ("World Bank
+     * Open Data · 2024" → "World Bank Open Data ·…"). Editorial
+     * source notes deserve to read in full. */
+    line-height: 1.4;
+}
+/* Source link · inherits the italic faint style but underlines on
+   hover and tints to gold so the click target is discoverable
+   without disrupting the editorial typography. */
+.pv-src-link {
+    color: inherit;
+    text-decoration: none;
+    background-image: linear-gradient(currentColor, currentColor);
+    background-size: 0 1px;
+    background-repeat: no-repeat;
+    background-position: 0 100%;
+    transition: color 140ms ease, background-size 200ms ease;
+}
+.pv-src-link:hover {
+    color: var(--gold);
+    background-size: 100% 1px;
+}
+
+/* ── MilestoneList · vertical chronology · zero-collision
+   replacement for the horizontal Timeline when event count is low
+   (≤ 8 milestones). Reads as a table of dated events with the
+   year column tabular-aligned for fast scanning. */
+.pv-milestones {
+    display: flex; flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+}
+.pv-milestones-title {
+    margin: 0 0 4px;
+    font-family: var(--sans);
+    font-size: 9.5px; font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--ink-dim);
+}
+.pv-milestones-list {
+    list-style: none;
+    margin: 0; padding: 0;
+}
+.pv-milestones-item {
+    display: grid;
+    grid-template-columns: 70px 14px 1fr auto;
+    align-items: baseline;
+    gap: 10px;
+    padding: 10px 0;
+    border-top: 1px solid var(--line);
+    min-width: 0;
+}
+.pv-milestones-item:first-child { border-top: 0; padding-top: 4px; }
+.pv-milestones-item:last-child  { padding-bottom: 4px; }
+.pv-milestones-year {
+    font-family: var(--serif);
+    font-size: 16px; font-weight: 500;
+    color: var(--navy);
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -0.005em;
+}
+.pv-milestones-marker {
+    width: 8px; height: 8px;
+    border-radius: 50%;
+    align-self: center;
+    box-shadow: 0 0 0 1px rgba(38,28,74,0.18);
+}
+.pv-milestones-label {
+    font-family: var(--sans);
+    font-size: 13px; font-weight: 600;
+    color: var(--ink);
+    line-height: 1.4;
+    min-width: 0;
+    /* Allow wrap on narrow viewports · the row will simply get
+     * taller; no truncation. */
+    overflow-wrap: anywhere;
+}
+.pv-milestones-detail {
+    font-family: var(--sans);
+    font-size: 10.5px; font-weight: 500;
+    font-style: italic;
+    color: var(--ink-faint);
+    text-align: right;
+    letter-spacing: 0.02em;
+    flex-shrink: 0;
+}
+.pv-milestones-source {
+    margin: 6px 0 0;
+    font-family: var(--sans);
+    font-size: 9.5px;
+    font-style: italic;
+    color: var(--ink-faint);
+    letter-spacing: 0.02em;
+    line-height: 1.4;
+}
+
+/* ── Bullet list · the qualitative companion to MilestoneList. Used
+   for items that are not chronological (mission lines, university
+   names, partners). Same hairline-separated rhythm so the two
+   read as a consistent list family. */
+.pv-bulletlist {
+    display: flex; flex-direction: column;
+    gap: 6px;
+    min-width: 0;
+}
+.pv-bulletlist-title {
+    margin: 0 0 4px;
+    font-family: var(--sans);
+    font-size: 9.5px; font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--ink-dim);
+}
+.pv-bulletlist-items {
+    list-style: none;
+    margin: 0; padding: 0;
+}
+.pv-bulletlist-items li {
+    display: grid;
+    grid-template-columns: 14px 1fr;
+    gap: 10px;
+    align-items: baseline;
+    padding: 10px 0;
+    border-top: 1px solid var(--line);
+    min-width: 0;
+}
+.pv-bulletlist-items li:first-child { border-top: 0; padding-top: 4px; }
+.pv-bulletlist-items li:last-child  { padding-bottom: 4px; }
+.pv-bulletlist-marker {
+    width: 8px; height: 8px;
+    border-radius: 50%;
+    background: var(--gold);
+    box-shadow: 0 0 0 1px rgba(38,28,74,0.18);
+    align-self: center;
+}
+.pv-bulletlist-label {
+    font-family: var(--sans);
+    font-size: 13px; font-weight: 600;
+    color: var(--ink);
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+}
+.pv-bulletlist-source {
+    margin: 6px 0 0;
+    font-family: var(--sans);
+    font-size: 9.5px;
+    font-style: italic;
+    color: var(--ink-faint);
+    letter-spacing: 0.02em;
+    line-height: 1.4;
+}
+/* Scrollable variant · long lists (eg full company roster) cap at
+   ~60% of viewport height and scroll internally so the modal as a
+   whole stays no-scroll. */
+.pv-bulletlist-scroll .pv-bulletlist-items {
+    max-height: 56vh;
+    overflow-y: auto;
+    /* Subtle visual cue at the bottom edge to signal "more below". */
+    mask-image: linear-gradient(to bottom, #000 0, #000 calc(100% - 28px), transparent 100%);
+    -webkit-mask-image: linear-gradient(to bottom, #000 0, #000 calc(100% - 28px), transparent 100%);
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   v5 · Editorial layout · sections instead of cards
+
+   The card grid (v4) created uniform slots that didn't match the
+   heterogeneity of the data. v5 reverts to a Bloomberg / FT style
+   editorial composition · each tab is a vertical sequence of
+   sections, each section finds its own form based on the data it
+   carries. No card chrome · hairlines between sections, typography
+   does the visual work. */
+
+.pv-edi {
+    display: flex; flex-direction: column;
+    height: 100%;
+    min-height: 0;
+}
+
+/* Card grid container · 2-col with rows that auto-size to content.
+   The last row (People) spans both columns via `.pv-edi-card-wide`.
+   The grid is the v5 final shape: cards visible, hairline chrome,
+   uniform interior anatomy. */
+.pv-edi-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    height: 100%;
+    min-height: 0;
+    align-content: start;
+}
+.pv-edi-card {
+    background: #FFFFFF;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 18px 22px;
+    display: flex; flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+    min-height: 0;
+    overflow: hidden;
+}
+.pv-edi-card-wide { grid-column: 1 / -1; }
+
+/* Legacy editorial section (no chrome) · kept for any consumer
+   still wired to it, but the v5 final shape uses .pv-edi-card. */
+.pv-edi-section {
+    display: flex; flex-direction: column;
+    gap: 8px;
+    padding: 14px 0;
+    border-top: 1px solid var(--line);
+    min-width: 0;
+}
+.pv-edi-section:first-child { border-top: 0; padding-top: 2px; }
+.pv-edi-section:last-child  { padding-bottom: 2px; }
+
+/* Eyebrow · uppercase category tag at the top of each section. */
+.pv-edi-eyebrow {
+    margin: 0;
+    font-family: var(--sans);
+    font-size: 9.5px; font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--ink-dim);
+}
+.pv-edi-eyebrow-row {
+    display: flex; align-items: baseline; justify-content: space-between;
+    gap: 12px;
+}
+.pv-edi-eyebrow-action {
+    font-family: var(--sans);
+    font-size: 9.5px; font-weight: 700;
+    letter-spacing: 0.10em;
+    text-transform: uppercase;
+    color: var(--gold);
+    background: transparent;
+    border: 0;
+    cursor: pointer;
+    padding: 0;
+}
+.pv-edi-eyebrow-action:hover { color: var(--navy); }
+
+/* Hero section · the lead of each tab. Single column, larger
+   typography, supporting context underneath. */
+.pv-edi-hero { padding-top: 4px; }
+.pv-edi-hero-value {
+    margin: 4px 0 4px;
+    font-family: var(--serif);
+    font-size: 28px; font-weight: 500;
+    line-height: 1.1;
+    color: var(--navy);
+    letter-spacing: -0.005em;
+    display: flex; align-items: baseline;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+.pv-edi-hero-context {
+    margin: 0;
+    font-family: var(--sans);
+    font-size: 13px;
+    line-height: 1.5;
+    color: var(--ink);
+}
+.pv-edi-hero-meta {
+    margin: 6px 0 0;
+    font-family: var(--sans);
+    font-size: 11px;
+    color: var(--ink-faint);
+    letter-spacing: 0.02em;
+}
+
+/* Two-column row · for sister sections (Sovereign launch + Treaty
+   status, Programmes + Strategic context). Vertical hairline
+   between the two columns instead of card borders. */
+.pv-edi-row2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+    min-width: 0;
+    padding: 14px 0;
+    border-top: 1px solid var(--line);
+}
+.pv-edi-row2 > * {
+    padding: 0 22px;
+    min-width: 0;
+}
+.pv-edi-row2 > *:first-child { padding-left: 0; }
+.pv-edi-row2 > *:last-child  {
+    padding-right: 0;
+    border-left: 1px solid var(--line);
+}
+
+/* Inline body text · for short captions inside a section. */
+.pv-edi-body {
+    margin: 0;
+    font-family: var(--sans);
+    font-size: 12.5px;
+    line-height: 1.5;
+    color: var(--ink);
+    overflow-wrap: anywhere;
+}
+.pv-edi-body-clamped {
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical;
+}
+
+/* Inline list · dense item list inside a section. */
+.pv-edi-list {
+    list-style: none;
+    margin: 0; padding: 0;
+    display: flex; flex-direction: column;
+}
+.pv-edi-list > li {
+    display: grid;
+    grid-template-columns: 10px 1fr auto;
+    gap: 10px;
+    align-items: baseline;
+    padding: 5px 0;
+    border-top: 1px solid var(--line);
+    min-width: 0;
+}
+.pv-edi-list > li:first-child { border-top: 0; }
+.pv-edi-list-dot {
+    width: 8px; height: 8px;
+    border-radius: 50%;
+    align-self: center;
+    box-shadow: 0 0 0 1px rgba(38,28,74,0.18);
+}
+.pv-edi-list-name {
+    font-family: var(--sans);
+    font-size: 12.5px; font-weight: 500;
+    color: var(--ink);
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+    min-width: 0;
+}
+.pv-edi-list-name strong { font-family: var(--serif); font-weight: 500; color: var(--navy); }
+.pv-edi-list-meta {
+    font-family: var(--sans);
+    font-size: 10.5px; font-weight: 500;
+    color: var(--ink-faint);
+    letter-spacing: 0.02em;
+    font-variant-numeric: tabular-nums;
+    flex-shrink: 0;
+    text-align: right;
+}
+
+/* Treaty chip row · used for the Capability/Treaties section. */
+.pv-edi-chips {
+    display: flex; flex-wrap: wrap; gap: 8px 14px;
+    margin-top: 4px;
+}
+.pv-edi-chip {
+    display: inline-flex; align-items: center; gap: 6px;
+    font-family: var(--sans);
+    font-size: 11.5px; font-weight: 500;
+    color: var(--ink);
+}
+.pv-edi-chip-dot {
+    width: 10px; height: 10px;
+    border-radius: 2px;
+    flex-shrink: 0;
+}
+
+/* Section action button · used eg "Open on globe" inline at the
+   bottom of a section · gold uppercase to match drill-down hint
+   from v4. Subtler than a button · feels like editorial pull. */
+.pv-edi-action {
+    align-self: flex-start;
+    margin-top: 4px;
+    padding: 0;
+    background: transparent;
+    border: 0;
+    color: var(--gold);
+    font-family: var(--sans);
+    font-size: 10px; font-weight: 700;
+    letter-spacing: 0.10em;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+.pv-edi-action:hover { color: var(--navy); }
+
+/* Section source · italic at the bottom. */
+.pv-edi-source {
+    margin: 6px 0 0;
+    font-family: var(--sans);
+    font-size: 9.5px; font-style: italic;
+    color: var(--ink-faint);
+    letter-spacing: 0.02em;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   v4 · Card grid + drill-down overlays
+
+   New top-level architecture · each tab is a single page with a
+   fixed grid of IntelCards. Clicking any card opens a DetailOverlay
+   with the full context. No sub-tab navigation; no scroll on the
+   dossier grid; the overlay carries the deep view.
+   ═══════════════════════════════════════════════════════════════ */
+
+/* ── Card grid · 2×2, 3×2, 4×2 fixed templates ──────────────────
+   Each tab declares its variant via `pv-cardgrid-NxM`. Cards
+   declare no explicit row/col span; the grid auto-flows.
+   `min-height: 0` is required on the grid + every cell so flex
+   children respect their parents and never overflow. */
+.pv-cardgrid {
+    display: grid;
+    gap: 14px;
+    height: 100%;
+    min-height: 0;
+}
+.pv-cardgrid-2x2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: repeat(2, minmax(0, 1fr));
+}
+.pv-cardgrid-3x2 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-rows: repeat(2, minmax(0, 1fr));
+}
+.pv-cardgrid-4x2 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-rows: repeat(2, minmax(0, 1fr));
+}
+
+/* ── IntelCard · the card-grid atom. Editorial chrome (border +
+   hover lift). Click affordance signalled by the bottom-right gold
+   "→ View detail" hint. The accent class colours the eyebrow tint
+   and the hover border. */
+.pv-intelcard {
+    display: flex; flex-direction: column;
+    gap: 6px;
+    padding: 16px 18px;
+    background: #FFFFFF;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    text-align: left;
+    font-family: inherit;
+    min-width: 0; min-height: 0;
+    overflow: hidden;
+    cursor: pointer;
+    transition: border-color 160ms ease, transform 160ms ease, box-shadow 160ms ease;
+}
+button.pv-intelcard { font: inherit; color: inherit; }
+.pv-intelcard:hover {
+    border-color: var(--gold);
+    transform: translateY(-1px);
+    box-shadow: 0 10px 28px -10px rgba(124, 92, 230, 0.20);
+}
+.pv-intelcard:focus-visible {
+    outline: 2px solid var(--gold);
+    outline-offset: 3px;
+}
+.pv-intelcard-disabled {
+    cursor: default;
+    opacity: 0.6;
+}
+.pv-intelcard-disabled:hover {
+    border-color: var(--line);
+    transform: none;
+    box-shadow: none;
+}
+.pv-intelcard-eyebrow {
+    margin: 0;
+    font-family: var(--sans);
+    font-size: 9.5px; font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--ink-dim);
+}
+.pv-intelcard-value-row {
+    display: flex; align-items: baseline;
+    gap: 8px;
+    margin: 4px 0 0;
+    min-width: 0;
+    flex-wrap: wrap;
+}
+.pv-intelcard-value {
+    font-family: var(--serif);
+    font-size: 24px; font-weight: 500;
+    line-height: 1.15;
+    color: var(--navy);
+    letter-spacing: -0.005em;
+    font-variant-numeric: tabular-nums;
+    overflow-wrap: anywhere;
+}
+.pv-intelcard-unit {
+    font-family: var(--sans);
+    font-size: 11px; font-weight: 500;
+    color: var(--ink-faint);
+    letter-spacing: 0.02em;
+}
+.pv-intelcard-caption {
+    margin: 6px 0 0;
+    font-family: var(--sans);
+    font-size: 11.5px;
+    line-height: 1.5;
+    color: var(--ink-dim);
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+}
+.pv-intelcard-hint {
+    margin: auto 0 0;  /* push to bottom · flex column */
+    padding-top: 6px;
+    font-family: var(--sans);
+    font-size: 9.5px; font-weight: 700;
+    letter-spacing: 0.10em;
+    text-transform: uppercase;
+    color: var(--gold);
+    align-self: flex-start;
+}
+.pv-intelcard:hover .pv-intelcard-hint {
+    color: var(--navy);
+}
+/* Accent tints · only on the eyebrow and on the hover-border. */
+.pv-intelcard-gold    .pv-intelcard-eyebrow { color: #B8862D; }
+.pv-intelcard-sky     .pv-intelcard-eyebrow { color: #2D6CA8; }
+.pv-intelcard-amber   .pv-intelcard-eyebrow { color: #C19A35; }
+.pv-intelcard-emerald .pv-intelcard-eyebrow { color: #1E7A43; }
+.pv-intelcard-violet  .pv-intelcard-eyebrow { color: #7C5CE6; }
+.pv-intelcard-rose    .pv-intelcard-eyebrow { color: #C2502E; }
+.pv-intelcard-slate   .pv-intelcard-eyebrow { color: var(--ink-faint); }
+
+/* ── DetailOverlay · drill-down modal. Same chrome family as
+   CountryModal and InfraMapOverlay · backdrop blur + card with
+   serif title + scrollable body. The grid behind stays fixed. */
+.pv-detail-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 220;
+    display: flex; align-items: center; justify-content: center;
+    padding: 32px;
+    pointer-events: auto;
+}
+.pv-detail-backdrop {
+    position: absolute; inset: 0;
+    background: rgba(15, 23, 42, 0.55);
+    backdrop-filter: blur(20px) saturate(1.3);
+    -webkit-backdrop-filter: blur(20px) saturate(1.3);
+    border: 0;
+    cursor: pointer;
+}
+.pv-detail-card {
+    position: relative;
+    max-height: calc(100vh - 64px);
+    background: var(--panel, #FFFFFF);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    box-shadow: 0 32px 80px -16px rgba(11, 17, 30, 0.55),
+                0 4px 16px rgba(11, 17, 30, 0.18);
+    display: flex; flex-direction: column;
+    overflow: hidden;
+}
+.pv-detail-head {
+    display: flex; align-items: flex-start; justify-content: space-between;
+    gap: 16px;
+    padding: 44px 56px 18px;
+    border-bottom: 1px solid var(--line);
+    /* Don't let the body's flex:1 squeeze the head out. */
+    flex-shrink: 0;
+}
+.pv-detail-head-text { min-width: 0; }
+.pv-detail-eyebrow {
+    margin: 0 0 4px;
+    font-family: var(--sans);
+    font-size: 10px; font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+}
+.pv-detail-title {
+    margin: 0;
+    font-family: var(--serif);
+    font-size: 22px; font-weight: 500;
+    color: var(--navy);
+    letter-spacing: -0.005em;
+    line-height: 1.15;
+}
+.pv-detail-close {
+    width: 30px; height: 30px;
+    display: inline-flex; align-items: center; justify-content: center;
+    background: transparent;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    color: var(--ink-dim);
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: color 140ms ease, border-color 140ms ease, background 140ms ease;
+}
+.pv-detail-close:hover {
+    color: #C2502E;
+    border-color: rgba(194,80,46,0.4);
+    background: rgba(194,80,46,0.08);
+}
+.pv-detail-body {
+    padding: 18px 56px 40px;
+    overflow-y: auto;
+    flex: 1;
+    min-height: 0;
+}
+.pv-detail-foot {
+    padding: 12px 26px 14px;
+    border-top: 1px solid var(--line);
+    font-family: var(--sans);
+    font-size: 10px;
+    font-style: italic;
+    color: var(--ink-faint);
+    letter-spacing: 0.02em;
+    flex-shrink: 0;
+}
+
+/* ── InfraMapOverlay · modal showing geolocated assets on a country
+   outline. Triggered by clicking a FactCard with `onClick` set
+   (Ground stations / Launch centres). Backdrop dims and blurs the
+   underlying dossier; the card centres a wide map + a scrollable
+   pin legend on the right. */
+.pv-infra-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 200;
+    display: flex; align-items: center; justify-content: center;
+    padding: 32px;
+    pointer-events: auto;
+}
+.pv-infra-backdrop {
+    position: absolute; inset: 0;
+    background: rgba(15, 23, 42, 0.55);
+    backdrop-filter: blur(20px) saturate(1.3);
+    -webkit-backdrop-filter: blur(20px) saturate(1.3);
+    border: 0;
+    cursor: pointer;
+}
+.pv-infra-card {
+    position: relative;
+    width: min(1240px, calc(100vw - 64px));
+    max-height: calc(100vh - 64px);
+    background: var(--panel, #FFFFFF);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    box-shadow: 0 32px 80px -16px rgba(11, 17, 30, 0.55),
+                0 4px 16px rgba(11, 17, 30, 0.18);
+    display: flex; flex-direction: column;
+    overflow: hidden;
+}
+.pv-infra-head {
+    display: flex; align-items: flex-start; justify-content: space-between;
+    gap: 16px;
+    padding: 22px 26px 14px;
+    border-bottom: 1px solid var(--line);
+}
+.pv-infra-eyebrow {
+    margin: 0 0 4px;
+    font-family: var(--sans);
+    font-size: 10px; font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+}
+.pv-infra-title {
+    margin: 0;
+    font-family: var(--serif);
+    font-size: 22px; font-weight: 500;
+    color: var(--navy);
+    letter-spacing: -0.005em;
+    line-height: 1.15;
+}
+.pv-infra-close {
+    width: 30px; height: 30px;
+    display: inline-flex; align-items: center; justify-content: center;
+    background: transparent;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    color: var(--ink-dim);
+    cursor: pointer;
+    transition: color 140ms ease, border-color 140ms ease, background 140ms ease;
+}
+.pv-infra-close:hover {
+    color: #C2502E;
+    border-color: rgba(194,80,46,0.4);
+    background: rgba(194,80,46,0.08);
+}
+.pv-infra-body {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 320px;
+    gap: 0;
+    overflow: hidden;
+    min-height: 0;
+}
+.pv-infra-mapwrap {
+    padding: 18px 22px;
+    border-right: 1px solid var(--line);
+    min-width: 0;
+    overflow: hidden;
+}
+.pv-infra-svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    background: linear-gradient(180deg, rgba(38,28,74,0.04) 0%, rgba(38,28,74,0) 100%);
+    border-radius: 10px;
+}
+.pv-infra-list {
+    padding: 18px 22px;
+    display: flex; flex-direction: column;
+    min-height: 0;
+    overflow: hidden;
+}
+.pv-infra-list-eyebrow {
+    margin: 0 0 8px;
+    font-family: var(--sans);
+    font-size: 9.5px; font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--ink-dim);
+    flex-shrink: 0;
+}
+.pv-infra-list-items {
+    margin: 0; padding: 0;
+    list-style: none;
+    flex: 1; min-height: 0;
+    overflow-y: auto;
+    display: flex; flex-direction: column;
+}
+.pv-infra-list-items li {
+    display: grid;
+    grid-template-columns: 14px 1fr;
+    gap: 10px;
+    padding: 9px 0;
+    border-top: 1px solid var(--line);
+    align-items: start;
+}
+.pv-infra-list-items li:first-child { border-top: 0; padding-top: 4px; }
+.pv-infra-list-marker {
+    width: 9px; height: 9px;
+    border-radius: 50%;
+    margin-top: 5px;
+    box-shadow: 0 0 0 1px rgba(38,28,74,0.18);
+}
+.pv-infra-list-text { min-width: 0; }
+.pv-infra-list-name {
+    margin: 0;
+    font-family: var(--serif);
+    font-size: 13.5px; font-weight: 500;
+    color: var(--ink);
+    line-height: 1.3;
+    word-break: break-word;
+}
+.pv-infra-list-name a {
+    color: inherit;
+    text-decoration: none;
+    transition: color 140ms ease;
+}
+.pv-infra-list-name a:hover { color: var(--gold); }
+.pv-infra-list-sub {
+    margin: 2px 0 0;
+    font-family: var(--sans);
+    font-size: 10.5px;
+    color: var(--ink-faint);
+    line-height: 1.4;
+}
+.pv-infra-list-source {
+    margin: 10px 0 0;
+    padding-top: 8px;
+    border-top: 1px solid var(--line);
+    font-family: var(--sans);
+    font-size: 9.5px;
+    font-style: italic;
+    color: var(--ink-faint);
+    letter-spacing: 0.02em;
+    flex-shrink: 0;
+}
+
+/* When the modal is narrow, stack list under map. */
+@media (max-width: 880px) {
+    .pv-infra-body {
+        grid-template-columns: 1fr;
+    }
+    .pv-infra-mapwrap {
+        border-right: 0;
+        border-bottom: 1px solid var(--line);
+    }
+}
+
+/* ── Agency breakdown bars · used by People for the "astronauts
+   by launching agency" view. Horizontal mini-bars with agency
+   label + count + bar coloured per agency. Replaces the previous
+   DotConstellation cluster which was visually messy and not
+   actionable. */
+.pv-agencybar-list {
+    display: flex; flex-direction: column;
+    gap: 8px;
+    margin-top: 2px;
+}
+.pv-agencybar-row {
+    display: grid;
+    grid-template-columns: minmax(110px, 180px) minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 12px;
+}
+.pv-agencybar-label {
+    font-family: var(--sans);
+    font-size: 11px; font-weight: 600;
+    color: var(--ink-dim);
+    letter-spacing: 0.02em;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+.pv-agencybar-track {
+    height: 8px;
+    background: var(--panel-2);
+    border-radius: 4px;
+    overflow: hidden;
+    position: relative;
+}
+.pv-agencybar-fill {
+    height: 100%;
+    border-radius: 4px;
+    transform-origin: left center;
+    animation: pv-agencybar-grow 720ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+@keyframes pv-agencybar-grow {
+    from { transform: scaleX(0); }
+    to   { transform: scaleX(1); }
+}
+.pv-agencybar-count {
+    font-family: var(--sans);
+    font-size: 12px; font-weight: 700;
+    color: var(--navy);
+    font-variant-numeric: tabular-nums;
+    text-align: right;
+}
+
+/* ── Mission card grid · used by the Active mission lines drill.
+   Two columns of compact mission cards, each carrying name + year
+   + brief context. The dot colour echoes the domain header to keep
+   visual grouping by activity area. */
+.pv-mission-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 8px;
+}
+.pv-mission-card {
+    display: flex; flex-direction: column;
+    gap: 4px;
+    padding: 12px 14px;
+    background: #FFFFFF;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    min-width: 0;
+    transition: border-color 140ms ease, transform 140ms ease;
+}
+.pv-mission-card:hover {
+    border-color: var(--gold);
+    transform: translateY(-1px);
+}
+.pv-mission-head {
+    display: flex; align-items: baseline; gap: 8px;
+    flex-wrap: wrap;
+}
+.pv-mission-dot {
+    width: 8px; height: 8px;
+    border-radius: 50%;
+    align-self: center;
+    box-shadow: 0 0 0 1px rgba(38,28,74,0.18);
+    flex-shrink: 0;
+}
+.pv-mission-name {
+    font-family: var(--serif);
+    font-size: 14.5px; font-weight: 500;
+    color: var(--navy);
+    line-height: 1.25;
+    flex: 1; min-width: 0;
+    overflow-wrap: anywhere;
+}
+.pv-mission-year {
+    font-family: var(--sans);
+    font-size: 10.5px; font-weight: 700;
+    color: var(--ink-faint);
+    letter-spacing: 0.02em;
+    font-variant-numeric: tabular-nums;
+    flex-shrink: 0;
+}
+.pv-mission-note {
+    margin: 0;
+    padding-left: 16px;
+    font-family: var(--sans);
+    font-size: 11px;
+    color: var(--ink-dim);
+    line-height: 1.45;
+    overflow-wrap: anywhere;
+}
+/* Narrow variant · used when the mission grid lives in a col=6
+   cell (Programmes drill). Collapses to a single column so mission
+   cards stack vertically without truncating. */
+.pv-mission-grid-narrow {
+    grid-template-columns: 1fr;
+}
+
+/* Strategic-context (enrich) stack · sister of the mission grid
+   for the right column of the Programmes drill. Compact NoteCard
+   variant · no chrome, hairline separators between entries. */
+.pv-enrich-stack {
+    display: flex; flex-direction: column;
+    gap: 0;
+    margin-top: 8px;
+}
+.pv-enrich-card {
+    padding: 10px 0 12px;
+    border-bottom: 1px solid var(--line);
+}
+.pv-enrich-card:last-child { border-bottom: 0; }
+.pv-enrich-title {
+    margin: 0 0 4px;
+    font-family: var(--sans);
+    font-size: 11px; font-weight: 700;
+    letter-spacing: 0.10em;
+    text-transform: uppercase;
+    color: #B8862D;
+}
+.pv-enrich-body {
+    margin: 0;
+    font-family: var(--sans);
+    font-size: 12px;
+    line-height: 1.55;
+    color: var(--ink);
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 5;
+    -webkit-box-orient: vertical;
+    overflow-wrap: anywhere;
+}
+
+/* ── People mini-card grid · used by the People drill-down to show
+   the historic top N astronauts in a denser 3×2 layout. Each card
+   carries a name + year/agency + optional context note · same
+   visual family as the mission cards. */
+.pv-people-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 8px;
+}
+.pv-people-card {
+    display: flex;
+    gap: 10px;
+    padding: 12px 14px;
+    background: #FFFFFF;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    min-width: 0;
+}
+.pv-people-dot {
+    width: 9px; height: 9px;
+    border-radius: 50%;
+    margin-top: 5px;
+    box-shadow: 0 0 0 1px rgba(38,28,74,0.18);
+    flex-shrink: 0;
+}
+.pv-people-text { min-width: 0; }
+.pv-people-name {
+    margin: 0;
+    font-family: var(--serif);
+    font-size: 14px; font-weight: 500;
+    line-height: 1.25;
+    color: var(--navy);
+    overflow-wrap: anywhere;
+}
+.pv-people-sub {
+    margin: 2px 0 0;
+    font-family: var(--sans);
+    font-size: 10.5px; font-weight: 600;
+    color: var(--ink-faint);
+    letter-spacing: 0.02em;
+    font-variant-numeric: tabular-nums;
+}
+.pv-people-note {
+    margin: 4px 0 0;
+    font-family: var(--sans);
+    font-size: 11px;
+    color: var(--ink-dim);
+    line-height: 1.4;
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+}
+@media (max-width: 720px) {
+    .pv-people-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+/* Narrow variant · stack vertically when the grid lives in a
+   col=6/7 cell (People drill side-by-side layout). 2-col stack
+   reads more naturally for short lists than 3-col. */
+.pv-people-grid-narrow {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+}
+
+/* ── TierDots · inline position-on-scale indicator. Used inside a
+   FactCard value when the metric is a discrete tier (1-N). Five
+   dots, with the first N filled. Replaces the heavier TierBadge
+   donut when space is tight. */
+.pv-tier-dots {
+    display: inline-flex; align-items: center;
+    gap: 4px;
+    margin-left: 10px;
+    vertical-align: middle;
+}
+.pv-tier-dot {
+    width: 7px; height: 7px;
+    border-radius: 50%;
+    background: var(--line);
+    transition: background 140ms ease;
+}
+.pv-tier-dot[data-on='true'] {
+    background: var(--gold);
+}
+
+/* ── ComparisonBar · 3 horizontal bars (country / region / world).
+   Country bar uses navy, region uses gold, world uses ink-faint.
+   Bars share a common max so the visual reads as "scaled to the
+   tallest of the three". Value label hugs the end of each bar. */
+.pv-cmp {
+    display: flex; flex-direction: column;
+    gap: 8px;
+    padding: 14px 16px;
+    background: #FFFFFF;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    min-width: 0;
+}
+.pv-cmp-eyebrow {
+    margin: 0;
+    font-family: var(--sans);
+    font-size: 9px; font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+}
+.pv-cmp-rows {
+    display: flex; flex-direction: column;
+    gap: 7px;
+    margin-top: 4px;
+}
+.pv-cmp-row {
+    display: grid;
+    grid-template-columns: 86px minmax(0, 1fr) 56px;
+    align-items: center;
+    gap: 10px;
+}
+.pv-cmp-row-label {
+    font-family: var(--sans);
+    font-size: 10.5px; font-weight: 600;
+    color: var(--ink-dim);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+.pv-cmp-row-track {
+    height: 8px;
+    background: var(--panel-2);
+    border-radius: 4px;
+    overflow: hidden;
+    position: relative;
+}
+.pv-cmp-row-fill {
+    position: absolute;
+    top: 0; left: 0; bottom: 0;
+    border-radius: 4px;
+    transform-origin: left center;
+    animation: pv-cmp-grow 720ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+@keyframes pv-cmp-grow {
+    from { transform: scaleX(0); }
+    to   { transform: scaleX(1); }
+}
+.pv-cmp-row-fill[data-series='country'] { background: var(--navy); }
+.pv-cmp-row-fill[data-series='region']  { background: var(--gold); }
+.pv-cmp-row-fill[data-series='world']   { background: var(--ink-faint); }
+.pv-cmp-row-value {
+    font-family: var(--sans);
+    font-size: 11px; font-weight: 700;
+    color: var(--navy);
+    font-variant-numeric: tabular-nums;
+    text-align: right;
+}
+.pv-cmp-row[data-series='region'] .pv-cmp-row-value,
+.pv-cmp-row[data-series='world']  .pv-cmp-row-value {
+    color: var(--ink-dim);
+    font-weight: 600;
+}
+.pv-cmp-source {
+    margin: 8px 0 0;
+    font-family: var(--sans);
+    font-size: 9px;
+    font-style: italic;
+    color: var(--ink-faint);
+    letter-spacing: 0.02em;
+}
+
+/* ── NoteCard · the prose companion to FactCard. Carries the
+   dossier's qualitative notes (urban structure, age profile,
+   education, gender context, etc.) as one well-presented body
+   per category. Boxless · separated from neighbours by the row
+   hairline, not by card chrome. */
+.pv-note {
+    display: flex; flex-direction: column;
+    gap: 6px;
+    padding: 0;
+    background: transparent;
+    border: 0;
+    border-radius: 0;
+    min-width: 0;
+}
+.pv-note-eyebrow {
+    margin: 0;
+    font-family: var(--sans);
+    font-size: 9.5px; font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--ink-dim);
+}
+.pv-note-body {
+    margin: 4px 0 0;
+    font-family: var(--sans);
+    font-size: 11px;
+    line-height: 1.38;
+    color: var(--ink);
+    /* Hyphenate long words gracefully · prevents the column from
+     * overflowing when a single token (eg "Arabophone") exceeds
+     * the cell width. */
+    overflow-wrap: anywhere;
+    hyphens: auto;
+    /* No-scroll guarantee · each note caps at a number of lines
+     * that fits in the row height the parent allots. The full
+     * dossier prose is always reachable from the Sources tab. */
+    display: -webkit-box;
+    -webkit-line-clamp: 6;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+.pv-note-source {
+    margin: 6px 0 0;
+    font-family: var(--sans);
+    font-size: 9.5px;
+    font-style: italic;
+    color: var(--ink-faint);
+    letter-spacing: 0.02em;
+    line-height: 1.4;
+}
+/* Accent classes now tint the eyebrow only · the left stripe is
+   gone with the rest of the card chrome. Keeps category signposting
+   in the editorial layout without visual noise. */
+.pv-note-gold    > .pv-note-eyebrow { color: #B8862D; }
+.pv-note-sky     > .pv-note-eyebrow { color: #2D6CA8; }
+.pv-note-amber   > .pv-note-eyebrow { color: #C19A35; }
+.pv-note-emerald > .pv-note-eyebrow { color: #1E7A43; }
+.pv-note-violet  > .pv-note-eyebrow { color: #7C5CE6; }
+.pv-note-rose    > .pv-note-eyebrow { color: #C2502E; }
+.pv-note-slate   > .pv-note-eyebrow { color: var(--ink-faint); }
+
+/* ── Narrative blurb · editorial text. No more line-clamp ·
+   narratives flow naturally; the parent column manages overflow
+   so long copy can still scroll instead of disappearing. */
+.pv-narrative {
+    margin: 0;
+    padding: 10px 14px;
+    background: rgba(255, 255, 255, 0.78);
+    border: 1px solid var(--line);
+    border-left: 3px solid var(--gold);
+    border-radius: 8px;
+    font-family: var(--sans);
+    font-size: 11.5px;
+    line-height: 1.5;
+    color: var(--ink-dim);
+}
+.pv-narrative em {
+    font-style: normal;
+    font-weight: 700;
+    color: var(--ink);
+    letter-spacing: 0.01em;
+}
+.pv-narrative-wide {
+    grid-column: 1 / -1;
+}
+.pv-narrative-sky     { border-left-color: #2D6CA8; }
+.pv-narrative-amber   { border-left-color: #C19A35; }
+.pv-narrative-emerald { border-left-color: #1E7A43; }
+.pv-narrative-violet  { border-left-color: #7C5CE6; }
+.pv-narrative-rose    { border-left-color: #EF4444; }
+.pv-narrative-slate   { border-left-color: var(--ink-faint); }
+
+/* ── pv-stack · two MetricTiles stacked vertically in a slot ──── */
+.pv-stack {
+    display: flex; flex-direction: column;
+    gap: 10px;
+}
+
+/* ── MiniMap ──────────────────────────────────────────────────── */
+.pv-minimap {
+    padding: 12px 14px 10px;
+}
+.pv-minimap-svg {
+    display: block;
+    border-radius: 8px;
+    background: linear-gradient(180deg, rgba(124,92,230,0.04), rgba(124,92,230,0));
+    margin: 6px 0 8px;
+}
+.pv-minimap-legend {
+    display: flex; gap: 16px;
+    font-family: var(--sans);
+    font-size: 10.5px;
+    font-weight: 600;
+    color: var(--ink-dim);
+}
+.pv-minimap-legend span {
+    display: inline-flex; align-items: center; gap: 5px;
+}
+.pv-minimap-legend i {
+    display: inline-block;
+    width: 9px; height: 9px;
+    border-radius: 50%;
+    box-shadow: 0 0 0 1px rgba(255,255,255,0.9), 0 0 0 2px rgba(38,28,74,0.18);
+}
+
+/* ── Trajectory tile · sparkline + stat block ─────────────────── */
+.pv-trajectory-row {
+    display: flex; align-items: center; gap: 16px;
+    margin-top: 4px;
+}
+.pv-trajectory-stats {
+    display: flex; flex-direction: column;
+    gap: 6px;
+}
+.pv-trajectory-stat {
+    margin: 0;
+    display: flex; flex-direction: column;
+}
+.pv-trajectory-stat strong {
+    font-family: var(--serif);
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--navy);
+    line-height: 1;
+}
+.pv-trajectory-stat span {
+    font-size: 9.5px; font-weight: 700;
+    letter-spacing: 0.14em; text-transform: uppercase;
+    color: var(--ink-faint);
+}
+
+/* ===========================================================================
+   Dark theme overrides
+   The card surfaces here hardcode #FFFFFF backgrounds and navy hairline rings
+   tuned for the light canvas. Text already uses the --ink / --navy tokens, so
+   in dark the result was light text on a white card (measured 1.23:1). These
+   overrides flip the surfaces to the dark panel tokens and lift the semantic
+   delta / accent colors to read at AA on dark. The dossier renders inside the
+   .ws scope, so the text tokens flip for free.
+   =========================================================================== */
+html[data-theme='dark'] .pv-card,
+html[data-theme='dark'] .pv-hero,
+html[data-theme='dark'] .pv-ntile,
+html[data-theme='dark'] .pv-side-tile,
+html[data-theme='dark'] .pv-edi-card,
+html[data-theme='dark'] .pv-intelcard,
+html[data-theme='dark'] .pv-mission-card,
+html[data-theme='dark'] .pv-people-card,
+html[data-theme='dark'] .pv-cmp {
+    background: var(--panel);
+}
+/* Navy hairline rings rendered as box-shadow → light hairlines in dark. */
+html[data-theme='dark'] .pv-donut-swatch,
+html[data-theme='dark'] .pv-matrix-swatch,
+html[data-theme='dark'] .pv-matrix-cell,
+html[data-theme='dark'] .pv-constellation-swatch,
+html[data-theme='dark'] .pv-milestones-marker,
+html[data-theme='dark'] .pv-bulletlist-marker,
+html[data-theme='dark'] .pv-edi-list-dot,
+html[data-theme='dark'] .pv-infra-list-marker,
+html[data-theme='dark'] .pv-mission-dot {
+    box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.16);
+}
+/* Delta chips · lift the green/red so they pass AA on the dark panel. */
+html[data-theme='dark'] .pv-delta[data-sign='positive'] {
+    background: rgba(61, 212, 130, 0.16);
+    color: #5BE39C;
+}
+html[data-theme='dark'] .pv-delta[data-sign='negative'] {
+    background: rgba(255, 138, 107, 0.16);
+    color: #FF8A6B;
+}
+/* IntelCard / ntile / note eyebrow tints · lift the darkest heritage tones. */
+html[data-theme='dark'] .pv-intelcard-gold .pv-intelcard-eyebrow,
+html[data-theme='dark'] .pv-note-gold > .pv-note-eyebrow {
+    color: #D8B86A;
+}
+html[data-theme='dark'] .pv-intelcard-sky .pv-intelcard-eyebrow,
+html[data-theme='dark'] .pv-note-sky > .pv-note-eyebrow {
+    color: #6FA8DC;
+}
+html[data-theme='dark'] .pv-intelcard-amber .pv-intelcard-eyebrow,
+html[data-theme='dark'] .pv-note-amber > .pv-note-eyebrow {
+    color: #E0C46A;
+}
+html[data-theme='dark'] .pv-ntile-sky { border-left-color: #6FA8DC; }
+html[data-theme='dark'] .pv-ntile-amber { border-left-color: #E0C46A; }
+html[data-theme='dark'] .pv-narrative-sky { border-left-color: #6FA8DC; }
+/* Skeleton shimmer · invert from black-on-white to white-on-dark. */
+html[data-theme='dark'] .pv-skel {
+    background: linear-gradient(
+        90deg,
+        rgba(255, 255, 255, 0.05) 0%,
+        rgba(255, 255, 255, 0.10) 50%,
+        rgba(255, 255, 255, 0.05) 100%
+    );
+    background-size: 200% 100%;
+}
+
+/* ── Astronaut roster · under the first-flight histogram ──────────
+   The chart answers how many and when. This answers who, and gives each
+   name somewhere to go: the dossier stores names and not URLs, so the
+   link is a Wikipedia search, which lands on the person when the article
+   exists and on a result list when it does not. Clicking a bar filters
+   this list to that decade. */
+.pv-astro-head {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    margin: 14px 0 6px;
+    font-family: var(--sans);
+    font-size: 9px; font-weight: 800; letter-spacing: 0.09em; text-transform: uppercase;
+    color: var(--ink-faint);
+}
+.pv-astro-clear {
+    padding: 0; border: 0; background: none; cursor: pointer;
+    font: inherit; color: var(--gold); text-transform: none; letter-spacing: 0.02em;
+}
+.pv-astro-clear:hover { text-decoration: underline; }
+
+.pv-astro-list {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 2px 16px; margin: 0; padding: 0; list-style: none;
+}
+.pv-astro-list li {
+    display: flex; align-items: baseline; justify-content: space-between; gap: 8px;
+    padding: 3px 0; border-bottom: 1px dashed var(--line-soft);
+    min-width: 0;
+}
+.pv-astro-name {
+    font-family: var(--sans); font-size: 12px; font-weight: 600;
+    color: var(--ink); text-decoration: none;
+    overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+.pv-astro-name:hover { color: var(--gold); text-decoration: underline; }
+.pv-astro-meta {
+    flex-shrink: 0;
+    font-family: var(--sans); font-size: 10px; font-weight: 500;
+    color: var(--ink-faint); font-variant-numeric: tabular-nums;
+}
+/* Selected but not yet flown · present, and visibly not one of the count. */
+.pv-astro-list li[data-selected] { opacity: 0.72; }
+.pv-astro-list li[data-selected] .pv-astro-meta { font-style: italic; }

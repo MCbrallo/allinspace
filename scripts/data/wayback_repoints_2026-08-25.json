@@ -1,0 +1,875 @@
+{
+ "https://bleekandlloyd.ac.za/": {
+  "rows": []
+ },
+ "https://mikmawmoons.com/": {
+  "rows": []
+ },
+ "https://www.agenciaespacial.es/": {
+  "rows": []
+ },
+ "https://www.most.gov.et/": {
+  "rows": [
+   [
+    "20181017211140",
+    "http://www.most.gov.et:80/",
+    "200"
+   ],
+   [
+    "20181029085212",
+    "http://www.most.gov.et:80/",
+    "200"
+   ],
+   [
+    "20181110202712",
+    "http://www.most.gov.et:80/",
+    "200"
+   ],
+   [
+    "20181125115802",
+    "http://www.most.gov.et:80/",
+    "200"
+   ],
+   [
+    "20190111083748",
+    "http://www.most.gov.et:80/",
+    "200"
+   ],
+   [
+    "20190424224212",
+    "http://www.most.gov.et:80/",
+    "200"
+   ],
+   [
+    "20190604123043",
+    "http://www.most.gov.et:80/",
+    "200"
+   ],
+   [
+    "20201111213517",
+    "http://www.most.gov.et/",
+    "200"
+   ]
+  ]
+ },
+ "https://www.ssgi.gov.et/": {
+  "rows": [
+   [
+    "20260106035705",
+    "https://ssgi.gov.et/",
+    "200"
+   ],
+   [
+    "20260121005131",
+    "https://ssgi.gov.et/",
+    "200"
+   ],
+   [
+    "20260201234430",
+    "https://ssgi.gov.et/",
+    "200"
+   ],
+   [
+    "20260207014320",
+    "https://ssgi.gov.et/",
+    "200"
+   ],
+   [
+    "20260309121734",
+    "https://ssgi.gov.et/",
+    "200"
+   ],
+   [
+    "20260416015919",
+    "https://ssgi.gov.et/",
+    "200"
+   ],
+   [
+    "20260510113514",
+    "https://ssgi.gov.et/",
+    "200"
+   ],
+   [
+    "20260609083521",
+    "https://ssgi.gov.et/",
+    "200"
+   ]
+  ]
+ },
+ "https://www.cce.gov.co/": {
+  "rows": [
+   [
+    "20220925023219",
+    "http://cce.gov.co/",
+    "200"
+   ],
+   [
+    "20220925143225",
+    "http://cce.gov.co/",
+    "200"
+   ],
+   [
+    "20220926023204",
+    "http://cce.gov.co/",
+    "200"
+   ],
+   [
+    "20220926143223",
+    "http://cce.gov.co/",
+    "200"
+   ],
+   [
+    "20220927023249",
+    "http://cce.gov.co/",
+    "200"
+   ],
+   [
+    "20220927143202",
+    "http://cce.gov.co/",
+    "200"
+   ],
+   [
+    "20220928023216",
+    "http://cce.gov.co/",
+    "200"
+   ],
+   [
+    "20220928143204",
+    "http://cce.gov.co/",
+    "200"
+   ]
+  ]
+ },
+ "https://www.vtv.gob.ve/": {
+  "rows": [
+   [
+    "20260105073649",
+    "https://www.vtv.gob.ve/",
+    "200"
+   ],
+   [
+    "20260105084928",
+    "https://www.vtv.gob.ve/",
+    "200"
+   ],
+   [
+    "20260105103048",
+    "https://www.vtv.gob.ve/",
+    "200"
+   ],
+   [
+    "20260105111626",
+    "https://www.vtv.gob.ve/",
+    "200"
+   ],
+   [
+    "20260105121720",
+    "https://www.vtv.gob.ve/",
+    "200"
+   ],
+   [
+    "20260105131902",
+    "https://www.vtv.gob.ve/",
+    "200"
+   ],
+   [
+    "20260105152542",
+    "https://www.vtv.gob.ve/",
+    "200"
+   ],
+   [
+    "20260105192625",
+    "https://www.vtv.gob.ve/",
+    "200"
+   ]
+  ]
+ },
+ "https://www.ecuadorencifras.gob.pe/": {
+  "rows": []
+ },
+ "https://www.medios.gob.ec/": {
+  "rows": []
+ },
+ "https://www.canal8.hn/": {
+  "rows": [
+   [
+    "20250624221720",
+    "https://canal8.hn/",
+    "200"
+   ]
+  ]
+ },
+ "http://www.digestyc.gob.sv/": {
+  "rows": [
+   [
+    "20221206034720",
+    "http://www.digestyc.gob.sv/",
+    "200"
+   ],
+   [
+    "20221207011005",
+    "http://www.digestyc.gob.sv/",
+    "200"
+   ],
+   [
+    "20221207172700",
+    "http://www.digestyc.gob.sv/",
+    "200"
+   ],
+   [
+    "20221209042853",
+    "http://www.digestyc.gob.sv/",
+    "200"
+   ],
+   [
+    "20221209222648",
+    "http://www.digestyc.gob.sv/",
+    "200"
+   ],
+   [
+    "20221211042400",
+    "http://www.digestyc.gob.sv/",
+    "200"
+   ],
+   [
+    "20221211170855",
+    "http://www.digestyc.gob.sv/",
+    "200"
+   ],
+   [
+    "20221212083057",
+    "http://www.digestyc.gob.sv/",
+    "200"
+   ]
+  ]
+ },
+ "https://www.canal10.gob.sv/": {
+  "rows": [
+   [
+    "20111014233113",
+    "http://canal10.gob.sv:80/",
+    "200"
+   ],
+   [
+    "20141218145017",
+    "http://canal10.gob.sv/",
+    "200"
+   ]
+  ]
+ },
+ "https://www.mhesr.gov.sd/": {
+  "rows": []
+ },
+ "https://ssbc.sd/": {
+  "rows": []
+ },
+ "https://www.cenacarta.gov.mz/": {
+  "rows": []
+ },
+ "https://www.mosttvt.gov.zm/": {
+  "rows": []
+ },
+ "http://www.sntc.org.sz/": {
+  "rows": [
+   [
+    "20201129231346",
+    "http://sntc.org.sz/",
+    "200"
+   ],
+   [
+    "20201228150326",
+    "http://www.sntc.org.sz/",
+    "200"
+   ],
+   [
+    "20210119091509",
+    "http://sntc.org.sz/",
+    "200"
+   ],
+   [
+    "20210208205327",
+    "http://sntc.org.sz/",
+    "200"
+   ],
+   [
+    "20210225053257",
+    "http://sntc.org.sz/",
+    "200"
+   ],
+   [
+    "20210417030002",
+    "http://sntc.org.sz/",
+    "200"
+   ],
+   [
+    "20210427215332",
+    "http://www.sntc.org.sz/",
+    "200"
+   ],
+   [
+    "20230612083412",
+    "http://www.sntc.org.sz/",
+    "200"
+   ]
+  ]
+ },
+ "https://www.tvm.mg/": {
+  "rows": [
+   [
+    "20071027105946",
+    "http://www.tvm.mg:80/",
+    "200"
+   ],
+   [
+    "20080413004228",
+    "http://www.tvm.mg:80/",
+    "200"
+   ],
+   [
+    "20180115013419",
+    "http://tvm.mg:80/",
+    "200"
+   ],
+   [
+    "20180116165935",
+    "http://www.tvm.mg:80/?",
+    "200"
+   ],
+   [
+    "20180216135640",
+    "http://tvm.mg:80/",
+    "200"
+   ],
+   [
+    "20180301000604",
+    "http://www.tvm.mg:80/?",
+    "200"
+   ],
+   [
+    "20180307145205",
+    "http://www.tvm.mg:80/",
+    "200"
+   ],
+   [
+    "20180809025759",
+    "http://tvm.mg:80/",
+    "200"
+   ]
+  ]
+ },
+ "https://www.seychelles.gov.sc/": {
+  "rows": []
+ },
+ "https://www.businessincameroon.com/ict/2008-9408-cameroon-launches-feasibility-studies-for-a-space-programme": {
+  "rows": [
+   [
+    "20190820152912",
+    "https://www.businessincameroon.com/ict/2008-9408-cameroon-launches-feasibility-studies-for-a-space-programme",
+    "200"
+   ],
+   [
+    "20190923033804",
+    "https://www.businessincameroon.com/ict/2008-9408-cameroon-launches-feasibility-studies-for-a-space-programme",
+    "200"
+   ],
+   [
+    "20191202075516",
+    "https://www.businessincameroon.com/ict/2008-9408-cameroon-launches-feasibility-studies-for-a-space-programme",
+    "200"
+   ],
+   [
+    "20240528145035",
+    "https://www.businessincameroon.com/ict/2008-9408-cameroon-launches-feasibility-studies-for-a-space-programme",
+    "200"
+   ]
+  ]
+ },
+ "https://www.ortc.td/": {
+  "rows": []
+ },
+ "https://www.gabontelevisions.com/": {
+  "rows": [
+   [
+    "20200707184920",
+    "https://gabontelevisions.com/",
+    "200"
+   ],
+   [
+    "20211021115045",
+    "https://gabontelevisions.com/",
+    "200"
+   ],
+   [
+    "20230921094629",
+    "http://gabontelevisions.com/",
+    "200"
+   ],
+   [
+    "20231202030006",
+    "http://gabontelevisions.com/",
+    "200"
+   ],
+   [
+    "20240303095047",
+    "http://gabontelevisions.com/",
+    "200"
+   ],
+   [
+    "20240423114423",
+    "http://gabontelevisions.com/",
+    "200"
+   ],
+   [
+    "20240524105536",
+    "http://gabontelevisions.com/",
+    "200"
+   ],
+   [
+    "20240612224251",
+    "http://gabontelevisions.com/",
+    "200"
+   ]
+  ]
+ },
+ "https://aget.ga/": {
+  "rows": []
+ },
+ "https://www.lbsliberia.com/": {
+  "rows": [
+   [
+    "20130412033221",
+    "http://lbsliberia.com",
+    "200"
+   ],
+   [
+    "20130421161922",
+    "http://lbsliberia.com",
+    "200"
+   ]
+  ]
+ },
+ "https://www.watania.tn/": {
+  "rows": [
+   [
+    "20140310170555",
+    "http://watania.tn:80/",
+    "200"
+   ],
+   [
+    "20200524142108",
+    "http://www.watania.tn:80/",
+    "200"
+   ],
+   [
+    "20200723174838",
+    "http://www.watania.tn:80/",
+    "200"
+   ]
+  ]
+ },
+ "https://www.cnmgtt.com/": {
+  "rows": [
+   [
+    "20180807174231",
+    "http://cnmgtt.com/",
+    "200"
+   ]
+  ]
+ },
+ "https://www.jakim.gov.my/": {
+  "rows": [
+   [
+    "20130712000801",
+    "http://www.jakim.gov.my",
+    "200"
+   ]
+  ]
+ },
+ "https://www.planetarium.gov.my/": {
+  "rows": []
+ },
+ "https://kazcosmos.gov.kz/": {
+  "rows": [
+   [
+    "20150109124246",
+    "http://kazcosmos.gov.kz:80/",
+    "200"
+   ],
+   [
+    "20150424053318",
+    "http://kazcosmos.gov.kz:80/",
+    "200"
+   ],
+   [
+    "20150509005014",
+    "http://kazcosmos.gov.kz:80/",
+    "200"
+   ],
+   [
+    "20150609032717",
+    "http://kazcosmos.gov.kz:80/",
+    "200"
+   ],
+   [
+    "20150908035840",
+    "http://kazcosmos.gov.kz:80/",
+    "200"
+   ],
+   [
+    "20151009054244",
+    "http://kazcosmos.gov.kz:80/",
+    "200"
+   ],
+   [
+    "20151109123228",
+    "http://kazcosmos.gov.kz:80/",
+    "200"
+   ],
+   [
+    "20151218143119",
+    "http://kazcosmos.gov.kz:80/",
+    "200"
+   ]
+  ]
+ },
+ "https://kazcosmos.gov.kz/en": {
+  "rows": [
+   [
+    "20191126200242",
+    "http://kazcosmos.gov.kz:80/en",
+    "200"
+   ],
+   [
+    "20191207174715",
+    "https://kazcosmos.gov.kz/en",
+    "200"
+   ],
+   [
+    "20191221090619",
+    "http://www.kazcosmos.gov.kz:80/en",
+    "200"
+   ],
+   [
+    "20191227010222",
+    "http://kazcosmos.gov.kz:80/en",
+    "200"
+   ],
+   [
+    "20200120174600",
+    "http://www.kazcosmos.gov.kz:80/en",
+    "200"
+   ],
+   [
+    "20200126072846",
+    "http://kazcosmos.gov.kz:80/en",
+    "200"
+   ],
+   [
+    "20200219223223",
+    "http://www.kazcosmos.gov.kz:80/en",
+    "200"
+   ],
+   [
+    "20200225125043",
+    "http://kazcosmos.gov.kz:80/en",
+    "200"
+   ]
+  ]
+ },
+ "https://www.rta.org.af/": {
+  "error": "no answer after four tries"
+ },
+ "https://www.mptc.gov.la/": {
+  "rows": []
+ },
+ "https://www.most.gov.la/": {
+  "rows": [
+   [
+    "20210624175129",
+    "https://www.most.gov.la/",
+    "200"
+   ],
+   [
+    "20210917122022",
+    "https://www.most.gov.la/",
+    "200"
+   ],
+   [
+    "20210917200448",
+    "https://www.most.gov.la/",
+    "200"
+   ],
+   [
+    "20210922105335",
+    "https://www.most.gov.la/",
+    "200"
+   ],
+   [
+    "20210923210504",
+    "https://www.most.gov.la/",
+    "200"
+   ],
+   [
+    "20210924060406",
+    "https://www.most.gov.la/",
+    "200"
+   ],
+   [
+    "20210927033751",
+    "https://www.most.gov.la/",
+    "200"
+   ],
+   [
+    "20210928075646",
+    "https://www.most.gov.la/",
+    "200"
+   ]
+  ]
+ },
+ "https://tv.tj/": {
+  "rows": []
+ },
+ "https://www.naurugov.nr/": {
+  "rows": [
+   [
+    "20250716035025",
+    "http://naurugov.nr/",
+    "200"
+   ],
+   [
+    "20250726160411",
+    "http://naurugov.nr/",
+    "200"
+   ],
+   [
+    "20250906102923",
+    "http://naurugov.nr/",
+    "200"
+   ],
+   [
+    "20250916210840",
+    "http://naurugov.nr/",
+    "200"
+   ],
+   [
+    "20251011103205",
+    "http://naurugov.nr/",
+    "200"
+   ],
+   [
+    "20260119205712",
+    "http://naurugov.nr/",
+    "200"
+   ],
+   [
+    "20260307233951",
+    "http://naurugov.nr/",
+    "200"
+   ],
+   [
+    "20260515050312",
+    "http://naurugov.nr/",
+    "200"
+   ]
+  ]
+ },
+ "https://space.gov.hu/": {
+  "rows": [
+   [
+    "20181105070225",
+    "http://space.gov.hu:80/",
+    "200"
+   ],
+   [
+    "20181206134917",
+    "http://space.gov.hu:80/",
+    "200"
+   ],
+   [
+    "20190106142631",
+    "http://space.gov.hu:80/",
+    "200"
+   ],
+   [
+    "20190206142939",
+    "http://space.gov.hu:80/",
+    "200"
+   ],
+   [
+    "20190309213520",
+    "http://space.gov.hu:80/",
+    "200"
+   ]
+  ]
+ },
+ "https://space.gov.hu/en": {
+  "rows": [
+   [
+    "20190308100151",
+    "http://space.gov.hu:80/en",
+    "200"
+   ]
+  ]
+ },
+ "https://www.dec.gov.cy/dec/dec.nsf/index_en/index_en?openform": {
+  "rows": []
+ },
+ "https://www.muzejnm.mk/": {
+  "rows": []
+ },
+ "https://arsh.gov.al/": {
+  "rows": []
+ },
+ "https://www.ssau.gov.ua/": {
+  "rows": []
+ },
+ "https://www.ssau.gov.ua/en/": {
+  "rows": []
+ },
+ "https://korolyov.org.ua/": {
+  "rows": [
+   [
+    "20130524141832",
+    "http://korolyov.org.ua/",
+    "200"
+   ],
+   [
+    "20140516204517",
+    "http://korolyov.org.ua/",
+    "200"
+   ],
+   [
+    "20141218192823",
+    "http://korolyov.org.ua/",
+    "200"
+   ],
+   [
+    "20160123013317",
+    "http://korolyov.org.ua/",
+    "200"
+   ],
+   [
+    "20160211004531",
+    "http://korolyov.org.ua/",
+    "200"
+   ],
+   [
+    "20160309153303",
+    "http://korolyov.org.ua/",
+    "200"
+   ]
+  ]
+ },
+ "https://www.csm.mc/": {
+  "rows": []
+ },
+ "https://www.wkfl.li/": {
+  "rows": []
+ },
+ "https://www.gibraltarastro.com/": {
+  "rows": []
+ },
+ "https://www.qatartv.net/": {
+  "rows": [
+   [
+    "20060716044935",
+    "http://www.qatartv.net:80/",
+    "200"
+   ],
+   [
+    "20150127095850",
+    "http://qatartv.net/",
+    "200"
+   ],
+   [
+    "20150516021852",
+    "http://www.qatartv.net:80/",
+    "200"
+   ],
+   [
+    "20150628092815",
+    "http://www.qatartv.net:80/",
+    "200"
+   ],
+   [
+    "20160115085422",
+    "http://www.qatartv.net/",
+    "200"
+   ],
+   [
+    "20160330231540",
+    "http://www.qatartv.net/",
+    "200"
+   ],
+   [
+    "20161018013241",
+    "http://www.qatartv.net/",
+    "200"
+   ],
+   [
+    "20170516052127",
+    "http://qatartv.net/",
+    "200"
+   ]
+  ]
+ },
+ "https://www.mcit.gov.ir/": {
+  "rows": []
+ },
+ "https://www.bahrainmedia.bh/": {
+  "rows": []
+ },
+ "https://kuwaitastronomy.com/": {
+  "rows": []
+ },
+ "https://www.omanas.org/": {
+  "rows": []
+ },
+ "https://www.mhc.gov.om/": {
+  "rows": [
+   [
+    "20221221103936",
+    "https://www.mhc.gov.om/",
+    "200"
+   ],
+   [
+    "20221230005613",
+    "https://www.mhc.gov.om/",
+    "200"
+   ],
+   [
+    "20230227214217",
+    "https://www.mhc.gov.om/",
+    "200"
+   ],
+   [
+    "20230305233055",
+    "https://www.mhc.gov.om/",
+    "200"
+   ],
+   [
+    "20230306212603",
+    "https://www.mhc.gov.om/",
+    "200"
+   ],
+   [
+    "20230312022829",
+    "https://www.mhc.gov.om/",
+    "200"
+   ],
+   [
+    "20230612141745",
+    "https://www.mhc.gov.om/",
+    "200"
+   ],
+   [
+    "20230613204004",
+    "http://www.mhc.gov.om/",
+    "200"
+   ]
+  ]
+ },
+ "https://www.omantv.om/": {
+  "rows": []
+ }
+}

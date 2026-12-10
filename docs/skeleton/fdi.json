@@ -1,0 +1,455 @@
+[
+  {
+    "iso3": "SVK",
+    "fdiIndex": 0.01622,
+    "year": 2024,
+    "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html",
+    "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)",
+    "note": "Slovakia: total all-sectors FDIRRI score (0=open, 1=closed), latest available year 2024."
+  },
+  {
+    "iso3": "SVN",
+    "fdiIndex": 0.03848,
+    "year": 2024,
+    "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html",
+    "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)",
+    "note": "Slovenia: total all-sectors FDIRRI score (0=open, 1=closed), latest available year 2024."
+  },
+  {
+    "iso3": "HRV",
+    "fdiIndex": 0.03927,
+    "year": 2024,
+    "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html",
+    "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)",
+    "note": "Croatia: total all-sectors FDIRRI score (0=open, 1=closed), latest available year 2024."
+  },
+  {
+    "iso3": "LVA",
+    "fdiIndex": 0.00841,
+    "year": 2024,
+    "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html",
+    "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)",
+    "note": "Latvia: total all-sectors FDIRRI score (0=open, 1=closed), latest available year 2024."
+  },
+  {
+    "iso3": "ISL",
+    "fdiIndex": 0.15401,
+    "year": 2024,
+    "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html",
+    "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)",
+    "note": "Iceland: total all-sectors FDIRRI score (0=open, 1=closed), latest available year 2024."
+  },
+  {
+    "iso3": "CYP",
+    "fdiIndex": null,
+    "year": null,
+    "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html",
+    "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)",
+    "note": "Cyprus is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported."
+  },
+  {
+    "iso3": "MLT",
+    "fdiIndex": null,
+    "year": null,
+    "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html",
+    "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)",
+    "note": "Malta is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported."
+  },
+  {
+    "iso3": "SRB",
+    "fdiIndex": 0.05738,
+    "year": 2024,
+    "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html",
+    "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)",
+    "note": "Serbia: total all-sectors FDIRRI score (0=open, 1=closed), latest available year 2024."
+  },
+  {
+    "iso3": "PAK",
+    "fdiIndex": null,
+    "year": null,
+    "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html",
+    "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)",
+    "note": "Pakistan is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported."
+  },
+  {
+    "iso3": "BGD",
+    "fdiIndex": 0.09303,
+    "year": 2024,
+    "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html",
+    "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)",
+    "note": "Bangladesh: total all-sectors FDIRRI score (0=open, 1=closed), latest available year 2024."
+  },
+  {
+    "iso3": "LKA",
+    "fdiIndex": null,
+    "year": null,
+    "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html",
+    "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)",
+    "note": "Sri Lanka is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported."
+  },
+  {
+    "iso3": "UZB",
+    "fdiIndex": 0.1995,
+    "year": 2024,
+    "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html",
+    "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)",
+    "note": "Uzbekistan: total all-sectors FDIRRI score (0=open, 1=closed), latest available year 2024."
+  },
+  {
+    "iso3": "AZE",
+    "fdiIndex": 0.05456,
+    "year": 2024,
+    "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html",
+    "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)",
+    "note": "Azerbaijan: total all-sectors FDIRRI score (0=open, 1=closed), latest available year 2024."
+  },
+  {
+    "iso3": "GEO",
+    "fdiIndex": 0.02335,
+    "year": 2024,
+    "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html",
+    "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)",
+    "note": "Georgia: total all-sectors FDIRRI score (0=open, 1=closed), latest available year 2024."
+  },
+  {
+    "iso3": "ARM",
+    "fdiIndex": 0.0165,
+    "year": 2024,
+    "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html",
+    "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)",
+    "note": "Armenia: total all-sectors FDIRRI score (0=open, 1=closed), latest available year 2024."
+  },
+  {
+    "iso3": "MNG",
+    "fdiIndex": 0.13562,
+    "year": 2024,
+    "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html",
+    "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)",
+    "note": "Mongolia: total all-sectors FDIRRI score (0=open, 1=closed), latest available year 2024."
+  },
+  {
+    "iso3": "NPL",
+    "fdiIndex": null,
+    "year": null,
+    "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html",
+    "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)",
+    "note": "Nepal is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported."
+  },
+  {
+    "iso3": "PER",
+    "fdiIndex": 0.01444,
+    "year": 2024,
+    "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html",
+    "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)",
+    "note": "Peru: total all-sectors FDIRRI score (0=open, 1=closed), latest available year 2024."
+  },
+  {
+    "iso3": "ECU",
+    "fdiIndex": null,
+    "year": null,
+    "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html",
+    "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)",
+    "note": "Ecuador is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported."
+  },
+  {
+    "iso3": "URY",
+    "fdiIndex": 0.03346,
+    "year": 2024,
+    "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html",
+    "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)",
+    "note": "Uruguay: total all-sectors FDIRRI score (0=open, 1=closed), latest available year 2024."
+  },
+  {
+    "iso3": "BOL",
+    "fdiIndex": null,
+    "year": null,
+    "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html",
+    "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)",
+    "note": "Bolivia is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported."
+  },
+  {
+    "iso3": "PRY",
+    "fdiIndex": null,
+    "year": null,
+    "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html",
+    "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)",
+    "note": "Paraguay is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported."
+  },
+  {
+    "iso3": "CRI",
+    "fdiIndex": 0.04164,
+    "year": 2024,
+    "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html",
+    "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)",
+    "note": "Costa Rica: total all-sectors FDIRRI score (0=open, 1=closed), latest available year 2024."
+  },
+  {
+    "iso3": "PAN",
+    "fdiIndex": null,
+    "year": null,
+    "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html",
+    "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)",
+    "note": "Panama is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported."
+  },
+  {
+    "iso3": "DOM",
+    "fdiIndex": null,
+    "year": null,
+    "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html",
+    "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)",
+    "note": "Dominican Republic is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported."
+  },
+  {
+    "iso3": "GTM",
+    "fdiIndex": null,
+    "year": null,
+    "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html",
+    "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)",
+    "note": "Guatemala is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported."
+  },
+  {
+    "iso3": "QAT",
+    "fdiIndex": null,
+    "year": null,
+    "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html",
+    "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)",
+    "note": "Qatar is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported."
+  },
+  {
+    "iso3": "KWT",
+    "fdiIndex": null,
+    "year": null,
+    "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html",
+    "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)",
+    "note": "Kuwait is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported."
+  },
+  {
+    "iso3": "BHR",
+    "fdiIndex": null,
+    "year": null,
+    "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html",
+    "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)",
+    "note": "Bahrain is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported."
+  },
+  {
+    "iso3": "OMN",
+    "fdiIndex": null,
+    "year": null,
+    "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html",
+    "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)",
+    "note": "Oman is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported."
+  },
+  {
+    "iso3": "JOR",
+    "fdiIndex": 0.28035,
+    "year": 2024,
+    "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html",
+    "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)",
+    "note": "Jordan: total all-sectors FDIRRI score (0=open, 1=closed), latest available year 2024."
+  },
+  {
+    "iso3": "LBN",
+    "fdiIndex": 0.14246,
+    "year": 2024,
+    "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html",
+    "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)",
+    "note": "Lebanon: total all-sectors FDIRRI score (0=open, 1=closed), latest available year 2024."
+  },
+  {
+    "iso3": "MAR",
+    "fdiIndex": 0.03435,
+    "year": 2024,
+    "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html",
+    "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)",
+    "note": "Morocco: total all-sectors FDIRRI score (0=open, 1=closed), latest available year 2024."
+  },
+  {
+    "iso3": "TUN",
+    "fdiIndex": 0.11897,
+    "year": 2024,
+    "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html",
+    "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)",
+    "note": "Tunisia: total all-sectors FDIRRI score (0=open, 1=closed), latest available year 2024."
+  },
+  {
+    "iso3": "ETH",
+    "fdiIndex": null,
+    "year": null,
+    "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html",
+    "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)",
+    "note": "Ethiopia is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported."
+  },
+  {
+    "iso3": "GHA",
+    "fdiIndex": null,
+    "year": null,
+    "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html",
+    "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)",
+    "note": "Ghana is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported."
+  },
+  {
+    "iso3": "AGO",
+    "fdiIndex": 0.07849,
+    "year": 2024,
+    "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html",
+    "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)",
+    "note": "Angola: total all-sectors FDIRRI score (0=open, 1=closed), latest available year 2024."
+  },
+  {
+    "iso3": "CIV",
+    "fdiIndex": null,
+    "year": null,
+    "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html",
+    "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)",
+    "note": "Cote d'Ivoire is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported."
+  },
+  {
+    "iso3": "SEN",
+    "fdiIndex": null,
+    "year": null,
+    "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html",
+    "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)",
+    "note": "Senegal is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported."
+  },
+  {
+    "iso3": "ZWE",
+    "fdiIndex": 0.09764,
+    "year": 2024,
+    "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html",
+    "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)",
+    "note": "Zimbabwe: total all-sectors FDIRRI score (0=open, 1=closed), latest available year 2024."
+  },
+  {
+    "iso3": "UGA",
+    "fdiIndex": 0.10345,
+    "year": 2024,
+    "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html",
+    "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)",
+    "note": "Uganda: total all-sectors FDIRRI score (0=open, 1=closed), latest available year 2024."
+  },
+  {
+    "iso3": "TZA",
+    "fdiIndex": 0.3235,
+    "year": 2024,
+    "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html",
+    "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)",
+    "note": "Tanzania: total all-sectors FDIRRI score (0=open, 1=closed), latest available year 2024."
+  },
+  {
+    "iso3": "ZMB",
+    "fdiIndex": 0.18698,
+    "year": 2024,
+    "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html",
+    "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)",
+    "note": "Zambia: total all-sectors FDIRRI score (0=open, 1=closed), latest available year 2024."
+  },
+  {
+    "iso3": "MOZ",
+    "fdiIndex": 0.28935,
+    "year": 2024,
+    "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html",
+    "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)",
+    "note": "Mozambique: total all-sectors FDIRRI score (0=open, 1=closed), latest available year 2024."
+  },
+  {
+    "iso3": "CMR",
+    "fdiIndex": null,
+    "year": null,
+    "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html",
+    "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)",
+    "note": "Cameroon is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported."
+  },
+  { "iso3": "AFG", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Afghanistan is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "ALB", "fdiIndex": 0.02872, "year": 2024, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Albania: total all-sectors FDIRRI score (0=open, 1=closed), latest available year 2024." },
+  { "iso3": "AND", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Andorra is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "ATG", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Antigua and Barbuda is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "BDI", "fdiIndex": 0.19952, "year": 2024, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Burundi: total all-sectors FDIRRI score (0=open, 1=closed), latest available year 2024." },
+  { "iso3": "BEN", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Benin is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "BFA", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Burkina Faso is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "BHS", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Bahamas is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "BIH", "fdiIndex": 0.04238, "year": 2024, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Bosnia and Herzegovina: total all-sectors FDIRRI score (0=open, 1=closed), latest available year 2024." },
+  { "iso3": "BLR", "fdiIndex": 0.08776, "year": 2024, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Belarus: total all-sectors FDIRRI score (0=open, 1=closed), latest available year 2024." },
+  { "iso3": "BLZ", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Belize is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "BRB", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Barbados is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "BRN", "fdiIndex": 0.18506, "year": 2024, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Brunei Darussalam: total all-sectors FDIRRI score (0=open, 1=closed), latest available year 2024." },
+  { "iso3": "BTN", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Bhutan is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "BWA", "fdiIndex": 0.15719, "year": 2024, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Botswana: total all-sectors FDIRRI score (0=open, 1=closed), latest available year 2024." },
+  { "iso3": "CAF", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Central African Republic is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "COD", "fdiIndex": 0.21373, "year": 2024, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "DR Congo: total all-sectors FDIRRI score (0=open, 1=closed), latest available year 2024." },
+  { "iso3": "COG", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Congo is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "COM", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Comoros is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "CPV", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Cabo Verde is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "CUB", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Cuba is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "DJI", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Djibouti is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "DMA", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Dominica is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "ERI", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Eritrea is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "FJI", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Fiji is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "FSM", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Micronesia is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "GAB", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Gabon is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "GIN", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Guinea is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "GMB", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Gambia is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "GNB", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Guinea-Bissau is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "GNQ", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Equatorial Guinea is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "GRD", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Grenada is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "GUY", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Guyana is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "HND", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Honduras is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "HTI", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Haiti is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "IRQ", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Iraq is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "JAM", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Jamaica is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "KGZ", "fdiIndex": 0.23012, "year": 2024, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Kyrgyzstan: total all-sectors FDIRRI score (0=open, 1=closed), latest available year 2024." },
+  { "iso3": "KHM", "fdiIndex": 0.09933, "year": 2024, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Cambodia: total all-sectors FDIRRI score (0=open, 1=closed), latest available year 2024." },
+  { "iso3": "KIR", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Kiribati is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "KNA", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Saint Kitts and Nevis is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "LAO", "fdiIndex": 0.40257, "year": 2024, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Laos: total all-sectors FDIRRI score (0=open, 1=closed), latest available year 2024." },
+  { "iso3": "LBR", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Liberia is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "LBY", "fdiIndex": 0.56682, "year": 2024, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Libya: total all-sectors FDIRRI score (0=open, 1=closed), latest available year 2024." },
+  { "iso3": "LCA", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Saint Lucia is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "LIE", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Liechtenstein is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "LSO", "fdiIndex": 0.40581, "year": 2024, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Lesotho: total all-sectors FDIRRI score (0=open, 1=closed), latest available year 2024." },
+  { "iso3": "MCO", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Monaco is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "MDA", "fdiIndex": 0.01227, "year": 2024, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Moldova: total all-sectors FDIRRI score (0=open, 1=closed), latest available year 2024." },
+  { "iso3": "MDG", "fdiIndex": 0.17457, "year": 2024, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Madagascar: total all-sectors FDIRRI score (0=open, 1=closed), latest available year 2024." },
+  { "iso3": "MDV", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Maldives is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "MHL", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Marshall Islands is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "MKD", "fdiIndex": 0.04274, "year": 2024, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "North Macedonia: total all-sectors FDIRRI score (0=open, 1=closed), latest available year 2024." },
+  { "iso3": "MLI", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Mali is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "MMR", "fdiIndex": 0.14306, "year": 2024, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Myanmar: total all-sectors FDIRRI score (0=open, 1=closed), latest available year 2024." },
+  { "iso3": "MNE", "fdiIndex": 0.01616, "year": 2024, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Montenegro: total all-sectors FDIRRI score (0=open, 1=closed), latest available year 2024." },
+  { "iso3": "MRT", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Mauritania is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "MUS", "fdiIndex": 0.0999, "year": 2024, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Mauritius: total all-sectors FDIRRI score (0=open, 1=closed), latest available year 2024." },
+  { "iso3": "MWI", "fdiIndex": 0.35093, "year": 2024, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Malawi: total all-sectors FDIRRI score (0=open, 1=closed), latest available year 2024." },
+  { "iso3": "NAM", "fdiIndex": 0.13942, "year": 2024, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Namibia: total all-sectors FDIRRI score (0=open, 1=closed), latest available year 2024." },
+  { "iso3": "NER", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Niger is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "NIC", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Nicaragua is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "NRU", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Nauru is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "PLW", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Palau is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "PNG", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Papua New Guinea is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "PRK", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "North Korea is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "PSE", "fdiIndex": 0.20804, "year": 2024, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Palestine: total all-sectors FDIRRI score (0=open, 1=closed), latest available year 2024." },
+  { "iso3": "SDN", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Sudan is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "SLB", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Solomon Islands is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "SLE", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Sierra Leone is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "SLV", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "El Salvador is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "SMR", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "San Marino is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "SOM", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Somalia is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "SSD", "fdiIndex": 0.26581, "year": 2024, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "South Sudan: total all-sectors FDIRRI score (0=open, 1=closed), latest available year 2024." },
+  { "iso3": "STP", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "São Tomé and Príncipe is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "SUR", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Suriname is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "SWZ", "fdiIndex": 0.15795, "year": 2024, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Eswatini: total all-sectors FDIRRI score (0=open, 1=closed), latest available year 2024." },
+  { "iso3": "SYC", "fdiIndex": 0.39722, "year": 2024, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Seychelles: total all-sectors FDIRRI score (0=open, 1=closed), latest available year 2024." },
+  { "iso3": "SYR", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Syria is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "TCD", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Chad is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "TGO", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Togo is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "TJK", "fdiIndex": 0.0789, "year": 2024, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Tajikistan: total all-sectors FDIRRI score (0=open, 1=closed), latest available year 2024." },
+  { "iso3": "TKM", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Turkmenistan is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "TLS", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Timor-Leste is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "TON", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Tonga is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "TTO", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Trinidad and Tobago is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "TUV", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Tuvalu is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "VAT", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Holy See is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "VCT", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Saint Vincent and the Grenadines is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "VEN", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Venezuela is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "VUT", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Vanuatu is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "WSM", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Samoa is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." },
+  { "iso3": "YEM", "fdiIndex": null, "year": null, "sourceUrl": "https://www.oecd.org/en/topics/sub-issues/sustainable-investment/fdi-regulatory-restrictiveness-index.html", "sourceLabel": "OECD FDI Regulatory Restrictiveness Index (OECD Data Explorer, DF_FDIRRI_SCORES; total index, all sectors)", "note": "Yemen is not covered by the OECD FDI Regulatory Restrictiveness Index dataset; no value reported." }
+]

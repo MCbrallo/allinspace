@@ -1,0 +1,54 @@
+rules_version = '2';
+
+// ─────────────────────────────────────────────────────────────────────────
+// Firestore security rules for ALL IN SPACE.
+//
+// IMPORTANT: this file is the source of truth for the live rules. Deploy
+// with `npx firebase-tools deploy --only firestore:rules` (wired through
+// firebase.json / .firebaserc at the repo root — see docs/ops-firebase.md).
+// Change rules here, not in the console, so the file and the deployed rules
+// stay the same.
+//
+// Convention:
+//   - admin is any signed-in user whose email is in the allowlist below.
+//     Firestore rules cannot read env vars, so the list is hard-pinned —
+//     this is the Firebase-sanctioned pattern. Keep in sync.
+//   - default DENY for anything not explicitly allowed.
+// ─────────────────────────────────────────────────────────────────────────
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Admin allowlist. Keep in sync with the other two admin definitions:
+    //   server: src/lib/adminAuth.ts (ADMIN_EMAILS || NEXT_PUBLIC_ADMIN_EMAIL)
+    //   client: src/components/AuthProvider.tsx (NEXT_PUBLIC_ADMIN_EMAIL)
+    // and with the same list in storage.rules.
+    function isAdmin() {
+      return request.auth != null && request.auth.token.email in [
+        'michaelcebralclase@gmail.com',
+      ];
+    }
+    function isAuthed() { return request.auth != null; }
+    function isSelf(uid) { return isAuthed() && request.auth.uid == uid; }
+
+    // ── User profiles (owner read and write) ───────────────────────────
+    // Profiles are readable ONLY by their owner and by an admin. A profile
+    // holds the email and the avatar, so it is never public. If public
+    // profiles are built later, they get their own collection with only the
+    // fields meant to be public.
+    match /users/{uid} {
+      allow read: if isSelf(uid) || isAdmin();
+      allow create: if isSelf(uid);
+      allow update: if isSelf(uid) || isAdmin();
+      allow delete: if isAdmin();
+    }
+
+    // `users` is the only collection the app writes. Anything else falls to
+    // the default deny below.
+
+    // ── Default deny for any collection not enumerated above ─────────────
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

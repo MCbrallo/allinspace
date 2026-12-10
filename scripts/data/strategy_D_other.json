@@ -1,0 +1,456 @@
+{
+  "region": "Americas + Pacific + other",
+  "compiled_from": "Official government publications + national space agencies",
+  "compiled_at": "2026-05",
+  "notes": "Covers the Americas, the Caribbean, Oceania and selected special territories. Most CARICOM members and Pacific microstates have no national space programme and default to not_applicable; some rely on regional bodies (CARICOM, Pacific Community SPC, ALCE). Dependent territories (MAC, GRL, NCL, PYF) defer to the parent state strategy. ATA is governed by the Antarctic Treaty System and falls outside national space policy. The Latin American and Caribbean Space Agency (ALCE) charter entered into force in 2022; several Caribbean states participate via ALCE rather than national strategies.",
+  "countries": {
+    "USA": {
+      "status": "present",
+      "document_title": "National Space Policy of the United States of America (2020) + National Space Strategy (2023)",
+      "publication_year": 2023,
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2023/03/National-Cislunar-ST-Strategy.pdf",
+      "summary_one_line": "Integrated civil, commercial and national-security framework with Artemis as cornerstone of human exploration",
+      "confidence": "high"
+    },
+    "CAN": {
+      "status": "present",
+      "document_title": "Exploration, Imagination, Innovation: A New Space Strategy for Canada",
+      "publication_year": 2019,
+      "url": "https://www.asc-csa.gc.ca/eng/publications/space-strategy-for-canada/",
+      "summary_one_line": "Five-pillar strategy centred on Lunar Gateway participation, robotics, AI, EO and commercial sector growth",
+      "confidence": "high"
+    },
+    "MEX": {
+      "status": "present",
+      "document_title": "Programa Nacional de Actividades Espaciales 2020-2024 (AEM)",
+      "publication_year": 2020,
+      "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5608451&fecha=22/12/2020",
+      "summary_one_line": "Three-axis programme covering space infrastructure, Earth observation and scientific-industrial capacity under AEM",
+      "confidence": "high"
+    },
+    "GTM": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "No published national space strategy; limited academic activity through Universidad del Valle",
+      "confidence": "high"
+    },
+    "BLZ": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "No national space programme; CARICOM member without space agency",
+      "confidence": "high"
+    },
+    "SLV": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "No published national space strategy; participates in ALCE",
+      "confidence": "high"
+    },
+    "HND": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "No published national space strategy; minor satellite activity through universities",
+      "confidence": "high"
+    },
+    "NIC": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "No published national space strategy or agency",
+      "confidence": "high"
+    },
+    "CRI": {
+      "status": "embedded",
+      "document_title": "Plan Nacional de Ciencia, Tecnologia e Innovacion 2022-2027 + Ley 9960 Agencia Espacial Costarricense",
+      "publication_year": 2022,
+      "url": "https://www.acae-ca.org/acae",
+      "summary_one_line": "Space objectives sit inside the national STI plan; AEC established by Law 9960 but a standalone strategy is not yet published",
+      "confidence": "medium"
+    },
+    "PAN": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "No published national space strategy or agency",
+      "confidence": "high"
+    },
+    "JAM": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "No national space strategy; CARICOM member exploring regional cooperation",
+      "confidence": "high"
+    },
+    "CUB": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "No published national space strategy; Instituto de Geofisica y Astronomia leads research under CITMA",
+      "confidence": "high"
+    },
+    "HTI": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "No national space programme or strategy",
+      "confidence": "high"
+    },
+    "DOM": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "No published national space strategy; space agency in formation, member of ALCE since 2022",
+      "confidence": "high"
+    },
+    "PRI": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "Unincorporated US territory; covered by US National Space Policy and National Space Strategy",
+      "confidence": "high"
+    },
+    "BHS": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "No national space programme; CARICOM member",
+      "confidence": "high"
+    },
+    "BRB": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "No national space strategy; CARICOM member exploring regional cooperation",
+      "confidence": "high"
+    },
+    "TTO": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "No national space strategy; CARICOM member",
+      "confidence": "high"
+    },
+    "ATG": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "No national space programme; CARICOM member",
+      "confidence": "high"
+    },
+    "DMA": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "No national space programme; CARICOM member",
+      "confidence": "high"
+    },
+    "GRD": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "No national space programme; CARICOM member",
+      "confidence": "high"
+    },
+    "KNA": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "No national space programme; CARICOM member",
+      "confidence": "high"
+    },
+    "LCA": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "No national space programme; CARICOM member",
+      "confidence": "high"
+    },
+    "VCT": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "No national space programme; CARICOM member",
+      "confidence": "high"
+    },
+    "COL": {
+      "status": "present",
+      "document_title": "CONPES 3983 Politica para el Desarrollo del Sector Espacial",
+      "publication_year": 2020,
+      "url": "https://www.cce.gov.co/",
+      "summary_one_line": "CONPES policy identifying enabling conditions for the space sector, coordinated by the Comision Colombiana del Espacio",
+      "confidence": "high"
+    },
+    "VEN": {
+      "status": "embedded",
+      "document_title": "Ley de la Agencia Bolivariana para Actividades Espaciales + Agenda Economica Bolivariana (Motor 13)",
+      "publication_year": 2007,
+      "url": "https://abae.gob.ve/",
+      "summary_one_line": "Space policy executed by ABAE under the founding law and embedded in the Bolivarian Economic Agenda telecoms motor",
+      "confidence": "medium"
+    },
+    "GUY": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "No national space programme; CARICOM member supporting space security at the UN",
+      "confidence": "high"
+    },
+    "SUR": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "No national space programme; CARICOM member",
+      "confidence": "high"
+    },
+    "GUF": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "French overseas department; covered by France's national space strategy and hosts the Centre Spatial Guyanais",
+      "confidence": "high"
+    },
+    "ECU": {
+      "status": "embedded",
+      "document_title": "Programa Espacial Civil Ecuatoriano (EXA)",
+      "publication_year": 2007,
+      "url": "http://www.exa.ec/",
+      "summary_one_line": "Civilian programme led by EXA covering suborbital, orbital and lunar phases; no standalone national strategy",
+      "confidence": "medium"
+    },
+    "PER": {
+      "status": "present",
+      "document_title": "Politica Aeroespacial Nacional (CONIDA) + Ley 29075",
+      "publication_year": 2007,
+      "url": "https://www.gob.pe/conida",
+      "summary_one_line": "Aerospace policy executed by CONIDA as the Peruvian Space Agency, with PeruSAT-1 and launch infrastructure plans",
+      "confidence": "medium"
+    },
+    "BRA": {
+      "status": "present",
+      "document_title": "Programa Nacional de Atividades Espaciais (PNAE) 2022-2031 + Programa Estrategico de Sistemas Espaciais (PESE)",
+      "publication_year": 2021,
+      "url": "https://www.gov.br/aeb/pt-br/programa-espacial-brasileiro/programa-nacional-de-atividades-espaciais",
+      "summary_one_line": "Ten-year programme by AEB across society, autonomy and industry axes, complemented by the defence-led PESE",
+      "confidence": "high"
+    },
+    "BOL": {
+      "status": "embedded",
+      "document_title": "Plan Estrategico Empresarial de la Agencia Boliviana Espacial 2021-2025",
+      "publication_year": 2021,
+      "url": "https://www.abe.bo/files/planificacion/PEE_ABE_2021_2025.pdf",
+      "summary_one_line": "Corporate strategic plan of ABE focused on operation of the Tupac Katari satellite and downstream services",
+      "confidence": "high"
+    },
+    "CHL": {
+      "status": "present",
+      "document_title": "Politica Nacional Espacial",
+      "publication_year": 2025,
+      "url": "https://www.minciencia.gob.cl/areas/politica-nacional-espacial/",
+      "summary_one_line": "National Space Policy published in the Official Gazette establishing sustainable capabilities and integrated space management",
+      "confidence": "high"
+    },
+    "ARG": {
+      "status": "present",
+      "document_title": "Plan Espacial Nacional Argentina en el Espacio 2021-2030 (CONAE)",
+      "publication_year": 2021,
+      "url": "https://www.argentina.gob.ar/noticias/la-conae-inicio-la-revision-estrategica-del-plan-espacial-nacional-2021-2030",
+      "summary_one_line": "CONAE National Space Plan declared state policy by decree, covering SAOCOM, SABIA-Mar and launcher development",
+      "confidence": "high"
+    },
+    "PRY": {
+      "status": "present",
+      "document_title": "Politica Espacial del Paraguay (Decreto No. 1092)",
+      "publication_year": 2018,
+      "url": "https://aep.gov.py/wp-content/uploads/2024/01/POLITICA_ESPACIAL_compressed.pdf",
+      "summary_one_line": "Executive decree approving Paraguay's space policy under the AEP, with a satellite programme as implementing strategy",
+      "confidence": "high"
+    },
+    "URY": {
+      "status": "embedded",
+      "document_title": "Comite de Politica Espacial Nacional (Decreto 2022)",
+      "publication_year": 2022,
+      "url": "https://www.gub.uy/",
+      "summary_one_line": "Interministerial committee created to draft national space policy; no standalone strategy published yet",
+      "confidence": "medium"
+    },
+    "NZL": {
+      "status": "present",
+      "document_title": "Aotearoa New Zealand Aerospace Strategy 2023-2030",
+      "publication_year": 2023,
+      "url": "https://www.mbie.govt.nz/assets/te-rautaki-atea-a-rangi-o-aotearoa-2023-2030-aotearoa-new-zealand-aerospace-strategy.pdf",
+      "summary_one_line": "Strategy led by MBIE and Ministry of Transport to double the value of space and advanced aviation by 2030",
+      "confidence": "high"
+    },
+    "AUS": {
+      "status": "present",
+      "document_title": "Advancing Space: Australian Civil Space Strategy 2019-2028",
+      "publication_year": 2019,
+      "url": "https://www.industry.gov.au/sites/default/files/2024-02/advancing-space-australian-civil-space-strategy-2019-2028.pdf",
+      "summary_one_line": "Four-pillar civil space strategy targeting triple sector growth to AU$12 billion and 20,000 new jobs by 2030",
+      "confidence": "high"
+    },
+    "PNG": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "No national space programme; participates in Pacific Community SPC regional cooperation",
+      "confidence": "high"
+    },
+    "FJI": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "No national space programme; participates in Pacific Community SPC regional cooperation",
+      "confidence": "high"
+    },
+    "WSM": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "No national space programme; participates in Pacific Community SPC regional cooperation",
+      "confidence": "high"
+    },
+    "VUT": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "No national space programme; participates in Pacific Community SPC regional cooperation",
+      "confidence": "high"
+    },
+    "SLB": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "No national space programme; participates in Pacific Community SPC regional cooperation",
+      "confidence": "high"
+    },
+    "TON": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "No national space programme; participates in Pacific Community SPC regional cooperation",
+      "confidence": "high"
+    },
+    "KIR": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "No national space programme; participates in Pacific Community SPC regional cooperation",
+      "confidence": "high"
+    },
+    "TUV": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "No national space programme; participates in Pacific Community SPC regional cooperation",
+      "confidence": "high"
+    },
+    "NRU": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "No national space programme; participates in Pacific Community SPC regional cooperation",
+      "confidence": "high"
+    },
+    "PLW": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "No national space programme; participates in Pacific Community SPC regional cooperation",
+      "confidence": "high"
+    },
+    "MHL": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "No national space programme; participates in Pacific Community SPC regional cooperation",
+      "confidence": "high"
+    },
+    "FSM": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "No national space programme; participates in Pacific Community SPC regional cooperation",
+      "confidence": "high"
+    },
+    "MAC": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "Special Administrative Region of China; covered by the People's Republic of China national space strategy",
+      "confidence": "high"
+    },
+    "GRL": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "Autonomous territory of Denmark; covered by Denmark's national space framework; hosts US and NATO space-tracking infrastructure",
+      "confidence": "high"
+    },
+    "ATA": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "Antarctic Treaty System territory; not subject to national space strategy",
+      "confidence": "high"
+    },
+    "NCL": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "French overseas collectivity; covered by France's national space strategy executed by CNES",
+      "confidence": "high"
+    },
+    "PYF": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "French overseas collectivity; covered by France's national space strategy executed by CNES",
+      "confidence": "high"
+    }
+  }
+}

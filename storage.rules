@@ -1,0 +1,60 @@
+rules_version = '2';
+
+// ─────────────────────────────────────────────────────────────────────────
+// Firebase Storage rules for ALL IN SPACE.
+//
+// Not deployed. The app does not use Firebase Storage (avatars are the
+// Google account photo URL or a data URL inside the user document), so
+// there is no bucket. This file keeps a locked-down default ready in case
+// one is created.
+//
+// To use this later: enable Storage at
+// https://console.firebase.google.com/project/all-in-space/storage, then
+// restore the "storage" block in firebase.json and deploy with
+// `firebase deploy --only storage:rules`.
+// ─────────────────────────────────────────────────────────────────────────
+
+service firebase.storage {
+  match /b/{bucket}/o {
+
+    // Admin allowlist. Keep in sync with the other two admin definitions:
+    //   server: src/lib/adminAuth.ts (ADMIN_EMAILS || NEXT_PUBLIC_ADMIN_EMAIL)
+    //   client: src/components/AuthProvider.tsx (NEXT_PUBLIC_ADMIN_EMAIL)
+    // and with the same list in firestore.rules.
+    function isAdmin() {
+      return request.auth != null && request.auth.token.email in [
+        'michaelcebralclase@gmail.com',
+      ];
+    }
+    function isAuthed() { return request.auth != null; }
+    function isSelf(uid) { return isAuthed() && request.auth.uid == uid; }
+    /** Up to 5 MB and only common image MIME types. Tighten as needed. */
+    function imageWriteOk() {
+      return request.resource.size < 5 * 1024 * 1024
+          && request.resource.contentType.matches('image/(png|jpe?g|webp|gif|svg\\+xml)');
+    }
+
+    // ── User avatars (path: avatars/{uid}/...) ───────────────────────────
+    match /avatars/{uid}/{file=**} {
+      allow read: if true;
+      allow write: if isSelf(uid) && imageWriteOk();
+    }
+
+    // ── Blog assets (admin-managed) ──────────────────────────────────────
+    match /blog/{file=**} {
+      allow read: if true;
+      allow write: if isAdmin() && imageWriteOk();
+    }
+
+    // ── Generated reports (private per-user, signed URLs preferred) ──────
+    match /reports/{uid}/{file=**} {
+      allow read: if isSelf(uid) || isAdmin();
+      allow write: if isSelf(uid);
+    }
+
+    // ── Default deny ─────────────────────────────────────────────────────
+    match /{path=**} {
+      allow read, write: if false;
+    }
+  }
+}

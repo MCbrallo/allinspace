@@ -1,0 +1,700 @@
+/* ══ /sources · the registry, in the product's own language ═══════════
+   Rewritten 2026-08-31.
+
+   It used to be a third design system. The workspace has one (explore.css,
+   violet accent, white panels on a lavender ground, Inter with Cormorant
+   for entity names). The dossier pages have an editorial translation of it
+   (country.css). This page invented `--src-*` with different values, used
+   no serif at all, reached for a monospace font that appears nowhere else
+   in the product, painted its domain labels as solid saturated rectangles
+   with white text, and put eleven identical filter chips above the list ·
+   five rows of them on a phone, before a single result.
+
+   The workspace follows a written set of visual rules. This page did not.
+
+   So the tokens below are not new values: they are the workspace's, taken
+   through the same variable-remapping the `.a-back` idiom already uses to
+   make a `.ws`-token component work on a page that is not `.ws`. Mapping
+   them onto the canonical names as well as the `--src-*` ones means every
+   `ev-*` and `pv-*` component in the product is available here for free.
+
+   Fixed on the way, and worth naming because it had been live for a
+   while: `--src-panel-2` was declared ONLY inside the dark block, so
+   `.src-item:hover` resolved to nothing in the default theme. The page's
+   own hero says "click a row to open the original", the row had a hover
+   written for it, and in light mode it did not exist. */
+
+.src-page {
+    /* ── The workspace palette, light ─────────────────────────────── */
+    --bg:        #F1F0F6;
+    --panel:     #FFFFFF;
+    --panel-2:   #F5F4FA;
+    --line:      #E6E4EF;
+    --line-soft: #F0EFF5;
+    --ink:       #211F33;
+    --ink-dim:   #5E5B74;
+    --ink-faint: #6C687A;
+    --navy:      #1A1830;
+    /* `--gold` is violet. The name is historical and the whole accent
+       system flips from this one variable. */
+    --gold:      #7C5CE6;
+    --gold-soft: rgba(124, 92, 230, 0.10);
+    --gold-line: rgba(124, 92, 230, 0.30);
+    --shadow:    0 16px 42px -16px rgba(38, 28, 74, 0.24);
+    --shadow-sm: 0 7px 20px -9px rgba(38, 28, 74, 0.18);
+
+    /* Aliases · the page's own rules read these, and the remaps at the
+       foot of the file (the back link) read them too. */
+    --src-bg: var(--bg);
+    --src-panel: var(--panel);
+    --src-panel-2: var(--panel-2);
+    --src-line: var(--line);
+    --src-line-soft: var(--line-soft);
+    --src-ink: var(--ink);
+    --src-ink-dim: var(--ink-dim);
+    --src-ink-faint: var(--ink-faint);
+    --src-accent: var(--gold);
+    --src-accent-soft: var(--gold-soft);
+
+    /* ── One accent per domain ────────────────────────────────────
+       Eleven domains, and the old file coloured four. The other seven
+       fell back to grey · including `dossier`, which is the largest of
+       them. These are the tints the row and the bar are drawn from, and
+       they are used as a 10 to 32 per cent wash, never as a solid plate
+       under white text. */
+    --d-dossier:       #4A7DBF;
+    --d-jurisdiction:  #7C5CE6;
+    --d-satellites:    #7E2240;
+    --d-launches:      #C2502E;
+    --d-spaceports:    #B8862D;
+    --d-vehicles:      #2D6CA8;
+    --d-companies:     #1E9E5A;
+    --d-groundStations:#B8860B;
+    --d-treaties:      #5B45B0;
+    --d-budgets:       #1B5E3F;
+    --d-demographics:  #3A9D5C;
+
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow-y: auto;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--font-sans, system-ui, sans-serif);
+}
+
+/* Dark · token overrides only, the workspace's own values. */
+html[data-theme='dark'] .src-page {
+    --bg:        #0A0B14;
+    --panel:     #181936;
+    --panel-2:   #21224A;
+    --line:      rgba(255, 255, 255, 0.14);
+    --line-soft: rgba(255, 255, 255, 0.08);
+    --ink:       #EAE6F5;
+    --ink-dim:   #ADA8C4;
+    --ink-faint: #948EAE;
+    --navy:      #F1ECFF;
+    --gold:      #9D7FFF;
+    --gold-soft: rgba(157, 127, 255, 0.16);
+    --gold-line: rgba(157, 127, 255, 0.36);
+    --shadow:    0 22px 56px -18px rgba(0, 0, 0, 0.85);
+    --shadow-sm: 0 10px 28px -10px rgba(0, 0, 0, 0.7);
+
+    --d-dossier:       #6FA8DC;
+    --d-jurisdiction:  #9D7FFF;
+    --d-satellites:    #D98BA6;
+    --d-launches:      #E2693F;
+    --d-spaceports:    #E0C46A;
+    --d-vehicles:      #6FA8DC;
+    --d-companies:     #3FBE7C;
+    --d-groundStations:#D8A93C;
+    --d-treaties:      #B39DFF;
+    --d-budgets:       #5BE39C;
+    --d-demographics:  #5BE39C;
+}
+
+/* One measure, one gutter · the old file had 1100 for three sections and
+   940 for the fourth, so the "Licences" heading sat indented against
+   "Sources". */
+.src-wrap {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 32px;
+}
+
+/* ══ Hero ═════════════════════════════════════════════════════════ */
+
+.src-hero { padding: 44px 0 4px; }
+
+.src-back { margin-bottom: 22px; }
+
+/* Serif, weight 500 · reserved for entity names,
+   big card values and page titles, and this page used it nowhere. */
+.src-title {
+    margin: 0 0 10px;
+    font-family: var(--font-serif, Georgia, serif);
+    font-size: clamp(38px, 6vw, 54px);
+    font-weight: 500;
+    line-height: 1.05;
+    letter-spacing: -0.005em;
+    color: var(--navy);
+}
+.src-lead {
+    margin: 0;
+    max-width: 66ch;
+    font-size: 14.5px;
+    line-height: 1.62;
+    color: var(--ink-dim);
+}
+
+/* ── The summary band · one figure, then what it is made of ──────── */
+.src-summary {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 26px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--line);
+}
+.src-summary-n {
+    font-family: var(--font-serif, Georgia, serif);
+    font-size: 44px;
+    font-weight: 500;
+    line-height: 1;
+    color: var(--navy);
+    font-variant-numeric: tabular-nums;
+}
+.src-summary-l {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    font-size: 13px;
+    font-weight: 650;
+    color: var(--ink);
+}
+.src-summary-roll {
+    font-size: 11.5px;
+    font-weight: 500;
+    color: var(--ink-faint);
+    font-variant-numeric: tabular-nums;
+}
+.src-summary-built {
+    margin-left: auto;
+    align-self: flex-end;
+    font-size: 10.5px;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+    color: var(--ink-faint);
+    font-variant-numeric: tabular-nums;
+}
+
+/* ══ The composition bar · the filter, and the shape of the corpus ══
+   This replaces eleven identical outlined chips. They told you the
+   names and the counts and nothing else · you could not see that
+   jurisdiction and companies are most of the registry, which is the
+   first thing anyone should know about it. The bar is proportional, it
+   is the control, and it costs one row instead of five. */
+.src-comp {
+    margin: 18px 0 0;
+}
+.src-comp-eyebrow {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 9.5px;
+    font-weight: 800;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+}
+.src-comp-bar {
+    display: flex;
+    width: 100%;
+    height: 34px;
+    border-radius: 9px;
+    overflow: hidden;
+    background: var(--panel-2);
+    box-shadow: inset 0 0 0 1px var(--line);
+}
+.src-comp-seg {
+    position: relative;
+    min-width: 3px;
+    border: 0;
+    padding: 0;
+    background: var(--seg);
+    cursor: pointer;
+    transition: filter 140ms ease, opacity 140ms ease;
+}
+.src-comp-seg:hover { filter: brightness(1.08); }
+/* Dimmed, not hidden · a filter that erases the other ten segments
+   would take away the very thing the bar is for. */
+.src-comp[data-filtering='true'] .src-comp-seg { opacity: 0.28; }
+.src-comp[data-filtering='true'] .src-comp-seg[data-on='true'] { opacity: 1; }
+.src-comp-seg[data-on='true'] { box-shadow: inset 0 0 0 2px var(--panel); }
+.src-comp-seg:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; z-index: 1; }
+
+.src-comp-key {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 16px;
+    margin-top: 10px;
+    list-style: none;
+    padding: 0;
+}
+.src-comp-key li { display: inline-flex; }
+.src-comp-keybtn {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    min-height: 30px;
+    padding: 0 4px;
+    border: 0;
+    background: none;
+    font-family: inherit;
+    font-size: 11.5px;
+    font-weight: 600;
+    color: var(--ink-dim);
+    cursor: pointer;
+    transition: color 140ms ease;
+}
+.src-comp-keybtn:hover { color: var(--ink); }
+.src-comp-keybtn[data-on='true'] { color: var(--ink); }
+.src-comp-keybtn i {
+    width: 9px;
+    height: 9px;
+    border-radius: 3px;
+    background: var(--seg);
+    flex: none;
+}
+.src-comp-keybtn[data-on='true'] i { box-shadow: 0 0 0 3px var(--gold-soft); }
+.src-comp-keyn {
+    font-size: 10.5px;
+    font-weight: 700;
+    color: var(--ink-faint);
+    font-variant-numeric: tabular-nums;
+}
+.src-comp-clear {
+    min-height: 30px;
+    padding: 0 10px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: none;
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 650;
+    color: var(--ink-dim);
+    cursor: pointer;
+}
+.src-comp-clear:hover { color: var(--gold); border-color: var(--gold-line); background: var(--gold-soft); }
+
+/* ══ Controls ═════════════════════════════════════════════════════ */
+
+.src-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 22px;
+}
+.src-search-wrap {
+    position: relative;
+    display: flex;
+    align-items: center;
+    flex: 1 1 260px;
+    min-width: 0;
+}
+.src-search-icon {
+    position: absolute;
+    left: 12px;
+    display: inline-flex;
+    color: var(--ink-faint);
+    pointer-events: none;
+}
+.src-search {
+    width: 100%;
+    min-height: 48px;
+    padding: 0 12px 0 36px;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    font-family: inherit;
+    font-size: 13.5px;
+    color: var(--ink);
+    outline: none;
+    transition: border-color 140ms ease, box-shadow 140ms ease;
+}
+.src-search::placeholder { color: var(--ink-faint); }
+.src-search:focus {
+    border-color: var(--gold);
+    box-shadow: 0 0 0 3px var(--gold-soft);
+}
+
+.src-sort {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 3px;
+    background: var(--panel-2);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+}
+.src-sort-btn {
+    min-height: 40px;
+    padding: 0 14px;
+    border: 0;
+    border-radius: 999px;
+    background: none;
+    font-family: inherit;
+    font-size: 11.5px;
+    font-weight: 650;
+    color: var(--ink-dim);
+    cursor: pointer;
+    transition: background 140ms ease, color 140ms ease;
+}
+.src-sort-btn:hover { color: var(--ink); }
+.src-sort-btn[data-on='true'] {
+    background: var(--panel);
+    color: var(--gold);
+    box-shadow: var(--shadow-sm);
+}
+
+.src-count {
+    width: 100%;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+    color: var(--ink-faint);
+    font-variant-numeric: tabular-nums;
+}
+
+/* ══ The list ═════════════════════════════════════════════════════ */
+
+.src-list {
+    list-style: none;
+    margin: 12px 0 0;
+    padding: 0;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    box-shadow: var(--shadow-sm);
+    overflow: hidden;
+}
+
+/* The row · the `.ws-eo-layer` anatomy, parameterised by the domain's
+   own accent through `--cat`, so one rule serves eleven domains and
+   needs no dark override. */
+.src-item {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 13px 18px 13px 20px;
+    border-bottom: 1px solid var(--line-soft);
+    transition: background 140ms ease;
+}
+.src-item:last-child { border-bottom: 0; }
+.src-item::before {
+    content: '';
+    position: absolute;
+    left: 7px;
+    top: 15px;
+    bottom: 15px;
+    width: 3px;
+    border-radius: 999px;
+    background: var(--cat, var(--ink-faint));
+    opacity: 0.55;
+    transition: opacity 140ms ease;
+}
+.src-item:hover { background: color-mix(in srgb, var(--cat, var(--gold)) 6%, transparent); }
+.src-item:hover::before { opacity: 1; }
+.src-item:focus-within { background: var(--gold-soft); }
+.src-item:focus-within::before { opacity: 1; }
+
+.src-item-body { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+
+.src-item-title {
+    font-size: 13.5px;
+    font-weight: 650;
+    line-height: 1.35;
+    color: var(--ink);
+    text-decoration: none;
+}
+/* One link, stretched over the row · the hero has always promised that
+   clicking a row opens the original. */
+.src-item-title::after { content: ''; position: absolute; inset: 0; }
+.src-item:hover .src-item-title { color: var(--gold); }
+
+.src-item-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px 10px;
+    margin: 0;
+    font-size: 10.5px;
+    font-weight: 500;
+    color: var(--ink-faint);
+    font-variant-numeric: tabular-nums;
+}
+.src-item-host { font-weight: 650; color: var(--ink-dim); }
+
+/* Where a source is used · these were ISO3 codes in inert grey italic.
+   Every row on this page exits the site; nothing pointed back in, while
+   the dossiers they name sit one hop away. `position: relative` and a
+   z-index lift them out from under the stretched row link. */
+.src-item-where {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 5px;
+    margin-top: 2px;
+    font-size: 10.5px;
+    color: var(--ink-faint);
+}
+.src-item-where a {
+    padding: 1px 6px;
+    border: 1px solid var(--line);
+    border-radius: 5px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    color: var(--ink-dim);
+    text-decoration: none;
+    transition: color 140ms ease, border-color 140ms ease, background 140ms ease;
+}
+.src-item-where a:hover {
+    color: var(--gold);
+    border-color: var(--gold-line);
+    background: var(--gold-soft);
+}
+
+/* The domain tag · a tinted outline, the `.ev-bib-tier` treatment, not
+   a solid saturated plate with white text repeated four thousand times. */
+.src-item-tags { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 5px; }
+.src-domain-tag {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 7px;
+    border: 1px solid color-mix(in srgb, var(--seg) 30%, transparent);
+    background: color-mix(in srgb, var(--seg) 11%, transparent);
+    color: var(--seg);
+    font-size: 9.5px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+/* The evidence tier · in the data since the index was built, on no
+   screen until now. Vocabulary and colours from SourcesTabView. */
+.src-tier {
+    flex: none;
+    align-self: flex-start;
+    padding: 2px 8px;
+    border-radius: 7px;
+    border: 1px solid transparent;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+.src-tier-1 { color: #1E7A43; background: rgba(30, 122, 67, 0.10);  border-color: rgba(30, 122, 67, 0.24); }
+.src-tier-2 { color: #2D6CA8; background: rgba(45, 108, 168, 0.10); border-color: rgba(45, 108, 168, 0.24); }
+.src-tier-3 { color: var(--ink-faint); background: var(--panel-2);  border-color: var(--line); }
+html[data-theme='dark'] .src-tier-1 { color: #5BE39C; background: rgba(91, 227, 156, 0.12);  border-color: rgba(91, 227, 156, 0.26); }
+html[data-theme='dark'] .src-tier-2 { color: #6FA8DC; background: rgba(111, 168, 220, 0.12); border-color: rgba(111, 168, 220, 0.26); }
+
+/* The weight bar · GCAT is cited 26,444 times and a source cited three
+   times rendered identically. The list is sorted by weight and never
+   showed it. */
+.src-weight {
+    flex: none;
+    width: 74px;
+    align-self: center;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    align-items: flex-end;
+}
+.src-weight-n {
+    font-size: 11.5px;
+    font-weight: 700;
+    color: var(--ink);
+    font-variant-numeric: tabular-nums;
+    line-height: 1;
+}
+.src-weight-track {
+    width: 100%;
+    height: 4px;
+    border-radius: 999px;
+    background: var(--panel-2);
+    box-shadow: inset 0 0 0 1px var(--line-soft);
+    overflow: hidden;
+}
+.src-weight-fill {
+    display: block;
+    height: 100%;
+    border-radius: 999px;
+    background: var(--cat, var(--gold));
+    opacity: 0.75;
+}
+
+.src-empty {
+    margin: 12px 0 0;
+    padding: 32px 20px;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    text-align: center;
+}
+.src-empty-title {
+    margin: 0;
+    font-family: var(--font-serif, Georgia, serif);
+    font-size: 20px;
+    font-weight: 500;
+    color: var(--navy);
+}
+.src-empty-sub { margin: 8px 0 0; font-size: 12.5px; color: var(--ink-faint); }
+
+.src-more {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    min-height: 48px;
+    margin-top: 12px;
+    padding: 0 16px;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: var(--panel);
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 650;
+    color: var(--ink);
+    cursor: pointer;
+    transition: border-color 140ms ease, background 140ms ease, transform 140ms ease;
+}
+.src-more:hover {
+    border-color: var(--gold-line);
+    background: var(--gold-soft);
+    color: var(--gold);
+    transform: translateY(-1px);
+}
+.src-more-rest {
+    font-size: 11.5px;
+    font-weight: 600;
+    color: var(--ink-faint);
+    font-variant-numeric: tabular-nums;
+}
+
+/* ══ Sections ═════════════════════════════════════════════════════ */
+
+.src-section { margin-top: 52px; }
+.src-section-h {
+    margin: 0 0 6px;
+    font-family: var(--font-serif, Georgia, serif);
+    font-size: 26px;
+    font-weight: 500;
+    color: var(--navy);
+}
+.src-section-lead {
+    margin: 0 0 16px;
+    max-width: 72ch;
+    font-size: 13.5px;
+    line-height: 1.6;
+    color: var(--ink-dim);
+}
+
+/* Own research · visibly not part of the list above. */
+.src-self .src-list { border-left: 3px solid var(--gold); }
+
+/* Licences */
+.src-lic-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.src-lic-item {
+    padding: 15px 18px;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+}
+.src-lic-name {
+    margin: 0 0 6px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    font-size: 13.5px;
+    font-weight: 650;
+    color: var(--ink);
+}
+.src-lic-name a { color: inherit; text-decoration: none; }
+.src-lic-name a:hover { color: var(--gold); }
+.src-lic-badge {
+    padding: 2px 9px;
+    border-radius: 7px;
+    border: 1px solid var(--gold-line);
+    background: var(--gold-soft);
+    font-size: 9.5px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--gold);
+    text-decoration: none;
+}
+.src-lic-changes,
+.src-lic-oblig {
+    margin: 5px 0 0;
+    font-size: 12px;
+    line-height: 1.55;
+    color: var(--ink-dim);
+}
+.src-lic-changes > span,
+.src-lic-oblig > span {
+    margin-right: 7px;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+}
+.src-lic-oblig { color: var(--ink); }
+
+/* Footer */
+.src-foot {
+    margin-top: 56px;
+    padding: 22px 0 64px;
+    border-top: 1px solid var(--line);
+    font-size: 12.5px;
+    line-height: 1.65;
+    color: var(--ink-faint);
+}
+.src-foot p { margin: 0 0 10px; max-width: 78ch; }
+.src-foot a { color: var(--ink-dim); text-decoration: underline; text-underline-offset: 2px; }
+.src-foot a:hover { color: var(--gold); }
+.src-foot-links { display: flex; flex-wrap: wrap; gap: 4px 14px; }
+
+/* The shared back idiom, in this page's palette. */
+.src-back.a-back {
+    --back-ink: var(--ink-dim);
+    --back-ink-strong: var(--ink);
+    --back-line: var(--line);
+    --back-plate: var(--panel-2);
+    --back-accent: var(--gold);
+}
+
+/* ══ Phone ════════════════════════════════════════════════════════ */
+@media (max-width: 640px) {
+    .src-wrap { padding: 0 18px; }
+    .src-hero { padding: 28px 0 4px; }
+    .src-summary-n { font-size: 36px; }
+    .src-summary-built { margin-left: 0; width: 100%; }
+    .src-controls { gap: 8px; }
+    .src-sort { width: 100%; justify-content: space-between; }
+    .src-sort-btn { flex: 1; padding: 0 8px; }
+    /* The weight column moves under the title rather than squeezing the
+       row into three columns on a 390px screen. */
+    .src-item { flex-wrap: wrap; padding: 13px 14px 13px 18px; }
+    .src-weight { width: 100%; align-items: flex-start; align-self: flex-start; }
+    .src-weight-track { max-width: 140px; }
+    .src-section-h { font-size: 22px; }
+}

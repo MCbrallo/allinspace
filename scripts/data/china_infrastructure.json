@@ -1,0 +1,367 @@
+{
+  "country": "CHN",
+  "compiled_from": "CASC, CMSA, CNSA, CLEP, CALT, CLTC, Xi'an Satellite Control Center, China Maritime Satellite Telemetry and Control Department, GlobalSecurity.org, China Aerospace Studies Institute (CASI), SpaceNews / Andrew Jones reporting, CSIS Hidden Reach, Washington Post and The Diplomat coverage",
+  "compiled_at": "2026-05",
+  "launch_centres": [
+    {
+      "name": "Jiuquan Satellite Launch Center (Base 20, Dongfeng Aerospace City)",
+      "operator": "PLA Aerospace Force / China Manned Space Engineering Office (CMSEO)",
+      "location": "Ejin Banner (Inner Mongolia) / Jiuquan, Gansu",
+      "latitude": 40.96,
+      "longitude": 100.29,
+      "kind": "orbital",
+      "first_launch_year": 1970,
+      "note": "China's oldest spaceport, founded 1958; sole site for crewed Shenzhou missions and the historical home of China's human spaceflight programme.",
+      "source": { "label": "China Manned Space Agency", "url": "https://en.cmse.gov.cn/" }
+    },
+    {
+      "name": "Xichang Satellite Launch Center (Base 27)",
+      "operator": "PLA Aerospace Force / CLTC",
+      "location": "Zeyuan, Mianning County, Liangshan, Sichuan",
+      "latitude": 28.25,
+      "longitude": 102.03,
+      "kind": "orbital",
+      "first_launch_year": 1984,
+      "note": "Primary site for Long March 2C/3A/3B/3C launches to GTO; flew most BeiDou and commercial telecom missions.",
+      "source": { "label": "China Great Wall Industry Corporation (CASC) — Launch Sites", "url": "https://cgwic.com/Launchservice/LaunchSite.html" }
+    },
+    {
+      "name": "Taiyuan Satellite Launch Center (Base 25)",
+      "operator": "PLA Aerospace Force / CLTC",
+      "location": "Kelan County, Xinzhou, Shanxi",
+      "latitude": 38.85,
+      "longitude": 111.61,
+      "kind": "orbital",
+      "first_launch_year": 1988,
+      "note": "Inland site for sun-synchronous and polar orbits; supports Long March 4/6 and Earth observation missions; administrative parent of the Haiyang/Yantai maritime spaceport.",
+      "source": { "label": "Taiyuan Satellite Launch Center — Wikipedia", "url": "https://en.wikipedia.org/wiki/Taiyuan_Satellite_Launch_Center" }
+    },
+    {
+      "name": "Wenchang Space Launch Site",
+      "operator": "CASC / China Manned Space Engineering Office (CMSEO)",
+      "location": "Wenchang, Hainan",
+      "latitude": 19.61,
+      "longitude": 110.95,
+      "kind": "orbital",
+      "first_launch_year": 2016,
+      "note": "China's only coastal spaceport, opened 2016; flies Long March 5 / 5B / 7 / 8 heavy-lift vehicles supporting Tiangong station, Tianwen and Chang'e missions.",
+      "source": { "label": "Wenchang Space Launch Site — Wikipedia", "url": "https://en.wikipedia.org/wiki/Wenchang_Space_Launch_Site" }
+    },
+    {
+      "name": "Hainan Commercial Space Launch Site (Wenchang International Commercial Aerospace Launch Centre)",
+      "operator": "Hainan International Commercial Aerospace Launch Co. (HICAL)",
+      "location": "Wenchang, Hainan (adjacent to Wenchang SLS)",
+      "latitude": 19.62,
+      "longitude": 110.95,
+      "kind": "orbital",
+      "first_launch_year": 2024,
+      "note": "China's first commercial spaceport; inaugurated 30 November 2024 with the maiden Long March 12 flight; Phase II adds LC-3 and LC-4 liquid-rocket pads.",
+      "source": { "label": "SpaceNews — new Chinese commercial spaceport", "url": "https://spacenews.com/new-chinese-commercial-spaceport-to-host-first-launch-next-year/" }
+    },
+    {
+      "name": "Zhanyi Tracking and Launch Support Station",
+      "operator": "Xi'an Satellite Control Center (XSCC)",
+      "location": "Zhanyi District, Qujing, Yunnan",
+      "latitude": 25.61,
+      "longitude": 103.83,
+      "kind": "tracking / launch support",
+      "first_launch_year": null,
+      "note": "Forward TT&C and downrange tracking station in Yunnan, listed alongside Weinan and the other XSCC sites; supports launch-vehicle telemetry rather than orbital lift-off itself.",
+      "source": { "label": "Xi'an Satellite Control Center — Wikipedia", "url": "https://en.wikipedia.org/wiki/Xi%27an_Satellite_Control_Center" }
+    },
+    {
+      "name": "Haiyang Oriental Spaceport (Yellow Sea sea launch base)",
+      "operator": "CASC / China Academy of Launch Vehicle Technology (CALT); under Taiyuan SLC",
+      "location": "Haiyang, Yantai, Shandong (home port); Yellow Sea launch zone",
+      "latitude": 36.69,
+      "longitude": 121.16,
+      "kind": "sea-based orbital",
+      "first_launch_year": 2019,
+      "note": "China's principal sea-launch homeport; first orbital sea launch was Long March 11 on 5 June 2019; planned for up to 100 launches per year by 2027 with Long March 11, Jielong-3, Ceres-1 and Gravity-1.",
+      "source": { "label": "Air University CASI — The Oriental Maritime Space Port", "url": "https://www.airuniversity.af.edu/Portals/10/CASI/documents/Research/Space/2025-06-16%20Oriental%20Maritime%20Space%20Port.pdf" }
+    },
+    {
+      "name": "South China Sea mobile launch zone",
+      "operator": "CALT / China Rocket Co. (Jielong-3) and CAS Space (Lijian / Kinetica)",
+      "location": "Waters off Yangjiang / Wenchang, South China Sea",
+      "latitude": 21.5,
+      "longitude": 112.0,
+      "kind": "sea-based orbital",
+      "first_launch_year": 2022,
+      "note": "Mobile sea-launch zone used by Jielong-3 (Smart Dragon 3) and Gravity-1, with the Tai Rui and Dongfang Hangtiangang barges as floating launch platforms.",
+      "source": { "label": "NASASpaceFlight — China debuts Jielong-3 rocket from Yellow Sea", "url": "https://www.nasaspaceflight.com/2022/12/jielong-3-debut/" }
+    },
+    {
+      "name": "East China Sea mobile launch zone (Rizhao staging)",
+      "operator": "Galactic Energy / Orienspace / CAS Space (commercial sea launches)",
+      "location": "Waters off Rizhao / Haiyang, East China Sea",
+      "latitude": 35.42,
+      "longitude": 119.53,
+      "kind": "sea-based orbital",
+      "first_launch_year": 2023,
+      "note": "Commercial sea-launch staging area supporting Galactic Energy's Ceres-1S and Orienspace Gravity-1; vehicles depart from Haiyang and ignite over East China Sea downrange.",
+      "source": { "label": "Payload — Galactic Energy launches rocket from the sea", "url": "https://payloadspace.com/chinas-galactic-energy-launches-rocket-from-the-sea/" }
+    }
+  ],
+  "ground_stations": [
+    {
+      "name": "Beijing Aerospace Control Center (BACC)",
+      "operator": "PLA Aerospace Force",
+      "location": "Beijing (Domestic)",
+      "bands": "Mission control centre for crewed flight, lunar and planetary missions",
+      "source": { "label": "China Manned Space Agency — TT&C and Communications", "url": "https://en.cmse.gov.cn/constitutes/ttcandcommunications/" }
+    },
+    {
+      "name": "Xi'an Satellite Control Center (XSCC, Base 26)",
+      "operator": "PLA Aerospace Force",
+      "location": "Xi'an, Shaanxi (Domestic)",
+      "bands": "Primary operational TT&C centre for Chinese satellites in LEO/MEO/GEO",
+      "source": { "label": "Xi'an Satellite Control Center — Wikipedia", "url": "https://en.wikipedia.org/wiki/Xi%27an_Satellite_Control_Center" }
+    },
+    {
+      "name": "Weinan TT&C Station",
+      "operator": "Xi'an Satellite Control Center (XSCC)",
+      "location": "Weinan, Shaanxi (Domestic)",
+      "bands": "Central tracking station; S-band TT&C for launch vehicles and satellites",
+      "source": { "label": "China Aerospace Studies Institute — China's Ground Segment", "url": "https://www.airuniversity.af.edu/Portals/10/CASI/Conference-2020/CASI%20Conference%20China%E2%80%99s%20Ground%20Segment-%20Wood.pdf" }
+    },
+    {
+      "name": "Qingdao TT&C Station",
+      "operator": "Xi'an Satellite Control Center (XSCC)",
+      "location": "Qingdao, Shandong (Domestic)",
+      "bands": "Coastal TT&C station; downrange tracking",
+      "source": { "label": "GlobalSecurity — Chinese Space Facilities", "url": "https://www.globalsecurity.org/space/world/china/facility.htm" }
+    },
+    {
+      "name": "Xiamen TT&C Station",
+      "operator": "Xi'an Satellite Control Center (XSCC)",
+      "location": "Xiamen, Fujian (Domestic)",
+      "bands": "S-band TT&C for crewed and unmanned missions",
+      "source": { "label": "GlobalSecurity — Chinese Space Facilities", "url": "https://www.globalsecurity.org/space/world/china/facility.htm" }
+    },
+    {
+      "name": "Kashgar (Kashi) TT&C Station and Deep Space Station",
+      "operator": "CLTC / Chinese Deep Space Network",
+      "location": "Kashgar, Xinjiang (Domestic)",
+      "bands": "35 m deep-space antenna plus S/X-band TT&C; westernmost link in CDSN",
+      "source": { "label": "Chinese Deep Space Network — Wikipedia", "url": "https://en.wikipedia.org/wiki/Chinese_Deep_Space_Network" }
+    },
+    {
+      "name": "Jiamusi Deep Space Station",
+      "operator": "CLTC / Chinese Deep Space Network",
+      "location": "Jiamusi, Heilongjiang (Domestic)",
+      "bands": "66 m deep-space antenna; S/X-band; supports Chang'e and Tianwen",
+      "source": { "label": "Chinese Deep Space Network — Wikipedia", "url": "https://en.wikipedia.org/wiki/Chinese_Deep_Space_Network" }
+    },
+    {
+      "name": "Sanya TT&C Station",
+      "operator": "Xi'an Satellite Control Center (XSCC)",
+      "location": "Sanya, Hainan (Domestic)",
+      "bands": "S-band TT&C; supports crewed missions and Wenchang launches; operational since 2008",
+      "source": { "label": "Xi'an Satellite Control Center — Wikipedia", "url": "https://en.wikipedia.org/wiki/Xi%27an_Satellite_Control_Center" }
+    },
+    {
+      "name": "Nanning TT&C Station",
+      "operator": "Xi'an Satellite Control Center (XSCC)",
+      "location": "Nanning, Guangxi (Domestic)",
+      "bands": "S-band TT&C; downrange tracking for southern launches",
+      "source": { "label": "Xi'an Satellite Control Center — Wikipedia", "url": "https://en.wikipedia.org/wiki/Xi%27an_Satellite_Control_Center" }
+    },
+    {
+      "name": "Changchun TT&C Station",
+      "operator": "Xi'an Satellite Control Center (XSCC)",
+      "location": "Changchun, Jilin (Domestic)",
+      "bands": "S/X-band; remote-sensing data downlink and TT&C",
+      "source": { "label": "Xi'an Satellite Control Center — Wikipedia", "url": "https://en.wikipedia.org/wiki/Xi%27an_Satellite_Control_Center" }
+    },
+    {
+      "name": "Lingshui TT&C Station",
+      "operator": "Xi'an Satellite Control Center (XSCC)",
+      "location": "Lingshui, Hainan (Domestic)",
+      "bands": "Coastal southern TT&C; tracking support for Wenchang launches",
+      "source": { "label": "Xi'an Satellite Control Center — Wikipedia", "url": "https://en.wikipedia.org/wiki/Xi%27an_Satellite_Control_Center" }
+    },
+    {
+      "name": "Western Fujian (Minxi) TT&C Station",
+      "operator": "Xi'an Satellite Control Center (XSCC)",
+      "location": "Minxi, Fujian (Domestic)",
+      "bands": "S-band TT&C",
+      "source": { "label": "Xi'an Satellite Control Center — Wikipedia", "url": "https://en.wikipedia.org/wiki/Xi%27an_Satellite_Control_Center" }
+    },
+    {
+      "name": "Yilan TT&C Station",
+      "operator": "Xi'an Satellite Control Center (XSCC)",
+      "location": "Yilan County, Heilongjiang (Domestic)",
+      "bands": "Northeast tracking node; LEO TT&C and BeiDou support",
+      "source": { "label": "GlobalSecurity — Chinese Space Facilities", "url": "https://www.globalsecurity.org/space/world/china/facility.htm" }
+    },
+    {
+      "name": "Zhanyi TT&C Station",
+      "operator": "Xi'an Satellite Control Center (XSCC)",
+      "location": "Zhanyi, Qujing, Yunnan (Domestic)",
+      "bands": "Southwest TT&C and downrange tracking",
+      "source": { "label": "Xi'an Satellite Control Center — Wikipedia", "url": "https://en.wikipedia.org/wiki/Xi%27an_Satellite_Control_Center" }
+    },
+    {
+      "name": "Wenchang TT&C Station",
+      "operator": "Xi'an Satellite Control Center (XSCC) / Wenchang Launch Centre",
+      "location": "Wenchang, Hainan (Domestic)",
+      "bands": "S-band TT&C; on-site tracking for Long March 5/7/8",
+      "source": { "label": "China Manned Space Agency — TT&C and Communications", "url": "https://en.cmse.gov.cn/constitutes/ttcandcommunications/" }
+    },
+    {
+      "name": "Menghai TT&C Station",
+      "operator": "Xi'an Satellite Control Center (XSCC)",
+      "location": "Menghai, Yunnan (Domestic)",
+      "bands": "Forward tracking station in southwest China",
+      "source": { "label": "Xi'an Satellite Control Center — Wikipedia", "url": "https://en.wikipedia.org/wiki/Xi%27an_Satellite_Control_Center" }
+    },
+    {
+      "name": "China Satellite Maritime Tracking and Control Department (CSMC) — Yuanwang fleet homeport",
+      "operator": "PLA Aerospace Force / CSMC",
+      "location": "Jiangyin, Jiangsu (Domestic)",
+      "bands": "Homeport for the Yuanwang-class TT&C ships (Yuanwang 3, 5, 6, 7) providing sea-based tracking",
+      "source": { "label": "China Maritime Satellite Telemetry and Control Department — Wikipedia", "url": "https://en.wikipedia.org/wiki/China_Maritime_Satellite_Telemetry_and_Control_Department" }
+    },
+    {
+      "name": "Swakopmund TT&C Station",
+      "operator": "CLTC (China Satellite Launch and Tracking Control General)",
+      "location": "Swakopmund, Namibia (Overseas, NAM)",
+      "bands": "S-band TT&C; crewed-flight and LEO satellite support; opened July 2001",
+      "source": { "label": "Swakopmund tracking station — Wikipedia", "url": "https://en.wikipedia.org/wiki/Swakopmund_tracking_station" }
+    },
+    {
+      "name": "Karachi TT&C Station",
+      "operator": "CLTC, hosted by SUPARCO",
+      "location": "Karachi, Pakistan (Overseas, PAK)",
+      "bands": "S-band TT&C; longstanding overseas node since the 1990s",
+      "source": { "label": "FAS — CLTC", "url": "https://nuke.fas.org/guide/china/contractor/cltc.htm" }
+    },
+    {
+      "name": "Lahore TT&C support site",
+      "operator": "CLTC, cooperative with SUPARCO",
+      "location": "Lahore, Pakistan (Overseas, PAK)",
+      "bands": "TT&C cooperation site for Chinese launches over the Indian Ocean",
+      "source": { "label": "GlobalSecurity — Chinese Space Facilities", "url": "https://www.globalsecurity.org/space/world/china/facility.htm" }
+    },
+    {
+      "name": "Malindi TT&C Station (cooperation)",
+      "operator": "CLTC, cooperative with the Italian Space Agency Broglio Space Centre",
+      "location": "Malindi, Kenya (Overseas, KEN)",
+      "bands": "S-band TT&C cooperation for Chinese crewed and LEO missions",
+      "source": { "label": "China Manned Space Agency — TT&C and Communications", "url": "https://en.cmse.gov.cn/constitutes/ttcandcommunications/" }
+    },
+    {
+      "name": "Espacio Lejano Deep Space Station",
+      "operator": "CLTC / Chinese Deep Space Network",
+      "location": "Quintuco, Las Lajas, Neuquén, Argentina (Overseas, ARG)",
+      "bands": "35 m deep-space antenna, S/X-band; CDSN southern node; supported Chang'e 4 farside landing",
+      "source": { "label": "Chinese Deep Space Network — Wikipedia", "url": "https://en.wikipedia.org/wiki/Chinese_Deep_Space_Network" }
+    },
+    {
+      "name": "Río Gallegos ground station (Emposat / CLTC)",
+      "operator": "Emposat (commercial Chinese ground-segment), with CLTC links",
+      "location": "Río Gallegos, Santa Cruz, Argentina (Overseas, ARG)",
+      "bands": "Commercial LEO TT&C and downlink; new southern site",
+      "source": { "label": "CSIS Hidden Reach — China's Growing Space Footprint in South America", "url": "https://features.csis.org/hiddenreach/china-ground-stations-space/" }
+    },
+    {
+      "name": "Bariloche ground-segment cooperation",
+      "operator": "CLTC cooperation with CONAE / INVAP",
+      "location": "Bariloche, Río Negro, Argentina (Overseas, ARG)",
+      "bands": "Joint satellite ground-segment activities under bilateral cooperation",
+      "source": { "label": "The Diplomat — China-Latin America Space Cooperation: An Overview", "url": "https://thediplomat.com/2024/02/china-latin-america-space-cooperation-an-overview/" }
+    },
+    {
+      "name": "El Sombrero TT&C Station",
+      "operator": "China Great Wall Industry Corporation (CGWIC) / Venezuelan Bolivarian Agency for Space Activities",
+      "location": "Capitán Manuel Ríos Air Base, El Sombrero, Guárico, Venezuela (Overseas, VEN)",
+      "bands": "Primary control station for VRSS-1/VRSS-2 and Venesat-1 satellites",
+      "source": { "label": "Washington Post — China's space program in Latin America", "url": "https://www.washingtonpost.com/world/interactive/2023/china-space-program-south-america-defense/" }
+    },
+    {
+      "name": "Luepa backup control facility",
+      "operator": "CGWIC / Venezuelan ABAE",
+      "location": "Fort Manikuyá, Luepa, Bolívar, Venezuela (Overseas, VEN)",
+      "bands": "Backup satellite control facility for Venezuelan satellites",
+      "source": { "label": "Sinopsis — China's Ground Stations in Latin America", "url": "https://sinopsis.cz/en/the-overlooked-front-in-missile-defense-chinas-ground-stations-in-latin-america/" }
+    },
+    {
+      "name": "Amachuma Ground Control Station",
+      "operator": "CGWIC / Bolivian Space Agency (ABE)",
+      "location": "Amachuma, near La Paz, Bolivia (Overseas, BOL)",
+      "bands": "Primary control for Tupac Katari-1 (TKSat-1) communications satellite",
+      "source": { "label": "CSIS Hidden Reach — China's Growing Space Footprint in South America", "url": "https://features.csis.org/hiddenreach/china-ground-stations-space/" }
+    },
+    {
+      "name": "La Guardia secondary ground station",
+      "operator": "CGWIC / Bolivian Space Agency (ABE)",
+      "location": "La Guardia, Santa Cruz, Bolivia (Overseas, BOL)",
+      "bands": "Backup control for TKSat-1",
+      "source": { "label": "Washington Post — China's space program in Latin America", "url": "https://www.washingtonpost.com/world/interactive/2023/china-space-program-south-america-defense/" }
+    },
+    {
+      "name": "Cerro Calán ground station (cooperation)",
+      "operator": "CLTC cooperation with Universidad de Chile / ACE",
+      "location": "Cerro Calán, Santiago, Chile (Overseas, CHL)",
+      "bands": "Cooperative satellite tracking site (Santiago)",
+      "source": { "label": "CSIS Hidden Reach — China's Growing Space Footprint in South America", "url": "https://features.csis.org/hiddenreach/china-ground-stations-space/" }
+    },
+    {
+      "name": "Alcântara cooperation site (CBERS)",
+      "operator": "CRESDA / INPE cooperation",
+      "location": "Alcântara / Cuiabá, Brazil (Overseas, BRA)",
+      "bands": "Joint China-Brazil CBERS Earth-observation ground segment",
+      "source": { "label": "INPE / CBERS ground network", "url": "https://www.cbers.inpe.br/" }
+    },
+    {
+      "name": "Dongara TT&C Station (Mingenew area)",
+      "operator": "Swedish Space Corporation site, historically used by CLTC (contract not renewed 2013)",
+      "location": "Dongara / Mingenew, Western Australia (Overseas, AUS)",
+      "bands": "S-band LEO TT&C for Chinese satellites until contract lapsed",
+      "source": { "label": "GlobalSecurity — Chinese Space Facilities", "url": "https://www.globalsecurity.org/space/world/china/facility.htm" }
+    },
+    {
+      "name": "Kiruna ground station (cooperation)",
+      "operator": "Swedish Space Corporation site, used by CLTC (SSC ended Chinese support in 2020)",
+      "location": "Esrange, Kiruna, Sweden (Overseas, SWE)",
+      "bands": "Polar S/X-band TT&C for Chinese LEO satellites",
+      "source": { "label": "SpaceDaily — Chinese and Swedish satellite operators agreement", "url": "https://www.spacedaily.com/news/china-01p.html" }
+    },
+    {
+      "name": "Santiago Satellite Station (cooperation)",
+      "operator": "Swedish Space Corporation site, used by CLTC (SSC ended Chinese support in 2020)",
+      "location": "Peldehue, Santiago, Chile (Overseas, CHL)",
+      "bands": "Southern Hemisphere LEO TT&C; ended 2020",
+      "source": { "label": "CSIS Hidden Reach — China's Growing Space Footprint in South America", "url": "https://features.csis.org/hiddenreach/china-ground-stations-space/" }
+    },
+    {
+      "name": "Tarawa TT&C Station (historical)",
+      "operator": "CLTC (operational 1997–2003)",
+      "location": "Bikenibeu, South Tarawa, Kiribati (Overseas, KIR)",
+      "bands": "Pacific TT&C for crewed and unmanned missions; dismantled in 2003 after Kiribati recognised Taiwan",
+      "source": { "label": "GlobalSecurity — Chinese Space Facilities in Kiribati", "url": "https://www.globalsecurity.org/space/world/china/kiribati.htm" }
+    },
+    {
+      "name": "Zhongshan Station BeiDou ground segment",
+      "operator": "Polar Research Institute of China / CLTC",
+      "location": "Zhongshan Station, Larsemann Hills, Prydz Bay, East Antarctica (Overseas, ATA)",
+      "bands": "BeiDou reference station and polar LEO satellite downlink antennas",
+      "source": { "label": "GPS World — China Plans BeiDou Ground Station in Antarctica", "url": "https://www.gpsworld.com/china-plans-beidou-ground-station-in-antarctica/" }
+    },
+    {
+      "name": "Great Wall Station BeiDou reference site",
+      "operator": "Polar Research Institute of China / CLTC",
+      "location": "Great Wall Station, King George Island, Antarctica (Overseas, ATA)",
+      "bands": "BeiDou reference station and satellite ground receivers",
+      "source": { "label": "Asia Times — China building new satellite station in Antarctica", "url": "https://asiatimes.com/2023/02/china-building-new-satellite-station-in-antarctica/" }
+    },
+    {
+      "name": "Khartoum cooperation ground station",
+      "operator": "CLTC / Sudanese Remote Sensing Authority cooperation",
+      "location": "Khartoum, Sudan (Overseas, SDN)",
+      "bands": "Earth-observation ground reception and TT&C cooperation",
+      "source": { "label": "American Security Project — China's Space Infrastructure Diplomacy", "url": "https://www.americansecurityproject.org/national-security-and-space/chinas-space-infrastructure-diplomacy/" }
+    }
+  ]
+}

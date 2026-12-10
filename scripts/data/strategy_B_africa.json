@@ -1,0 +1,456 @@
+{
+  "region": "Africa",
+  "compiled_from": "Official government publications + AfSA + AU Space Strategy",
+  "compiled_at": "2026-05",
+  "notes": "AU Africa Space Policy and Strategy (2017) is the continental framework adopted by the AU Assembly in January 2016 and published in 2017. AfSA (African Space Agency) headquartered in Cairo became operational in 2023. ISO3 code XSL is treated as Western Sahara (SADR) alternative listing; ESH is the standard UN code for Western Sahara.",
+  "countries": {
+    "ZAF": {
+      "status": "present",
+      "document_title": "South African National Space Strategy",
+      "publication_year": 2009,
+      "url": "https://www.sansa.org.za/wp-content/uploads/2019/06/National-Space-Strategy.pdf",
+      "summary_one_line": "Six-pillar national strategy under SANSA coordinating Earth observation, communications, navigation, science and human capital",
+      "confidence": "high"
+    },
+    "NGA": {
+      "status": "present",
+      "document_title": "National Space Policy and Programmes",
+      "publication_year": 2001,
+      "url": "https://nasrda.gov.ng/national-space-policy/",
+      "summary_one_line": "Foundational policy authorising NASRDA, the NigeriaSat constellation and a roadmap to indigenous launch capability",
+      "confidence": "high"
+    },
+    "KEN": {
+      "status": "present",
+      "document_title": "Kenya National Space Policy",
+      "publication_year": 2020,
+      "url": "https://ksa.go.ke/wp-content/uploads/2022/06/National-Space-Policy.pdf",
+      "summary_one_line": "Policy establishing the Kenya Space Agency, EO priorities and a national space programme aligned with Vision 2030",
+      "confidence": "high"
+    },
+    "BWA": {
+      "status": "embedded",
+      "document_title": "Botswana National Science, Technology and Innovation Policy",
+      "publication_year": 2011,
+      "url": "https://www.gov.bw/ministries/ministry-communications-knowledge-and-technology",
+      "summary_one_line": "Space and EO objectives sit inside the broader STI policy; BIUST leads satellite research without a standalone strategy",
+      "confidence": "medium"
+    },
+    "ETH": {
+      "status": "present",
+      "document_title": "Ethiopian Space Science and Technology Policy",
+      "publication_year": 2018,
+      "url": "https://www.ssgi.gov.et/",
+      "summary_one_line": "Policy directing the Ethiopian Space Science and Geospatial Institute to coordinate EO, astronomy and satellite development",
+      "confidence": "high"
+    },
+    "EGY": {
+      "status": "present",
+      "document_title": "Egyptian Space Strategy",
+      "publication_year": 2019,
+      "url": "https://egsa.gov.eg/",
+      "summary_one_line": "Strategy under the Egyptian Space Agency covering EO satellites, AfSA hosting and a domestic assembly and integration facility",
+      "confidence": "high"
+    },
+    "DZA": {
+      "status": "present",
+      "document_title": "Programme Spatial National 2020-2040",
+      "publication_year": 2006,
+      "url": "https://www.asal.dz/",
+      "summary_one_line": "Long-term national space programme led by ASAL covering Alsat series, telecoms satellites and launcher access",
+      "confidence": "high"
+    },
+    "MAR": {
+      "status": "present",
+      "document_title": "Strategie Spatiale Nationale du Maroc",
+      "publication_year": 2019,
+      "url": "https://www.crts.gov.ma/",
+      "summary_one_line": "National strategy coordinated by CRTS covering Mohammed VI satellite operations and downstream EO services",
+      "confidence": "high"
+    },
+    "GHA": {
+      "status": "present",
+      "document_title": "Ghana National Space Science and Technology Policy",
+      "publication_year": 2012,
+      "url": "https://gssti.org/",
+      "summary_one_line": "Policy framework guiding GSSTI work on radio astronomy, EO and the GhanaSat-1 lineage",
+      "confidence": "high"
+    },
+    "TZA": {
+      "status": "embedded",
+      "document_title": "Tanzania National Science, Technology and Innovation Policy",
+      "publication_year": 2010,
+      "url": "https://www.costech.or.tz/",
+      "summary_one_line": "Space activities sit inside COSTECH STI policy; no standalone national space strategy is yet published",
+      "confidence": "medium"
+    },
+    "UGA": {
+      "status": "embedded",
+      "document_title": "Uganda National Science, Technology and Innovation Policy",
+      "publication_year": 2009,
+      "url": "https://www.mosti.go.ug/",
+      "summary_one_line": "PearlAfricaSat-1 and the national space programme are run under the Ministry of Science, Technology and Innovation without a standalone strategy",
+      "confidence": "medium"
+    },
+    "RWA": {
+      "status": "present",
+      "document_title": "National Space Policy of Rwanda",
+      "publication_year": 2021,
+      "url": "https://space.gov.rw/",
+      "summary_one_line": "Policy creating the Rwanda Space Agency and orienting national capacity toward LEO communications and EO",
+      "confidence": "high"
+    },
+    "DJI": {
+      "status": "embedded",
+      "document_title": "Djibouti Vision 2035 and ICT Strategy",
+      "publication_year": 2014,
+      "url": "https://www.presidence.dj/",
+      "summary_one_line": "Space ambitions including the Djibouti spaceport memorandum sit inside Vision 2035 rather than a standalone strategy",
+      "confidence": "medium"
+    },
+    "SDN": {
+      "status": "embedded",
+      "document_title": "Sudan Science, Technology and Innovation Policy",
+      "publication_year": 2014,
+      "url": "https://www.mhesr.gov.sd/",
+      "summary_one_line": "Space activities through the Institute of Space Research and Aerospace are embedded in the national STI framework",
+      "confidence": "medium"
+    },
+    "SOM": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "No national space programme; Somalia aligns with the AU Africa Space Policy and Strategy 2017 as an AU member",
+      "confidence": "high"
+    },
+    "SSD": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "No national space programme; South Sudan aligns with the AU Africa Space Policy and Strategy 2017 as an AU member",
+      "confidence": "high"
+    },
+    "ERI": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "No published national space strategy; Eritrea aligns with the AU Africa Space Policy and Strategy 2017 as an AU member",
+      "confidence": "high"
+    },
+    "BDI": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "No national space programme; Burundi aligns with the AU Africa Space Policy and Strategy 2017 as an AU member",
+      "confidence": "high"
+    },
+    "MOZ": {
+      "status": "embedded",
+      "document_title": "Mozambique Science, Technology and Innovation Strategy",
+      "publication_year": 2006,
+      "url": "https://www.mctes.gov.mz/",
+      "summary_one_line": "Space and EO are addressed inside the national STI strategy; no standalone space policy is published",
+      "confidence": "medium"
+    },
+    "ZWE": {
+      "status": "present",
+      "document_title": "Zimbabwe National Geospatial and Space Agency Strategic Plan",
+      "publication_year": 2020,
+      "url": "https://zinggsa.ac.zw/",
+      "summary_one_line": "ZINGSA strategic plan covering the ZimSat CubeSat series, EO services and GIS coordination",
+      "confidence": "high"
+    },
+    "ZMB": {
+      "status": "embedded",
+      "document_title": "Zambia National Science, Technology and Innovation Policy",
+      "publication_year": 2020,
+      "url": "https://www.mosttvt.gov.zm/",
+      "summary_one_line": "Space-related work is embedded in the national STI policy without a standalone strategy",
+      "confidence": "medium"
+    },
+    "SWZ": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "No national space programme; Eswatini aligns with the AU Africa Space Policy and Strategy 2017 as an AU member",
+      "confidence": "high"
+    },
+    "LSO": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "No national space programme; Lesotho aligns with the AU Africa Space Policy and Strategy 2017 as an AU member",
+      "confidence": "high"
+    },
+    "MDG": {
+      "status": "embedded",
+      "document_title": "Madagascar Politique Nationale de la Recherche Scientifique",
+      "publication_year": 2013,
+      "url": "https://www.mesupres.gov.mg/",
+      "summary_one_line": "Space and EO activities are coordinated under the national research policy without a standalone space strategy",
+      "confidence": "medium"
+    },
+    "MWI": {
+      "status": "embedded",
+      "document_title": "Malawi National Science, Technology and Innovation Policy",
+      "publication_year": 2002,
+      "url": "https://www.ncst.mw/",
+      "summary_one_line": "Space activities through MUST and partners sit inside the national STI policy",
+      "confidence": "medium"
+    },
+    "COM": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "No national space programme; Comoros aligns with the AU Africa Space Policy and Strategy 2017 as an AU member",
+      "confidence": "high"
+    },
+    "SYC": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "No national space programme; Seychelles aligns with the AU Africa Space Policy and Strategy 2017 as an AU member",
+      "confidence": "high"
+    },
+    "CMR": {
+      "status": "embedded",
+      "document_title": "Cameroon National Science, Technology and Innovation Policy",
+      "publication_year": 2017,
+      "url": "https://www.minresi.gov.cm/",
+      "summary_one_line": "Cameroon National Institute of Cartography and EO activities are addressed inside the national STI policy",
+      "confidence": "medium"
+    },
+    "CAF": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "No national space programme; Central African Republic aligns with the AU Africa Space Policy and Strategy 2017",
+      "confidence": "high"
+    },
+    "TCD": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "No national space programme; Chad aligns with the AU Africa Space Policy and Strategy 2017 as an AU member",
+      "confidence": "high"
+    },
+    "COG": {
+      "status": "embedded",
+      "document_title": "Republic of Congo National Development Plan 2022-2026",
+      "publication_year": 2022,
+      "url": "https://www.plan.gouv.cg/",
+      "summary_one_line": "Space and telecoms objectives are embedded in the National Development Plan; no standalone space strategy is published",
+      "confidence": "medium"
+    },
+    "COD": {
+      "status": "embedded",
+      "document_title": "DRC National Strategic Development Plan and ICT Policy",
+      "publication_year": 2019,
+      "url": "https://www.numerique.cd/",
+      "summary_one_line": "Space and satellite communications goals are embedded in the national ICT and development plans",
+      "confidence": "medium"
+    },
+    "GNQ": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "No national space programme; Equatorial Guinea aligns with the AU Africa Space Policy and Strategy 2017",
+      "confidence": "high"
+    },
+    "GAB": {
+      "status": "embedded",
+      "document_title": "Gabon Plan Strategique Gabon Emergent",
+      "publication_year": 2012,
+      "url": "https://aget.ga/",
+      "summary_one_line": "AGEOS EO work and space-related activities are embedded in the national emergence plan without a standalone strategy",
+      "confidence": "medium"
+    },
+    "STP": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "No national space programme; Sao Tome and Principe aligns with the AU Africa Space Policy and Strategy 2017",
+      "confidence": "high"
+    },
+    "LBY": {
+      "status": "embedded",
+      "document_title": "Libyan Center for Remote Sensing and Space Science Mandate",
+      "publication_year": 1989,
+      "url": "https://lcrsss.ly/",
+      "summary_one_line": "Space activities run under the LCRSSS mandate; no recent published national space strategy due to ongoing political fragmentation",
+      "confidence": "medium"
+    },
+    "ESH": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "Disputed territory with no national space programme; SADR is recognised by the AU and nominally aligned with the AU Africa Space Policy and Strategy 2017",
+      "confidence": "high"
+    },
+    "BEN": {
+      "status": "embedded",
+      "document_title": "Benin Programme d Actions du Gouvernement and digital strategy",
+      "publication_year": 2021,
+      "url": "https://www.gouv.bj/",
+      "summary_one_line": "Space and satellite connectivity are addressed inside the government action programme and ICT strategy",
+      "confidence": "medium"
+    },
+    "BFA": {
+      "status": "embedded",
+      "document_title": "Burkina Faso Strategie Nationale de Developpement de l Economie Numerique",
+      "publication_year": 2018,
+      "url": "https://www.mdenp.gov.bf/",
+      "summary_one_line": "Satellite communications and EO needs sit inside the national digital economy strategy",
+      "confidence": "medium"
+    },
+    "CPV": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "No national space programme; Cabo Verde aligns with the AU Africa Space Policy and Strategy 2017 as an AU member",
+      "confidence": "high"
+    },
+    "CIV": {
+      "status": "embedded",
+      "document_title": "Cote d Ivoire Strategie Nationale de Developpement de la Science, Technologie et Innovation",
+      "publication_year": 2017,
+      "url": "https://www.enseignement.gouv.ci/",
+      "summary_one_line": "Space and EO are addressed inside the national STI strategy; YamSat-CI1 is run under this framework",
+      "confidence": "medium"
+    },
+    "GMB": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "No national space programme; The Gambia aligns with the AU Africa Space Policy and Strategy 2017 as an AU member",
+      "confidence": "high"
+    },
+    "GIN": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "No national space programme; Guinea aligns with the AU Africa Space Policy and Strategy 2017 as an AU member",
+      "confidence": "high"
+    },
+    "GNB": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "No national space programme; Guinea-Bissau aligns with the AU Africa Space Policy and Strategy 2017 as an AU member",
+      "confidence": "high"
+    },
+    "LBR": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "No national space programme; Liberia aligns with the AU Africa Space Policy and Strategy 2017 as an AU member",
+      "confidence": "high"
+    },
+    "MLI": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "No national space programme; Mali aligns with the AU Africa Space Policy and Strategy 2017 as an AU member",
+      "confidence": "high"
+    },
+    "MRT": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "No national space programme; Mauritania aligns with the AU Africa Space Policy and Strategy 2017 as an AU member",
+      "confidence": "high"
+    },
+    "NER": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "No national space programme; Niger aligns with the AU Africa Space Policy and Strategy 2017 as an AU member",
+      "confidence": "high"
+    },
+    "SEN": {
+      "status": "present",
+      "document_title": "Strategie Nationale de Developpement Spatial du Senegal",
+      "publication_year": 2023,
+      "url": "https://www.numerique.gouv.sn/",
+      "summary_one_line": "National space development strategy underpinning the Senegalese Space Studies Agency (ASES) and the GaindeSat programme",
+      "confidence": "high"
+    },
+    "SLE": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "No national space programme; Sierra Leone aligns with the AU Africa Space Policy and Strategy 2017 as an AU member",
+      "confidence": "high"
+    },
+    "TGO": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "No national space programme; Togo aligns with the AU Africa Space Policy and Strategy 2017 as an AU member",
+      "confidence": "high"
+    },
+    "TUN": {
+      "status": "embedded",
+      "document_title": "Tunisia National Strategic Plan for Scientific Research and Innovation",
+      "publication_year": 2014,
+      "url": "https://www.mes.tn/",
+      "summary_one_line": "Space activities including the Challenge ONE satellite are embedded in the national research and innovation plan",
+      "confidence": "medium"
+    },
+    "MUS": {
+      "status": "present",
+      "document_title": "Mauritius Space Strategy",
+      "publication_year": 2022,
+      "url": "https://mric.govmu.org/",
+      "summary_one_line": "MRIC-led national space strategy covering MIR-SAT, EO services and a regulatory framework for space operators",
+      "confidence": "high"
+    },
+    "NAM": {
+      "status": "embedded",
+      "document_title": "Namibia National Programme on Research, Science, Technology and Innovation",
+      "publication_year": 2014,
+      "url": "https://www.ncrst.na/",
+      "summary_one_line": "Space and EO work sit inside the national research and innovation programme without a standalone strategy",
+      "confidence": "medium"
+    },
+    "AGO": {
+      "status": "present",
+      "document_title": "Plano Nacional do Espaco PLANEsp 2016-2025",
+      "publication_year": 2016,
+      "url": "https://www.gguan.gov.ao/",
+      "summary_one_line": "National plan led by GGPEN covering AngoSat operations, ground infrastructure and human capital development",
+      "confidence": "high"
+    },
+    "XSL": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "ISO3 code XSL is non-standard; treated here as an alternate listing for SADR or Western Sahara with no national space programme and nominal alignment with the AU framework",
+      "confidence": "low"
+    }
+  }
+}

@@ -1,0 +1,1114 @@
+{
+  "region": "Americas + Pacific + other small territories",
+  "compiled_from": "UN-SPIDER, NASA / NOAA / USGS Landsat, INPE Amazonas, Pacific Community (SPC), CONAE, CSA, national agencies",
+  "compiled_at": "2026-05",
+  "countries": {
+    "USA": {
+      "primary_use_case": "Operational global EO for weather, climate, disaster response and land monitoring",
+      "recurrent_hazards": [
+        "Hurricanes",
+        "Tornadoes",
+        "Wildfires",
+        "Floods",
+        "Droughts",
+        "Earthquakes",
+        "Volcanic activity (Alaska, Hawaii)",
+        "Coastal erosion"
+      ],
+      "consumed_services": [
+        "Landsat 8/9",
+        "MODIS (Terra/Aqua)",
+        "VIIRS (JPSS Suomi NPP, NOAA-20/21)",
+        "GOES-16/18/19",
+        "Sentinel-1/2/3 (via Copernicus)",
+        "ICESat-2",
+        "GRACE-FO",
+        "SWOT",
+        "PlanetScope / Maxar (commercial)",
+        "FEMA HIFLD"
+      ],
+      "note": "NASA EOSDIS, NOAA NESDIS and USGS EROS together form the world's reference operational EO infrastructure. Landsat is open and free since 2008; GOES provides geostationary Western Hemisphere coverage.",
+      "confidence": "high"
+    },
+    "CAN": {
+      "primary_use_case": "Arctic ice, maritime surveillance and agriculture monitoring with SAR",
+      "recurrent_hazards": [
+        "Wildfires",
+        "Floods",
+        "Arctic sea-ice loss",
+        "Severe storms",
+        "Permafrost thaw",
+        "Ice storms"
+      ],
+      "consumed_services": [
+        "RADARSAT Constellation Mission (RCM)",
+        "RADARSAT-2",
+        "Landsat",
+        "Sentinel-1/2",
+        "MODIS / VIIRS",
+        "WorldView (commercial)"
+      ],
+      "note": "Canadian Space Agency (CSA) operates RCM (three-satellite C-band SAR constellation launched 2019) for maritime surveillance, disaster management and ecosystem monitoring. Natural Resources Canada runs operational fire (CWFIS) and ice (CIS) services.",
+      "confidence": "high"
+    },
+    "MEX": {
+      "primary_use_case": "Hurricane response, volcanic activity and agricultural monitoring",
+      "recurrent_hazards": [
+        "Hurricanes (both coasts)",
+        "Earthquakes",
+        "Volcanic activity (Popocatepetl, Colima)",
+        "Droughts",
+        "Floods",
+        "Wildfires"
+      ],
+      "consumed_services": [
+        "Sentinel-1/2",
+        "Landsat",
+        "MODIS / VIIRS",
+        "GOES-16/18",
+        "SPOT (commercial)",
+        "PlanetScope"
+      ],
+      "note": "Agencia Espacial Mexicana (AEM) coordinates with CONABIO (biodiversity) and CENAPRED (disaster) for EO. AzTechSat-1 (2019) was a CubeSat technology demonstrator. Member of SERVIR-Amazonia/Mesoamerica via partnership.",
+      "confidence": "high"
+    },
+    "GTM": {
+      "primary_use_case": "Volcanic activity, hurricane and deforestation monitoring via SERVIR-Mesoamerica",
+      "recurrent_hazards": [
+        "Volcanic activity (Fuego, Pacaya)",
+        "Hurricanes",
+        "Earthquakes",
+        "Landslides",
+        "Droughts (Dry Corridor)",
+        "Deforestation"
+      ],
+      "consumed_services": [
+        "Sentinel-1/2",
+        "Landsat",
+        "MODIS / VIIRS",
+        "GOES-16",
+        "SERVIR-Mesoamerica products"
+      ],
+      "note": "Hub of SERVIR-Mesoamerica (NASA/USAID) hosted at CATHALAC (Panama) serving Guatemala. INSIVUMEH monitors volcanoes using thermal MODIS / VIIRS.",
+      "confidence": "high"
+    },
+    "BLZ": {
+      "primary_use_case": "Hurricane response and coral reef / coastal monitoring",
+      "recurrent_hazards": [
+        "Hurricanes",
+        "Coastal erosion",
+        "Coral bleaching",
+        "Floods",
+        "Sea-level rise"
+      ],
+      "consumed_services": [
+        "Sentinel-1/2",
+        "Landsat",
+        "MODIS / VIIRS",
+        "GOES-16",
+        "SERVIR-Mesoamerica",
+        "CDEMA products"
+      ],
+      "note": "Belize accesses EO through SERVIR-Mesoamerica and CDEMA (Caribbean Disaster Emergency Management Agency). Belize Barrier Reef monitoring uses Sentinel-2 and Landsat.",
+      "confidence": "moderate"
+    },
+    "SLV": {
+      "primary_use_case": "Earthquake, volcanic and hurricane disaster response",
+      "recurrent_hazards": [
+        "Earthquakes",
+        "Volcanic activity (San Salvador, Santa Ana)",
+        "Hurricanes",
+        "Landslides",
+        "Droughts (Dry Corridor)",
+        "Floods"
+      ],
+      "consumed_services": [
+        "Sentinel-1/2",
+        "Landsat",
+        "MODIS / VIIRS",
+        "GOES-16",
+        "SERVIR-Mesoamerica"
+      ],
+      "note": "MARN (Ministerio de Medio Ambiente) uses SERVIR-Mesoamerica outputs for flood and landslide assessment. UN-SPIDER country profile exists.",
+      "confidence": "high"
+    },
+    "HND": {
+      "primary_use_case": "Hurricane response and Dry Corridor drought monitoring",
+      "recurrent_hazards": [
+        "Hurricanes (Eta, Iota legacy)",
+        "Droughts (Dry Corridor)",
+        "Floods",
+        "Landslides",
+        "Deforestation",
+        "Wildfires"
+      ],
+      "consumed_services": [
+        "Sentinel-1/2",
+        "Landsat",
+        "MODIS / VIIRS",
+        "GOES-16",
+        "SERVIR-Mesoamerica"
+      ],
+      "note": "COPECO uses SERVIR-Mesoamerica products. ICF monitors deforestation in Rio Platano biosphere reserve using Landsat / Sentinel-2.",
+      "confidence": "high"
+    },
+    "NIC": {
+      "primary_use_case": "Hurricane and volcanic activity monitoring",
+      "recurrent_hazards": [
+        "Hurricanes",
+        "Volcanic activity (San Cristobal, Telica, Masaya)",
+        "Earthquakes",
+        "Floods",
+        "Droughts",
+        "Deforestation"
+      ],
+      "consumed_services": [
+        "Sentinel-1/2",
+        "Landsat",
+        "MODIS / VIIRS",
+        "GOES-16",
+        "SERVIR-Mesoamerica"
+      ],
+      "note": "INETER receives SERVIR-Mesoamerica outputs for flood mapping and volcanic ash dispersion modeling.",
+      "confidence": "moderate"
+    },
+    "CRI": {
+      "primary_use_case": "Hurricane response, volcanic monitoring and biodiversity / forest cover",
+      "recurrent_hazards": [
+        "Hurricanes (Caribbean coast)",
+        "Volcanic activity (Turrialba, Poas, Arenal)",
+        "Earthquakes",
+        "Landslides",
+        "Floods"
+      ],
+      "consumed_services": [
+        "Sentinel-1/2",
+        "Landsat",
+        "MODIS / VIIRS",
+        "GOES-16",
+        "SERVIR-Mesoamerica"
+      ],
+      "note": "CATHALAC (regional SERVIR-Mesoamerica hub) coordinates closely with Costa Rica's CNE and OVSICORI (volcanology). Strong national forest cover monitoring with Landsat / Sentinel-2.",
+      "confidence": "high"
+    },
+    "PAN": {
+      "primary_use_case": "Canal watershed management, hurricane and flood response",
+      "recurrent_hazards": [
+        "Floods",
+        "Landslides",
+        "Droughts (Canal watershed)",
+        "Earthquakes",
+        "Coastal erosion"
+      ],
+      "consumed_services": [
+        "Sentinel-1/2",
+        "Landsat",
+        "MODIS / VIIRS",
+        "GOES-16",
+        "SERVIR-Mesoamerica"
+      ],
+      "note": "Panama hosts CATHALAC, the regional SERVIR-Mesoamerica hub. Panama Canal Authority (ACP) uses EO for watershed and reservoir level monitoring.",
+      "confidence": "high"
+    },
+    "JAM": {
+      "primary_use_case": "Hurricane response and coastal / coral reef monitoring",
+      "recurrent_hazards": [
+        "Hurricanes",
+        "Floods",
+        "Coastal erosion",
+        "Earthquakes",
+        "Landslides",
+        "Drought"
+      ],
+      "consumed_services": [
+        "Sentinel-1/2",
+        "Landsat",
+        "MODIS / VIIRS",
+        "GOES-16",
+        "CDEMA products"
+      ],
+      "note": "ODPEM (Office of Disaster Preparedness) is the national focal point for CDEMA. UWI Mona supports EO research with Sentinel and Landsat for coastal monitoring.",
+      "confidence": "moderate"
+    },
+    "CUB": {
+      "primary_use_case": "Hurricane response and agriculture monitoring",
+      "recurrent_hazards": [
+        "Hurricanes",
+        "Droughts",
+        "Coastal erosion",
+        "Floods",
+        "Sea-level rise"
+      ],
+      "consumed_services": [
+        "Sentinel-1/2",
+        "Landsat",
+        "MODIS / VIIRS",
+        "GOES-16"
+      ],
+      "note": "INSMET (Instituto de Meteorologia) operates one of the Caribbean's strongest hurricane forecasting services, integrating GOES and microwave satellite data. AGRMET supports agriculture.",
+      "confidence": "moderate"
+    },
+    "HTI": {
+      "primary_use_case": "Earthquake and hurricane disaster response via UN-SPIDER and Charter activations",
+      "recurrent_hazards": [
+        "Earthquakes",
+        "Hurricanes",
+        "Floods",
+        "Landslides",
+        "Deforestation",
+        "Droughts"
+      ],
+      "consumed_services": [
+        "Sentinel-1/2",
+        "Landsat",
+        "MODIS / VIIRS",
+        "GOES-16",
+        "International Charter Space and Major Disasters"
+      ],
+      "note": "Haiti is among the most frequent activators of the International Charter (2010 earthquake, 2016 Matthew, 2021 earthquake). UN-SPIDER provides EO support to CNIGS.",
+      "confidence": "high"
+    },
+    "DOM": {
+      "primary_use_case": "Hurricane response and coastal monitoring",
+      "recurrent_hazards": [
+        "Hurricanes",
+        "Floods",
+        "Earthquakes",
+        "Landslides",
+        "Coastal erosion",
+        "Droughts"
+      ],
+      "consumed_services": [
+        "Sentinel-1/2",
+        "Landsat",
+        "MODIS / VIIRS",
+        "GOES-16",
+        "CDEMA products"
+      ],
+      "note": "ONAMET and COE coordinate hurricane response with NOAA / NHC products. UN-SPIDER country profile exists.",
+      "confidence": "moderate"
+    },
+    "PRI": {
+      "primary_use_case": "Hurricane response and earthquake monitoring (US territory)",
+      "recurrent_hazards": [
+        "Hurricanes (Maria, Fiona legacy)",
+        "Earthquakes",
+        "Floods",
+        "Landslides",
+        "Coastal erosion"
+      ],
+      "consumed_services": [
+        "Landsat",
+        "MODIS / VIIRS",
+        "GOES-16",
+        "Sentinel-1/2",
+        "FEMA EO products"
+      ],
+      "note": "As a US territory, Puerto Rico receives full NASA / NOAA / FEMA EO support; Maria (2017) and Fiona (2022) were major Charter / EO-supported responses.",
+      "confidence": "high"
+    },
+    "BHS": {
+      "primary_use_case": "Hurricane response and coral reef / blue economy monitoring",
+      "recurrent_hazards": [
+        "Hurricanes (Dorian legacy)",
+        "Sea-level rise",
+        "Coastal erosion",
+        "Coral bleaching",
+        "Storm surge"
+      ],
+      "consumed_services": [
+        "Sentinel-1/2",
+        "Landsat",
+        "MODIS / VIIRS",
+        "GOES-16",
+        "CDEMA products"
+      ],
+      "note": "NEMA (National Emergency Management Agency) accesses Charter products. Dorian (2019) triggered major Sentinel-1/2 mapping campaigns over Abaco and Grand Bahama.",
+      "confidence": "moderate"
+    },
+    "BRB": {
+      "primary_use_case": "Hurricane response and Sargassum / coastal monitoring",
+      "recurrent_hazards": [
+        "Hurricanes",
+        "Sargassum influx",
+        "Sea-level rise",
+        "Coastal erosion",
+        "Drought"
+      ],
+      "consumed_services": [
+        "Sentinel-1/2",
+        "Landsat",
+        "MODIS / VIIRS",
+        "GOES-16",
+        "CDEMA products"
+      ],
+      "note": "DEM (Department of Emergency Management) and CIMH (Caribbean Institute for Meteorology and Hydrology, Barbados-hosted) provide regional EO products for the eastern Caribbean.",
+      "confidence": "moderate"
+    },
+    "TTO": {
+      "primary_use_case": "Oil spill, energy infrastructure and flood monitoring",
+      "recurrent_hazards": [
+        "Floods",
+        "Oil spills",
+        "Landslides",
+        "Earthquakes (minor)",
+        "Coastal erosion"
+      ],
+      "consumed_services": [
+        "Sentinel-1/2",
+        "Landsat",
+        "MODIS / VIIRS",
+        "GOES-16",
+        "CDEMA products"
+      ],
+      "note": "ODPM and IMA (Institute of Marine Affairs) use Sentinel-1 SAR for oil spill detection in offshore energy zones. Less hurricane-exposed than northern Caribbean.",
+      "confidence": "moderate"
+    },
+    "ATG": {
+      "primary_use_case": "Hurricane response via CDEMA / Charter activation",
+      "recurrent_hazards": [
+        "Hurricanes (Irma legacy)",
+        "Sea-level rise",
+        "Storm surge",
+        "Coastal erosion",
+        "Drought"
+      ],
+      "consumed_services": [
+        "Sentinel-1/2",
+        "Landsat",
+        "GOES-16",
+        "CDEMA products"
+      ],
+      "note": "NODS coordinates with CDEMA. Irma (2017) destroyed Barbuda; Sentinel-1 / Pleiades imagery supported damage assessment.",
+      "confidence": "limited"
+    },
+    "DMA": {
+      "primary_use_case": "Hurricane and landslide response",
+      "recurrent_hazards": [
+        "Hurricanes (Maria legacy)",
+        "Landslides",
+        "Floods",
+        "Volcanic risk (Boiling Lake area)",
+        "Coastal erosion"
+      ],
+      "consumed_services": [
+        "Sentinel-1/2",
+        "Landsat",
+        "GOES-16",
+        "CDEMA products",
+        "International Charter"
+      ],
+      "note": "ODM coordinates with CDEMA. Maria (2017) caused near-total devastation; Charter activation supported recovery EO mapping.",
+      "confidence": "limited"
+    },
+    "GRD": {
+      "primary_use_case": "Hurricane and storm surge response",
+      "recurrent_hazards": [
+        "Hurricanes",
+        "Volcanic activity (Kick em Jenny submarine)",
+        "Storm surge",
+        "Coastal erosion",
+        "Drought"
+      ],
+      "consumed_services": [
+        "Sentinel-1/2",
+        "Landsat",
+        "GOES-16",
+        "CDEMA products"
+      ],
+      "note": "NaDMA coordinates with CDEMA and UWI Seismic Research Centre for submarine volcano monitoring.",
+      "confidence": "limited"
+    },
+    "KNA": {
+      "primary_use_case": "Hurricane response and coastal monitoring",
+      "recurrent_hazards": [
+        "Hurricanes",
+        "Volcanic activity (Mt Liamuiga)",
+        "Coastal erosion",
+        "Sea-level rise",
+        "Drought"
+      ],
+      "consumed_services": [
+        "Sentinel-1/2",
+        "Landsat",
+        "GOES-16",
+        "CDEMA products"
+      ],
+      "note": "NEMA Saint Kitts and Nevis coordinates with CDEMA. Small territory with limited domestic EO infrastructure.",
+      "confidence": "limited"
+    },
+    "LCA": {
+      "primary_use_case": "Hurricane and landslide response",
+      "recurrent_hazards": [
+        "Hurricanes",
+        "Landslides",
+        "Volcanic activity (Soufriere)",
+        "Floods",
+        "Coastal erosion"
+      ],
+      "consumed_services": [
+        "Sentinel-1/2",
+        "Landsat",
+        "GOES-16",
+        "CDEMA products"
+      ],
+      "note": "NEMO coordinates with CDEMA. Sentinel-1 InSAR used for landslide mapping in mountainous interior.",
+      "confidence": "limited"
+    },
+    "VCT": {
+      "primary_use_case": "Volcanic eruption and hurricane response",
+      "recurrent_hazards": [
+        "Volcanic activity (La Soufriere)",
+        "Hurricanes",
+        "Landslides",
+        "Coastal erosion",
+        "Floods"
+      ],
+      "consumed_services": [
+        "Sentinel-1/2",
+        "Landsat",
+        "MODIS / VIIRS",
+        "GOES-16",
+        "CDEMA products",
+        "International Charter"
+      ],
+      "note": "La Soufriere 2021 eruption was a Charter activation; Sentinel-2 and MODIS ash plume tracking supported aviation safety. UWI Seismic Research Centre coordinates.",
+      "confidence": "moderate"
+    },
+    "COL": {
+      "primary_use_case": "Amazon deforestation, illegal mining and volcanic activity monitoring",
+      "recurrent_hazards": [
+        "Volcanic activity (Galeras, Nevado del Ruiz)",
+        "Earthquakes",
+        "Landslides",
+        "Floods",
+        "Wildfires",
+        "Deforestation (Amazon)",
+        "Coca and illegal mining detection"
+      ],
+      "consumed_services": [
+        "Sentinel-1/2",
+        "Landsat",
+        "MODIS / VIIRS",
+        "PlanetScope (commercial)",
+        "SERVIR-Amazonia"
+      ],
+      "note": "IDEAM operates national deforestation monitoring (SMByC) using Landsat / Sentinel-2; SGC monitors volcanoes. Member of SERVIR-Amazonia. UNODC uses EO for coca crop monitoring.",
+      "confidence": "high"
+    },
+    "VEN": {
+      "primary_use_case": "Amazon deforestation, illegal mining (Arco Minero) and flood monitoring",
+      "recurrent_hazards": [
+        "Floods",
+        "Landslides",
+        "Wildfires",
+        "Deforestation (Arco Minero)",
+        "Droughts",
+        "Coastal erosion"
+      ],
+      "consumed_services": [
+        "Sentinel-1/2",
+        "Landsat",
+        "MODIS / VIIRS",
+        "VRSS-1/2 (national, Chinese-built)"
+      ],
+      "note": "ABAE operates VRSS-1 (2012) and VRSS-2 (2017) Earth observation satellites built with China. Operational use is constrained by political and economic conditions; INPE / MAAP / Amazon Conservation monitor Arco Minero deforestation externally.",
+      "confidence": "moderate"
+    },
+    "GUY": {
+      "primary_use_case": "Forest carbon (REDD+), oil sector and flood monitoring",
+      "recurrent_hazards": [
+        "Floods (coastal lowlands)",
+        "Sea-level rise",
+        "Deforestation",
+        "Droughts",
+        "Oil spills (offshore Stabroek)"
+      ],
+      "consumed_services": [
+        "Sentinel-1/2",
+        "Landsat",
+        "MODIS / VIIRS",
+        "PlanetScope (commercial)"
+      ],
+      "note": "Guyana Forestry Commission operates MRVS for REDD+ using Landsat / Sentinel-2 (Norway / Indufor partnership). Offshore oil boom drives Sentinel-1 oil spill monitoring.",
+      "confidence": "moderate"
+    },
+    "SUR": {
+      "primary_use_case": "Forest cover (REDD+) and gold mining deforestation monitoring",
+      "recurrent_hazards": [
+        "Floods",
+        "Sea-level rise",
+        "Deforestation",
+        "Illegal gold mining",
+        "Coastal erosion"
+      ],
+      "consumed_services": [
+        "Sentinel-1/2",
+        "Landsat",
+        "MODIS / VIIRS"
+      ],
+      "note": "SBB (Stichting Bosbeheer en Bostoezicht) monitors forest cover; high deforestation per capita driven by gold mining detected via Landsat / Sentinel-2.",
+      "confidence": "moderate"
+    },
+    "GUF": {
+      "primary_use_case": "Forest monitoring (limited domestic EO consumption); home of the Kourou launch site",
+      "recurrent_hazards": [
+        "Floods",
+        "Deforestation",
+        "Illegal gold mining",
+        "Coastal erosion"
+      ],
+      "consumed_services": [
+        "Sentinel-1/2",
+        "Landsat",
+        "SPOT",
+        "Pleiades"
+      ],
+      "note": "French Guiana hosts CSG Kourou, the European Spaceport, but as a French overseas department it consumes EO via French / Copernicus channels. Limited dedicated national EO programme; ONF and CNES coordinate forest and illegal mining monitoring.",
+      "confidence": "moderate"
+    },
+    "ECU": {
+      "primary_use_case": "Volcanic activity, Amazon deforestation and earthquake monitoring",
+      "recurrent_hazards": [
+        "Volcanic activity (Cotopaxi, Tungurahua, Sangay, Reventador)",
+        "Earthquakes",
+        "Landslides",
+        "Floods",
+        "Wildfires",
+        "Deforestation (Amazon)"
+      ],
+      "consumed_services": [
+        "Sentinel-1/2",
+        "Landsat",
+        "MODIS / VIIRS",
+        "SERVIR-Amazonia"
+      ],
+      "note": "IG-EPN (Instituto Geofisico) is one of Latin America's strongest volcano observatories using thermal MODIS / Sentinel-2 / SAR. Member of SERVIR-Amazonia. MAE monitors deforestation.",
+      "confidence": "high"
+    },
+    "PER": {
+      "primary_use_case": "Andes glacier monitoring, illegal mining and Amazon deforestation",
+      "recurrent_hazards": [
+        "Earthquakes",
+        "Volcanic activity (Ubinas, Sabancaya)",
+        "Glacial lake outburst floods (GLOF)",
+        "Landslides",
+        "Droughts (Andes)",
+        "Floods (coastal El Nino)",
+        "Deforestation",
+        "Illegal gold mining (Madre de Dios)"
+      ],
+      "consumed_services": [
+        "Sentinel-1/2",
+        "Landsat",
+        "MODIS / VIIRS",
+        "PeruSAT-1 (national)",
+        "SERVIR-Amazonia"
+      ],
+      "note": "CONIDA operates PeruSAT-1 (2016, sub-metric optical). INAIGEM monitors tropical glaciers. Strong illegal mining detection via MAAP / Amazon Conservation using Sentinel-2 / PlanetScope.",
+      "confidence": "high"
+    },
+    "BRA": {
+      "primary_use_case": "Real-time Amazon deforestation monitoring",
+      "recurrent_hazards": [
+        "Wildfires",
+        "Floods",
+        "Droughts",
+        "Landslides",
+        "Coastal erosion",
+        "Deforestation"
+      ],
+      "consumed_services": [
+        "Sentinel-1/2",
+        "CBERS-4/4A (national, Brazil-China)",
+        "Amazonia-1 (national)",
+        "Landsat",
+        "MODIS / VIIRS",
+        "PlanetScope (commercial)",
+        "PRODES/DETER/Queimadas"
+      ],
+      "note": "INPE's PRODES (annual) and DETER (near-real-time) deforestation systems are the world's reference EO operational application for tropical forests. CBERS is the China-Brazil joint constellation; Amazonia-1 (2021) is the first fully Brazilian-built EO satellite.",
+      "confidence": "high"
+    },
+    "BOL": {
+      "primary_use_case": "Amazon deforestation, wildfires and Andes glacier monitoring",
+      "recurrent_hazards": [
+        "Wildfires (Chiquitania)",
+        "Floods",
+        "Droughts",
+        "Glacial retreat (Chacaltaya, Illimani)",
+        "Landslides",
+        "Deforestation"
+      ],
+      "consumed_services": [
+        "Sentinel-1/2",
+        "Landsat",
+        "MODIS / VIIRS",
+        "SERVIR-Amazonia"
+      ],
+      "note": "ABE (Agencia Boliviana Espacial) operates Tupac Katari communications satellite but no national EO satellite. Member of SERVIR-Amazonia; 2019 Chiquitania fires were a major MODIS / VIIRS active fire detection event.",
+      "confidence": "moderate"
+    },
+    "CHL": {
+      "primary_use_case": "Wildfire, earthquake, volcanic and Patagonia glacier monitoring",
+      "recurrent_hazards": [
+        "Earthquakes",
+        "Tsunamis",
+        "Volcanic activity (Villarrica, Calbuco, Lascar)",
+        "Wildfires",
+        "Droughts (mega-drought)",
+        "Glacial retreat (Patagonia)",
+        "Landslides"
+      ],
+      "consumed_services": [
+        "Sentinel-1/2",
+        "Landsat",
+        "MODIS / VIIRS",
+        "FASat-Charlie (national, retired)",
+        "PlanetScope (commercial)"
+      ],
+      "note": "FACh operates the SSOT (FASat-Charlie, 2011 to retirement); FASat-Delta is in development. CONAF uses MODIS / VIIRS for wildfire detection; SERNAGEOMIN monitors volcanoes; DGA monitors Patagonia glaciers with Landsat / Sentinel-2.",
+      "confidence": "high"
+    },
+    "ARG": {
+      "primary_use_case": "Agriculture, flood and Patagonia glacier monitoring with national L-band SAR",
+      "recurrent_hazards": [
+        "Floods (Pampas)",
+        "Droughts",
+        "Wildfires",
+        "Earthquakes (Andes)",
+        "Volcanic activity (shared with Chile)",
+        "Glacial retreat (Patagonia)"
+      ],
+      "consumed_services": [
+        "SAOCOM-1A/1B (national L-band SAR)",
+        "SAC-D / Aquarius legacy",
+        "Sentinel-1/2",
+        "Landsat",
+        "MODIS / VIIRS"
+      ],
+      "note": "CONAE operates SAOCOM-1A (2018) and SAOCOM-1B (2020), an L-band SAR constellation operated jointly with Italy's COSMO-SkyMed (SIASGE) for soil moisture and flood mapping. Strong national EO programme.",
+      "confidence": "high"
+    },
+    "PRY": {
+      "primary_use_case": "Chaco deforestation and flood monitoring",
+      "recurrent_hazards": [
+        "Floods (Paraguay river)",
+        "Droughts",
+        "Wildfires",
+        "Deforestation (Gran Chaco)"
+      ],
+      "consumed_services": [
+        "Sentinel-1/2",
+        "Landsat",
+        "MODIS / VIIRS"
+      ],
+      "note": "AEP (Agencia Espacial del Paraguay) is recent (2014); GuaraniSat-1 was a CubeSat. INFONA and SEAM use Landsat / Sentinel-2 for Chaco deforestation monitoring (one of the world's highest deforestation fronts).",
+      "confidence": "moderate"
+    },
+    "URY": {
+      "primary_use_case": "Agriculture, drought and flood monitoring",
+      "recurrent_hazards": [
+        "Droughts",
+        "Floods",
+        "Wildfires",
+        "Coastal erosion"
+      ],
+      "consumed_services": [
+        "Sentinel-1/2",
+        "Landsat",
+        "MODIS / VIIRS"
+      ],
+      "note": "INIA and INUMET use Sentinel / Landsat / MODIS for agriculture and drought monitoring. No national EO satellite; AntelSat (2014) was a CubeSat technology demonstrator.",
+      "confidence": "moderate"
+    },
+    "NZL": {
+      "primary_use_case": "Earthquake, volcanic, biosecurity and maritime EEZ monitoring",
+      "recurrent_hazards": [
+        "Earthquakes",
+        "Volcanic activity (White Island, Ruapehu, Taupo)",
+        "Tsunamis",
+        "Floods",
+        "Wildfires",
+        "Landslides"
+      ],
+      "consumed_services": [
+        "Sentinel-1/2",
+        "Landsat",
+        "MODIS / VIIRS",
+        "Himawari-8/9",
+        "PlanetScope (commercial)",
+        "Maxar (commercial)"
+      ],
+      "note": "GNS Science uses InSAR (Sentinel-1) for earthquake / volcanic monitoring; MPI uses EO for biosecurity. New Zealand Space Agency (within MBIE) is the regulator; Rocket Lab launches EO smallsats from Mahia Peninsula.",
+      "confidence": "high"
+    },
+    "AUS": {
+      "primary_use_case": "Bushfire, drought and Great Barrier Reef monitoring",
+      "recurrent_hazards": [
+        "Bushfires",
+        "Droughts",
+        "Floods",
+        "Tropical cyclones (north coast)",
+        "Coral bleaching (GBR)",
+        "Coastal erosion"
+      ],
+      "consumed_services": [
+        "Sentinel-1/2/3",
+        "Landsat",
+        "MODIS / VIIRS",
+        "Himawari-8/9 (Japan, geostationary)",
+        "PlanetScope (commercial)",
+        "Digital Earth Australia (DEA)"
+      ],
+      "note": "Geoscience Australia operates Digital Earth Australia (DEA), an analysis-ready Landsat / Sentinel data cube, one of the world's most advanced operational EO platforms. Australian Space Agency (2018) coordinates; AIMS monitors GBR with Sentinel-2.",
+      "confidence": "high"
+    },
+    "PNG": {
+      "primary_use_case": "Volcanic, landslide and forest monitoring",
+      "recurrent_hazards": [
+        "Earthquakes",
+        "Volcanic activity (Manam, Ulawun, Bagana)",
+        "Landslides",
+        "Tsunamis",
+        "Floods",
+        "Deforestation"
+      ],
+      "consumed_services": [
+        "Sentinel-1/2",
+        "Landsat",
+        "MODIS / VIIRS",
+        "Himawari-8/9",
+        "SPC GeoNet products"
+      ],
+      "note": "PNG National Disaster Centre accesses Charter / Sentinel Asia. Strong logging / forest monitoring via Global Forest Watch / Sentinel-2.",
+      "confidence": "moderate"
+    },
+    "FJI": {
+      "primary_use_case": "Tropical cyclone, sea-level rise and coral reef monitoring",
+      "recurrent_hazards": [
+        "Tropical cyclones (Winston legacy)",
+        "Sea-level rise",
+        "Coastal erosion",
+        "Floods",
+        "Coral bleaching",
+        "Drought"
+      ],
+      "consumed_services": [
+        "Sentinel-1/2",
+        "Landsat",
+        "MODIS / VIIRS",
+        "Himawari-8/9",
+        "SPC GeoNet / Pacific Data Hub"
+      ],
+      "note": "Fiji hosts SPC (Pacific Community) HQ; Pacific Data Hub and PacGeo serve regional EO needs. Cyclone Winston (2016) was a major Charter activation.",
+      "confidence": "moderate"
+    },
+    "WSM": {
+      "primary_use_case": "Tropical cyclone and sea-level rise monitoring",
+      "recurrent_hazards": [
+        "Tropical cyclones",
+        "Sea-level rise",
+        "Coastal erosion",
+        "Floods",
+        "Tsunamis"
+      ],
+      "consumed_services": [
+        "Sentinel-1/2",
+        "Landsat",
+        "MODIS / VIIRS",
+        "Himawari-8/9",
+        "SPC GeoNet"
+      ],
+      "note": "Samoa accesses EO through Pacific Community (SPC) and Sentinel Asia. MNRE uses Sentinel-2 / Landsat for coastal monitoring.",
+      "confidence": "moderate"
+    },
+    "VUT": {
+      "primary_use_case": "Cyclone, volcanic and tsunami response",
+      "recurrent_hazards": [
+        "Tropical cyclones (Pam, Harold legacy)",
+        "Volcanic activity (Yasur, Ambae, Ambrym)",
+        "Earthquakes",
+        "Tsunamis",
+        "Sea-level rise"
+      ],
+      "consumed_services": [
+        "Sentinel-1/2",
+        "Landsat",
+        "MODIS / VIIRS",
+        "Himawari-8/9",
+        "SPC GeoNet"
+      ],
+      "note": "Vanuatu is the world's most disaster-prone country per the WorldRiskReport. NDMO accesses Charter / Sentinel Asia / SPC. Cyclone Pam (2015) and Harold (2020) were Charter activations.",
+      "confidence": "moderate"
+    },
+    "SLB": {
+      "primary_use_case": "Cyclone, tsunami and sea-level rise monitoring",
+      "recurrent_hazards": [
+        "Tropical cyclones",
+        "Earthquakes",
+        "Tsunamis",
+        "Sea-level rise",
+        "Coastal erosion",
+        "Floods"
+      ],
+      "consumed_services": [
+        "Sentinel-1/2",
+        "Landsat",
+        "MODIS / VIIRS",
+        "Himawari-8/9",
+        "SPC GeoNet"
+      ],
+      "note": "Solomon Islands accesses EO through SPC and Sentinel Asia. Choiseul Province relocation planning uses Sentinel-2 / Landsat coastal change products.",
+      "confidence": "moderate"
+    },
+    "TON": {
+      "primary_use_case": "Volcanic, tsunami and cyclone response",
+      "recurrent_hazards": [
+        "Volcanic activity (Hunga Tonga-Hunga Ha'apai)",
+        "Tsunamis",
+        "Tropical cyclones",
+        "Sea-level rise",
+        "Earthquakes"
+      ],
+      "consumed_services": [
+        "Sentinel-1/2",
+        "Landsat",
+        "MODIS / VIIRS",
+        "Himawari-8/9",
+        "SPC GeoNet",
+        "International Charter"
+      ],
+      "note": "Hunga Tonga-Hunga Ha'apai 2022 eruption was a major Charter / Sentinel-1/2 / GOES / Himawari event with global ash and tsunami tracking.",
+      "confidence": "moderate"
+    },
+    "KIR": {
+      "primary_use_case": "Sea-level rise and atoll coastal monitoring",
+      "recurrent_hazards": [
+        "Sea-level rise",
+        "King tides",
+        "Coastal erosion",
+        "Drought",
+        "Coral bleaching"
+      ],
+      "consumed_services": [
+        "Sentinel-1/2",
+        "Landsat",
+        "MODIS / VIIRS",
+        "Himawari-8/9",
+        "SPC GeoNet"
+      ],
+      "note": "Kiribati is the most exposed nation to existential sea-level rise. Accesses EO through SPC and Pacific Data Hub. Tarawa atoll monitored with Sentinel-2 / PlanetScope.",
+      "confidence": "moderate"
+    },
+    "TUV": {
+      "primary_use_case": "Sea-level rise and atoll erosion monitoring",
+      "recurrent_hazards": [
+        "Sea-level rise",
+        "King tides",
+        "Coastal erosion",
+        "Drought",
+        "Tropical cyclones"
+      ],
+      "consumed_services": [
+        "Sentinel-1/2",
+        "Landsat",
+        "MODIS / VIIRS",
+        "SPC GeoNet"
+      ],
+      "note": "Tuvalu is one of the world's lowest-elevation nations (max 4.6 m). Accesses EO through SPC. Funafuti atoll monitored with Sentinel-2 / PlanetScope; 'Digital Nation' initiative uses 3D EO.",
+      "confidence": "limited"
+    },
+    "NRU": {
+      "primary_use_case": "Coastal erosion, phosphate mining and drought monitoring",
+      "recurrent_hazards": [
+        "Sea-level rise",
+        "Coastal erosion",
+        "Drought",
+        "Heat"
+      ],
+      "consumed_services": [
+        "Sentinel-1/2",
+        "Landsat",
+        "SPC GeoNet"
+      ],
+      "note": "Smallest republic; EO accessed through SPC and Australia. Limited domestic EO capability.",
+      "confidence": "limited"
+    },
+    "PLW": {
+      "primary_use_case": "Coral reef, marine protected area and cyclone monitoring",
+      "recurrent_hazards": [
+        "Tropical cyclones (Bopha, Haiyan legacy)",
+        "Sea-level rise",
+        "Coral bleaching",
+        "Coastal erosion",
+        "Drought"
+      ],
+      "consumed_services": [
+        "Sentinel-1/2",
+        "Landsat",
+        "MODIS / VIIRS",
+        "SPC GeoNet"
+      ],
+      "note": "Palau National Marine Sanctuary (one of the world's largest MPAs) uses Sentinel-1 / VIIRS for fisheries surveillance via Global Fishing Watch.",
+      "confidence": "moderate"
+    },
+    "MHL": {
+      "primary_use_case": "Sea-level rise and atoll inundation monitoring",
+      "recurrent_hazards": [
+        "Sea-level rise",
+        "King tides",
+        "Coastal erosion",
+        "Drought",
+        "Tropical cyclones",
+        "Radiation legacy (Bikini, Enewetak)"
+      ],
+      "consumed_services": [
+        "Sentinel-1/2",
+        "Landsat",
+        "MODIS / VIIRS",
+        "SPC GeoNet"
+      ],
+      "note": "Marshall Islands accesses EO through SPC and US (Compact of Free Association). Kwajalein Atoll hosts US space surveillance radars. Majuro inundation monitored with Sentinel-2.",
+      "confidence": "limited"
+    },
+    "FSM": {
+      "primary_use_case": "Cyclone, sea-level rise and coral reef monitoring",
+      "recurrent_hazards": [
+        "Tropical cyclones",
+        "Sea-level rise",
+        "Coastal erosion",
+        "Coral bleaching",
+        "Drought"
+      ],
+      "consumed_services": [
+        "Sentinel-1/2",
+        "Landsat",
+        "MODIS / VIIRS",
+        "SPC GeoNet"
+      ],
+      "note": "Federated States of Micronesia accesses EO through SPC and US (Compact of Free Association). Limited domestic EO capability.",
+      "confidence": "limited"
+    },
+    "MAC": {
+      "primary_use_case": "Urban / coastal monitoring as part of Greater Bay Area (China SAR)",
+      "recurrent_hazards": [
+        "Typhoons",
+        "Storm surge",
+        "Coastal erosion",
+        "Sea-level rise",
+        "Floods"
+      ],
+      "consumed_services": [
+        "Sentinel-1/2",
+        "Landsat",
+        "MODIS / VIIRS",
+        "Himawari-8/9",
+        "Gaofen series (China)",
+        "Fengyun-4"
+      ],
+      "note": "Macao SAR accesses Chinese EO (Gaofen, Fengyun) via mainland and Copernicus. SMG provides typhoon services. Limited dedicated domestic EO programme; covered by Greater Bay Area planning.",
+      "confidence": "limited"
+    },
+    "GRL": {
+      "primary_use_case": "Ice sheet, sea-ice and Arctic climate monitoring; host of major polar EO ground stations",
+      "recurrent_hazards": [
+        "Ice sheet mass loss",
+        "Sea-ice loss",
+        "Permafrost thaw",
+        "Coastal erosion",
+        "Iceberg calving"
+      ],
+      "consumed_services": [
+        "Sentinel-1/2/3",
+        "Landsat",
+        "MODIS / VIIRS",
+        "ICESat-2",
+        "GRACE-FO",
+        "CryoSat-2",
+        "RADARSAT (RCM)"
+      ],
+      "note": "Greenland is a global Arctic EO hotspot; KSAT operates Kangerlussuaq and Nuuk polar ground stations, key for Sentinel / Landsat / NPP / NOAA downlinks. Ice mass loss tracked by GRACE-FO and ICESat-2; PROMICE monitors ice sheet.",
+      "confidence": "high"
+    },
+    "ATA": {
+      "primary_use_case": "International scientific EO under the Antarctic Treaty (no domestic consumption)",
+      "recurrent_hazards": [
+        "Ice shelf collapse",
+        "Sea-ice change",
+        "Ozone depletion (legacy)",
+        "Glacier mass loss"
+      ],
+      "consumed_services": [
+        "Sentinel-1/2/3",
+        "Landsat",
+        "MODIS / VIIRS",
+        "ICESat-2",
+        "GRACE-FO",
+        "CryoSat-2",
+        "RADARSAT (RCM)"
+      ],
+      "note": "Antarctica has no domestic EO consumption under the Antarctic Treaty. EO is conducted by international consortia (USA NSF, BAS, AAD, INACH, IAA, CHINARE, RAE) supporting stations. Reference Elevation Model of Antarctica (REMA) and MEaSUREs ice velocity are key derived products.",
+      "confidence": "limited"
+    },
+    "HKG": {
+      "primary_use_case": "Typhoon, urban heat and air quality monitoring",
+      "recurrent_hazards": [
+        "Typhoons",
+        "Storm surge",
+        "Landslides",
+        "Floods",
+        "Air pollution",
+        "Coastal erosion"
+      ],
+      "consumed_services": [
+        "Sentinel-1/2/5P",
+        "Landsat",
+        "MODIS / VIIRS",
+        "Himawari-8/9",
+        "Gaofen series (China)",
+        "Fengyun-4"
+      ],
+      "note": "Hong Kong Observatory uses Himawari-8/9, Fengyun-4 and Sentinel for typhoon forecasting and air quality. CUHK and HKUST operate research EO labs. Covered also in C bucket as part of China SAR.",
+      "confidence": "high"
+    },
+    "NCL": {
+      "primary_use_case": "Coral reef and lagoon monitoring (UNESCO-listed barrier reef)",
+      "recurrent_hazards": [
+        "Tropical cyclones",
+        "Coral bleaching",
+        "Mining-related runoff",
+        "Drought",
+        "Coastal erosion"
+      ],
+      "consumed_services": [
+        "Sentinel-1/2/3",
+        "Pleiades",
+        "Landsat",
+        "MODIS",
+        "Pacific Community SPC GeoNet"
+      ],
+      "note": "New Caledonia is a French territory; EO consumption is integrated into the French Copernicus and CNES national chain, with regional Pacific access through SPC GeoNet. The Grand Lagon Sud and Recif de Beautemps-Beaupre are key monitoring targets.",
+      "confidence": "moderate"
+    },
+    "PYF": {
+      "primary_use_case": "Atoll and sea-level monitoring across the Tuamotu and Society Islands",
+      "recurrent_hazards": [
+        "Tropical cyclones",
+        "Sea-level rise",
+        "Coral bleaching",
+        "Coastal erosion",
+        "Tsunamis"
+      ],
+      "consumed_services": [
+        "Sentinel-1/2/3",
+        "Pleiades",
+        "Landsat",
+        "JASON / SWOT altimetry",
+        "Pacific Community SPC GeoNet"
+      ],
+      "note": "French Polynesia is a French overseas collectivity; EO consumption flows through the French Copernicus chain. Altimetry (JASON, SWOT) is operationally relevant given the territory spans an oceanic area larger than Europe.",
+      "confidence": "moderate"
+    }
+  }
+}

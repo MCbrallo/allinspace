@@ -1,0 +1,916 @@
+{
+  "_meta": {
+    "what": "RSF (Reporters Without Borders) World Press Freedom Index 2026 — official per-country score (0-100, higher=better) and global rank. 180 countries/territories.",
+    "published": "2026-04-30",
+    "dataDate": "2026-04-30",
+    "source_label": "RSF · World Press Freedom Index 2026",
+    "source_url": "https://rsf.org/en/index",
+    "data_origin": "Official RSF annual release file (2026.csv) as distributed verbatim in the dw-data/world-press-freedom-2026 journalistic data repository (rsf-files/2026.csv); RSF index data is published by Reporters Without Borders for public reuse with attribution",
+    "data_mirror_url": "https://raw.githubusercontent.com/dw-data/world-press-freedom-2026/main/csvs/rsf-files/2026.csv",
+    "collected": "2026-06-16",
+    "methodology_bands": "good >=85, satisfactory 70-85, problematic 55-70, difficult 40-55, very_serious <40 (RSF post-2022 0-100 scale)",
+    "count": 180
+  },
+  "scores": {
+    "NOR": {
+      "score": 92.72,
+      "rank": 1,
+      "name": "Norway"
+    },
+    "NLD": {
+      "score": 88.92,
+      "rank": 2,
+      "name": "Netherlands"
+    },
+    "EST": {
+      "score": 88.54,
+      "rank": 3,
+      "name": "Estonia"
+    },
+    "DNK": {
+      "score": 88.47,
+      "rank": 4,
+      "name": "Denmark"
+    },
+    "SWE": {
+      "score": 87.61,
+      "rank": 5,
+      "name": "Sweden"
+    },
+    "FIN": {
+      "score": 86.22,
+      "rank": 6,
+      "name": "Finland"
+    },
+    "IRL": {
+      "score": 85.93,
+      "rank": 7,
+      "name": "Ireland"
+    },
+    "CHE": {
+      "score": 84.83,
+      "rank": 8,
+      "name": "Switzerland"
+    },
+    "LUX": {
+      "score": 84.14,
+      "rank": 9,
+      "name": "Luxembourg"
+    },
+    "PRT": {
+      "score": 83.71,
+      "rank": 10,
+      "name": "Portugal"
+    },
+    "CZE": {
+      "score": 83.01,
+      "rank": 11,
+      "name": "Czechia"
+    },
+    "ISL": {
+      "score": 82.77,
+      "rank": 12,
+      "name": "Iceland"
+    },
+    "LIE": {
+      "score": 82.62,
+      "rank": 13,
+      "name": "Liechtenstein"
+    },
+    "DEU": {
+      "score": 82.17,
+      "rank": 14,
+      "name": "Germany"
+    },
+    "LTU": {
+      "score": 81.34,
+      "rank": 15,
+      "name": "Lithuania"
+    },
+    "BEL": {
+      "score": 81.17,
+      "rank": 16,
+      "name": "Belgium"
+    },
+    "LVA": {
+      "score": 81,
+      "rank": 17,
+      "name": "Latvia"
+    },
+    "GBR": {
+      "score": 79.45,
+      "rank": 18,
+      "name": "United Kingdom"
+    },
+    "AUT": {
+      "score": 79.43,
+      "rank": 19,
+      "name": "Austria"
+    },
+    "CAN": {
+      "score": 78.76,
+      "rank": 20,
+      "name": "Canada"
+    },
+    "ZAF": {
+      "score": 77.95,
+      "rank": 21,
+      "name": "South Africa"
+    },
+    "NZL": {
+      "score": 77.38,
+      "rank": 22,
+      "name": "New Zealand"
+    },
+    "NAM": {
+      "score": 76.97,
+      "rank": 23,
+      "name": "Namibia"
+    },
+    "FJI": {
+      "score": 76.76,
+      "rank": 24,
+      "name": "Fiji"
+    },
+    "FRA": {
+      "score": 76.68,
+      "rank": 25,
+      "name": "France"
+    },
+    "JAM": {
+      "score": 75.87,
+      "rank": 26,
+      "name": "Jamaica"
+    },
+    "POL": {
+      "score": 75.52,
+      "rank": 27,
+      "name": "Poland"
+    },
+    "TWN": {
+      "score": 75.44,
+      "rank": 28,
+      "name": "Taiwan"
+    },
+    "ESP": {
+      "score": 75.42,
+      "rank": 29,
+      "name": "Spain"
+    },
+    "TLS": {
+      "score": 75.29,
+      "rank": 30,
+      "name": "East Timor"
+    },
+    "MDA": {
+      "score": 74.77,
+      "rank": 31,
+      "name": "Moldova"
+    },
+    "TTO": {
+      "score": 74.7,
+      "rank": 32,
+      "name": "Trinidad and Tobago"
+    },
+    "AUS": {
+      "score": 74.58,
+      "rank": 33,
+      "name": "Australia"
+    },
+    "SUR": {
+      "score": 73.2,
+      "rank": 34,
+      "name": "Suriname"
+    },
+    "SYC": {
+      "score": 73.04,
+      "rank": 35,
+      "name": "Seychelles"
+    },
+    "SVN": {
+      "score": 72.88,
+      "rank": 36,
+      "name": "Slovenia"
+    },
+    "SVK": {
+      "score": 72.71,
+      "rank": 37,
+      "name": "Slovakia"
+    },
+    "CRI": {
+      "score": 72.35,
+      "rank": 38,
+      "name": "Costa Rica"
+    },
+    "GHA": {
+      "score": 72.2,
+      "rank": 39,
+      "name": "Ghana"
+    },
+    "CPV": {
+      "score": 71.98,
+      "rank": 40,
+      "name": "Cabo Verde"
+    },
+    "MNE": {
+      "score": 71.8,
+      "rank": 41,
+      "name": "Montenegro"
+    },
+    "MUS": {
+      "score": 70.92,
+      "rank": 42,
+      "name": "Mauritius"
+    },
+    "GAB": {
+      "score": 70.57,
+      "rank": 43,
+      "name": "Gabon"
+    },
+    "DOM": {
+      "score": 69.73,
+      "rank": 44,
+      "name": "Dominican Republic"
+    },
+    "MKD": {
+      "score": 69.49,
+      "rank": 45,
+      "name": "North Macedonia"
+    },
+    "GMB": {
+      "score": 69.42,
+      "rank": 46,
+      "name": "Gambia"
+    },
+    "KOR": {
+      "score": 69.12,
+      "rank": 47,
+      "name": "South Korea"
+    },
+    "URY": {
+      "score": 68.72,
+      "rank": 48,
+      "name": "Uruguay"
+    },
+    "ROU": {
+      "score": 67.71,
+      "rank": 49,
+      "name": "Romania"
+    },
+    "ARM": {
+      "score": 67.02,
+      "rank": 50,
+      "name": "Armenia"
+    },
+    "TON": {
+      "score": 66.62,
+      "rank": 51,
+      "name": "Tonga"
+    },
+    "BRA": {
+      "score": 66.37,
+      "rank": 52,
+      "name": "Brazil"
+    },
+    "HRV": {
+      "score": 66.31,
+      "rank": 53,
+      "name": "Croatia"
+    },
+    "CIV": {
+      "score": 66.27,
+      "rank": 54,
+      "name": "Cte d'Ivoire"
+    },
+    "UKR": {
+      "score": 66.1,
+      "rank": 55,
+      "name": "Ukraine"
+    },
+    "ITA": {
+      "score": 65.16,
+      "rank": 56,
+      "name": "Italy"
+    },
+    "CSS": {
+      "score": 64.6,
+      "rank": 57,
+      "name": "OECS"
+    },
+    "LBR": {
+      "score": 64.54,
+      "rank": 58,
+      "name": "Liberia"
+    },
+    "WSM": {
+      "score": 64.53,
+      "rank": 59,
+      "name": "Samoa"
+    },
+    "AND": {
+      "score": 63.91,
+      "rank": 60,
+      "name": "Andorra"
+    },
+    "MRT": {
+      "score": 63.36,
+      "rank": 61,
+      "name": "Mauritania"
+    },
+    "JPN": {
+      "score": 62.9,
+      "rank": 62,
+      "name": "Japan"
+    },
+    "BWA": {
+      "score": 62.89,
+      "rank": 63,
+      "name": "Botswana"
+    },
+    "USA": {
+      "score": 62.61,
+      "rank": 64,
+      "name": "United States"
+    },
+    "PAN": {
+      "score": 62.14,
+      "rank": 65,
+      "name": "Panama"
+    },
+    "BLZ": {
+      "score": 61.66,
+      "rank": 66,
+      "name": "Belize"
+    },
+    "MLT": {
+      "score": 61.44,
+      "rank": 67,
+      "name": "Malta"
+    },
+    "COG": {
+      "score": 61.21,
+      "rank": 68,
+      "name": "Congo-Brazzaville"
+    },
+    "MWI": {
+      "score": 60.96,
+      "rank": 69,
+      "name": "Malawi"
+    },
+    "CHL": {
+      "score": 60.84,
+      "rank": 70,
+      "name": "Chile"
+    },
+    "BGR": {
+      "score": 60.28,
+      "rank": 71,
+      "name": "Bulgaria"
+    },
+    "COM": {
+      "score": 60.23,
+      "rank": 72,
+      "name": "Comoros"
+    },
+    "PNG": {
+      "score": 60.11,
+      "rank": 73,
+      "name": "Papua New Guinea"
+    },
+    "HUN": {
+      "score": 59.85,
+      "rank": 74,
+      "name": "Hungary"
+    },
+    "QAT": {
+      "score": 59.79,
+      "rank": 75,
+      "name": "Qatar"
+    },
+    "GUY": {
+      "score": 59.58,
+      "rank": 76,
+      "name": "Guyana"
+    },
+    "ZMB": {
+      "score": 58.58,
+      "rank": 77,
+      "name": "Zambia"
+    },
+    "SEN": {
+      "score": 58.11,
+      "rank": 78,
+      "name": "Senegal"
+    },
+    "SLE": {
+      "score": 57.06,
+      "rank": 79,
+      "name": "Sierra Leone"
+    },
+    "CYP": {
+      "score": 56.91,
+      "rank": 80,
+      "name": "Cyprus"
+    },
+    "CAF": {
+      "score": 56.73,
+      "rank": 81,
+      "name": "Central African Republic"
+    },
+    "CTU": {
+      "score": 56.57,
+      "rank": 82,
+      "name": "Northern Cyprus (Occupied)"
+    },
+    "ALB": {
+      "score": 56.52,
+      "rank": 83,
+      "name": "Albania"
+    },
+    "XKX": {
+      "score": 55.89,
+      "rank": 84,
+      "name": "Kosovo"
+    },
+    "MNG": {
+      "score": 55.79,
+      "rank": 85,
+      "name": "Mongolia"
+    },
+    "GRC": {
+      "score": 55.05,
+      "rank": 86,
+      "name": "Greece"
+    },
+    "NPL": {
+      "score": 54.8,
+      "rank": 87,
+      "name": "Nepal"
+    },
+    "PRY": {
+      "score": 54.67,
+      "rank": 88,
+      "name": "Paraguay"
+    },
+    "LSO": {
+      "score": 54.37,
+      "rank": 89,
+      "name": "Lesotho"
+    },
+    "BIH": {
+      "score": 54.29,
+      "rank": 90,
+      "name": "Bosnia-Herzegovina"
+    },
+    "BOL": {
+      "score": 54.25,
+      "rank": 91,
+      "name": "Bolivia"
+    },
+    "THA": {
+      "score": 53.97,
+      "rank": 92,
+      "name": "Thailand"
+    },
+    "TCD": {
+      "score": 53.9,
+      "rank": 93,
+      "name": "Chad"
+    },
+    "GNQ": {
+      "score": 52.79,
+      "rank": 94,
+      "name": "Equatorial Guinea"
+    },
+    "MYS": {
+      "score": 52.73,
+      "rank": 95,
+      "name": "Malaysia"
+    },
+    "BRN": {
+      "score": 52.58,
+      "rank": 96,
+      "name": "Brunei"
+    },
+    "TGO": {
+      "score": 52.56,
+      "rank": 97,
+      "name": "Togo"
+    },
+    "ARG": {
+      "score": 52.44,
+      "rank": 98,
+      "name": "Argentina"
+    },
+    "MOZ": {
+      "score": 52.27,
+      "rank": 99,
+      "name": "Mozambique"
+    },
+    "GNB": {
+      "score": 51.99,
+      "rank": 100,
+      "name": "Guinea-Bissau"
+    },
+    "SWZ": {
+      "score": 51.94,
+      "rank": 101,
+      "name": "Eswatini"
+    },
+    "COL": {
+      "score": 51.66,
+      "rank": 102,
+      "name": "Colombia"
+    },
+    "MDG": {
+      "score": 50.95,
+      "rank": 103,
+      "name": "Madagascar"
+    },
+    "SRB": {
+      "score": 50.79,
+      "rank": 104,
+      "name": "Serbia"
+    },
+    "MAR": {
+      "score": 50.55,
+      "rank": 105,
+      "name": "Morocco / Western Sahara"
+    },
+    "KEN": {
+      "score": 50.51,
+      "rank": 106,
+      "name": "Kenya"
+    },
+    "HTI": {
+      "score": 50.32,
+      "rank": 107,
+      "name": "Haiti"
+    },
+    "MDV": {
+      "score": 49.23,
+      "rank": 108,
+      "name": "Maldives"
+    },
+    "AGO": {
+      "score": 48.82,
+      "rank": 109,
+      "name": "Angola"
+    },
+    "BFA": {
+      "score": 48.52,
+      "rank": 110,
+      "name": "Burkina Faso"
+    },
+    "GIN": {
+      "score": 48.45,
+      "rank": 111,
+      "name": "Guinea"
+    },
+    "NGA": {
+      "score": 48.11,
+      "rank": 112,
+      "name": "Nigeria"
+    },
+    "BEN": {
+      "score": 47.39,
+      "rank": 113,
+      "name": "Benin"
+    },
+    "PHL": {
+      "score": 46.79,
+      "rank": 114,
+      "name": "Philippines"
+    },
+    "LBN": {
+      "score": 46.49,
+      "rank": 115,
+      "name": "Lebanon"
+    },
+    "ISR": {
+      "score": 46.46,
+      "rank": 116,
+      "name": "Israel"
+    },
+    "TZA": {
+      "score": 46.22,
+      "rank": 117,
+      "name": "Tanzania"
+    },
+    "SSD": {
+      "score": 46.16,
+      "rank": 118,
+      "name": "South Sudan"
+    },
+    "BDI": {
+      "score": 46.14,
+      "rank": 119,
+      "name": "Burundi"
+    },
+    "NER": {
+      "score": 46.02,
+      "rank": 120,
+      "name": "Niger"
+    },
+    "MLI": {
+      "score": 45.63,
+      "rank": 121,
+      "name": "Mali"
+    },
+    "MEX": {
+      "score": 45.23,
+      "rank": 122,
+      "name": "Mexico"
+    },
+    "SGP": {
+      "score": 44.57,
+      "rank": 123,
+      "name": "Singapore"
+    },
+    "ZWE": {
+      "score": 44.37,
+      "rank": 124,
+      "name": "Zimbabwe"
+    },
+    "ECU": {
+      "score": 44.37,
+      "rank": 125,
+      "name": "Ecuador"
+    },
+    "SOM": {
+      "score": 43.84,
+      "rank": 126,
+      "name": "Somalia"
+    },
+    "OMN": {
+      "score": 43.67,
+      "rank": 127,
+      "name": "Oman"
+    },
+    "GTM": {
+      "score": 43.21,
+      "rank": 128,
+      "name": "Guatemala"
+    },
+    "IDN": {
+      "score": 43.02,
+      "rank": 129,
+      "name": "Indonesia"
+    },
+    "COD": {
+      "score": 42.16,
+      "rank": 130,
+      "name": "DR Congo"
+    },
+    "UGA": {
+      "score": 41.98,
+      "rank": 131,
+      "name": "Uganda"
+    },
+    "HND": {
+      "score": 41.02,
+      "rank": 132,
+      "name": "Honduras"
+    },
+    "CMR": {
+      "score": 40.88,
+      "rank": 133,
+      "name": "Cameroon"
+    },
+    "LKA": {
+      "score": 40.77,
+      "rank": 134,
+      "name": "Sri Lanka"
+    },
+    "GEO": {
+      "score": 40.77,
+      "rank": 135,
+      "name": "Georgia"
+    },
+    "KWT": {
+      "score": 40.44,
+      "rank": 136,
+      "name": "Kuwait"
+    },
+    "TUN": {
+      "score": 40.43,
+      "rank": 137,
+      "name": "Tunisia"
+    },
+    "LBY": {
+      "score": 40.34,
+      "rank": 138,
+      "name": "Libya"
+    },
+    "RWA": {
+      "score": 39.58,
+      "rank": 139,
+      "name": "Rwanda"
+    },
+    "HKG": {
+      "score": 39.49,
+      "rank": 140,
+      "name": "Hong Kong"
+    },
+    "SYR": {
+      "score": 39.44,
+      "rank": 141,
+      "name": "Syria"
+    },
+    "JOR": {
+      "score": 39.33,
+      "rank": 142,
+      "name": "Jordan"
+    },
+    "SLV": {
+      "score": 38.88,
+      "rank": 143,
+      "name": "El Salvador"
+    },
+    "PER": {
+      "score": 37.86,
+      "rank": 144,
+      "name": "Peru"
+    },
+    "DZA": {
+      "score": 37.38,
+      "rank": 145,
+      "name": "Algeria"
+    },
+    "KGZ": {
+      "score": 35.06,
+      "rank": 146,
+      "name": "Kyrgyzstan"
+    },
+    "UZB": {
+      "score": 34.95,
+      "rank": 147,
+      "name": "Uzbekistan"
+    },
+    "ETH": {
+      "score": 34.66,
+      "rank": 148,
+      "name": "Ethiopia"
+    },
+    "KAZ": {
+      "score": 34.41,
+      "rank": 149,
+      "name": "Kazakhstan"
+    },
+    "BTN": {
+      "score": 33.5,
+      "rank": 150,
+      "name": "Bhutan"
+    },
+    "KHM": {
+      "score": 33.28,
+      "rank": 151,
+      "name": "Cambodia"
+    },
+    "BGD": {
+      "score": 33.05,
+      "rank": 152,
+      "name": "Bangladesh"
+    },
+    "PAK": {
+      "score": 32.61,
+      "rank": 153,
+      "name": "Pakistan"
+    },
+    "LAO": {
+      "score": 32.54,
+      "rank": 154,
+      "name": "Laos"
+    },
+    "TJK": {
+      "score": 32.22,
+      "rank": 155,
+      "name": "Tajikistan"
+    },
+    "PSE": {
+      "score": 32.09,
+      "rank": 156,
+      "name": "Palestine"
+    },
+    "IND": {
+      "score": 31.96,
+      "rank": 157,
+      "name": "India"
+    },
+    "ARE": {
+      "score": 30.86,
+      "rank": 158,
+      "name": "United Arab Emirates"
+    },
+    "VEN": {
+      "score": 30.48,
+      "rank": 159,
+      "name": "Venezuela"
+    },
+    "CUB": {
+      "score": 29.22,
+      "rank": 160,
+      "name": "Cuba"
+    },
+    "SDN": {
+      "score": 29.02,
+      "rank": 161,
+      "name": "Sudan"
+    },
+    "IRQ": {
+      "score": 28.85,
+      "rank": 162,
+      "name": "Iraq"
+    },
+    "TUR": {
+      "score": 27.94,
+      "rank": 163,
+      "name": "Trkiye"
+    },
+    "YEM": {
+      "score": 27.89,
+      "rank": 164,
+      "name": "Yemen"
+    },
+    "BLR": {
+      "score": 27.72,
+      "rank": 165,
+      "name": "Belarus"
+    },
+    "MMR": {
+      "score": 26.38,
+      "rank": 166,
+      "name": "Myanmar"
+    },
+    "DJI": {
+      "score": 25.04,
+      "rank": 167,
+      "name": "Djibouti"
+    },
+    "NIC": {
+      "score": 24.98,
+      "rank": 168,
+      "name": "Nicaragua"
+    },
+    "EGY": {
+      "score": 24.92,
+      "rank": 169,
+      "name": "Egypt"
+    },
+    "BHR": {
+      "score": 24.84,
+      "rank": 170,
+      "name": "Bahrain"
+    },
+    "AZE": {
+      "score": 23.95,
+      "rank": 171,
+      "name": "Azerbaijan"
+    },
+    "RUS": {
+      "score": 23.15,
+      "rank": 172,
+      "name": "Russia"
+    },
+    "TKM": {
+      "score": 23.06,
+      "rank": 173,
+      "name": "Turkmenistan"
+    },
+    "VNM": {
+      "score": 21.15,
+      "rank": 174,
+      "name": "Vietnam"
+    },
+    "AFG": {
+      "score": 19.51,
+      "rank": 175,
+      "name": "Afghanistan"
+    },
+    "SAU": {
+      "score": 19.11,
+      "rank": 176,
+      "name": "Saudi Arabia"
+    },
+    "IRN": {
+      "score": 17.45,
+      "rank": 177,
+      "name": "Iran"
+    },
+    "CHN": {
+      "score": 13.85,
+      "rank": 178,
+      "name": "China"
+    },
+    "PRK": {
+      "score": 12.67,
+      "rank": 179,
+      "name": "North Korea"
+    },
+    "ERI": {
+      "score": 10.24,
+      "rank": 180,
+      "name": "Eritrea"
+    }
+  }
+}

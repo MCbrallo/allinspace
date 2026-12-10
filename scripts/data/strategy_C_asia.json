@@ -1,0 +1,279 @@
+{
+  "region": "Asia",
+  "compiled_from": "Official government publications + national space agencies",
+  "compiled_at": "2026-05",
+  "countries": {
+    "CHN": {
+      "status": "present",
+      "document_title": "China's Space Program: A 2021 Perspective (White Paper)",
+      "publication_year": 2022,
+      "url": "https://www.cnsa.gov.cn/english/n6465684/n6760328/n6760329/c6813160/content.html",
+      "summary_one_line": "Quinquennial State Council white paper setting out goals across launch, infrastructure, science, deep space exploration and governance through the next five years.",
+      "confidence": "high"
+    },
+    "KOR": {
+      "status": "present",
+      "document_title": "4th Basic Plan for Promotion of Space Development (2023-2027)",
+      "publication_year": 2022,
+      "url": "https://stip.oecd.org/stip/interactive-dashboards/policy-initiatives/2023/data/policyInitiatives/99995765",
+      "summary_one_line": "Five-year top-level space plan endorsed by the National Space Council, targeting lunar landing by 2032, Mars by 2045 and a tenfold rise in Korea's global space share.",
+      "confidence": "high"
+    },
+    "TWN": {
+      "status": "present",
+      "document_title": "Third Phase National Space Technology Long-term Development Programme (2019-2028)",
+      "publication_year": 2019,
+      "url": "https://www.tasa.org.tw/en-US",
+      "summary_one_line": "Decade-long TASA programme backed by the Space Development Act (2021), investing NT$25.1 billion in indigenous satellites, launch vehicles and a national launch site.",
+      "confidence": "high"
+    },
+    "HKG": {
+      "status": "embedded",
+      "document_title": "Chief Executive's 2025 Policy Address (aerospace and space economy chapter)",
+      "publication_year": 2025,
+      "url": "https://www.policyaddress.gov.hk/2025/en/p158.html",
+      "summary_one_line": "Space and aerospace ambitions sit inside the annual Policy Address and align with the national 15th Five-Year Plan rather than a standalone HKSAR space strategy.",
+      "confidence": "medium"
+    },
+    "MNG": {
+      "status": "embedded",
+      "document_title": "Vision 2050 and New Recovery Policy (digital and space components)",
+      "publication_year": 2020,
+      "url": "https://1212.mn/en/statistic/file-library/view/22146697",
+      "summary_one_line": "Space and satellite ambitions are folded into the long-term Vision 2050 development policy and the New Recovery Policy rather than a standalone space strategy.",
+      "confidence": "medium"
+    },
+    "PAK": {
+      "status": "present",
+      "document_title": "National Space Policy",
+      "publication_year": 2023,
+      "url": "https://suparco.gov.pk/wp-content/uploads/2024/01/National-Space-Policy.pdf",
+      "summary_one_line": "First formal national space policy, approved by the federal Cabinet in December 2023, mandating SUPARCO and laying out industry, R&D and international cooperation pillars.",
+      "confidence": "high"
+    },
+    "BGD": {
+      "status": "embedded",
+      "document_title": "Perspective Plan of Bangladesh 2021-2041 and Ministry of Posts, Telecommunications and IT satellite programmes",
+      "publication_year": 2020,
+      "url": "https://sparrso.gov.bd/",
+      "summary_one_line": "No standalone published space strategy; SPARRSO and BCSCL operate under broader ICT and perspective plans plus the Bangabandhu satellite programme.",
+      "confidence": "medium"
+    },
+    "LKA": {
+      "status": "embedded",
+      "document_title": "Ministry of Technology mandate and ACCIMT national focal point designation",
+      "publication_year": 1994,
+      "url": "https://most.gov.lk/web/index.php?lang=en",
+      "summary_one_line": "A standalone National Space Policy is in expert-committee drafting; current activities sit under the Ministry of Technology and ACCIMT as national focal point.",
+      "confidence": "medium"
+    },
+    "NPL": {
+      "status": "embedded",
+      "document_title": "Geo-satellite Policy 2077 (2020)",
+      "publication_year": 2020,
+      "url": "https://nast.gov.np/space-research-centre",
+      "summary_one_line": "Satellite-focused policy under the Ministry of Communications covers orbital slots and services; a broader National Space Policy remains at draft stage.",
+      "confidence": "medium"
+    },
+    "KAZ": {
+      "status": "present",
+      "document_title": "KAZCOSMOS Strategy 2030",
+      "publication_year": 2022,
+      "url": "https://kazcosmos.gov.kz/en",
+      "summary_one_line": "Aerospace Committee strategy guiding KazSat, KazEOSat, Baiterek launch complex and Soyuz-5 cooperation as Kazakhstan's national space roadmap to 2030.",
+      "confidence": "medium"
+    },
+    "UZB": {
+      "status": "present",
+      "document_title": "National Space Programme of Uzbekistan to 2035",
+      "publication_year": 2024,
+      "url": "https://uzspace.uz/en",
+      "summary_one_line": "Uzbekcosmos roadmap through 2035 covering Earth observation, navigation, human capital and a first national cosmonaut by 2028.",
+      "confidence": "medium"
+    },
+    "AFG": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "No national space agency or published space strategy; pre-2021 activity limited to the Afghansat-1 leased capacity arrangement via MCIT.",
+      "confidence": "high"
+    },
+    "BTN": {
+      "status": "present",
+      "document_title": "Space Strategy 2034",
+      "publication_year": 2024,
+      "url": "https://www.bbs.bt/220787/",
+      "summary_one_line": "GovTech Agency roadmap to harness space science and technology for economic growth, targeting roughly USD 150 million contribution to GDP within ten years.",
+      "confidence": "medium"
+    },
+    "MDV": {
+      "status": "embedded",
+      "document_title": "Ministry of Defence mandate to the Maldives Space Research Organisation (MSRO)",
+      "publication_year": 2024,
+      "url": "https://msro.mv/",
+      "summary_one_line": "Space activity is run via the MSRO under a Ministry of Defence mandate focused on maritime surveillance and climate resilience, with no standalone national space strategy yet.",
+      "confidence": "medium"
+    },
+    "PRK": {
+      "status": "embedded",
+      "document_title": "Law of the DPRK on Space Development (2013, revised 2022)",
+      "publication_year": 2013,
+      "url": "https://www.38north.org/2023/04/north-koreas-space-agency-at-ten/",
+      "summary_one_line": "Space activity is framed by the 2013 Law on Space Development (revised 2022 to permit military use) and implemented through NADA rather than a published civilian strategy.",
+      "confidence": "medium"
+    },
+    "KGZ": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "No national space agency or published government space strategy; civilian space activity is led by the private Kyrgyz Space Program.",
+      "confidence": "high"
+    },
+    "TJK": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "No national space agency or published space strategy; satellite communications rely on partnerships with KazSat and Russian infrastructure.",
+      "confidence": "high"
+    },
+    "TKM": {
+      "status": "embedded",
+      "document_title": "Programme for the Social and Economic Development of Turkmenistan 2018-2024 (space sphere component)",
+      "publication_year": 2018,
+      "url": "https://turkmenistan.gov.tm/en/post/12075/national-space-agency-is-changed-to-the-space-department-of-turkmenaragatna%C5%9Fyk-agency",
+      "summary_one_line": "Space activity is embedded in the national socio-economic development programme, executed through the Space Department of the Turkmenaragatnashyk Agency.",
+      "confidence": "medium"
+    },
+    "GEO": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "No national space agency or published national space strategy; Georgia has no operational state space programme.",
+      "confidence": "high"
+    },
+    "ARM": {
+      "status": "embedded",
+      "document_title": "Law on Space Activities (draft 2019) and ArmCosmos programme",
+      "publication_year": 2019,
+      "url": "https://www.hti.am/en",
+      "summary_one_line": "Space activities operate under the Ministry of High-Tech Industry with ArmCosmos and the ArmSat programme; a dedicated national space strategy is reportedly close to completion.",
+      "confidence": "medium"
+    },
+    "AZE": {
+      "status": "present",
+      "document_title": "Strategy of the Space Agency of the Republic of Azerbaijan (Azercosmos)",
+      "publication_year": 2021,
+      "url": "https://azercosmos.az/en/strategy",
+      "summary_one_line": "Published Azercosmos strategy setting out six priorities including human capital, regulatory framework, startup ecosystem and orbital diplomacy.",
+      "confidence": "high"
+    },
+    "IDN": {
+      "status": "present",
+      "document_title": "Rencana Induk Penyelenggaraan Keantariksaan 2016-2040 (Presidential Regulation No. 45 of 2017)",
+      "publication_year": 2017,
+      "url": "https://peraturan.go.id/id/perpres-no-45-tahun-2017",
+      "summary_one_line": "Presidential regulation establishing the 25-year national master plan for space activities, now implemented by BRIN with a spaceport at Biak as a flagship project.",
+      "confidence": "high"
+    },
+    "MYS": {
+      "status": "present",
+      "document_title": "Malaysia National Space Policy 2030 (DAN2030) and MSE2030 Action Plan",
+      "publication_year": 2017,
+      "url": "https://www.mysa.gov.my/",
+      "summary_one_line": "MOSTI-led national space policy with the MYSA-implemented MSE2030 Action Plan covering 15 strategies and 76 activities to grow Malaysia into a space-faring nation.",
+      "confidence": "high"
+    },
+    "PHL": {
+      "status": "present",
+      "document_title": "Republic Act 11363 Philippine Space Act and Philippine Space Development and Utilization Policy",
+      "publication_year": 2019,
+      "url": "https://philsa.gov.ph/philippine-space-act/",
+      "summary_one_line": "Statute creating PhilSA and a national space policy organised around six Key Development Areas including security, hazard management and industry capacity.",
+      "confidence": "high"
+    },
+    "SGP": {
+      "status": "present",
+      "document_title": "Singapore's Space Sector: Next Bound of Development",
+      "publication_year": 2025,
+      "url": "https://www.space.gov.sg/about-us/singapore-space-sector-next-bound-of-development/",
+      "summary_one_line": "OSTIn national space strategy structured around ecosystem growth, international partnerships and programmes for aviation, maritime and sustainability use cases.",
+      "confidence": "high"
+    },
+    "THA": {
+      "status": "present",
+      "document_title": "National Space Master Plan 2023-2037",
+      "publication_year": 2023,
+      "url": "https://www.gistda.or.th/",
+      "summary_one_line": "Cabinet-approved 15-year master plan steered by the National Space Policy Committee, with GISTDA as the lead implementing agency for space economy and industry.",
+      "confidence": "high"
+    },
+    "VNM": {
+      "status": "present",
+      "document_title": "Strategy for the Development and Application of Space Science and Technology to 2030",
+      "publication_year": 2021,
+      "url": "https://vnsc.org.vn/en/about-vnsc/",
+      "summary_one_line": "Prime Ministerial strategy approved Feb 2021 aiming to reach mid-tier Southeast Asian space capability by 2030 with applications across defence, environment and disaster management.",
+      "confidence": "high"
+    },
+    "BRN": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "No national space agency or published space strategy; activity limited to satellite communications services regulated under the telecoms framework.",
+      "confidence": "high"
+    },
+    "KHM": {
+      "status": "embedded",
+      "document_title": "Ministry of Post and Telecommunications space policy development workshop framework",
+      "publication_year": 2026,
+      "url": "https://mptc.gov.kh/en/2026/03/secretary-of-state-ros-sorakha-presided-over-the-opening-ceremony-of-the-workshop-on-space-policy-development-of-cambodia/",
+      "summary_one_line": "A standalone national space policy is in early formulation under MPTC; current activities sit inside the ICT mandate and ASEAN cooperation rather than a published strategy.",
+      "confidence": "medium"
+    },
+    "LAO": {
+      "status": "embedded",
+      "document_title": "National Authority for Science and Technology (NAST) space activities mandate and LaoSat-1 programme",
+      "publication_year": 2008,
+      "url": "https://www.most.gov.la/",
+      "summary_one_line": "Space activity is led by the Department of Space Technology within NAST and the LaoSat-1 satellite programme, with no published standalone national space strategy.",
+      "confidence": "medium"
+    },
+    "MMR": {
+      "status": "embedded",
+      "document_title": "Myanmar Space Agency (MSA) establishment order, 2025",
+      "publication_year": 2025,
+      "url": "https://msa.gov.mm/en/",
+      "summary_one_line": "The 2025 establishment of MSA sets objectives across security, environment, disaster management and agriculture; no separate standalone national space strategy is published.",
+      "confidence": "medium"
+    },
+    "TLS": {
+      "status": "not_applicable",
+      "document_title": null,
+      "publication_year": null,
+      "url": null,
+      "summary_one_line": "No national space agency or published space strategy; connectivity ambitions are addressed through the Timor Digital 2032 strategy and commercial satellite internet.",
+      "confidence": "high"
+    },
+    "JPN": {
+      "status": "present",
+      "document_title": "Basic Plan on Space Policy (2023 revision)",
+      "publication_year": 2023,
+      "url": "https://www8.cao.go.jp/space/plan/plan2/kaitei_fy05/honbun_fy05.pdf",
+      "summary_one_line": "Cabinet-approved national space plan covering security, industry, science and disaster response, paired with the Space Security Initiative and implementation plan.",
+      "confidence": "high"
+    },
+    "IND": {
+      "status": "present",
+      "document_title": "Indian Space Policy 2023",
+      "publication_year": 2023,
+      "url": "https://www.isro.gov.in/media_isro/pdf/IndianSpacePolicy2023.pdf",
+      "summary_one_line": "Cabinet-approved policy liberalising private sector participation, with ISRO focused on R&D, NSIL on commercialisation and IN-SPACe as the authorising regulator.",
+      "confidence": "high"
+    }
+  }
+}

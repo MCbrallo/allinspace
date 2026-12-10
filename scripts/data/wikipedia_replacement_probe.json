@@ -1,0 +1,58 @@
+{
+ "IND.talent.clusters": {
+  "url": "https://www.isro.gov.in/Centres.html",
+  "status": 404,
+  "bytes": 0,
+  "carries": [],
+  "missing": [
+   "Vikram Sarabhai",
+   "Satish Dhawan",
+   "Space Applications Centre"
+  ]
+ },
+ "IND.talent.clusters.alt": {
+  "url": "https://www.isro.gov.in/",
+  "status": 200,
+  "bytes": 326199,
+  "carries": [
+   "Satish Dhawan"
+  ],
+  "missing": [
+   "Vikram Sarabhai"
+  ]
+ },
+ "DZA.talent.clusters": {
+  "url": "https://www.asal.dz/",
+  "status": 200,
+  "bytes": 185559,
+  "carries": [
+   "Alger"
+  ],
+  "missing": [
+   "Arzew",
+   "Oran"
+  ]
+ },
+ "ARG.launchAccess.anchor": {
+  "url": "https://www.arsat.com.ar/",
+  "status": 200,
+  "bytes": 101207,
+  "carries": [
+   "ARSAT"
+  ],
+  "missing": [
+   "ARSAT-1",
+   "INVAP"
+  ]
+ },
+ "IRN.tax.vat": {
+  "url": "https://www.intamedia.ir/",
+  "status": null,
+  "error": "fetch failed"
+ },
+ "HUN.talent.headcount": {
+  "url": "https://space.gov.hu/en",
+  "status": null,
+  "error": "fetch failed"
+ }
+}

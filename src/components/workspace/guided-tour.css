@@ -1,0 +1,220 @@
+/* Guided spotlight tour · dims the workspace and lights one element at a
+   time. Tokens inherited from .ws are not in scope here (the tour mounts in
+   the workspace tree, so they are) · we still hardcode the dim colour since
+   it must read the same in both themes. */
+
+.gt-layer {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    font-family: var(--sans, 'Inter', system-ui, sans-serif);
+}
+
+/* Full-screen transparent catcher · blocks interaction with the dimmed app
+   so the tour drives navigation, not stray clicks. */
+.gt-catch {
+    position: absolute;
+    inset: 0;
+    width: 100%; height: 100%;
+    background: transparent;
+    border: 0;
+    padding: 0;
+    cursor: default;
+}
+
+/* Centre-step dim · a plain scrim over the whole field. */
+.gt-scrim {
+    position: absolute;
+    inset: 0;
+    background: rgba(10, 11, 20, 0.66);
+    animation: gt-fade 220ms ease-out;
+}
+
+/* Spotlight hole · transparent box whose vast box-shadow dims everything
+   around it, ringed by the violet accent with a soft breathing glow. */
+.gt-hole {
+    position: absolute;
+    border-radius: 14px;
+    box-shadow:
+        0 0 0 9999px rgba(10, 11, 20, 0.62),
+        0 0 0 1.5px rgba(255, 255, 255, 0.30),
+        0 0 0 3px var(--gold, #7C5CE6),
+        0 0 34px 3px rgba(124, 92, 230, 0.50);
+    pointer-events: none;
+    /* No size/position transition · the hole is positioned every frame from
+     * the live measured rect, so a transition would lag a frame behind and
+     * leave the frame visibly offset while the panel settles. Snap exactly. */
+    animation: gt-pulse 2.6s ease-in-out infinite;
+}
+@keyframes gt-pulse {
+    0%, 100% { box-shadow:
+        0 0 0 9999px rgba(10,11,20,0.62), 0 0 0 1.5px rgba(255,255,255,0.30),
+        0 0 0 3px var(--gold,#7C5CE6), 0 0 30px 2px rgba(124,92,230,0.42); }
+    50% { box-shadow:
+        0 0 0 9999px rgba(10,11,20,0.62), 0 0 0 1.5px rgba(255,255,255,0.30),
+        0 0 0 3px var(--gold,#7C5CE6), 0 0 42px 6px rgba(124,92,230,0.62); }
+}
+
+/* Caret · a clean filled triangle on the callout edge pointing at the lit
+   spot (classic tooltip arrow · no rotated-square outline, which read as a
+   detached diamond). Filled with the callout colour; a faint drop-shadow
+   gives it the same lift as the card. */
+.gt-caret {
+    position: absolute;
+    width: 0; height: 0;
+}
+.gt-caret-left {
+    left: -9px;
+    border-top: 9px solid transparent;
+    border-bottom: 9px solid transparent;
+    border-right: 10px solid var(--glass-2, rgba(255,255,255,0.97));
+    filter: drop-shadow(-1.5px 0 0.5px rgba(38,28,74,0.06));
+}
+.gt-caret-up {
+    top: -9px;
+    border-left: 9px solid transparent;
+    border-right: 9px solid transparent;
+    border-bottom: 10px solid var(--glass-2, rgba(255,255,255,0.97));
+    filter: drop-shadow(0 -1.5px 0.5px rgba(38,28,74,0.06));
+}
+
+/* The callout · a glass card with the copy and controls. */
+.gt-callout {
+    position: absolute;
+    width: min(340px, calc(100vw - 32px));
+    padding: 18px 20px 14px;
+    background: var(--glass-2, rgba(255,255,255,0.97));
+    -webkit-backdrop-filter: blur(20px) saturate(1.2);
+    backdrop-filter: blur(20px) saturate(1.2);
+    border: 1px solid var(--line, #E6E4EF);
+    border-radius: 16px;
+    box-shadow: var(--shadow, 0 22px 56px -18px rgba(0,0,0,0.4));
+    color: var(--ink, #211F33);
+    animation: gt-rise 320ms cubic-bezier(0.16,1,0.3,1);
+}
+.gt-callout-center {
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    width: min(420px, calc(100vw - 32px));
+    text-align: left;
+    /* Fade only · a translate-based rise would fight the centring transform. */
+    animation: gt-fade 240ms ease-out;
+}
+/* Docked · when there is no room beside the lit spot (narrow screens, a wide
+   or low panel), the callout sits as a bar at the bottom centre so it never
+   covers the spotlight. */
+.gt-callout-dock {
+    left: 50%;
+    bottom: 22px;
+    transform: translateX(-50%);
+    width: min(440px, calc(100vw - 24px));
+    animation: gt-dock-rise 320ms cubic-bezier(0.16,1,0.3,1);
+}
+@keyframes gt-dock-rise {
+    from { opacity: 0; transform: translateX(-50%) translateY(12px); }
+    to   { opacity: 1; transform: translateX(-50%) translateY(0); }
+}
+
+.gt-eyebrow {
+    margin: 0 0 6px;
+    font-size: 10px; font-weight: 800;
+    letter-spacing: 0.14em; text-transform: uppercase;
+    color: var(--gold, #7C5CE6);
+}
+.gt-title {
+    margin: 0;
+    font-family: var(--serif, Georgia, serif);
+    font-size: 22px; line-height: 1.15; font-weight: 500;
+    color: var(--ink, #211F33);
+}
+.gt-title[data-kind='intro'] {
+    font-size: 13px; font-weight: 800; letter-spacing: 0.16em;
+    text-transform: uppercase; font-family: var(--sans, sans-serif);
+}
+.gt-body {
+    margin: 10px 0 0;
+    font-size: 13px; line-height: 1.6;
+    color: var(--ink-dim, #5E5B74);
+}
+
+/* Quick start · the three first-intent paths on the final step. */
+.gt-quickstart {
+    display: flex; flex-wrap: wrap; gap: 8px;
+    margin-top: 16px;
+}
+.gt-qchip {
+    flex: 1 1 auto;
+    padding: 10px 14px;
+    background: var(--gold-soft, rgba(124,92,230,0.10));
+    border: 1px solid var(--gold-line, rgba(124,92,230,0.30));
+    border-radius: 999px;
+    font-family: var(--sans, sans-serif);
+    font-size: 12.5px; font-weight: 700;
+    color: var(--gold, #7C5CE6);
+    cursor: pointer;
+    transition: border-color 150ms ease, transform 150ms ease;
+}
+.gt-qchip:hover { border-color: var(--gold, #7C5CE6); transform: translateY(-1px); }
+.gt-qchip:focus-visible { outline: 2px solid var(--gold, #7C5CE6); outline-offset: 2px; }
+
+.gt-foot {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 12px; margin-top: 18px;
+}
+/* Step dots · a quiet progress rail; the current step stretches into a
+   violet pill, completed steps stay filled, the rest are hairline. */
+.gt-dots { display: inline-flex; align-items: center; gap: 6px; }
+.gt-dot {
+    width: 6px; height: 6px; padding: 0;
+    border: 0; border-radius: 999px;
+    background: var(--line, #E6E4EF);
+    cursor: pointer;
+    transition: width 240ms cubic-bezier(0.16,1,0.3,1), background 200ms ease;
+}
+.gt-dot[data-done] { background: var(--gold-line, rgba(124,92,230,0.45)); }
+.gt-dot[data-active] { width: 18px; background: var(--gold, #7C5CE6); }
+.gt-dot:focus-visible { outline: 2px solid var(--gold, #7C5CE6); outline-offset: 3px; }
+.gt-actions { display: inline-flex; align-items: center; gap: 6px; }
+
+.gt-skip, .gt-prev {
+    padding: 7px 11px;
+    background: transparent; border: 0;
+    border-radius: 8px;
+    font-family: var(--sans, sans-serif);
+    font-size: 12.5px; font-weight: 600;
+    color: var(--ink-dim, #5E5B74);
+    cursor: pointer;
+    transition: color 150ms ease, background 150ms ease;
+}
+.gt-skip:hover, .gt-prev:hover { color: var(--ink, #211F33); background: var(--panel-2, #F5F4FA); }
+
+.gt-next {
+    display: inline-flex; align-items: center; gap: 5px;
+    padding: 8px 16px;
+    background: var(--gold, #7C5CE6);
+    border: 1px solid var(--gold, #7C5CE6);
+    border-radius: 999px;
+    font-family: var(--sans, sans-serif);
+    font-size: 12.5px; font-weight: 700;
+    color: #FFFFFF;
+    cursor: pointer;
+    transition: transform 150ms ease, box-shadow 150ms ease;
+    box-shadow: 0 6px 18px -8px var(--accent-glow, rgba(124,92,230,0.4));
+}
+.gt-next:hover { transform: translateY(-1px); }
+.gt-skip:focus-visible, .gt-prev:focus-visible, .gt-next:focus-visible {
+    outline: 2px solid var(--gold, #7C5CE6); outline-offset: 2px;
+}
+/* In dark, --gold lightens and white-on-violet drops below AA · dark ink. */
+html[data-theme='dark'] .gt-next { color: #14152A; }
+
+@keyframes gt-fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes gt-rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+html[data-theme='dark'] .gt-callout-center,
+.gt-callout-center { /* keep the centred transform stable across the rise */ }
+
+@media (prefers-reduced-motion: reduce) {
+    .gt-scrim, .gt-callout, .gt-callout-center { animation: none; }
+    .gt-hole { transition: none; animation: none; }
+    .gt-dot { transition: none; }
+}

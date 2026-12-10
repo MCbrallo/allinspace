@@ -1,0 +1,3348 @@
+{
+  "meta": {
+    "generatedAt": "2026-05-27T14:31:04.658Z",
+    "groups": [
+      "A1",
+      "A2",
+      "B1",
+      "B2"
+    ],
+    "groupCounts": {
+      "A1": {
+        "files": 8,
+        "kept": 38,
+        "dup": 0
+      },
+      "A2": {
+        "files": 8,
+        "kept": 35,
+        "dup": 0
+      },
+      "B1": {
+        "files": 8,
+        "kept": 164,
+        "dup": 0
+      },
+      "B2": {
+        "files": 8,
+        "kept": 40,
+        "dup": 0
+      }
+    },
+    "stations": 277,
+    "countries": 66,
+    "schema": "GroundStation[] indexed by ISO3 alpha-3",
+    "license": "Per-source · see each record.source for attribution",
+    "license_note": "Aggregated from public operator filings, agency websites and intergovernmental rosters · CC BY 4.0 where the upstream license is open, fair use citation otherwise"
+  },
+  "stations": {
+    "ITA": [
+      {
+        "name": "Matera Space Geodesy Centre 'Giuseppe Colombo' (CGS)",
+        "operator": "ASI (Agenzia Spaziale Italiana)",
+        "location": "Lat 40.65, lng 16.70",
+        "source": {
+          "label": "Source: ASI · Centro di Geodesia Spaziale Matera",
+          "url": "https://www.asi.it/en/"
+        },
+        "lat": 40.6491,
+        "lng": 16.7044
+      },
+      {
+        "name": "Sardinia Radio Telescope (SRT)",
+        "operator": "ASI / INAF (Istituto Nazionale di Astrofisica)",
+        "location": "Lat 39.49, lng 9.24",
+        "bands": "L · C · K · S · X · Ka",
+        "source": {
+          "label": "Sardinia Radio Telescope (SRT). Source: ASI / INAF",
+          "url": "https://en.wikipedia.org/wiki/Sardinia_Radio_Telescope"
+        },
+        "lat": 39.4928,
+        "lng": 9.245
+      },
+      {
+        "name": "Skylogic Mediterraneo Teleport (Cagliari)",
+        "operator": "Eutelsat (Skylogic Mediterraneo)",
+        "location": "Lat 39.26, lng 9.02",
+        "source": {
+          "label": "Eutelsat · Technical Support · Teleports (Skylogic Cagliari)",
+          "url": "https://www.eutelsat.com/en/support/technical-support-teleports-resources-tools.html"
+        },
+        "lat": 39.2611,
+        "lng": 9.0153
+      },
+      {
+        "name": "Skylogic SkyPark Teleport (Turin)",
+        "operator": "Eutelsat (Skylogic)",
+        "location": "Lat 45.11, lng 7.70",
+        "source": {
+          "label": "Eutelsat · Skylogic Turin ISO27001 certificate",
+          "url": "https://www.eutelsat.com/system/files/2025-08/DOC_Technical-Support_Skylogic-Turin-ISO27001_110723.pdf"
+        },
+        "lat": 45.1066,
+        "lng": 7.7016
+      },
+      {
+        "name": "Fucino Satellite Access Station",
+        "operator": "Inmarsat (Viasat) / Telespazio",
+        "location": "Lat 41.98, lng 13.60",
+        "source": {
+          "label": "Telespazio · Fucino Space Centre",
+          "url": "https://www.telespazio.com/en/business/space-centres-teleports/fucino-space-centre"
+        },
+        "lat": 41.979,
+        "lng": 13.6007
+      },
+      {
+        "name": "Fucino Space Centre (Intelsat European capacity)",
+        "operator": "Intelsat / Telespazio",
+        "location": "Lat 41.98, lng 13.60",
+        "source": {
+          "label": "Intelsat · adds European capacity with Telespazio Fucino",
+          "url": "https://www.intelsat.com/newsroom/intelsat-adds-european-capacity-with-telespazios-fucino-space-centre-in-italy/"
+        },
+        "lat": 41.979,
+        "lng": 13.6007
+      },
+      {
+        "name": "Benevento",
+        "operator": "RBC Signals",
+        "location": "Lat 41.13, lng 14.78",
+        "bands": "S · X",
+        "source": {
+          "label": "RBC Signals · Global Network",
+          "url": "https://rbcsignals.com/"
+        },
+        "lat": 41.13,
+        "lng": 14.78
+      },
+      {
+        "name": "Milan",
+        "operator": "RBC Signals",
+        "location": "Lat 45.46, lng 9.19",
+        "bands": "S · X",
+        "source": {
+          "label": "RBC Signals · Global Network",
+          "url": "https://rbcsignals.com/"
+        },
+        "lat": 45.46,
+        "lng": 9.19
+      }
+    ],
+    "KEN": [
+      {
+        "name": "Luigi Broglio Space Centre (BSC) · Malindi",
+        "operator": "ASI (Italy) with Kenya Space Agency",
+        "location": "Lat -2.94, lng 40.21",
+        "bands": "S",
+        "source": {
+          "label": "Source: ASI · Luigi Broglio Space Centre (Malindi ground station)",
+          "url": "https://en.wikipedia.org/wiki/Luigi_Broglio_Space_Centre"
+        },
+        "lat": -2.9383,
+        "lng": 40.2125
+      }
+    ],
+    "FRA": [
+      {
+        "name": "Issus-Aussaguel Tracking Station",
+        "operator": "CNES (Centre National d'Etudes Spatiales)",
+        "location": "FRA",
+        "source": {
+          "label": "CNES tracking station list (Issus-Aussaguel ~20 km from Toulouse). Source: CNES via Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/CNES"
+        }
+      },
+      {
+        "name": "Toulouse Space Centre (CST)",
+        "operator": "CNES (Centre National d'Etudes Spatiales)",
+        "location": "Lat 43.56, lng 1.48",
+        "source": {
+          "label": "CNES Toulouse Space Centre (CST). Source: CNES",
+          "url": "https://en.wikipedia.org/wiki/Toulouse_Space_Centre"
+        },
+        "lat": 43.5619,
+        "lng": 1.4817
+      },
+      {
+        "name": "Rambouillet Teleport",
+        "operator": "Eutelsat",
+        "location": "Lat 48.55, lng 1.78",
+        "source": {
+          "label": "Eutelsat · Rambouillet Teleport ISO9001 certificate",
+          "url": "https://www.eutelsat.com/files/PDF/support/Eutelsat-Rambouillet-Teleport-ISO9001.pdf"
+        },
+        "lat": 48.5495,
+        "lng": 1.7826
+      },
+      {
+        "name": "Brest",
+        "operator": "RBC Signals",
+        "location": "Lat 48.39, lng -4.49",
+        "bands": "S · X",
+        "source": {
+          "label": "RBC Signals · Global Network",
+          "url": "https://rbcsignals.com/"
+        },
+        "lat": 48.39,
+        "lng": -4.49
+      }
+    ],
+    "ATF": [
+      {
+        "name": "Kerguelen Tracking Station (Port-aux-Francais)",
+        "operator": "CNES (Centre National d'Etudes Spatiales)",
+        "location": "Lat -49.35, lng 70.25",
+        "source": {
+          "label": "CNES Kerguelen satellite and rocket tracking station. Source: CNES via Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kerguelen_Islands"
+        },
+        "lat": -49.35,
+        "lng": 70.25
+      }
+    ],
+    "ZAF": [
+      {
+        "name": "AWS Ground Station · Cape Town 1",
+        "operator": "Amazon Web Services Ground Station",
+        "location": "Lat -33.92, lng 18.42",
+        "bands": "S · X",
+        "source": {
+          "label": "AWS Ground Station · Antenna Locations",
+          "url": "https://docs.aws.amazon.com/ground-station/latest/ug/aws-ground-station-antenna-locations.html"
+        },
+        "lat": -33.92,
+        "lng": 18.42
+      },
+      {
+        "name": "Cape Town Digital Partner Site",
+        "operator": "Atlas Space Operations · Freedom Network (partner)",
+        "location": "ZAF",
+        "bands": "S · X",
+        "source": {
+          "label": "Atlas Space Operations · Global Federated Network (PDF, 2025-07-22)",
+          "url": "https://atlasspace.com/wp-content/uploads/2025/07/07222025-ATLAS-Antenna-Network-Map-Specs-WEB.pdf"
+        }
+      },
+      {
+        "name": "Pretoria Digital Partner Site",
+        "operator": "Atlas Space Operations · Freedom Network (partner)",
+        "location": "Lat -25.88, lng 27.70",
+        "bands": "S · X · Ka",
+        "source": {
+          "label": "Atlas Space Operations · Global Federated Network (PDF, 2025-07-22)",
+          "url": "https://atlasspace.com/wp-content/uploads/2025/07/07222025-ATLAS-Antenna-Network-Map-Specs-WEB.pdf"
+        },
+        "lat": -25.88,
+        "lng": 27.7
+      },
+      {
+        "name": "Hartebeesthoek CNES presence (co-located at HartRAO)",
+        "operator": "CNES (Centre National d'Etudes Spatiales) / SANSA",
+        "location": "Lat -25.89, lng 27.69",
+        "source": {
+          "label": "Hartebeesthoek site hosts CNES tracking equipment. Source: HartRAO / CNES",
+          "url": "https://en.wikipedia.org/wiki/Hartebeesthoek_Radio_Astronomy_Observatory"
+        },
+        "lat": -25.8903,
+        "lng": 27.6856
+      },
+      {
+        "name": "Hartebeesthoek Ground Station",
+        "operator": "KSAT (Kongsberg Satellite Services)",
+        "location": "Lat -25.89, lng 27.68",
+        "bands": "S · X",
+        "source": {
+          "label": "KSAT · A Company Presentation · Global Network Map",
+          "url": "https://www.ksat.no/globalassets/ksat/files/ksat_a-company-presentation_web_.pdf"
+        },
+        "lat": -25.887,
+        "lng": 27.685
+      },
+      {
+        "name": "Johannesburg",
+        "operator": "RBC Signals",
+        "location": "Lat -26.20, lng 28.05",
+        "bands": "S · X",
+        "source": {
+          "label": "RBC Signals · Global Network",
+          "url": "https://rbcsignals.com/"
+        },
+        "lat": -26.2,
+        "lng": 28.05
+      },
+      {
+        "name": "Pretoria",
+        "operator": "RBC Signals",
+        "location": "Lat -25.75, lng 28.19",
+        "bands": "S · X",
+        "source": {
+          "label": "RBC Signals · Global Network",
+          "url": "https://rbcsignals.com/"
+        },
+        "lat": -25.75,
+        "lng": 28.19
+      },
+      {
+        "name": "Real-Time Earth · Pretoria",
+        "operator": "Viasat Real-Time Earth",
+        "location": "Lat -25.88, lng 27.70",
+        "bands": "S · X · Ka",
+        "source": {
+          "label": "Viasat · Real-Time Earth",
+          "url": "https://www.viasat.com/government/antenna-systems/real-time-earth/"
+        },
+        "lat": -25.88,
+        "lng": 27.7
+      }
+    ],
+    "GUF": [
+      {
+        "name": "Galliot tracking station (Guiana Space Centre)",
+        "operator": "CNES / Arianespace",
+        "location": "Lat 5.17, lng -52.68",
+        "source": {
+          "label": "Guiana Space Centre tracking stations (Galliot/Diane downrange). Source: CNES via Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Guiana_Space_Centre"
+        },
+        "lat": 5.169,
+        "lng": -52.683
+      },
+      {
+        "name": "Kourou (KRU)",
+        "operator": "ESA (European Space Agency)",
+        "location": "Lat 5.25, lng -52.80",
+        "bands": "S · X",
+        "source": {
+          "label": "(c)ESA · ESTRACK Kourou station",
+          "url": "https://www.esa.int/Enabling_Support/Operations/Estrack/Kourou_station"
+        },
+        "lat": 5.2514,
+        "lng": -52.8047
+      }
+    ],
+    "CAN": [
+      {
+        "name": "John H. Chapman Space Centre (Saint-Hubert)",
+        "operator": "CSA (Canadian Space Agency)",
+        "location": "Lat 45.52, lng -73.39",
+        "source": {
+          "label": "Source: Canadian Space Agency · John H. Chapman Space Centre",
+          "url": "https://en.wikipedia.org/wiki/John_H._Chapman_Space_Centre"
+        },
+        "lat": 45.5198,
+        "lng": -73.3936
+      },
+      {
+        "name": "Inuvik Satellite Station Facility (ISSF) · DLR antenna",
+        "operator": "DLR at ISSF (host: NRCan / CSA)",
+        "location": "Lat 68.32, lng -133.55",
+        "bands": "S · X",
+        "source": {
+          "label": "(c)DLR · Inuvik satellite data reception station",
+          "url": "https://en.wikipedia.org/wiki/German_Aerospace_Center"
+        },
+        "lat": 68.319,
+        "lng": -133.55
+      },
+      {
+        "name": "Inuvik Satellite Station",
+        "operator": "KSAT (Kongsberg Satellite Services)",
+        "location": "Lat 68.32, lng -133.54",
+        "bands": "S · X · Ka",
+        "source": {
+          "label": "KSAT · Global Ground Station Network",
+          "url": "https://www.ksat.no/ground-network-services/the-ksat-global-ground-station-network/"
+        },
+        "lat": 68.32,
+        "lng": -133.54
+      },
+      {
+        "name": "Leaf Space Ground Station · British Columbia",
+        "operator": "Leaf Space · Leaf Line",
+        "location": "CAN",
+        "bands": "S · X",
+        "source": {
+          "label": "Leaf Space · Five New Ground Stations press release",
+          "url": "https://leaf.space/leaf-space-adds-five-new-ground-stations-to-global-network-increases-capacity-to-address-growing-customer-demand/"
+        }
+      },
+      {
+        "name": "Inuvik Satellite Station Facility (ISSF)",
+        "operator": "NRCan / CSA · hosts KSAT, SSC, DLR antennas",
+        "location": "Lat 68.32, lng -133.55",
+        "bands": "S · X",
+        "source": {
+          "label": "Source: Canadian Space Agency · Inuvik Satellite Station Facility (page returned 404 on fetch; coords from established record)",
+          "url": "https://www.asc-csa.gc.ca/eng/satellites/inuvik-station/default.asp"
+        },
+        "lat": 68.319,
+        "lng": -133.55
+      },
+      {
+        "name": "Inuvik Satellite Station Facility",
+        "operator": "SSC (Swedish Space Corporation)",
+        "location": "Lat 68.32, lng -133.54",
+        "bands": "S · X",
+        "source": {
+          "label": "SSC · Our Stations",
+          "url": "https://sscspace.com/services/satellite-ground-stations/our-stations/"
+        },
+        "lat": 68.32,
+        "lng": -133.54
+      },
+      {
+        "name": "Allan Park Teleport",
+        "operator": "Telesat",
+        "location": "Lat 44.17, lng -80.93",
+        "source": {
+          "label": "Telesat · Teleports (Allan Park, ON)",
+          "url": "https://www.telesat.com/teleports/"
+        },
+        "lat": 44.1668,
+        "lng": -80.926
+      },
+      {
+        "name": "Calgary Teleport",
+        "operator": "Telesat",
+        "location": "Lat 51.04, lng -114.07",
+        "source": {
+          "label": "Telesat · Teleports (Calgary, AB)",
+          "url": "https://www.telesat.com/teleports/"
+        },
+        "lat": 51.0447,
+        "lng": -114.0719
+      },
+      {
+        "name": "Iqaluit Teleport (leased)",
+        "operator": "Telesat",
+        "location": "Lat 63.75, lng -68.52",
+        "source": {
+          "label": "Telesat · Teleports (Iqaluit, NU)",
+          "url": "https://www.telesat.com/teleports/"
+        },
+        "lat": 63.7467,
+        "lng": -68.517
+      },
+      {
+        "name": "Montreal Teleport",
+        "operator": "Telesat",
+        "location": "Lat 45.50, lng -73.57",
+        "source": {
+          "label": "Telesat · Teleports (Montreal, PQ)",
+          "url": "https://www.telesat.com/teleports/"
+        },
+        "lat": 45.5019,
+        "lng": -73.5674
+      },
+      {
+        "name": "Winnipeg Teleport",
+        "operator": "Telesat",
+        "location": "Lat 49.90, lng -97.14",
+        "source": {
+          "label": "Telesat · Teleports (Winnipeg, MB)",
+          "url": "https://www.telesat.com/teleports/"
+        },
+        "lat": 49.8951,
+        "lng": -97.1384
+      }
+    ],
+    "DEU": [
+      {
+        "name": "German Space Operations Center (GSOC) · Oberpfaffenhofen",
+        "operator": "DLR (Deutsches Zentrum fur Luft- und Raumfahrt)",
+        "location": "Lat 48.09, lng 11.28",
+        "source": {
+          "label": "(c)DLR · GSOC Oberpfaffenhofen mission control",
+          "url": "https://en.wikipedia.org/wiki/German_Space_Operations_Center"
+        },
+        "lat": 48.0875,
+        "lng": 11.2815
+      },
+      {
+        "name": "Neustrelitz Ground Station (DFD)",
+        "operator": "DLR (Deutsches Zentrum fur Luft- und Raumfahrt)",
+        "location": "Lat 53.33, lng 13.07",
+        "bands": "S · X",
+        "source": {
+          "label": "(c)DLR · Neustrelitz remote-sensing data centre (CC BY-NC-ND 3.0)",
+          "url": "https://www.dlr.de/en/research-and-transfer/research-infrastructure/"
+        },
+        "lat": 53.33,
+        "lng": 13.07
+      },
+      {
+        "name": "Weilheim Ground Station",
+        "operator": "DLR (Deutsches Zentrum fur Luft- und Raumfahrt)",
+        "location": "Lat 47.88, lng 11.09",
+        "bands": "S · X · Ka",
+        "source": {
+          "label": "(c)DLR · Weilheim ground station (CC BY-NC-ND 3.0)",
+          "url": "https://www.dlr.de/en/research-and-transfer/research-infrastructure/"
+        },
+        "lat": 47.881,
+        "lng": 11.087
+      },
+      {
+        "name": "Fuchsstadt Teleport",
+        "operator": "Intelsat (SES Group)",
+        "location": "Lat 50.11, lng 9.93",
+        "source": {
+          "label": "Intelsat · Teleport Chart (Fuchsstadt · 80+ antennas)",
+          "url": "https://www.intelsat.com/global-network/terrestrial-network/teleport-chart/"
+        },
+        "lat": 50.1064,
+        "lng": 9.9344
+      },
+      {
+        "name": "Munich Broadcast Centre (Unterfoehring)",
+        "operator": "SES",
+        "location": "Lat 48.20, lng 11.65",
+        "source": {
+          "label": "SES · Our Offices (Unterfoehring / Munich playout centre)",
+          "url": "https://www.ses.com/contact-us/our-offices"
+        },
+        "lat": 48.2,
+        "lng": 11.65
+      }
+    ],
+    "ATA": [
+      {
+        "name": "GARS O'Higgins (Antarctica)",
+        "operator": "DLR / BKG with INACH (Chile)",
+        "location": "Lat -63.32, lng -57.90",
+        "bands": "S · X",
+        "source": {
+          "label": "(c)DLR · GARS O'Higgins satellite data reception station",
+          "url": "https://en.wikipedia.org/wiki/German_Aerospace_Center"
+        },
+        "lat": -63.32,
+        "lng": -57.9
+      },
+      {
+        "name": "TrollSat (Antarctica)",
+        "operator": "KSAT (Kongsberg Satellite Services)",
+        "location": "Lat -72.01, lng 2.54",
+        "bands": "S · X · Ka",
+        "source": {
+          "label": "KSAT · Troll in Antarctica fastest growing KSAT ground station",
+          "url": "https://www.ksat.no/news/news-archive/2022/the-second-fastest-growing-ksat-ground-station/"
+        },
+        "lat": -72.012,
+        "lng": 2.535
+      },
+      {
+        "name": "McMurdo Ground Station (MGS)",
+        "operator": "NASA (Near Earth Network)",
+        "location": "Lat -77.85, lng 166.67",
+        "bands": "S · X",
+        "source": {
+          "label": "NASA Near Earth Network member list",
+          "url": "https://en.wikipedia.org/wiki/Near_Earth_Network"
+        },
+        "lat": -77.846,
+        "lng": 166.668
+      }
+    ],
+    "AUS": [
+      {
+        "name": "AWS Ground Station · Dubbo 1",
+        "operator": "Amazon Web Services Ground Station",
+        "location": "Lat -32.25, lng 148.60",
+        "bands": "S · X",
+        "source": {
+          "label": "AWS Ground Station · Antenna Locations",
+          "url": "https://docs.aws.amazon.com/ground-station/latest/ug/aws-ground-station-antenna-locations.html"
+        },
+        "lat": -32.25,
+        "lng": 148.6
+      },
+      {
+        "name": "Alice Springs Digital Partner Site",
+        "operator": "Atlas Space Operations · Freedom Network (partner)",
+        "location": "Lat -23.75, lng 133.88",
+        "bands": "S · X · Ka",
+        "source": {
+          "label": "Atlas Space Operations · Global Federated Network (PDF, 2025-07-22)",
+          "url": "https://atlasspace.com/wp-content/uploads/2025/07/07222025-ATLAS-Antenna-Network-Map-Specs-WEB.pdf"
+        },
+        "lat": -23.75,
+        "lng": 133.88
+      },
+      {
+        "name": "Dubbo Digital Partner Site",
+        "operator": "Atlas Space Operations · Freedom Network (partner)",
+        "location": "AUS",
+        "bands": "S · X",
+        "source": {
+          "label": "Atlas Space Operations · Global Federated Network (PDF, 2025-07-22)",
+          "url": "https://atlasspace.com/wp-content/uploads/2025/07/07222025-ATLAS-Antenna-Network-Map-Specs-WEB.pdf"
+        }
+      },
+      {
+        "name": "Mingenew Digital Partner Site",
+        "operator": "Atlas Space Operations · Freedom Network (partner)",
+        "location": "Lat -29.01, lng 115.34",
+        "bands": "S · X",
+        "source": {
+          "label": "Atlas Space Operations · Global Federated Network (PDF, 2025-07-22)",
+          "url": "https://atlasspace.com/wp-content/uploads/2025/07/07222025-ATLAS-Antenna-Network-Map-Specs-WEB.pdf"
+        },
+        "lat": -29.01,
+        "lng": 115.34
+      },
+      {
+        "name": "New Norcia (DSA-1)",
+        "operator": "ESA (European Space Agency)",
+        "location": "Lat -31.05, lng 116.19",
+        "bands": "S · X · Ka",
+        "source": {
+          "label": "(c)ESA · ESTRACK New Norcia DSA-1",
+          "url": "https://www.esa.int/Enabling_Support/Operations/Estrack/New_Norcia_-_DSA_1"
+        },
+        "lat": -31.0482,
+        "lng": 116.1914
+      },
+      {
+        "name": "Perth (PER)",
+        "operator": "ESA (European Space Agency)",
+        "location": "Lat -31.80, lng 115.89",
+        "bands": "S · X",
+        "source": {
+          "label": "(c)ESA · ESTRACK Perth station (retired Dec 2015)",
+          "url": "https://www.esa.int/Enabling_Support/Operations/Estrack/Perth_station"
+        },
+        "lat": -31.8025,
+        "lng": 115.8852
+      },
+      {
+        "name": "Leaf Space Ground Station · Nangetty (Western Australia)",
+        "operator": "Leaf Space · Leaf Line",
+        "location": "Lat -29.00, lng 115.50",
+        "bands": "S · X",
+        "source": {
+          "label": "Leaf Space · Five New Ground Stations press release",
+          "url": "https://leaf.space/leaf-space-adds-five-new-ground-stations-to-global-network-increases-capacity-to-address-growing-customer-demand/"
+        },
+        "lat": -29,
+        "lng": 115.5
+      },
+      {
+        "name": "Leaf Space Ground Station · South Australia",
+        "operator": "Leaf Space · Leaf Line",
+        "location": "AUS",
+        "bands": "S · X",
+        "source": {
+          "label": "Leaf Space · Five New Ground Stations press release",
+          "url": "https://leaf.space/leaf-space-adds-five-new-ground-stations-to-global-network-increases-capacity-to-address-growing-customer-demand/"
+        }
+      },
+      {
+        "name": "Canberra Deep Space Communication Complex (CDSCC)",
+        "operator": "NASA / JPL with CSIRO (Australia)",
+        "location": "Lat -35.40, lng 148.98",
+        "bands": "S · X · Ka · L · K",
+        "source": {
+          "label": "NASA · Deep Space Network (Canberra complex)",
+          "url": "https://www.nasa.gov/communicating-with-missions/dsn/"
+        },
+        "lat": -35.4014,
+        "lng": 148.9817
+      },
+      {
+        "name": "Currans Hill",
+        "operator": "RBC Signals",
+        "location": "Lat -34.05, lng 150.74",
+        "bands": "S · X",
+        "source": {
+          "label": "RBC Signals · Global Network",
+          "url": "https://rbcsignals.com/"
+        },
+        "lat": -34.05,
+        "lng": 150.74
+      },
+      {
+        "name": "Melbourne",
+        "operator": "RBC Signals",
+        "location": "Lat -37.81, lng 144.96",
+        "bands": "S · X",
+        "source": {
+          "label": "RBC Signals · Global Network",
+          "url": "https://rbcsignals.com/"
+        },
+        "lat": -37.81,
+        "lng": 144.96
+      },
+      {
+        "name": "Perth",
+        "operator": "RBC Signals",
+        "location": "Lat -31.95, lng 115.86",
+        "bands": "S · X",
+        "source": {
+          "label": "RBC Signals · Global Network",
+          "url": "https://rbcsignals.com/"
+        },
+        "lat": -31.95,
+        "lng": 115.86
+      },
+      {
+        "name": "Western Australia Space Centre (WASC)",
+        "operator": "SSC (Swedish Space Corporation)",
+        "location": "Lat -29.05, lng 115.35",
+        "bands": "S · X",
+        "source": {
+          "label": "SSC · Our Stations",
+          "url": "https://sscspace.com/services/satellite-ground-stations/our-stations/"
+        },
+        "lat": -29.05,
+        "lng": 115.35
+      },
+      {
+        "name": "Real-Time Earth · Alice Springs",
+        "operator": "Viasat Real-Time Earth",
+        "location": "Lat -23.76, lng 133.88",
+        "bands": "L · S · X · Ka",
+        "source": {
+          "label": "Viasat · Real-Time Earth",
+          "url": "https://www.viasat.com/government/antenna-systems/real-time-earth/"
+        },
+        "lat": -23.76,
+        "lng": 133.88
+      }
+    ],
+    "ESP": [
+      {
+        "name": "Cebreros (DSA-2)",
+        "operator": "ESA (European Space Agency)",
+        "location": "Lat 40.45, lng -4.37",
+        "bands": "X · K · Ka",
+        "source": {
+          "label": "(c)ESA · ESTRACK Cebreros DSA-2",
+          "url": "https://www.esa.int/Enabling_Support/Operations/Estrack/Cebreros_-_DSA_2"
+        },
+        "lat": 40.4527,
+        "lng": -4.3676
+      },
+      {
+        "name": "Maspalomas (MAS)",
+        "operator": "ESA (European Space Agency) / transferred to European industry in 2017",
+        "location": "Lat 27.76, lng -15.63",
+        "bands": "S · X",
+        "source": {
+          "label": "(c)ESA · ESTRACK Maspalomas station",
+          "url": "https://www.esa.int/Enabling_Support/Operations/Estrack/Maspalomas_station"
+        },
+        "lat": 27.7629,
+        "lng": -15.6338
+      },
+      {
+        "name": "Villafranca / ESAC (VIL)",
+        "operator": "ESA (European Space Agency) / transferred to European industry in 2017",
+        "location": "Lat 40.44, lng -3.95",
+        "bands": "S",
+        "source": {
+          "label": "(c)ESA · ESTRACK Villafranca station",
+          "url": "https://www.esa.int/Enabling_Support/Operations/Estrack/Villafranca_station"
+        },
+        "lat": 40.4426,
+        "lng": -3.9515
+      },
+      {
+        "name": "Arganda del Rey Satellite Control Centre",
+        "operator": "Hispasat",
+        "location": "Lat 40.27, lng -3.38",
+        "source": {
+          "label": "Hispasat · Control Centers (Arganda del Rey)",
+          "url": "https://www.hispasat.com/en/satellite-fleet/control-centers"
+        },
+        "lat": 40.2722,
+        "lng": -3.3786
+      },
+      {
+        "name": "Maspalomas Control Centre",
+        "operator": "Hispasat",
+        "location": "Lat 27.76, lng -15.63",
+        "source": {
+          "label": "GMV · supplies ground segment for Hispasat's new generation (Maspalomas)",
+          "url": "https://www.gmv.com/en/communication/press-room/press-releases/space/gmv-supplies-ground-segment-hispasats-new-generation"
+        },
+        "lat": 27.7629,
+        "lng": -15.6347
+      },
+      {
+        "name": "Tres Cantos Control Centre",
+        "operator": "Hispasat / Hisdesat",
+        "location": "Lat 40.60, lng -3.71",
+        "source": {
+          "label": "GMV · supplies ground segment for Hispasat's new generation (Tres Cantos)",
+          "url": "https://www.gmv.com/en/communication/press-room/press-releases/space/gmv-supplies-ground-segment-hispasats-new-generation"
+        },
+        "lat": 40.6037,
+        "lng": -3.7077
+      },
+      {
+        "name": "Puertollano Ground Station",
+        "operator": "KSAT (Kongsberg Satellite Services)",
+        "location": "Lat 38.69, lng -4.11",
+        "bands": "S · X",
+        "source": {
+          "label": "KSAT · A Company Presentation · Global Network Map",
+          "url": "https://www.ksat.no/globalassets/ksat/files/ksat_a-company-presentation_web_.pdf"
+        },
+        "lat": 38.6878,
+        "lng": -4.107
+      },
+      {
+        "name": "Leaf Space Ground Station #3 · Puertollano",
+        "operator": "Leaf Space · Leaf Line",
+        "location": "Lat 38.69, lng -4.11",
+        "bands": "S · X · Ka",
+        "source": {
+          "label": "Leaf Space · Spain Ground Station",
+          "url": "https://leaf.space/spain-ground-station/"
+        },
+        "lat": 38.687,
+        "lng": -4.107
+      },
+      {
+        "name": "Madrid Deep Space Communications Complex (MDSCC)",
+        "operator": "NASA / JPL with INTA (Spain)",
+        "location": "Lat 40.43, lng -4.25",
+        "bands": "S · X · Ka · K",
+        "source": {
+          "label": "NASA · Deep Space Network (Madrid complex)",
+          "url": "https://www.nasa.gov/communicating-with-missions/dsn/"
+        },
+        "lat": 40.4292,
+        "lng": -4.2497
+      },
+      {
+        "name": "Puertollano",
+        "operator": "RBC Signals",
+        "location": "Lat 38.69, lng -4.11",
+        "bands": "S · X",
+        "source": {
+          "label": "RBC Signals · Global Network",
+          "url": "https://rbcsignals.com/"
+        },
+        "lat": 38.69,
+        "lng": -4.11
+      },
+      {
+        "name": "Valladolid",
+        "operator": "RBC Signals",
+        "location": "Lat 41.65, lng -4.72",
+        "bands": "S · X",
+        "source": {
+          "label": "RBC Signals · Global Network",
+          "url": "https://rbcsignals.com/"
+        },
+        "lat": 41.65,
+        "lng": -4.72
+      }
+    ],
+    "ARG": [
+      {
+        "name": "Córdoba Digital Partner Site",
+        "operator": "Atlas Space Operations · Freedom Network (partner)",
+        "location": "Lat -31.52, lng -64.46",
+        "bands": "S · X",
+        "source": {
+          "label": "Atlas Space Operations · Global Federated Network (PDF, 2025-07-22)",
+          "url": "https://atlasspace.com/wp-content/uploads/2025/07/07222025-ATLAS-Antenna-Network-Map-Specs-WEB.pdf"
+        },
+        "lat": -31.52,
+        "lng": -64.46
+      },
+      {
+        "name": "Ushuaia Digital Partner Site",
+        "operator": "Atlas Space Operations · Freedom Network (partner)",
+        "location": "Lat -54.51, lng -67.11",
+        "bands": "S · X · Ka",
+        "source": {
+          "label": "Atlas Space Operations · Global Federated Network (PDF, 2025-07-22)",
+          "url": "https://atlasspace.com/wp-content/uploads/2025/07/07222025-ATLAS-Antenna-Network-Map-Specs-WEB.pdf"
+        },
+        "lat": -54.51,
+        "lng": -67.11
+      },
+      {
+        "name": "Espacio Lejano Station (Bajada del Agrio)",
+        "operator": "CLTC / CNSA (Chinese Deep Space Network · Argentina)",
+        "location": "Lat -38.19, lng -70.15",
+        "bands": "S · X",
+        "source": {
+          "label": "Espacio Lejano Station · 35m antenna, Neuquen Argentina (operated by CLTC, transferred to PLA Aerospace Force 2024). Secondary reference; cnsa.gov.cn unreachable.",
+          "url": "https://en.wikipedia.org/wiki/Espacio_Lejano_Station"
+        },
+        "lat": -38.1914,
+        "lng": -70.1494
+      },
+      {
+        "name": "Malargue (DSA-3)",
+        "operator": "ESA (European Space Agency)",
+        "location": "Lat -35.78, lng -69.40",
+        "bands": "X · Ka",
+        "source": {
+          "label": "(c)ESA · ESTRACK overview · Malargue DSA-3",
+          "url": "https://www.esa.int/Enabling_Support/Operations/ESA_Ground_Stations"
+        },
+        "lat": -35.7758,
+        "lng": -69.3983
+      },
+      {
+        "name": "Córdoba Ground Station (partner)",
+        "operator": "KSAT (Kongsberg Satellite Services) · partner",
+        "location": "Lat -31.41, lng -64.18",
+        "bands": "S · X",
+        "source": {
+          "label": "KSAT · A Company Presentation · Global Network Map",
+          "url": "https://www.ksat.no/globalassets/ksat/files/ksat_a-company-presentation_web_.pdf"
+        },
+        "lat": -31.4135,
+        "lng": -64.181
+      },
+      {
+        "name": "Real-Time Earth · Córdoba",
+        "operator": "Viasat Real-Time Earth",
+        "location": "Lat -31.52, lng -64.46",
+        "bands": "S · X",
+        "source": {
+          "label": "Viasat · Real-Time Earth",
+          "url": "https://www.viasat.com/government/antenna-systems/real-time-earth/"
+        },
+        "lat": -31.52,
+        "lng": -64.46
+      },
+      {
+        "name": "Real-Time Earth · Ushuaia",
+        "operator": "Viasat Real-Time Earth",
+        "location": "Lat -54.50, lng -67.11",
+        "bands": "S · X",
+        "source": {
+          "label": "Viasat · Real-Time Earth",
+          "url": "https://www.viasat.com/government/antenna-systems/real-time-earth/"
+        },
+        "lat": -54.5,
+        "lng": -67.11
+      }
+    ],
+    "SWE": [
+      {
+        "name": "AWS Ground Station · Stockholm 1",
+        "operator": "Amazon Web Services Ground Station",
+        "location": "Lat 59.33, lng 18.06",
+        "bands": "S · X",
+        "source": {
+          "label": "AWS Ground Station · Antenna Locations",
+          "url": "https://docs.aws.amazon.com/ground-station/latest/ug/aws-ground-station-antenna-locations.html"
+        },
+        "lat": 59.33,
+        "lng": 18.06
+      },
+      {
+        "name": "Öjebyn Digital Partner Site (Piteå)",
+        "operator": "Atlas Space Operations · Freedom Network (partner)",
+        "location": "Lat 65.33, lng 21.42",
+        "bands": "S · X · Ka",
+        "source": {
+          "label": "Atlas Space Operations · Global Federated Network (PDF, 2025-07-22)",
+          "url": "https://atlasspace.com/wp-content/uploads/2025/07/07222025-ATLAS-Antenna-Network-Map-Specs-WEB.pdf"
+        },
+        "lat": 65.33,
+        "lng": 21.42
+      },
+      {
+        "name": "Stockholm Digital Partner Site",
+        "operator": "Atlas Space Operations · Freedom Network (partner)",
+        "location": "SWE",
+        "bands": "S · X",
+        "source": {
+          "label": "Atlas Space Operations · Global Federated Network (PDF, 2025-07-22)",
+          "url": "https://atlasspace.com/wp-content/uploads/2025/07/07222025-ATLAS-Antenna-Network-Map-Specs-WEB.pdf"
+        }
+      },
+      {
+        "name": "Kiruna (KIR)",
+        "operator": "ESA (European Space Agency)",
+        "location": "Lat 67.86, lng 20.96",
+        "bands": "S · X",
+        "source": {
+          "label": "(c)ESA · ESTRACK Kiruna station",
+          "url": "https://www.esa.int/Enabling_Support/Operations/Estrack/Kiruna_station"
+        },
+        "lat": 67.8571,
+        "lng": 20.9643
+      },
+      {
+        "name": "Boden",
+        "operator": "RBC Signals",
+        "location": "Lat 65.83, lng 21.69",
+        "bands": "S · X",
+        "source": {
+          "label": "RBC Signals · Global Network",
+          "url": "https://rbcsignals.com/"
+        },
+        "lat": 65.83,
+        "lng": 21.69
+      },
+      {
+        "name": "Luleå",
+        "operator": "RBC Signals",
+        "location": "Lat 65.58, lng 22.16",
+        "bands": "S · X",
+        "source": {
+          "label": "RBC Signals · Global Network",
+          "url": "https://rbcsignals.com/"
+        },
+        "lat": 65.58,
+        "lng": 22.16
+      },
+      {
+        "name": "Piteå",
+        "operator": "RBC Signals",
+        "location": "Lat 65.32, lng 21.48",
+        "bands": "S · X",
+        "source": {
+          "label": "RBC Signals · Global Network",
+          "url": "https://rbcsignals.com/"
+        },
+        "lat": 65.32,
+        "lng": 21.48
+      },
+      {
+        "name": "Stockholm",
+        "operator": "RBC Signals",
+        "location": "Lat 59.33, lng 18.06",
+        "bands": "S · X",
+        "source": {
+          "label": "RBC Signals · Global Network",
+          "url": "https://rbcsignals.com/"
+        },
+        "lat": 59.33,
+        "lng": 18.06
+      },
+      {
+        "name": "Stockholm Teleport (Agesta)",
+        "operator": "SES (operated by SSC)",
+        "location": "Lat 59.21, lng 18.07",
+        "source": {
+          "label": "SSC Space · Stockholm Teleport (legacy SES Sirius)",
+          "url": "https://sscspace.com/services/satellite-ground-stations/our-stations/stockholm-teleport/"
+        },
+        "lat": 59.214,
+        "lng": 18.073
+      },
+      {
+        "name": "Esrange Space Center",
+        "operator": "SSC (Swedish Space Corporation)",
+        "location": "Lat 67.88, lng 21.07",
+        "bands": "S · X · Ka · UHF",
+        "source": {
+          "label": "SSC · Our Stations",
+          "url": "https://sscspace.com/services/satellite-ground-stations/our-stations/"
+        },
+        "lat": 67.88,
+        "lng": 21.07
+      },
+      {
+        "name": "Stockholm Teleport",
+        "operator": "SSC (Swedish Space Corporation)",
+        "location": "Lat 59.21, lng 18.08",
+        "bands": "S · X · Ku · Ka",
+        "source": {
+          "label": "SSC · Our Stations",
+          "url": "https://sscspace.com/services/satellite-ground-stations/our-stations/"
+        },
+        "lat": 59.21,
+        "lng": 18.08
+      },
+      {
+        "name": "Real-Time Earth · Piteå (Öjebyn)",
+        "operator": "Viasat Real-Time Earth",
+        "location": "Lat 65.33, lng 21.42",
+        "bands": "X",
+        "source": {
+          "label": "Viasat · Real-Time Earth",
+          "url": "https://www.viasat.com/government/antenna-systems/real-time-earth/"
+        },
+        "lat": 65.33,
+        "lng": 21.42
+      }
+    ],
+    "PRT": [
+      {
+        "name": "Santa Maria (SMA)",
+        "operator": "ESA (European Space Agency)",
+        "location": "Lat 37.00, lng -25.14",
+        "bands": "S · X",
+        "source": {
+          "label": "(c)ESA · ESTRACK Santa Maria station",
+          "url": "https://www.esa.int/Enabling_Support/Operations/Estrack/Santa_Maria_station"
+        },
+        "lat": 36.9972,
+        "lng": -25.1357
+      },
+      {
+        "name": "Madeira Teleport",
+        "operator": "Eutelsat",
+        "location": "Lat 32.65, lng -16.95",
+        "source": {
+          "label": "Eutelsat · Technical Support · Teleports (Madeira)",
+          "url": "https://www.eutelsat.com/en/support/technical-support-teleports-resources-tools.html"
+        },
+        "lat": 32.65,
+        "lng": -16.95
+      },
+      {
+        "name": "Azores Ground Station (partner)",
+        "operator": "KSAT (Kongsberg Satellite Services) · partner",
+        "location": "Lat 37.74, lng -25.68",
+        "bands": "S · X",
+        "source": {
+          "label": "KSAT · A Company Presentation · Global Network Map",
+          "url": "https://www.ksat.no/globalassets/ksat/files/ksat_a-company-presentation_web_.pdf"
+        },
+        "lat": 37.7412,
+        "lng": -25.6756
+      },
+      {
+        "name": "Leaf Space Ground Station · Azores",
+        "operator": "Leaf Space · Leaf Line",
+        "location": "PRT",
+        "bands": "S · X",
+        "source": {
+          "label": "Leaf Space · SpaceX Ride-Share expansion press release",
+          "url": "https://leaf.space/leaf-space-expands-ground-station-network-ahead-of-busy-spacex-ride-share-mission/"
+        }
+      },
+      {
+        "name": "Vila do Porto (Santa Maria, Açores)",
+        "operator": "RBC Signals",
+        "location": "Lat 36.94, lng -25.15",
+        "bands": "S · X",
+        "source": {
+          "label": "RBC Signals · Global Network",
+          "url": "https://rbcsignals.com/"
+        },
+        "lat": 36.94,
+        "lng": -25.15
+      }
+    ],
+    "BEL": [
+      {
+        "name": "Redu (ESEC)",
+        "operator": "ESA (European Space Agency)",
+        "location": "Lat 50.00, lng 5.15",
+        "bands": "S · X · Ku · Ka · L · C · UHF",
+        "source": {
+          "label": "(c)ESA · ESEC Redu station",
+          "url": "https://www.esa.int/Enabling_Support/Operations/Estrack/Redu_station"
+        },
+        "lat": 50.0014,
+        "lng": 5.1453
+      },
+      {
+        "name": "Antwerpen",
+        "operator": "RBC Signals",
+        "location": "Lat 51.22, lng 4.40",
+        "bands": "S · X",
+        "source": {
+          "label": "RBC Signals · Global Network",
+          "url": "https://rbcsignals.com/"
+        },
+        "lat": 51.22,
+        "lng": 4.4
+      }
+    ],
+    "USA": [
+      {
+        "name": "AWS Ground Station · Alaska 1",
+        "operator": "Amazon Web Services Ground Station",
+        "location": "USA",
+        "bands": "S · X",
+        "source": {
+          "label": "AWS Ground Station · Antenna Locations",
+          "url": "https://docs.aws.amazon.com/ground-station/latest/ug/aws-ground-station-antenna-locations.html"
+        }
+      },
+      {
+        "name": "AWS Ground Station · Hawaii 1",
+        "operator": "Amazon Web Services Ground Station",
+        "location": "USA",
+        "bands": "S · X",
+        "source": {
+          "label": "AWS Ground Station · Antenna Locations",
+          "url": "https://docs.aws.amazon.com/ground-station/latest/ug/aws-ground-station-antenna-locations.html"
+        }
+      },
+      {
+        "name": "AWS Ground Station · Ohio 1",
+        "operator": "Amazon Web Services Ground Station",
+        "location": "Lat 40.00, lng -83.00",
+        "bands": "S · X",
+        "source": {
+          "label": "AWS Ground Station · Antenna Locations",
+          "url": "https://docs.aws.amazon.com/ground-station/latest/ug/aws-ground-station-antenna-locations.html"
+        },
+        "lat": 40,
+        "lng": -83
+      },
+      {
+        "name": "AWS Ground Station · Oregon 1",
+        "operator": "Amazon Web Services Ground Station",
+        "location": "Lat 45.50, lng -122.50",
+        "bands": "S · X",
+        "source": {
+          "label": "AWS Ground Station · Antenna Locations",
+          "url": "https://docs.aws.amazon.com/ground-station/latest/ug/aws-ground-station-antenna-locations.html"
+        },
+        "lat": 45.5,
+        "lng": -122.5
+      },
+      {
+        "name": "Mojave Enterprise Site",
+        "operator": "Atlas Space Operations · Freedom Network",
+        "location": "Lat 35.05, lng -118.15",
+        "bands": "S · X",
+        "source": {
+          "label": "Atlas Space Operations · Global Federated Network (PDF, 2025-07-22)",
+          "url": "https://atlasspace.com/wp-content/uploads/2025/07/07222025-ATLAS-Antenna-Network-Map-Specs-WEB.pdf"
+        },
+        "lat": 35.05,
+        "lng": -118.15
+      },
+      {
+        "name": "Paumalu Enterprise Site (Hawaii)",
+        "operator": "Atlas Space Operations · Freedom Network",
+        "location": "Lat 21.67, lng -158.03",
+        "bands": "S · X",
+        "source": {
+          "label": "Atlas Space Operations · Global Federated Network (PDF, 2025-07-22)",
+          "url": "https://atlasspace.com/wp-content/uploads/2025/07/07222025-ATLAS-Antenna-Network-Map-Specs-WEB.pdf"
+        },
+        "lat": 21.67,
+        "lng": -158.03
+      },
+      {
+        "name": "Utqiagvik (Barrow) Enterprise Site",
+        "operator": "Atlas Space Operations · Freedom Network",
+        "location": "Lat 71.27, lng -156.81",
+        "bands": "S · X",
+        "source": {
+          "label": "Atlas Space Operations · Global Federated Network (PDF, 2025-07-22)",
+          "url": "https://atlasspace.com/wp-content/uploads/2025/07/07222025-ATLAS-Antenna-Network-Map-Specs-WEB.pdf"
+        },
+        "lat": 71.27,
+        "lng": -156.81
+      },
+      {
+        "name": "Columbus Digital Partner Site (Ohio)",
+        "operator": "Atlas Space Operations · Freedom Network (partner)",
+        "location": "USA",
+        "bands": "S · X",
+        "source": {
+          "label": "Atlas Space Operations · Global Federated Network (PDF, 2025-07-22)",
+          "url": "https://atlasspace.com/wp-content/uploads/2025/07/07222025-ATLAS-Antenna-Network-Map-Specs-WEB.pdf"
+        }
+      },
+      {
+        "name": "Deadhorse Digital Partner Site (Alaska)",
+        "operator": "Atlas Space Operations · Freedom Network (partner)",
+        "location": "USA",
+        "bands": "S · X",
+        "source": {
+          "label": "Atlas Space Operations · Global Federated Network (PDF, 2025-07-22)",
+          "url": "https://atlasspace.com/wp-content/uploads/2025/07/07222025-ATLAS-Antenna-Network-Map-Specs-WEB.pdf"
+        }
+      },
+      {
+        "name": "Kapolei Digital Partner Site (Hawaii)",
+        "operator": "Atlas Space Operations · Freedom Network (partner)",
+        "location": "USA",
+        "bands": "S · X",
+        "source": {
+          "label": "Atlas Space Operations · Global Federated Network (PDF, 2025-07-22)",
+          "url": "https://atlasspace.com/wp-content/uploads/2025/07/07222025-ATLAS-Antenna-Network-Map-Specs-WEB.pdf"
+        }
+      },
+      {
+        "name": "North Pole Digital Partner Site (Alaska)",
+        "operator": "Atlas Space Operations · Freedom Network (partner)",
+        "location": "Lat 64.79, lng -147.53",
+        "bands": "S · X · Ka",
+        "source": {
+          "label": "Atlas Space Operations · Global Federated Network (PDF, 2025-07-22)",
+          "url": "https://atlasspace.com/wp-content/uploads/2025/07/07222025-ATLAS-Antenna-Network-Map-Specs-WEB.pdf"
+        },
+        "lat": 64.79,
+        "lng": -147.53
+      },
+      {
+        "name": "Pendergrass Digital Partner Site (Georgia)",
+        "operator": "Atlas Space Operations · Freedom Network (partner)",
+        "location": "Lat 34.17, lng -83.67",
+        "bands": "S · X",
+        "source": {
+          "label": "Atlas Space Operations · Global Federated Network (PDF, 2025-07-22)",
+          "url": "https://atlasspace.com/wp-content/uploads/2025/07/07222025-ATLAS-Antenna-Network-Map-Specs-WEB.pdf"
+        },
+        "lat": 34.17,
+        "lng": -83.67
+      },
+      {
+        "name": "Portland Digital Partner Site (Oregon)",
+        "operator": "Atlas Space Operations · Freedom Network (partner)",
+        "location": "USA",
+        "bands": "S · X",
+        "source": {
+          "label": "Atlas Space Operations · Global Federated Network (PDF, 2025-07-22)",
+          "url": "https://atlasspace.com/wp-content/uploads/2025/07/07222025-ATLAS-Antenna-Network-Map-Specs-WEB.pdf"
+        }
+      },
+      {
+        "name": "Paumalu Satellite Access Station",
+        "operator": "Inmarsat (Viasat)",
+        "location": "Lat 21.67, lng -158.04",
+        "source": {
+          "label": "Inmarsat · Ground Station Evolution",
+          "url": "https://www.inmarsat.com/content/dam/inmarsat/corporate/core-assets/coverage-maps/document/Inmarsat%20Ground%20Station%20Evolution.pdf"
+        },
+        "lat": 21.6679,
+        "lng": -158.0353
+      },
+      {
+        "name": "Atlanta Teleport (Ellenwood)",
+        "operator": "Intelsat (SES Group)",
+        "location": "Lat 33.61, lng -84.27",
+        "source": {
+          "label": "Intelsat · Teleport Chart (Atlanta · 68 antennas, AOR + CONUS)",
+          "url": "https://www.intelsat.com/global-network/terrestrial-network/teleport-chart/"
+        },
+        "lat": 33.6112,
+        "lng": -84.2719
+      },
+      {
+        "name": "Castle Rock Teleport",
+        "operator": "Intelsat (SES Group)",
+        "location": "Lat 39.37, lng -104.86",
+        "source": {
+          "label": "Intelsat · Teleport Chart (Castle Rock · 26 antennas, POR + CONUS)",
+          "url": "https://www.intelsat.com/global-network/terrestrial-network/teleport-chart/"
+        },
+        "lat": 39.3722,
+        "lng": -104.8561
+      },
+      {
+        "name": "Mountainside Teleport (Hagerstown)",
+        "operator": "Intelsat (SES Group)",
+        "location": "Lat 39.64, lng -77.72",
+        "source": {
+          "label": "Intelsat · Teleport Chart (Hagerstown/Mountainside · 50+ antennas)",
+          "url": "https://www.intelsat.com/global-network/terrestrial-network/teleport-chart/"
+        },
+        "lat": 39.6418,
+        "lng": -77.7199
+      },
+      {
+        "name": "Paumalu Teleport",
+        "operator": "Intelsat (SES Group)",
+        "location": "Lat 21.67, lng -158.04",
+        "source": {
+          "label": "Intelsat · Paumalu Hawaii teleport",
+          "url": "https://www.intelsat.com/resources/blog/celebrating-earth-day-every-day-at-intelsats-paumalu-hawaii-teleport/"
+        },
+        "lat": 21.6679,
+        "lng": -158.0353
+      },
+      {
+        "name": "Riverside Teleport",
+        "operator": "Intelsat (SES Group)",
+        "location": "Lat 33.95, lng -117.40",
+        "source": {
+          "label": "Intelsat · Teleport Chart (Riverside, CA TT&C)",
+          "url": "https://www.intelsat.com/global-network/terrestrial-network/teleport-chart/"
+        },
+        "lat": 33.9533,
+        "lng": -117.3962
+      },
+      {
+        "name": "Fairbanks Ground Station",
+        "operator": "KSAT (Kongsberg Satellite Services)",
+        "location": "Lat 64.81, lng -147.88",
+        "bands": "S · X",
+        "source": {
+          "label": "KSAT · A Company Presentation · Global Network Map",
+          "url": "https://www.ksat.no/globalassets/ksat/files/ksat_a-company-presentation_web_.pdf"
+        },
+        "lat": 64.806,
+        "lng": -147.876
+      },
+      {
+        "name": "Hawaii Ground Station",
+        "operator": "KSAT (Kongsberg Satellite Services)",
+        "location": "Lat 19.90, lng -155.58",
+        "bands": "S · X",
+        "source": {
+          "label": "KSAT · A Company Presentation · Global Network Map",
+          "url": "https://www.ksat.no/globalassets/ksat/files/ksat_a-company-presentation_web_.pdf"
+        },
+        "lat": 19.8968,
+        "lng": -155.5828
+      },
+      {
+        "name": "Los Angeles Ground Station",
+        "operator": "KSAT (Kongsberg Satellite Services)",
+        "location": "Lat 34.05, lng -118.24",
+        "bands": "S · X",
+        "source": {
+          "label": "KSAT · A Company Presentation · Global Network Map",
+          "url": "https://www.ksat.no/globalassets/ksat/files/ksat_a-company-presentation_web_.pdf"
+        },
+        "lat": 34.0522,
+        "lng": -118.2437
+      },
+      {
+        "name": "Merritt Island Launch Annex (MILA)",
+        "operator": "NASA (Near Earth Network)",
+        "location": "Lat 28.51, lng -80.69",
+        "bands": "S",
+        "source": {
+          "label": "NASA Near Earth Network member list",
+          "url": "https://en.wikipedia.org/wiki/Near_Earth_Network"
+        },
+        "lat": 28.508,
+        "lng": -80.694
+      },
+      {
+        "name": "Ponce de Leon Station (PDL)",
+        "operator": "NASA (Near Earth Network)",
+        "location": "Lat 29.06, lng -80.93",
+        "bands": "S",
+        "source": {
+          "label": "NASA Near Earth Network member list",
+          "url": "https://en.wikipedia.org/wiki/Near_Earth_Network"
+        },
+        "lat": 29.0633,
+        "lng": -80.928
+      },
+      {
+        "name": "White Sands NEN Station (18.3m)",
+        "operator": "NASA (Near Earth Network)",
+        "location": "Lat 32.50, lng -106.61",
+        "bands": "VHF · S · Ka",
+        "source": {
+          "label": "NASA Near Earth Network member list",
+          "url": "https://en.wikipedia.org/wiki/Near_Earth_Network"
+        },
+        "lat": 32.5007,
+        "lng": -106.6086
+      },
+      {
+        "name": "Alaska Satellite Facility (Fairbanks)",
+        "operator": "NASA (Near Earth Network) / University of Alaska Fairbanks",
+        "location": "Lat 64.86, lng -147.85",
+        "bands": "S · X",
+        "source": {
+          "label": "Alaska Satellite Facility · NASA NEN member",
+          "url": "https://en.wikipedia.org/wiki/Alaska_Satellite_Facility"
+        },
+        "lat": 64.859,
+        "lng": -147.853
+      },
+      {
+        "name": "White Sands Complex (WSGT + STGT)",
+        "operator": "NASA (TDRSS / Near Space Network)",
+        "location": "Lat 32.50, lng -106.61",
+        "bands": "S · Ku · Ka",
+        "source": {
+          "label": "TDRSS Wikipedia (sourced from NASA SCaN docs)",
+          "url": "https://en.wikipedia.org/wiki/Tracking_and_Data_Relay_Satellite_System"
+        },
+        "lat": 32.5007,
+        "lng": -106.6086
+      },
+      {
+        "name": "Goldstone Deep Space Communications Complex (GDSCC)",
+        "operator": "NASA / JPL",
+        "location": "Lat 35.43, lng -116.89",
+        "bands": "S · X · Ka",
+        "source": {
+          "label": "NASA · Deep Space Network (Goldstone complex)",
+          "url": "https://www.nasa.gov/communicating-with-missions/dsn/"
+        },
+        "lat": 35.4267,
+        "lng": -116.89
+      },
+      {
+        "name": "Wallops Ground Station",
+        "operator": "NASA Goddard / Wallops Flight Facility",
+        "location": "Lat 37.93, lng -75.47",
+        "bands": "VHF · S · X",
+        "source": {
+          "label": "NASA Wallops Flight Facility",
+          "url": "https://en.wikipedia.org/wiki/Wallops_Flight_Facility"
+        },
+        "lat": 37.9333,
+        "lng": -75.4678
+      },
+      {
+        "name": "Albuquerque",
+        "operator": "RBC Signals",
+        "location": "Lat 35.08, lng -106.65",
+        "bands": "S · X",
+        "source": {
+          "label": "RBC Signals · Global Network",
+          "url": "https://rbcsignals.com/"
+        },
+        "lat": 35.08,
+        "lng": -106.65
+      },
+      {
+        "name": "Boardman",
+        "operator": "RBC Signals",
+        "location": "Lat 45.84, lng -119.71",
+        "bands": "S · X",
+        "source": {
+          "label": "RBC Signals · Global Network",
+          "url": "https://rbcsignals.com/"
+        },
+        "lat": 45.84,
+        "lng": -119.71
+      },
+      {
+        "name": "Columbus",
+        "operator": "RBC Signals",
+        "location": "Lat 39.96, lng -82.99",
+        "bands": "S · X",
+        "source": {
+          "label": "RBC Signals · Global Network",
+          "url": "https://rbcsignals.com/"
+        },
+        "lat": 39.96,
+        "lng": -82.99
+      },
+      {
+        "name": "Deadhorse",
+        "operator": "RBC Signals",
+        "location": "Lat 70.20, lng -148.46",
+        "bands": "S · X",
+        "source": {
+          "label": "RBC Signals · Global Network",
+          "url": "https://rbcsignals.com/"
+        },
+        "lat": 70.2,
+        "lng": -148.46
+      },
+      {
+        "name": "Fairbanks",
+        "operator": "RBC Signals",
+        "location": "Lat 64.84, lng -147.72",
+        "bands": "S · X",
+        "source": {
+          "label": "RBC Signals · Global Network",
+          "url": "https://rbcsignals.com/"
+        },
+        "lat": 64.84,
+        "lng": -147.72
+      },
+      {
+        "name": "Honolulu",
+        "operator": "RBC Signals",
+        "location": "Lat 21.31, lng -157.86",
+        "bands": "S · X",
+        "source": {
+          "label": "RBC Signals · Global Network",
+          "url": "https://rbcsignals.com/"
+        },
+        "lat": 21.31,
+        "lng": -157.86
+      },
+      {
+        "name": "Los Angeles",
+        "operator": "RBC Signals",
+        "location": "Lat 34.05, lng -118.24",
+        "bands": "S · X",
+        "source": {
+          "label": "RBC Signals · Global Network",
+          "url": "https://rbcsignals.com/"
+        },
+        "lat": 34.05,
+        "lng": -118.24
+      },
+      {
+        "name": "Madison",
+        "operator": "RBC Signals",
+        "location": "Lat 43.07, lng -89.40",
+        "bands": "S · X",
+        "source": {
+          "label": "RBC Signals · Global Network",
+          "url": "https://rbcsignals.com/"
+        },
+        "lat": 43.07,
+        "lng": -89.4
+      },
+      {
+        "name": "Miami",
+        "operator": "RBC Signals",
+        "location": "Lat 25.76, lng -80.19",
+        "bands": "S · X",
+        "source": {
+          "label": "RBC Signals · Global Network",
+          "url": "https://rbcsignals.com/"
+        },
+        "lat": 25.76,
+        "lng": -80.19
+      },
+      {
+        "name": "Talkeetna",
+        "operator": "RBC Signals",
+        "location": "Lat 62.32, lng -150.10",
+        "bands": "S · X",
+        "source": {
+          "label": "RBC Signals · Global Network",
+          "url": "https://rbcsignals.com/"
+        },
+        "lat": 62.32,
+        "lng": -150.1
+      },
+      {
+        "name": "Winston-Salem",
+        "operator": "RBC Signals",
+        "location": "Lat 36.10, lng -80.24",
+        "bands": "S · X",
+        "source": {
+          "label": "RBC Signals · Global Network",
+          "url": "https://rbcsignals.com/"
+        },
+        "lat": 36.1,
+        "lng": -80.24
+      },
+      {
+        "name": "Brewster Teleport",
+        "operator": "SES",
+        "location": "Lat 48.15, lng -119.70",
+        "source": {
+          "label": "SES Americom · Accelerated C-band Transition Implementation Plan (2021)",
+          "url": "https://www.ses.com/sites/default/files/2021-07/SES%20July%202021%20Transition%20Plan.pdf"
+        },
+        "lat": 48.147,
+        "lng": -119.696
+      },
+      {
+        "name": "Hawley Teleport",
+        "operator": "SES",
+        "location": "Lat 41.48, lng -75.18",
+        "source": {
+          "label": "SES Americom · Accelerated C-band Transition Implementation Plan (2021)",
+          "url": "https://www.ses.com/sites/default/files/2021-07/SES%20July%202021%20Transition%20Plan.pdf"
+        },
+        "lat": 41.478,
+        "lng": -75.179
+      },
+      {
+        "name": "Manassas Teleport",
+        "operator": "SES",
+        "location": "Lat 38.75, lng -77.48",
+        "source": {
+          "label": "SES Americom · Accelerated C-band Transition Implementation Plan (2021)",
+          "url": "https://www.ses.com/sites/default/files/2021-07/SES%20July%202021%20Transition%20Plan.pdf"
+        },
+        "lat": 38.7509,
+        "lng": -77.4753
+      },
+      {
+        "name": "Princeton Satellite Operations Center",
+        "operator": "SES",
+        "location": "Lat 40.36, lng -74.67",
+        "source": {
+          "label": "SES · Princeton SOC opening (controls 23 satellites)",
+          "url": "https://www.ses.com/blog/ses-inaugurates-new-soc-princeton-new-jersey"
+        },
+        "lat": 40.3573,
+        "lng": -74.6672
+      },
+      {
+        "name": "Washington Mediaport (Bristow)",
+        "operator": "SES",
+        "location": "Lat 38.75, lng -77.54",
+        "source": {
+          "label": "SES Americom · Accelerated C-band Transition Implementation Plan (2021)",
+          "url": "https://www.ses.com/sites/default/files/2021-07/SES%20July%202021%20Transition%20Plan.pdf"
+        },
+        "lat": 38.7464,
+        "lng": -77.5419
+      },
+      {
+        "name": "Woodbine Teleport",
+        "operator": "SES",
+        "location": "Lat 39.35, lng -77.07",
+        "source": {
+          "label": "SES Americom · Accelerated C-band Transition Implementation Plan (2021)",
+          "url": "https://www.ses.com/sites/default/files/2021-07/SES%20July%202021%20Transition%20Plan.pdf"
+        },
+        "lat": 39.3475,
+        "lng": -77.0728
+      },
+      {
+        "name": "Clewiston Station (Florida)",
+        "operator": "SSC (Swedish Space Corporation)",
+        "location": "Lat 26.75, lng -81.05",
+        "bands": "S · X",
+        "source": {
+          "label": "SSC · Our Stations",
+          "url": "https://sscspace.com/services/satellite-ground-stations/our-stations/"
+        },
+        "lat": 26.75,
+        "lng": -81.05
+      },
+      {
+        "name": "North Pole Station (Alaska)",
+        "operator": "SSC (Swedish Space Corporation)",
+        "location": "Lat 64.80, lng -147.50",
+        "bands": "S · X",
+        "source": {
+          "label": "SSC · Our Stations",
+          "url": "https://sscspace.com/services/satellite-ground-stations/our-stations/"
+        },
+        "lat": 64.8,
+        "lng": -147.5
+      },
+      {
+        "name": "South Point Station (Hawaii)",
+        "operator": "SSC (Swedish Space Corporation)",
+        "location": "Lat 19.01, lng -155.66",
+        "bands": "S · X",
+        "source": {
+          "label": "SSC · Our Stations",
+          "url": "https://sscspace.com/services/satellite-ground-stations/our-stations/"
+        },
+        "lat": 19.01,
+        "lng": -155.66
+      },
+      {
+        "name": "Mount Jackson Teleport",
+        "operator": "Telesat",
+        "location": "Lat 38.73, lng -78.66",
+        "source": {
+          "label": "Telesat · Mount Jackson Teleport",
+          "url": "https://www.telesat.com/services/teleport-services/mount-jackson"
+        },
+        "lat": 38.73,
+        "lng": -78.6581
+      },
+      {
+        "name": "Real-Time Earth · Fairbanks",
+        "operator": "Viasat Real-Time Earth",
+        "location": "Lat 64.79, lng -147.54",
+        "bands": "S · X · Ka",
+        "source": {
+          "label": "Viasat · Real-Time Earth",
+          "url": "https://www.viasat.com/government/antenna-systems/real-time-earth/"
+        },
+        "lat": 64.79,
+        "lng": -147.54
+      },
+      {
+        "name": "Real-Time Earth · Pendergrass",
+        "operator": "Viasat Real-Time Earth",
+        "location": "Lat 34.18, lng -83.67",
+        "bands": "S · X",
+        "source": {
+          "label": "Viasat · Real-Time Earth",
+          "url": "https://www.viasat.com/government/antenna-systems/real-time-earth/"
+        },
+        "lat": 34.18,
+        "lng": -83.67
+      }
+    ],
+    "GUM": [
+      {
+        "name": "Harmon Enterprise Site (Guam)",
+        "operator": "Atlas Space Operations · Freedom Network",
+        "location": "Lat 13.51, lng 144.82",
+        "bands": "S · X",
+        "source": {
+          "label": "Atlas Space Operations · Global Federated Network (PDF, 2025-07-22)",
+          "url": "https://atlasspace.com/wp-content/uploads/2025/07/07222025-ATLAS-Antenna-Network-Map-Specs-WEB.pdf"
+        },
+        "lat": 13.51,
+        "lng": 144.82
+      },
+      {
+        "name": "Guam Remote Ground Terminal (GRGT)",
+        "operator": "NASA (TDRSS / Near Space Network)",
+        "location": "Lat 13.61, lng 144.86",
+        "bands": "S · Ku · Ka",
+        "source": {
+          "label": "TDRSS Wikipedia (sourced from NASA SCaN docs)",
+          "url": "https://en.wikipedia.org/wiki/Tracking_and_Data_Relay_Satellite_System"
+        },
+        "lat": 13.6148,
+        "lng": 144.8565
+      }
+    ],
+    "GBR": [
+      {
+        "name": "Dundee Enterprise Site",
+        "operator": "Atlas Space Operations · Freedom Network",
+        "location": "Lat 56.40, lng -3.18",
+        "bands": "S · X",
+        "source": {
+          "label": "Atlas Space Operations · Global Federated Network (PDF, 2025-07-22)",
+          "url": "https://atlasspace.com/wp-content/uploads/2025/07/07222025-ATLAS-Antenna-Network-Map-Specs-WEB.pdf"
+        },
+        "lat": 56.4,
+        "lng": -3.18
+      },
+      {
+        "name": "Guildford Digital Partner Site",
+        "operator": "Atlas Space Operations · Freedom Network (partner)",
+        "location": "Lat 51.24, lng -0.61",
+        "bands": "S · X",
+        "source": {
+          "label": "Atlas Space Operations · Global Federated Network (PDF, 2025-07-22)",
+          "url": "https://atlasspace.com/wp-content/uploads/2025/07/07222025-ATLAS-Antenna-Network-Map-Specs-WEB.pdf"
+        },
+        "lat": 51.24,
+        "lng": -0.61
+      },
+      {
+        "name": "Goonhilly Earth Station",
+        "operator": "Goonhilly Earth Station Ltd",
+        "location": "Lat 50.05, lng -5.18",
+        "bands": "S · X",
+        "source": {
+          "label": "Goonhilly Earth Station · operator overview",
+          "url": "https://www.goonhilly.org/"
+        },
+        "lat": 50.0481,
+        "lng": -5.1819
+      },
+      {
+        "name": "Leaf Space Ground Station · Shetland Islands",
+        "operator": "Leaf Space · Leaf Line",
+        "location": "GBR",
+        "bands": "S · X",
+        "source": {
+          "label": "Leaf Space · SpaceX Ride-Share expansion press release",
+          "url": "https://leaf.space/leaf-space-expands-ground-station-network-ahead-of-busy-spacex-ride-share-mission/"
+        }
+      },
+      {
+        "name": "Dundee",
+        "operator": "RBC Signals",
+        "location": "Lat 56.46, lng -2.97",
+        "bands": "S · X",
+        "source": {
+          "label": "RBC Signals · Global Network",
+          "url": "https://rbcsignals.com/"
+        },
+        "lat": 56.46,
+        "lng": -2.97
+      },
+      {
+        "name": "SaxaVord Spaceport ground / tracking facility",
+        "operator": "SaxaVord Spaceport Ltd (private) with UK Space Agency oversight",
+        "location": "Lat 60.82, lng -0.77",
+        "source": {
+          "label": "Source: SaxaVord Spaceport · Lamba Ness, Unst, Shetland",
+          "url": "https://en.wikipedia.org/wiki/SaxaVord_Spaceport"
+        },
+        "lat": 60.8184,
+        "lng": -0.7692
+      },
+      {
+        "name": "Real-Time Earth · Guildford",
+        "operator": "Viasat Real-Time Earth",
+        "location": "Lat 51.24, lng -0.62",
+        "bands": "S · X",
+        "source": {
+          "label": "Viasat · Real-Time Earth",
+          "url": "https://www.viasat.com/government/antenna-systems/real-time-earth/"
+        },
+        "lat": 51.24,
+        "lng": -0.62
+      }
+    ],
+    "CHN": [
+      {
+        "name": "Beijing Aerospace Control Center (BACC)",
+        "operator": "CLTC / CNSA (China National Space Administration)",
+        "location": "Lat 40.09, lng 116.27",
+        "source": {
+          "label": "Beijing Aerospace Command and Control Center · mission control for crewed and lunar missions. Secondary reference; cnsa.gov.cn unreachable.",
+          "url": "https://en.wikipedia.org/wiki/Beijing_Aerospace_Command_and_Control_Center"
+        },
+        "lat": 40.0892,
+        "lng": 116.2667
+      },
+      {
+        "name": "Jiamusi Deep Space Station",
+        "operator": "CLTC / CNSA (China National Space Administration)",
+        "location": "Lat 46.49, lng 130.77",
+        "bands": "S · X",
+        "source": {
+          "label": "Chinese Deep Space Network · Jiamusi 64m antenna. cnsa.gov.cn unreachable; secondary reference used per A2 rules.",
+          "url": "https://en.wikipedia.org/wiki/Chinese_Deep_Space_Network"
+        },
+        "lat": 46.4906,
+        "lng": 130.77
+      },
+      {
+        "name": "Kashi (Kashgar) Deep Space Station",
+        "operator": "CLTC / CNSA (China National Space Administration)",
+        "location": "Lat 38.42, lng 76.73",
+        "bands": "S · X",
+        "source": {
+          "label": "Chinese Deep Space Network · Kashi 35m array (4x35m equivalent to 66m). cnsa.gov.cn unreachable; secondary reference used per A2 rules.",
+          "url": "https://en.wikipedia.org/wiki/Chinese_Deep_Space_Network"
+        },
+        "lat": 38.4226,
+        "lng": 76.733
+      }
+    ],
+    "NAM": [
+      {
+        "name": "Swakopmund Tracking Station",
+        "operator": "CLTC / CNSA (China National Space Administration)",
+        "location": "Lat -22.65, lng 14.57",
+        "source": {
+          "label": "Swakopmund Sino-Namibian satellite tracking station · 5m and 9m dishes, built 2001 for crewed re-entry tracking. Secondary reference per A2 rules.",
+          "url": "https://en.wikipedia.org/wiki/Swakopmund"
+        },
+        "lat": -22.65,
+        "lng": 14.5667
+      }
+    ],
+    "ISR": [
+      {
+        "name": "Yehud Mission Control Center (IAI/MBT)",
+        "operator": "Israel Space Agency · IAI MBT Space Division",
+        "location": "Lat 32.03, lng 34.88",
+        "source": {
+          "label": "Israel Space Agency · IAI MBT Yehud mission control for Ofek and EROS satellites. gov.il/en/departments/space_agency returns 403; secondary reference used.",
+          "url": "https://en.wikipedia.org/wiki/Israel_Space_Agency"
+        },
+        "lat": 32.0333,
+        "lng": 34.8833
+      },
+      {
+        "name": "Elah Valley",
+        "operator": "RBC Signals",
+        "location": "Lat 31.69, lng 34.96",
+        "bands": "S · X",
+        "source": {
+          "label": "RBC Signals · Global Network",
+          "url": "https://rbcsignals.com/"
+        },
+        "lat": 31.69,
+        "lng": 34.96
+      }
+    ],
+    "IND": [
+      {
+        "name": "Indian Deep Space Network (IDSN) Byalalu",
+        "operator": "ISRO (Indian Space Research Organisation)",
+        "location": "Lat 12.95, lng 77.37",
+        "bands": "S · X",
+        "source": {
+          "label": "ISRO ISTRAC network overview · IDSN Byalalu (32m + 18m + 11m antennas)",
+          "url": "https://www.isro.gov.in/ISTRAC.html"
+        },
+        "lat": 12.945,
+        "lng": 77.371
+      },
+      {
+        "name": "ISTRAC Ground Station Lucknow",
+        "operator": "ISRO (Indian Space Research Organisation)",
+        "location": "IND",
+        "source": {
+          "label": "ISRO ISTRAC network overview",
+          "url": "https://www.isro.gov.in/ISTRAC.html"
+        }
+      },
+      {
+        "name": "ISTRAC Ground Station Port Blair",
+        "operator": "ISRO (Indian Space Research Organisation)",
+        "location": "IND",
+        "source": {
+          "label": "ISRO ISTRAC network overview",
+          "url": "https://www.isro.gov.in/ISTRAC.html"
+        }
+      },
+      {
+        "name": "ISTRAC Ground Station Sriharikota (SDSC SHAR)",
+        "operator": "ISRO (Indian Space Research Organisation)",
+        "location": "IND",
+        "source": {
+          "label": "ISRO ISTRAC network overview",
+          "url": "https://www.isro.gov.in/ISTRAC.html"
+        }
+      },
+      {
+        "name": "ISTRAC Ground Station Thiruvananthapuram",
+        "operator": "ISRO (Indian Space Research Organisation)",
+        "location": "IND",
+        "source": {
+          "label": "ISRO ISTRAC network overview",
+          "url": "https://www.isro.gov.in/ISTRAC.html"
+        }
+      },
+      {
+        "name": "ISTRAC HQ Bengaluru",
+        "operator": "ISRO (Indian Space Research Organisation)",
+        "location": "Lat 12.97, lng 77.59",
+        "bands": "S · X",
+        "source": {
+          "label": "ISRO ISTRAC network overview",
+          "url": "https://www.isro.gov.in/ISTRAC.html"
+        },
+        "lat": 12.9716,
+        "lng": 77.5946
+      },
+      {
+        "name": "Master Control Facility Bhopal",
+        "operator": "ISRO (Indian Space Research Organisation)",
+        "location": "IND",
+        "source": {
+          "label": "ISRO ISTRAC network overview · MCF Bhopal",
+          "url": "https://www.isro.gov.in/ISTRAC.html"
+        }
+      },
+      {
+        "name": "Master Control Facility Hassan",
+        "operator": "ISRO (Indian Space Research Organisation)",
+        "location": "Lat 13.07, lng 76.10",
+        "source": {
+          "label": "ISRO ISTRAC network overview · MCF Hassan",
+          "url": "https://www.isro.gov.in/ISTRAC.html"
+        },
+        "lat": 13.0717,
+        "lng": 76.0994
+      },
+      {
+        "name": "Bangalore Ground Station (partner)",
+        "operator": "KSAT (Kongsberg Satellite Services) · partner",
+        "location": "Lat 12.97, lng 77.59",
+        "bands": "S · X",
+        "source": {
+          "label": "KSAT · A Company Presentation · Global Network Map",
+          "url": "https://www.ksat.no/globalassets/ksat/files/ksat_a-company-presentation_web_.pdf"
+        },
+        "lat": 12.9716,
+        "lng": 77.5946
+      },
+      {
+        "name": "Bangalore",
+        "operator": "RBC Signals",
+        "location": "Lat 12.97, lng 77.59",
+        "bands": "S · X",
+        "source": {
+          "label": "RBC Signals · Global Network",
+          "url": "https://rbcsignals.com/"
+        },
+        "lat": 12.97,
+        "lng": 77.59
+      },
+      {
+        "name": "Hassan",
+        "operator": "RBC Signals",
+        "location": "Lat 13.00, lng 76.10",
+        "bands": "S · X",
+        "source": {
+          "label": "RBC Signals · Global Network",
+          "url": "https://rbcsignals.com/"
+        },
+        "lat": 13,
+        "lng": 76.1
+      },
+      {
+        "name": "Karnataka",
+        "operator": "RBC Signals",
+        "location": "Lat 14.50, lng 75.70",
+        "bands": "S · X",
+        "source": {
+          "label": "RBC Signals · Global Network",
+          "url": "https://rbcsignals.com/"
+        },
+        "lat": 14.5,
+        "lng": 75.7
+      },
+      {
+        "name": "Lucknow",
+        "operator": "RBC Signals",
+        "location": "Lat 26.85, lng 80.95",
+        "bands": "S · X",
+        "source": {
+          "label": "RBC Signals · Global Network",
+          "url": "https://rbcsignals.com/"
+        },
+        "lat": 26.85,
+        "lng": 80.95
+      },
+      {
+        "name": "Port Blair",
+        "operator": "RBC Signals",
+        "location": "Lat 11.62, lng 92.73",
+        "bands": "S · X",
+        "source": {
+          "label": "RBC Signals · Global Network",
+          "url": "https://rbcsignals.com/"
+        },
+        "lat": 11.62,
+        "lng": 92.73
+      }
+    ],
+    "MUS": [
+      {
+        "name": "ISTRAC Ground Station Mauritius",
+        "operator": "ISRO (Indian Space Research Organisation)",
+        "location": "MUS",
+        "source": {
+          "label": "ISRO ISTRAC network overview",
+          "url": "https://www.isro.gov.in/ISTRAC.html"
+        }
+      },
+      {
+        "name": "Mauritius Ground Station",
+        "operator": "KSAT (Kongsberg Satellite Services)",
+        "location": "Lat -20.35, lng 57.55",
+        "bands": "S · X",
+        "source": {
+          "label": "KSAT · A Company Presentation · Global Network Map",
+          "url": "https://www.ksat.no/globalassets/ksat/files/ksat_a-company-presentation_web_.pdf"
+        },
+        "lat": -20.348,
+        "lng": 57.552
+      }
+    ],
+    "BRN": [
+      {
+        "name": "ISTRAC Ground Station Brunei",
+        "operator": "ISRO (Indian Space Research Organisation)",
+        "location": "BRN",
+        "source": {
+          "label": "ISRO ISTRAC network overview",
+          "url": "https://www.isro.gov.in/ISTRAC.html"
+        }
+      }
+    ],
+    "IDN": [
+      {
+        "name": "ISTRAC Ground Station Biak",
+        "operator": "ISRO (Indian Space Research Organisation)",
+        "location": "IDN",
+        "source": {
+          "label": "ISRO ISTRAC network overview",
+          "url": "https://www.isro.gov.in/ISTRAC.html"
+        }
+      }
+    ],
+    "JPN": [
+      {
+        "name": "Chitose Enterprise Site",
+        "operator": "Atlas Space Operations · Freedom Network",
+        "location": "Lat 42.77, lng 141.62",
+        "bands": "S · X",
+        "source": {
+          "label": "Atlas Space Operations · Global Federated Network (PDF, 2025-07-22)",
+          "url": "https://atlasspace.com/wp-content/uploads/2025/07/07222025-ATLAS-Antenna-Network-Map-Specs-WEB.pdf"
+        },
+        "lat": 42.77,
+        "lng": 141.62
+      },
+      {
+        "name": "Obihiro Digital Partner Site",
+        "operator": "Atlas Space Operations · Freedom Network (partner)",
+        "location": "Lat 42.59, lng 143.45",
+        "bands": "S · X · Ka",
+        "source": {
+          "label": "Atlas Space Operations · Global Federated Network (PDF, 2025-07-22)",
+          "url": "https://atlasspace.com/wp-content/uploads/2025/07/07222025-ATLAS-Antenna-Network-Map-Specs-WEB.pdf"
+        },
+        "lat": 42.59,
+        "lng": 143.45
+      },
+      {
+        "name": "Katsuura Tracking and Communications Station",
+        "operator": "JAXA (Japan Aerospace Exploration Agency)",
+        "location": "JPN",
+        "source": {
+          "label": "JAXA Centers and Offices directory · Katsuura T&C Station",
+          "url": "https://global.jaxa.jp/about/centers/index.html"
+        }
+      },
+      {
+        "name": "Masuda Tracking and Communications Station",
+        "operator": "JAXA (Japan Aerospace Exploration Agency)",
+        "location": "JPN",
+        "source": {
+          "label": "JAXA Centers and Offices directory · Masuda T&C Station",
+          "url": "https://global.jaxa.jp/about/centers/index.html"
+        }
+      },
+      {
+        "name": "Misasa Deep Space Station (MDSS)",
+        "operator": "JAXA (Japan Aerospace Exploration Agency)",
+        "location": "Lat 36.13, lng 138.36",
+        "bands": "X · Ka",
+        "source": {
+          "label": "JAXA Centers and Offices directory · Misasa 54m deep space antenna (successor to UDSC 64m)",
+          "url": "https://global.jaxa.jp/about/centers/index.html"
+        },
+        "lat": 36.1331,
+        "lng": 138.3622
+      },
+      {
+        "name": "Okinawa Tracking and Communications Station",
+        "operator": "JAXA (Japan Aerospace Exploration Agency)",
+        "location": "JPN",
+        "source": {
+          "label": "JAXA Centers and Offices directory · Okinawa T&C Station",
+          "url": "https://global.jaxa.jp/about/centers/index.html"
+        }
+      },
+      {
+        "name": "Uchinoura Space Center (USC)",
+        "operator": "JAXA (Japan Aerospace Exploration Agency)",
+        "location": "Lat 31.25, lng 131.08",
+        "source": {
+          "label": "JAXA Centers and Offices directory · Uchinoura Space Center",
+          "url": "https://global.jaxa.jp/about/centers/index.html"
+        },
+        "lat": 31.2519,
+        "lng": 131.0819
+      },
+      {
+        "name": "Usuda Deep Space Center (UDSC)",
+        "operator": "JAXA (Japan Aerospace Exploration Agency)",
+        "location": "Lat 36.13, lng 138.36",
+        "bands": "S · X",
+        "source": {
+          "label": "JAXA Centers and Offices directory · Usuda Deep Space Center",
+          "url": "https://global.jaxa.jp/about/centers/index.html"
+        },
+        "lat": 36.1331,
+        "lng": 138.3622
+      },
+      {
+        "name": "Tokyo Ground Station",
+        "operator": "KSAT (Kongsberg Satellite Services)",
+        "location": "Lat 35.68, lng 139.65",
+        "bands": "S · X",
+        "source": {
+          "label": "KSAT · A Company Presentation · Global Network Map",
+          "url": "https://www.ksat.no/globalassets/ksat/files/ksat_a-company-presentation_web_.pdf"
+        },
+        "lat": 35.6762,
+        "lng": 139.6503
+      },
+      {
+        "name": "Real-Time Earth · Hokkaido (Obihiro)",
+        "operator": "Viasat Real-Time Earth",
+        "location": "Lat 42.59, lng 143.45",
+        "bands": "S · X · Ka",
+        "source": {
+          "label": "Viasat · Real-Time Earth",
+          "url": "https://www.viasat.com/government/antenna-systems/real-time-earth/"
+        },
+        "lat": 42.59,
+        "lng": 143.45
+      }
+    ],
+    "SAU": [
+      {
+        "name": "KACST Space Research Institute (Riyadh)",
+        "operator": "KACST (King Abdulaziz City for Science and Technology)",
+        "location": "Lat 24.72, lng 46.64",
+        "source": {
+          "label": "KACST Space Research Institute Riyadh · SaudiSat / SGS-1 program operations. kacst.gov.sa connection refused; secondary reference used per A2 rules.",
+          "url": "https://en.wikipedia.org/wiki/King_Abdulaziz_City_for_Science_and_Technology"
+        },
+        "lat": 24.7178,
+        "lng": 46.6358
+      }
+    ],
+    "KOR": [
+      {
+        "name": "AWS Ground Station · Seoul 1",
+        "operator": "Amazon Web Services Ground Station",
+        "location": "Lat 37.57, lng 126.98",
+        "bands": "S · X",
+        "source": {
+          "label": "AWS Ground Station · Antenna Locations",
+          "url": "https://docs.aws.amazon.com/ground-station/latest/ug/aws-ground-station-antenna-locations.html"
+        },
+        "lat": 37.57,
+        "lng": 126.98
+      },
+      {
+        "name": "Seoul Digital Partner Site",
+        "operator": "Atlas Space Operations · Freedom Network (partner)",
+        "location": "KOR",
+        "bands": "S · X",
+        "source": {
+          "label": "Atlas Space Operations · Global Federated Network (PDF, 2025-07-22)",
+          "url": "https://atlasspace.com/wp-content/uploads/2025/07/07222025-ATLAS-Antenna-Network-Map-Specs-WEB.pdf"
+        }
+      },
+      {
+        "name": "Kumsan Satellite Service Centre",
+        "operator": "Intelsat / KT SAT",
+        "location": "Lat 36.11, lng 127.49",
+        "source": {
+          "label": "Intelsat · Teleport Chart (Kumsan KT SAT teleport)",
+          "url": "https://www.intelsat.com/global-network/terrestrial-network/teleport-chart/"
+        },
+        "lat": 36.1067,
+        "lng": 127.4869
+      },
+      {
+        "name": "Jeju Tracking Station",
+        "operator": "KARI (Korea Aerospace Research Institute)",
+        "location": "KOR",
+        "source": {
+          "label": "KARI overview · Jeju downrange tracking (corroborating reference; KARI EN site index incomplete)",
+          "url": "https://en.wikipedia.org/wiki/Korea_Aerospace_Research_Institute"
+        }
+      },
+      {
+        "name": "KARI Headquarters · Daejeon Mission Control",
+        "operator": "KARI (Korea Aerospace Research Institute)",
+        "location": "Lat 36.39, lng 127.36",
+        "source": {
+          "label": "KARI · About / Headquarters",
+          "url": "https://www.kari.re.kr/eng/"
+        },
+        "lat": 36.3893,
+        "lng": 127.3624
+      },
+      {
+        "name": "Naro Space Center · Tracking station",
+        "operator": "KARI (Korea Aerospace Research Institute)",
+        "location": "Lat 34.43, lng 127.53",
+        "source": {
+          "label": "KARI · Naro Space Center (Goheung)",
+          "url": "https://www.kari.re.kr/eng/"
+        },
+        "lat": 34.4319,
+        "lng": 127.535
+      },
+      {
+        "name": "Yeoju Deep Space Ground Station",
+        "operator": "KARI (Korea Aerospace Research Institute)",
+        "location": "KOR",
+        "source": {
+          "label": "KARI overview · Yeoju Deep Space station (KPLO lunar orbiter support) (corroborating reference)",
+          "url": "https://en.wikipedia.org/wiki/Korea_Aerospace_Research_Institute"
+        }
+      },
+      {
+        "name": "Jeju Ground Station",
+        "operator": "KSAT (Kongsberg Satellite Services)",
+        "location": "Lat 33.50, lng 126.53",
+        "bands": "S · X",
+        "source": {
+          "label": "KSAT · KSATLITE Network Overview",
+          "url": "https://www.ksat.no/globalassets/ksat/ksatlite/ksatlite-network-overview.pdf"
+        },
+        "lat": 33.4996,
+        "lng": 126.5312
+      },
+      {
+        "name": "Jeju",
+        "operator": "RBC Signals",
+        "location": "Lat 33.50, lng 126.53",
+        "bands": "S · X",
+        "source": {
+          "label": "RBC Signals · Global Network",
+          "url": "https://rbcsignals.com/"
+        },
+        "lat": 33.5,
+        "lng": 126.53
+      },
+      {
+        "name": "Seoul",
+        "operator": "RBC Signals",
+        "location": "Lat 37.57, lng 126.98",
+        "bands": "S · X",
+        "source": {
+          "label": "RBC Signals · Global Network",
+          "url": "https://rbcsignals.com/"
+        },
+        "lat": 37.57,
+        "lng": 126.98
+      },
+      {
+        "name": "Siheung-si",
+        "operator": "RBC Signals",
+        "location": "Lat 37.38, lng 126.80",
+        "bands": "S · X",
+        "source": {
+          "label": "RBC Signals · Global Network",
+          "url": "https://rbcsignals.com/"
+        },
+        "lat": 37.38,
+        "lng": 126.8
+      }
+    ],
+    "PLW": [
+      {
+        "name": "Palau Remote Tracking Station",
+        "operator": "KARI (Korea Aerospace Research Institute)",
+        "location": "PLW",
+        "bands": "S",
+        "source": {
+          "label": "KARI overview · 7.3m Palau downrange antenna (corroborating reference; KARI EN site index incomplete)",
+          "url": "https://en.wikipedia.org/wiki/Korea_Aerospace_Research_Institute"
+        }
+      }
+    ],
+    "ARE": [
+      {
+        "name": "Dubai Enterprise Site",
+        "operator": "Atlas Space Operations · Freedom Network",
+        "location": "Lat 24.94, lng 55.35",
+        "bands": "S · X",
+        "source": {
+          "label": "Atlas Space Operations · Global Federated Network (PDF, 2025-07-22)",
+          "url": "https://atlasspace.com/wp-content/uploads/2025/07/07222025-ATLAS-Antenna-Network-Map-Specs-WEB.pdf"
+        },
+        "lat": 24.94,
+        "lng": 55.35
+      },
+      {
+        "name": "Dubai Ground Station",
+        "operator": "KSAT (Kongsberg Satellite Services)",
+        "location": "Lat 25.20, lng 55.27",
+        "bands": "S · X",
+        "source": {
+          "label": "KSAT · A Company Presentation · Global Network Map",
+          "url": "https://www.ksat.no/globalassets/ksat/files/ksat_a-company-presentation_web_.pdf"
+        },
+        "lat": 25.2048,
+        "lng": 55.2708
+      },
+      {
+        "name": "MBRSC Mission Control Centre · Al Khawaneej",
+        "operator": "MBRSC (Mohammed Bin Rashid Space Centre)",
+        "location": "Lat 25.24, lng 55.48",
+        "source": {
+          "label": "MBRSC · headquarters at Al Khawaneej Dubai (DubaiSat / KhalifaSat / Hope mission control)",
+          "url": "https://www.mbrsc.ae/"
+        },
+        "lat": 25.2436,
+        "lng": 55.4783
+      },
+      {
+        "name": "Dubai",
+        "operator": "RBC Signals",
+        "location": "Lat 25.20, lng 55.27",
+        "bands": "S · X",
+        "source": {
+          "label": "RBC Signals · Global Network",
+          "url": "https://rbcsignals.com/"
+        },
+        "lat": 25.2,
+        "lng": 55.27
+      }
+    ],
+    "RUS": [
+      {
+        "name": "Bear Lakes (Medvezhi Ozyora) Satellite Communications Center",
+        "operator": "Roscosmos · Russian Deep Space Network",
+        "location": "Lat 55.87, lng 37.98",
+        "source": {
+          "label": "Soviet/Russian Deep Space Network · Bear Lakes 64m antenna near Moscow. roscosmos.ru returns 403; secondary reference used per A2 rules.",
+          "url": "https://en.wikipedia.org/wiki/Soviet_Deep_Space_Network"
+        },
+        "lat": 55.8731,
+        "lng": 37.9764
+      },
+      {
+        "name": "Galenki (Ussuriysk) Eastern Center for Deep Space Communications",
+        "operator": "Roscosmos · Russian Deep Space Network",
+        "location": "Lat 44.02, lng 131.75",
+        "source": {
+          "label": "RT-70 Galenki near Ussuriysk · 70m P-2500 dish. roscosmos.ru returns 403; secondary reference used per A2 rules.",
+          "url": "https://en.wikipedia.org/wiki/RT-70"
+        },
+        "lat": 44.0167,
+        "lng": 131.75
+      },
+      {
+        "name": "Kalyazin Radio Observatory",
+        "operator": "Roscosmos · Russian Deep Space Network",
+        "location": "Lat 57.22, lng 37.90",
+        "source": {
+          "label": "Soviet/Russian Deep Space Network · Kalyazin 64m antenna. roscosmos.ru returns 403; secondary reference used per A2 rules.",
+          "url": "https://en.wikipedia.org/wiki/Soviet_Deep_Space_Network"
+        },
+        "lat": 57.2228,
+        "lng": 37.9006
+      },
+      {
+        "name": "Yevpatoria RT-70 Center for Deep Space Communications",
+        "operator": "Roscosmos · Russian Deep Space Network (occupied facility)",
+        "location": "Lat 45.18, lng 33.19",
+        "source": {
+          "label": "Yevpatoria RT-70 70m antenna (Crimea, internationally disputed territory; operated by Russia since 2014). Secondary reference per A2 rules.",
+          "url": "https://en.wikipedia.org/wiki/Yevpatoria_RT-70_radio_telescope"
+        },
+        "lat": 45.1839,
+        "lng": 33.1856
+      },
+      {
+        "name": "TsUP Mission Control Center (Korolyov)",
+        "operator": "Roscosmos · TsNIIMash",
+        "location": "Lat 55.91, lng 37.81",
+        "source": {
+          "label": "TsUP Korolyov Moscow Oblast · mission control for ISS Russian segment, all Russian crewed and robotic flights. roscosmos.ru returns 403; secondary reference per A2 rules.",
+          "url": "https://en.wikipedia.org/wiki/Mission_Control_Center_(Russia)"
+        },
+        "lat": 55.9106,
+        "lng": 37.8108
+      }
+    ],
+    "FIN": [
+      {
+        "name": "Muonio Enterprise Site",
+        "operator": "Atlas Space Operations · Freedom Network",
+        "location": "Lat 67.89, lng 23.92",
+        "bands": "S · X",
+        "source": {
+          "label": "Atlas Space Operations · Global Federated Network (PDF, 2025-07-22)",
+          "url": "https://atlasspace.com/wp-content/uploads/2025/07/07222025-ATLAS-Antenna-Network-Map-Specs-WEB.pdf"
+        },
+        "lat": 67.89,
+        "lng": 23.92
+      },
+      {
+        "name": "Sodankylä Digital Partner Site",
+        "operator": "Atlas Space Operations · Freedom Network (partner)",
+        "location": "Lat 67.36, lng 26.63",
+        "bands": "S · X",
+        "source": {
+          "label": "Atlas Space Operations · Global Federated Network (PDF, 2025-07-22)",
+          "url": "https://atlasspace.com/wp-content/uploads/2025/07/07222025-ATLAS-Antenna-Network-Map-Specs-WEB.pdf"
+        },
+        "lat": 67.36,
+        "lng": 26.63
+      },
+      {
+        "name": "Muonio",
+        "operator": "RBC Signals",
+        "location": "Lat 67.96, lng 23.68",
+        "bands": "S · X",
+        "source": {
+          "label": "RBC Signals · Global Network",
+          "url": "https://rbcsignals.com/"
+        },
+        "lat": 67.96,
+        "lng": 23.68
+      }
+    ],
+    "GHA": [
+      {
+        "name": "Sunyani Enterprise Site",
+        "operator": "Atlas Space Operations · Freedom Network",
+        "location": "Lat 7.34, lng -2.34",
+        "bands": "S",
+        "source": {
+          "label": "Atlas Space Operations · Global Federated Network (PDF, 2025-07-22)",
+          "url": "https://atlasspace.com/wp-content/uploads/2025/07/07222025-ATLAS-Antenna-Network-Map-Specs-WEB.pdf"
+        },
+        "lat": 7.34,
+        "lng": -2.34
+      },
+      {
+        "name": "Accra Digital Partner Site",
+        "operator": "Atlas Space Operations · Freedom Network (partner)",
+        "location": "Lat 5.74, lng -0.30",
+        "bands": "S · X · Ka",
+        "source": {
+          "label": "Atlas Space Operations · Global Federated Network (PDF, 2025-07-22)",
+          "url": "https://atlasspace.com/wp-content/uploads/2025/07/07222025-ATLAS-Antenna-Network-Map-Specs-WEB.pdf"
+        },
+        "lat": 5.74,
+        "lng": -0.3
+      },
+      {
+        "name": "Real-Time Earth · Accra",
+        "operator": "Viasat Real-Time Earth",
+        "location": "Lat 5.60, lng -0.30",
+        "bands": "L · S · X · Ka",
+        "source": {
+          "label": "Viasat · Real-Time Earth",
+          "url": "https://www.viasat.com/government/antenna-systems/real-time-earth/"
+        },
+        "lat": 5.6,
+        "lng": -0.3
+      }
+    ],
+    "RWA": [
+      {
+        "name": "Mwulire Enterprise Site",
+        "operator": "Atlas Space Operations · Freedom Network",
+        "location": "Lat -1.96, lng 30.39",
+        "bands": "S · X",
+        "source": {
+          "label": "Atlas Space Operations · Global Federated Network (PDF, 2025-07-22)",
+          "url": "https://atlasspace.com/wp-content/uploads/2025/07/07222025-ATLAS-Antenna-Network-Map-Specs-WEB.pdf"
+        },
+        "lat": -1.96,
+        "lng": 30.39
+      }
+    ],
+    "NZL": [
+      {
+        "name": "Awarua Enterprise Site",
+        "operator": "Atlas Space Operations · Freedom Network",
+        "location": "Lat -46.52, lng 168.38",
+        "bands": "S · X",
+        "source": {
+          "label": "Atlas Space Operations · Global Federated Network (PDF, 2025-07-22)",
+          "url": "https://atlasspace.com/wp-content/uploads/2025/07/07222025-ATLAS-Antenna-Network-Map-Specs-WEB.pdf"
+        },
+        "lat": -46.52,
+        "lng": 168.38
+      },
+      {
+        "name": "Awarua Ground Station",
+        "operator": "KSAT (Kongsberg Satellite Services)",
+        "location": "Lat -46.52, lng 168.38",
+        "bands": "S · X",
+        "source": {
+          "label": "KSAT · A Company Presentation · Global Network Map",
+          "url": "https://www.ksat.no/globalassets/ksat/files/ksat_a-company-presentation_web_.pdf"
+        },
+        "lat": -46.524,
+        "lng": 168.382
+      },
+      {
+        "name": "Greenhills",
+        "operator": "RBC Signals",
+        "location": "Lat -46.41, lng 168.36",
+        "bands": "S · X",
+        "source": {
+          "label": "RBC Signals · Global Network",
+          "url": "https://rbcsignals.com/"
+        },
+        "lat": -46.41,
+        "lng": 168.36
+      },
+      {
+        "name": "Warkworth",
+        "operator": "RBC Signals",
+        "location": "Lat -36.40, lng 174.66",
+        "bands": "S · X",
+        "source": {
+          "label": "RBC Signals · Global Network",
+          "url": "https://rbcsignals.com/"
+        },
+        "lat": -36.4,
+        "lng": 174.66
+      }
+    ],
+    "IRL": [
+      {
+        "name": "AWS Ground Station · Ireland 1",
+        "operator": "Amazon Web Services Ground Station",
+        "location": "Lat 53.30, lng -7.50",
+        "bands": "S · X",
+        "source": {
+          "label": "AWS Ground Station · Antenna Locations",
+          "url": "https://docs.aws.amazon.com/ground-station/latest/ug/aws-ground-station-antenna-locations.html"
+        },
+        "lat": 53.3,
+        "lng": -7.5
+      },
+      {
+        "name": "Dublin Digital Partner Site",
+        "operator": "Atlas Space Operations · Freedom Network (partner)",
+        "location": "IRL",
+        "bands": "S · X",
+        "source": {
+          "label": "Atlas Space Operations · Global Federated Network (PDF, 2025-07-22)",
+          "url": "https://atlasspace.com/wp-content/uploads/2025/07/07222025-ATLAS-Antenna-Network-Map-Specs-WEB.pdf"
+        }
+      },
+      {
+        "name": "Cork",
+        "operator": "RBC Signals",
+        "location": "Lat 51.90, lng -8.47",
+        "bands": "S · X",
+        "source": {
+          "label": "RBC Signals · Global Network",
+          "url": "https://rbcsignals.com/"
+        },
+        "lat": 51.9,
+        "lng": -8.47
+      },
+      {
+        "name": "Dublin",
+        "operator": "RBC Signals",
+        "location": "Lat 53.35, lng -6.26",
+        "bands": "S · X",
+        "source": {
+          "label": "RBC Signals · Global Network",
+          "url": "https://rbcsignals.com/"
+        },
+        "lat": 53.35,
+        "lng": -6.26
+      }
+    ],
+    "BHR": [
+      {
+        "name": "AWS Ground Station · Bahrain 1",
+        "operator": "Amazon Web Services Ground Station",
+        "location": "Lat 26.07, lng 50.55",
+        "bands": "S · X",
+        "source": {
+          "label": "AWS Ground Station · Antenna Locations",
+          "url": "https://docs.aws.amazon.com/ground-station/latest/ug/aws-ground-station-antenna-locations.html"
+        },
+        "lat": 26.07,
+        "lng": 50.55
+      },
+      {
+        "name": "Zallaq Digital Partner Site",
+        "operator": "Atlas Space Operations · Freedom Network (partner)",
+        "location": "BHR",
+        "bands": "S · X",
+        "source": {
+          "label": "Atlas Space Operations · Global Federated Network (PDF, 2025-07-22)",
+          "url": "https://atlasspace.com/wp-content/uploads/2025/07/07222025-ATLAS-Antenna-Network-Map-Specs-WEB.pdf"
+        }
+      },
+      {
+        "name": "Zallaq",
+        "operator": "RBC Signals",
+        "location": "Lat 26.05, lng 50.49",
+        "bands": "S · X",
+        "source": {
+          "label": "RBC Signals · Global Network",
+          "url": "https://rbcsignals.com/"
+        },
+        "lat": 26.05,
+        "lng": 50.49
+      }
+    ],
+    "SGP": [
+      {
+        "name": "AWS Ground Station · Singapore 1",
+        "operator": "Amazon Web Services Ground Station",
+        "location": "Lat 1.35, lng 103.82",
+        "bands": "S · X",
+        "source": {
+          "label": "AWS Ground Station · Antenna Locations",
+          "url": "https://docs.aws.amazon.com/ground-station/latest/ug/aws-ground-station-antenna-locations.html"
+        },
+        "lat": 1.35,
+        "lng": 103.82
+      },
+      {
+        "name": "Singapore Digital Partner Site",
+        "operator": "Atlas Space Operations · Freedom Network (partner)",
+        "location": "SGP",
+        "bands": "S · X",
+        "source": {
+          "label": "Atlas Space Operations · Global Federated Network (PDF, 2025-07-22)",
+          "url": "https://atlasspace.com/wp-content/uploads/2025/07/07222025-ATLAS-Antenna-Network-Map-Specs-WEB.pdf"
+        }
+      },
+      {
+        "name": "Singapore Ground Station",
+        "operator": "KSAT (Kongsberg Satellite Services)",
+        "location": "Lat 1.35, lng 103.82",
+        "bands": "S · X",
+        "source": {
+          "label": "KSAT · A Company Presentation · Global Network Map",
+          "url": "https://www.ksat.no/globalassets/ksat/files/ksat_a-company-presentation_web_.pdf"
+        },
+        "lat": 1.3521,
+        "lng": 103.8198
+      }
+    ],
+    "CHL": [
+      {
+        "name": "AWS Ground Station · Punta Arenas 1",
+        "operator": "Amazon Web Services Ground Station",
+        "location": "Lat -53.16, lng -70.92",
+        "bands": "S · X",
+        "source": {
+          "label": "AWS Ground Station · Antenna Locations",
+          "url": "https://docs.aws.amazon.com/ground-station/latest/ug/aws-ground-station-antenna-locations.html"
+        },
+        "lat": -53.16,
+        "lng": -70.92
+      },
+      {
+        "name": "Punta Arenas Digital Partner Site",
+        "operator": "Atlas Space Operations · Freedom Network (partner)",
+        "location": "CHL",
+        "bands": "S · X",
+        "source": {
+          "label": "Atlas Space Operations · Global Federated Network (PDF, 2025-07-22)",
+          "url": "https://atlasspace.com/wp-content/uploads/2025/07/07222025-ATLAS-Antenna-Network-Map-Specs-WEB.pdf"
+        }
+      },
+      {
+        "name": "Punta Arenas Ground Station",
+        "operator": "KSAT (Kongsberg Satellite Services)",
+        "location": "Lat -53.16, lng -70.92",
+        "bands": "S · X",
+        "source": {
+          "label": "KSAT · A Company Presentation · Global Network Map",
+          "url": "https://www.ksat.no/globalassets/ksat/files/ksat_a-company-presentation_web_.pdf"
+        },
+        "lat": -53.163,
+        "lng": -70.917
+      },
+      {
+        "name": "Longovilo",
+        "operator": "RBC Signals",
+        "location": "Lat -33.99, lng -71.42",
+        "bands": "S · X",
+        "source": {
+          "label": "RBC Signals · Global Network",
+          "url": "https://rbcsignals.com/"
+        },
+        "lat": -33.99,
+        "lng": -71.42
+      },
+      {
+        "name": "Punta Arenas",
+        "operator": "RBC Signals",
+        "location": "Lat -53.16, lng -70.92",
+        "bands": "S · X",
+        "source": {
+          "label": "RBC Signals · Global Network",
+          "url": "https://rbcsignals.com/"
+        },
+        "lat": -53.16,
+        "lng": -70.92
+      },
+      {
+        "name": "Santiago",
+        "operator": "RBC Signals",
+        "location": "Lat -33.45, lng -70.67",
+        "bands": "S · X",
+        "source": {
+          "label": "RBC Signals · Global Network",
+          "url": "https://rbcsignals.com/"
+        },
+        "lat": -33.45,
+        "lng": -70.67
+      },
+      {
+        "name": "Punta Arenas Station",
+        "operator": "SSC (Swedish Space Corporation)",
+        "location": "Lat -52.93, lng -70.85",
+        "bands": "S · X",
+        "source": {
+          "label": "SSC · Our Stations",
+          "url": "https://sscspace.com/services/satellite-ground-stations/our-stations/"
+        },
+        "lat": -52.93,
+        "lng": -70.85
+      },
+      {
+        "name": "Santiago Station",
+        "operator": "SSC (Swedish Space Corporation)",
+        "location": "Lat -33.15, lng -70.66",
+        "bands": "S · X",
+        "source": {
+          "label": "SSC · Our Stations",
+          "url": "https://sscspace.com/services/satellite-ground-stations/our-stations/"
+        },
+        "lat": -33.15,
+        "lng": -70.66
+      }
+    ],
+    "NOR": [
+      {
+        "name": "Grimstad",
+        "operator": "KSAT (Kongsberg Satellite Services)",
+        "location": "Lat 58.34, lng 8.59",
+        "bands": "S · X",
+        "source": {
+          "label": "KSAT · Global Ground Station Network",
+          "url": "https://www.ksat.no/ground-network-services/the-ksat-global-ground-station-network/"
+        },
+        "lat": 58.343,
+        "lng": 8.594
+      },
+      {
+        "name": "Svalbard Satellite Station (SvalSat)",
+        "operator": "KSAT (Kongsberg Satellite Services)",
+        "location": "Lat 78.23, lng 15.41",
+        "bands": "UHF · VHF · S · X · Ka · C · L",
+        "source": {
+          "label": "KSAT · The KSAT Global Ground Station Network",
+          "url": "https://www.ksat.no/ground-network-services/the-ksat-global-ground-station-network/"
+        },
+        "lat": 78.229,
+        "lng": 15.407
+      },
+      {
+        "name": "Tromsø Network Operations Centre (TNOC)",
+        "operator": "KSAT (Kongsberg Satellite Services)",
+        "location": "Lat 69.65, lng 18.96",
+        "bands": "S · X · Ka",
+        "source": {
+          "label": "KSAT · A Company Presentation",
+          "url": "https://www.ksat.no/globalassets/ksat/files/ksat_a-company-presentation_web_.pdf"
+        },
+        "lat": 69.6492,
+        "lng": 18.956
+      },
+      {
+        "name": "Vardø Ground Station",
+        "operator": "KSAT (Kongsberg Satellite Services)",
+        "location": "Lat 70.37, lng 31.11",
+        "bands": "S · X",
+        "source": {
+          "label": "KSAT · A Company Presentation · Global Network Map",
+          "url": "https://www.ksat.no/globalassets/ksat/files/ksat_a-company-presentation_web_.pdf"
+        },
+        "lat": 70.371,
+        "lng": 31.108
+      }
+    ],
+    "GRL": [
+      {
+        "name": "Nuuk Ground Station",
+        "operator": "KSAT (Kongsberg Satellite Services)",
+        "location": "Lat 64.18, lng -51.69",
+        "bands": "S · X",
+        "source": {
+          "label": "KSAT · A Company Presentation · Global Network Map",
+          "url": "https://www.ksat.no/globalassets/ksat/files/ksat_a-company-presentation_web_.pdf"
+        },
+        "lat": 64.181,
+        "lng": -51.694
+      }
+    ],
+    "PAN": [
+      {
+        "name": "Panama Ground Station",
+        "operator": "KSAT (Kongsberg Satellite Services)",
+        "location": "Lat 8.98, lng -79.52",
+        "bands": "S · X",
+        "source": {
+          "label": "KSAT · A Company Presentation · Global Network Map",
+          "url": "https://www.ksat.no/globalassets/ksat/files/ksat_a-company-presentation_web_.pdf"
+        },
+        "lat": 8.9824,
+        "lng": -79.5199
+      }
+    ],
+    "GRC": [
+      {
+        "name": "Nemea Ground Station",
+        "operator": "KSAT (Kongsberg Satellite Services)",
+        "location": "Lat 37.82, lng 22.67",
+        "bands": "S · X",
+        "source": {
+          "label": "KSAT · KSATLITE Network Overview",
+          "url": "https://www.ksat.no/globalassets/ksat/ksatlite/ksatlite-network-overview.pdf"
+        },
+        "lat": 37.819,
+        "lng": 22.667
+      },
+      {
+        "name": "Lavrio",
+        "operator": "RBC Signals",
+        "location": "Lat 37.71, lng 24.06",
+        "bands": "S · X",
+        "source": {
+          "label": "RBC Signals · Global Network",
+          "url": "https://rbcsignals.com/"
+        },
+        "lat": 37.71,
+        "lng": 24.06
+      }
+    ],
+    "ISL": [
+      {
+        "name": "Leaf Space Ground Station · Iceland",
+        "operator": "Leaf Space · Leaf Line",
+        "location": "ISL",
+        "bands": "S · X",
+        "source": {
+          "label": "Leaf Space · Five New Ground Stations press release",
+          "url": "https://leaf.space/leaf-space-adds-five-new-ground-stations-to-global-network-increases-capacity-to-address-growing-customer-demand/"
+        }
+      }
+    ],
+    "BGR": [
+      {
+        "name": "Leaf Space Ground Station · Bulgaria",
+        "operator": "Leaf Space · Leaf Line",
+        "location": "BGR",
+        "bands": "S · X",
+        "source": {
+          "label": "Leaf Space · Five New Ground Stations press release",
+          "url": "https://leaf.space/leaf-space-adds-five-new-ground-stations-to-global-network-increases-capacity-to-address-growing-customer-demand/"
+        }
+      }
+    ],
+    "LKA": [
+      {
+        "name": "Leaf Space Ground Station · Sri Lanka",
+        "operator": "Leaf Space · Leaf Line",
+        "location": "LKA",
+        "bands": "S · X",
+        "source": {
+          "label": "Leaf Space · SpaceX Ride-Share expansion press release",
+          "url": "https://leaf.space/leaf-space-expands-ground-station-network-ahead-of-busy-spacex-ride-share-mission/"
+        }
+      }
+    ],
+    "PRI": [
+      {
+        "name": "San Juan",
+        "operator": "RBC Signals",
+        "location": "Lat 18.47, lng -66.11",
+        "bands": "S · X",
+        "source": {
+          "label": "RBC Signals · Global Network",
+          "url": "https://rbcsignals.com/"
+        },
+        "lat": 18.47,
+        "lng": -66.11
+      }
+    ],
+    "SVN": [
+      {
+        "name": "Ljubljana",
+        "operator": "RBC Signals",
+        "location": "Lat 46.05, lng 14.51",
+        "bands": "S · X",
+        "source": {
+          "label": "RBC Signals · Global Network",
+          "url": "https://rbcsignals.com/"
+        },
+        "lat": 46.05,
+        "lng": 14.51
+      },
+      {
+        "name": "Pomjan",
+        "operator": "RBC Signals",
+        "location": "Lat 45.50, lng 13.78",
+        "bands": "S · X",
+        "source": {
+          "label": "RBC Signals · Global Network",
+          "url": "https://rbcsignals.com/"
+        },
+        "lat": 45.5,
+        "lng": 13.78
+      }
+    ],
+    "NGA": [
+      {
+        "name": "Jos",
+        "operator": "RBC Signals",
+        "location": "Lat 9.90, lng 8.85",
+        "bands": "S · X",
+        "source": {
+          "label": "RBC Signals · Global Network",
+          "url": "https://rbcsignals.com/"
+        },
+        "lat": 9.9,
+        "lng": 8.85
+      }
+    ],
+    "LTU": [
+      {
+        "name": "Kaunas",
+        "operator": "RBC Signals",
+        "location": "Lat 54.90, lng 23.90",
+        "bands": "S · X",
+        "source": {
+          "label": "RBC Signals · Global Network",
+          "url": "https://rbcsignals.com/"
+        },
+        "lat": 54.9,
+        "lng": 23.9
+      }
+    ],
+    "CHE": [
+      {
+        "name": "Courgenay",
+        "operator": "RBC Signals",
+        "location": "Lat 47.40, lng 7.20",
+        "bands": "S · X",
+        "source": {
+          "label": "RBC Signals · Global Network",
+          "url": "https://rbcsignals.com/"
+        },
+        "lat": 47.4,
+        "lng": 7.2
+      }
+    ],
+    "TWN": [
+      {
+        "name": "Hsinchu City",
+        "operator": "RBC Signals",
+        "location": "Lat 24.81, lng 120.97",
+        "bands": "S · X",
+        "source": {
+          "label": "RBC Signals · Global Network",
+          "url": "https://rbcsignals.com/"
+        },
+        "lat": 24.81,
+        "lng": 120.97
+      },
+      {
+        "name": "Tainan City",
+        "operator": "RBC Signals",
+        "location": "Lat 22.99, lng 120.21",
+        "bands": "S · X",
+        "source": {
+          "label": "RBC Signals · Global Network",
+          "url": "https://rbcsignals.com/"
+        },
+        "lat": 22.99,
+        "lng": 120.21
+      },
+      {
+        "name": "Taoyuan City",
+        "operator": "RBC Signals",
+        "location": "Lat 24.99, lng 121.30",
+        "bands": "S · X",
+        "source": {
+          "label": "RBC Signals · Global Network",
+          "url": "https://rbcsignals.com/"
+        },
+        "lat": 24.99,
+        "lng": 121.3
+      }
+    ],
+    "AZE": [
+      {
+        "name": "Gobustan",
+        "operator": "RBC Signals",
+        "location": "Lat 40.10, lng 49.41",
+        "bands": "S · X",
+        "source": {
+          "label": "RBC Signals · Global Network",
+          "url": "https://rbcsignals.com/"
+        },
+        "lat": 40.1,
+        "lng": 49.41
+      }
+    ],
+    "CZE": [
+      {
+        "name": "South Moravian Region",
+        "operator": "RBC Signals",
+        "location": "Lat 49.20, lng 16.60",
+        "bands": "S · X",
+        "source": {
+          "label": "RBC Signals · Global Network",
+          "url": "https://rbcsignals.com/"
+        },
+        "lat": 49.2,
+        "lng": 16.6
+      }
+    ],
+    "LAO": [
+      {
+        "name": "Vientiane",
+        "operator": "RBC Signals",
+        "location": "Lat 17.97, lng 102.60",
+        "bands": "S · X",
+        "source": {
+          "label": "RBC Signals · Global Network",
+          "url": "https://rbcsignals.com/"
+        },
+        "lat": 17.97,
+        "lng": 102.6
+      }
+    ],
+    "POL": [
+      {
+        "name": "Łomianki",
+        "operator": "RBC Signals",
+        "location": "Lat 52.34, lng 20.88",
+        "bands": "S · X",
+        "source": {
+          "label": "RBC Signals · Global Network",
+          "url": "https://rbcsignals.com/"
+        },
+        "lat": 52.34,
+        "lng": 20.88
+      }
+    ],
+    "TUR": [
+      {
+        "name": "Konya",
+        "operator": "RBC Signals",
+        "location": "Lat 37.87, lng 32.49",
+        "bands": "S · X",
+        "source": {
+          "label": "RBC Signals · Global Network",
+          "url": "https://rbcsignals.com/"
+        },
+        "lat": 37.87,
+        "lng": 32.49
+      }
+    ],
+    "KAZ": [
+      {
+        "name": "Astana",
+        "operator": "RBC Signals",
+        "location": "Lat 51.17, lng 71.45",
+        "bands": "S · X",
+        "source": {
+          "label": "RBC Signals · Global Network",
+          "url": "https://rbcsignals.com/"
+        },
+        "lat": 51.17,
+        "lng": 71.45
+      }
+    ],
+    "LVA": [
+      {
+        "name": "Irbene Station (Latvia)",
+        "operator": "SSC (Swedish Space Corporation)",
+        "location": "Lat 56.56, lng 21.86",
+        "bands": "S · X",
+        "source": {
+          "label": "SSC · Our Stations",
+          "url": "https://sscspace.com/services/satellite-ground-stations/our-stations/"
+        },
+        "lat": 56.56,
+        "lng": 21.86
+      }
+    ],
+    "THA": [
+      {
+        "name": "Siracha Station",
+        "operator": "SSC (Swedish Space Corporation)",
+        "location": "Lat 13.10, lng 100.93",
+        "bands": "S · X",
+        "source": {
+          "label": "SSC · Our Stations",
+          "url": "https://sscspace.com/services/satellite-ground-stations/our-stations/"
+        },
+        "lat": 13.1,
+        "lng": 100.93
+      }
+    ],
+    "PHL": [
+      {
+        "name": "Clark Freeport Zone Diversity Site",
+        "operator": "ABS",
+        "location": "Lat 15.19, lng 120.56",
+        "source": {
+          "label": "ABS · Subic Bay Teleport (Clark Freeport diversity site)",
+          "url": "https://absatellite.com/facilities/teleports/philippines-subic-bay-teleport/"
+        },
+        "lat": 15.1859,
+        "lng": 120.5604
+      },
+      {
+        "name": "Subic Bay Teleport (Subic Bay Space Center)",
+        "operator": "ABS (Asia Broadcast Satellite)",
+        "location": "Lat 14.76, lng 120.28",
+        "source": {
+          "label": "ABS · Subic Bay Teleport",
+          "url": "https://absatellite.com/facilities/teleports/philippines-subic-bay-teleport/"
+        },
+        "lat": 14.76,
+        "lng": 120.28
+      }
+    ],
+    "HKG": [
+      {
+        "name": "Stanley Earth Station",
+        "operator": "AsiaSat",
+        "location": "Lat 22.22, lng 114.21",
+        "source": {
+          "label": "AsiaSat · Stanley Earth Station (5G interference filing)",
+          "url": "https://www.asiasat.com/news/blog/asiasat-urges-communications-authority-protect-satellite-services-against-interference"
+        },
+        "lat": 22.2155,
+        "lng": 114.2114
+      },
+      {
+        "name": "Tai Po Earth Station",
+        "operator": "AsiaSat",
+        "location": "Lat 22.44, lng 114.17",
+        "source": {
+          "label": "AsiaSat · Facilities (Tai Po Earth Station)",
+          "url": "https://www.asiasat.com/aboutus/facilities"
+        },
+        "lat": 22.4395,
+        "lng": 114.1693
+      }
+    ],
+    "MEX": [
+      {
+        "name": "Eutelsat Mexico Teleport",
+        "operator": "Eutelsat",
+        "location": "Lat 19.43, lng -99.13",
+        "source": {
+          "label": "Eutelsat · Technical Support · Teleports (Mexico)",
+          "url": "https://www.eutelsat.com/en/support/technical-support-teleports-resources-tools.html"
+        },
+        "lat": 19.4326,
+        "lng": -99.1332
+      }
+    ],
+    "BRA": [
+      {
+        "name": "Rio de Janeiro Satellite Control Centre",
+        "operator": "Hispasat (Hispamar / Oi)",
+        "location": "Lat -22.91, lng -43.17",
+        "source": {
+          "label": "Hispasat · Control Centers (Rio de Janeiro)",
+          "url": "https://www.hispasat.com/en/satellite-fleet/control-centers"
+        },
+        "lat": -22.9068,
+        "lng": -43.1729
+      },
+      {
+        "name": "Belo Horizonte Teleport",
+        "operator": "Telesat",
+        "location": "Lat -19.92, lng -43.93",
+        "source": {
+          "label": "Telesat · Teleports (Belo Horizonte, Brazil)",
+          "url": "https://www.telesat.com/teleports/"
+        },
+        "lat": -19.9167,
+        "lng": -43.9345
+      }
+    ],
+    "NLD": [
+      {
+        "name": "Burum Land Earth Station",
+        "operator": "Inmarsat (Viasat)",
+        "location": "Lat 53.38, lng 6.21",
+        "source": {
+          "label": "Inmarsat · Burum infographic",
+          "url": "https://www.inmarsat.com/content/dam/inmarsat/corporate/documents/corporate/news/2021/Inmarsat_Burum_Infographic_Landscape.pdf.coredownload.pdf"
+        },
+        "lat": 53.385,
+        "lng": 6.205
+      }
+    ],
+    "LUX": [
+      {
+        "name": "Betzdorf Teleport",
+        "operator": "SES",
+        "location": "Lat 49.69, lng 6.35",
+        "source": {
+          "label": "SES · Our Offices (Betzdorf HQ + Teleport)",
+          "url": "https://www.ses.com/contact-us/our-offices"
+        },
+        "lat": 49.6855,
+        "lng": 6.3508
+      }
+    ]
+  }
+}

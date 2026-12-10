@@ -1,0 +1,123 @@
+{
+  "region": "Europe + Asia + Central Asia + Middle East",
+  "compiled_from": "UNOOSA National Space Legislation Database",
+  "compiled_at": "2026-05",
+  "countries": {
+    "BIH": {
+      "status": "not_applicable",
+      "note": "No dedicated national space law and no national space programme; Bosnia and Herzegovina has no satellite operator, and orbital and frequency matters fall under the general Law on Communications and the Communications Regulatory Agency."
+    },
+    "MNE": {
+      "status": "not_applicable",
+      "note": "No dedicated national space legislation in UNOOSA; Montenegro has no national space programme or satellite operator, with satellite communications regulated through the Electronic Communications Act and EKIP."
+    },
+    "MKD": {
+      "status": "not_applicable",
+      "note": "No dedicated national space law and no operational space programme; North Macedonia handles satellite communications through the Electronic Communications Law and the Agency for Electronic Communications."
+    },
+    "ALB": {
+      "status": "not_applicable",
+      "note": "No dedicated national space act; Albania has no national space programme or satellite operator, and orbital filings and satellite services are handled under the Electronic Communications Law and AKEP."
+    },
+    "MDA": {
+      "status": "not_applicable",
+      "note": "No dedicated national space law in UNOOSA; the Republic of Moldova has no national space programme, and satellite communications are governed by the Law on Electronic Communications administered by ANRCETI."
+    },
+    "AND": {
+      "status": "not_applicable",
+      "note": "No national space programme or operator; Andorra has no satellites or launch capability and has not enacted space-specific legislation."
+    },
+    "MCO": {
+      "status": "not_applicable",
+      "note": "No national space programme or operator; Monaco has not enacted dedicated space legislation, although it hosts Monaco Telecom and uses commercial satellite services under general telecommunications law."
+    },
+    "SMR": {
+      "status": "not_applicable",
+      "note": "No national space programme or launch capability; San Marino has not enacted dedicated space legislation, though it has joined some space cooperation initiatives such as a small UN-supported cubesat project under general telecommunications rules."
+    },
+    "VAT": {
+      "status": "not_applicable",
+      "note": "No national space programme or operator; Vatican City has no satellites or launch capability and has not enacted space-specific legislation."
+    },
+    "XKX": {
+      "status": "not_applicable",
+      "note": "No national space programme or operator; Kosovo has not enacted dedicated space legislation, and electronic communications including any satellite services are regulated under the Law on Electronic Communications by ARKEP."
+    },
+    "LIE": {
+      "status": "not_applicable",
+      "note": "No national space programme or operator; Liechtenstein has not enacted dedicated space legislation, with telecommunications matters handled under the Communications Act and the Office of Communications."
+    },
+    "GIB": {
+      "status": "not_applicable",
+      "note": "British Overseas Territory with no dedicated space legislation; space activities by Gibraltar-based entities are covered under the United Kingdom Outer Space Act 1986 and the Space Industry Act 2018 by extension."
+    },
+    "TWN": {
+      "status": "present",
+      "note": "Space Development Act 2021, a comprehensive national space act establishing TASA, launch and operator licensing, registration, and liability rules."
+    },
+    "HKG": {
+      "status": "not_applicable",
+      "note": "Special Administrative Region of China without separate space legislation; space activities involving Hong Kong entities are covered by the People's Republic of China's space regulatory framework and registered through China to the United Nations."
+    },
+    "MNG": {
+      "status": "partial",
+      "note": "No comprehensive dedicated space act; Mongolia regulates satellite communications through the Law on Communications and operates through the Communications Regulatory Commission, with a National Remote Sensing Centre and policy work underway towards a space law."
+    },
+    "PAK": {
+      "status": "present",
+      "note": "National Space Policy 2023 approved by the Federal Cabinet, with SUPARCO governing civil space activities; no dedicated activity-licensing space act yet, with regulations in development."
+    },
+    "BGD": {
+      "status": "partial",
+      "note": "No comprehensive space act; the Bangladesh Satellite Company Ltd Act 2018 established BSCL to operate Bangabandhu-1, and satellite communications are regulated under the Bangladesh Telecommunication Regulatory Commission Act 2001."
+    },
+    "LKA": {
+      "status": "partial",
+      "note": "No comprehensive dedicated space act; satellite activities are regulated through the Sri Lanka Telecommunications Act with provisions on satellite services, administered by the TRCSL."
+    },
+    "NPL": {
+      "status": "present",
+      "note": "National Space Policy 2076 BS (2019), Nepal's first national space policy, providing the framework for satellite communications, remote sensing and capacity building under the Ministry of Communication and Information Technology."
+    },
+    "AFG": {
+      "status": "not_applicable",
+      "note": "No dedicated national space law and no operating national space programme; satellite services historically handled under the Telecommunications Services Regulation Law, with no UNOOSA-listed space legislation."
+    },
+    "BTN": {
+      "status": "not_applicable",
+      "note": "No dedicated national space law; Bhutan operated the small INS-2B/Bhutan-1 cubesat through cooperation with India and Japan, with satellite and telecom matters handled under the Information, Communications and Media Act 2018."
+    },
+    "MDV": {
+      "status": "not_applicable",
+      "note": "No national space programme or operator; the Maldives has not enacted dedicated space legislation, with satellite communications governed by the Telecommunications Act and the Communications Authority of Maldives."
+    },
+    "PRK": {
+      "status": "present",
+      "note": "Law on Space Development (2013) of the Democratic People's Republic of Korea, establishing the National Aerospace Development Administration and providing the legal basis for satellite launches, as notified to UNOOSA."
+    },
+    "KAZ": {
+      "status": "present",
+      "note": "Law of the Republic of Kazakhstan No. 528-IV on Space Activities (2012), a comprehensive act covering licensing, registration, liability and use of space objects, administered by Kazakhstan Garysh Sapary and the aerospace authority."
+    },
+    "UZB": {
+      "status": "partial",
+      "note": "No comprehensive dedicated space act in force; Uzbekistan established Uzbekcosmos by Presidential Decree in 2019 and is preparing a national space law, with satellite communications regulated under the Law on Telecommunications."
+    },
+    "KGZ": {
+      "status": "not_applicable",
+      "note": "No dedicated national space law and no national satellite operator; Kyrgyzstan has supported small educational cubesat projects but regulates satellite communications under the Law on Electric and Postal Communications."
+    },
+    "TJK": {
+      "status": "not_applicable",
+      "note": "No dedicated national space legislation; Tajikistan has no national satellite operator, with satellite communications and orbital filings handled under the Law on Electric Communications administered by the Communications Service."
+    },
+    "TKM": {
+      "status": "partial",
+      "note": "No comprehensive dedicated space act; Turkmenistan operates the TurkmenAlem52E communications satellite through the Turkmenistan National Space Agency established by presidential decree, with sector-specific telecom and broadcasting regulation rather than a UNOOSA-listed space law."
+    },
+    "OMN": {
+      "status": "partial",
+      "note": "No comprehensive dedicated space act in force; Oman established the Oman Space Programme and the National Space Policy direction under the Ministry of Transport, Communications and Information Technology, with the Telecommunications Regulatory Authority regulating satellite services."
+    }
+  }
+}

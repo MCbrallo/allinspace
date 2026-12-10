@@ -1,0 +1,245 @@
+{
+  "region": "Asia (East / South / Central / SE)",
+  "compiled_from": "UN-SPIDER, APSCO, ASEAN GeoNet, Sentinel Asia (JAXA), ISRO Bhuvan, JAXA ALOS programme, CNSA, KARI, ICIMOD, national space agencies",
+  "compiled_at": "2026-05",
+  "countries": {
+    "CHN": {
+      "primary_use_case": "National land, weather, agriculture and disaster monitoring through the civil Gaofen and Fengyun constellations",
+      "recurrent_hazards": ["Floods", "Earthquakes", "Typhoons", "Drought", "Landslides", "Dust storms", "Forest and grassland fires"],
+      "consumed_services": ["Gaofen-1 to Gaofen-14", "Fengyun-2/3/4 meteorological", "HJ (Huan Jing) environment and disaster", "Ziyuan ZY-1/3", "Yaogan", "CBERS (with Brazil)", "Sentinel-1/2", "Himawari-8/9"],
+      "note": "China operates one of the world's largest civil EO programmes, run by CNSA, CMA and the China Centre for Resources Satellite Data and Application. It is the host of APSCO (headquartered in Beijing) and a founding contributor to Sentinel Asia and CEOS.",
+      "confidence": "high"
+    },
+    "KOR": {
+      "primary_use_case": "National mapping, ocean and atmospheric monitoring, and regional disaster response over the Korean peninsula",
+      "recurrent_hazards": ["Typhoons", "Floods", "Landslides", "Yellow dust (hwangsa)", "Wildfires", "Coastal red tides"],
+      "consumed_services": ["KOMPSAT-3/3A optical", "KOMPSAT-5/6 SAR", "GEO-KOMPSAT-2A (meteo)", "GEO-KOMPSAT-2B (GOCI-II ocean, GEMS air quality)", "Sentinel-1/2", "Himawari-8/9"],
+      "note": "Operated by KARI and the National Meteorological Satellite Center. GEMS on GEO-KOMPSAT-2B is the world's first geostationary air quality monitoring instrument and covers most of Asia. Korea is an active Sentinel Asia and CEOS member.",
+      "confidence": "high"
+    },
+    "TWN": {
+      "primary_use_case": "Island-wide disaster and environmental monitoring, especially typhoon and earthquake response",
+      "recurrent_hazards": ["Typhoons", "Earthquakes", "Landslides", "Floods", "Debris flows"],
+      "consumed_services": ["FORMOSAT-5 optical", "FORMOSAT-7/COSMIC-2 (GNSS-RO atmospheric)", "Sentinel-1/2", "ALOS-2 PALSAR-2", "Himawari-8/9"],
+      "note": "Run by TASA (formerly NSPO). FORMOSAT-5 is the indigenous high-resolution optical follow-on to FORMOSAT-2. TASA operates a domestic ground segment used for typhoon and earthquake damage assessment.",
+      "confidence": "high"
+    },
+    "HKG": {
+      "primary_use_case": "Urban environmental, coastal and meteorological monitoring",
+      "recurrent_hazards": ["Typhoons", "Storm surge", "Landslides", "Urban heat", "Air pollution"],
+      "consumed_services": ["Himawari-8/9", "Sentinel-1/2", "Landsat-8/9", "FY-4 (Fengyun)"],
+      "note": "Hong Kong has no civil EO satellite of its own; the Hong Kong Observatory and CUHK/HKUST research groups rely on CMA Fengyun, JMA Himawari and Copernicus Sentinel data for nowcasting, air quality and coastal studies.",
+      "confidence": "moderate"
+    },
+    "MNG": {
+      "primary_use_case": "Rangeland, drought and dzud (winter livestock disaster) monitoring across the steppe",
+      "recurrent_hazards": ["Dzud (extreme winter)", "Drought", "Desertification", "Grassland fires", "Dust storms", "Flash floods"],
+      "consumed_services": ["MODIS (Terra/Aqua)", "Sentinel-1/2", "Landsat-8/9", "Gaofen series (via APSCO)", "Himawari-8/9"],
+      "note": "Mongolia is an APSCO member state and a Sentinel Asia data user. The National Remote Sensing Center under the Information and Research Institute of Meteorology, Hydrology and Environment leads operational EO for pasture and disaster management.",
+      "confidence": "high"
+    },
+    "PAK": {
+      "primary_use_case": "Agriculture, Indus basin water management, and flood and earthquake response",
+      "recurrent_hazards": ["Floods (monsoon and glacial)", "Earthquakes", "Drought", "Locust outbreaks", "Landslides", "Heatwaves"],
+      "consumed_services": ["PRSS-1 optical", "PakTES-1A", "Sentinel-1/2", "Landsat-8/9", "MODIS", "Gaofen (via APSCO)"],
+      "note": "SUPARCO operates PRSS-1 (built with CGWIC/CAST) and PakTES-1A. Pakistan is a founding APSCO member and uses Sentinel Asia for disaster activations, including the 2022 monsoon floods.",
+      "confidence": "high"
+    },
+    "BGD": {
+      "primary_use_case": "Cyclone, monsoon flood and coastal erosion monitoring across the Ganges-Brahmaputra delta",
+      "recurrent_hazards": ["Tropical cyclones", "Monsoon floods", "Coastal erosion", "Storm surge", "River bank erosion", "Salinity intrusion"],
+      "consumed_services": ["Sentinel-1/2", "ALOS-2 PALSAR-2", "Landsat-8/9", "MODIS", "Himawari-8/9", "Gaofen (via APSCO)"],
+      "note": "Bangladesh has no operational EO satellite of its own (BangaBandhu-1 is a communications satellite). SPARRSO is the national focal point and Bangladesh is an APSCO member and active Sentinel Asia user for cyclone response.",
+      "confidence": "high"
+    },
+    "LKA": {
+      "primary_use_case": "Monsoon flood, landslide and coastal monitoring, plus paddy and plantation agriculture",
+      "recurrent_hazards": ["Floods", "Landslides", "Drought", "Cyclones", "Coastal erosion", "Tsunami"],
+      "consumed_services": ["Sentinel-1/2", "Landsat-8/9", "ALOS-2 PALSAR-2", "MODIS", "Himawari-8/9"],
+      "note": "Sri Lanka relies on Copernicus, USGS Landsat and Sentinel Asia for operational EO. The Arthur C. Clarke Institute and the Disaster Management Centre coordinate national use; Sri Lanka activated Sentinel Asia after the 2017 and 2024 floods.",
+      "confidence": "moderate"
+    },
+    "NPL": {
+      "primary_use_case": "Glacier, glacial lake outburst flood (GLOF) and landslide monitoring across the Hindu Kush Himalaya",
+      "recurrent_hazards": ["Earthquakes", "GLOFs", "Landslides", "Monsoon floods", "Avalanches", "Forest fires"],
+      "consumed_services": ["Sentinel-1/2", "Landsat-8/9", "ALOS-2 PALSAR-2", "PlanetScope (via ICIMOD/NASA SERVIR-HKH)", "MODIS"],
+      "note": "Nepal is the host country of ICIMOD, which runs the SERVIR-HKH hub with NASA and USAID for cryosphere, GLOF and air quality monitoring across the Hindu Kush Himalaya. NPR-Sat1 (NepaliSat-1, 2019) was a small student satellite, not operational EO.",
+      "confidence": "high"
+    },
+    "KAZ": {
+      "primary_use_case": "Agriculture, oil and gas infrastructure and steppe environment monitoring",
+      "recurrent_hazards": ["Floods (snowmelt)", "Drought", "Desertification", "Earthquakes", "Aral Sea legacy environmental damage", "Wildfires"],
+      "consumed_services": ["KazEOSat-1 (high-res optical)", "KazEOSat-2 (medium-res)", "Sentinel-1/2", "Landsat-8/9"],
+      "note": "Kazakhstan operates KazEOSat-1 and KazEOSat-2 (built with Airbus/SSTL) through Kazakhstan Gharysh Sapary. It is the only Central Asian state with a national EO constellation and contributes to UN-SPIDER as a regional support office candidate.",
+      "confidence": "high"
+    },
+    "UZB": {
+      "primary_use_case": "Irrigation, cotton agriculture and Aral Sea basin monitoring",
+      "recurrent_hazards": ["Drought", "Desertification (Aralkum)", "Dust and salt storms", "Earthquakes", "Floods (snowmelt)"],
+      "consumed_services": ["Sentinel-1/2", "Landsat-8/9", "MODIS", "Resourcesat (via ISRO cooperation)"],
+      "note": "Uzbekistan has signed cooperation agreements with Roscosmos and CNSA on remote sensing but operates no national EO satellite. The State Committee on Geodesy, Cartography and State Cadastre uses Copernicus and USGS data for irrigation planning.",
+      "confidence": "moderate"
+    },
+    "AFG": {
+      "primary_use_case": "Humanitarian and food security monitoring through international channels",
+      "recurrent_hazards": ["Earthquakes", "Drought", "Flash floods", "Avalanches", "Landslides", "Locust outbreaks"],
+      "consumed_services": ["Sentinel-1/2 (via UNOSAT)", "Landsat-8/9", "MODIS", "PlanetScope (via FAO and WFP)"],
+      "note": "Afghanistan has no national EO programme. Earth observation is delivered through UNOSAT, FAO SWALIM/ASIS, WFP and the UN-SPIDER network. Sentinel Asia was activated for the 2022 and 2023 Paktika earthquakes.",
+      "confidence": "limited"
+    },
+    "BTN": {
+      "primary_use_case": "Glacier, GLOF and forest-cover monitoring in the eastern Himalaya",
+      "recurrent_hazards": ["GLOFs", "Earthquakes", "Landslides", "Flash floods", "Forest fires", "Windstorms"],
+      "consumed_services": ["Sentinel-1/2", "Landsat-8/9", "ALOS-2 PALSAR-2", "Resourcesat / Cartosat (via ISRO)", "ICIMOD SERVIR-HKH products"],
+      "note": "Bhutan partners with ICIMOD and ISRO; the South Asia Satellite (GSAT-9) provided communications and EO data services. The National Center for Hydrology and Meteorology leads GLOF monitoring with ICIMOD.",
+      "confidence": "moderate"
+    },
+    "MDV": {
+      "primary_use_case": "Coastal erosion, reef health and sea level monitoring across the atolls",
+      "recurrent_hazards": ["Sea level rise", "Coastal erosion", "Coral bleaching", "Storm surge", "Tsunami", "Saltwater intrusion"],
+      "consumed_services": ["Sentinel-1/2", "Landsat-8/9", "MODIS", "Jason / Sentinel-6 altimetry", "PlanetScope (via UN agencies)"],
+      "note": "Maldives has no national EO satellite. Climate adaptation monitoring is led by the Ministry of Climate Change, Environment and Energy using Copernicus marine and land services and UNOSAT support.",
+      "confidence": "limited"
+    },
+    "PRK": {
+      "primary_use_case": "External humanitarian and food-security monitoring (no domestic civil EO service published)",
+      "recurrent_hazards": ["Floods (monsoon)", "Drought", "Typhoons", "Landslides", "Famine and food insecurity"],
+      "consumed_services": ["Sentinel-1/2 (external)", "Landsat-8/9 (external)", "MODIS (external)", "Commercial high-res (via UNOSAT/FAO)"],
+      "note": "The DPRK publishes no operational civil EO programme. Independent monitoring is done by FAO, WFP, UNOSAT and open-source analysts using Copernicus, USGS and commercial imagery (Planet, Maxar).",
+      "confidence": "limited"
+    },
+    "KGZ": {
+      "primary_use_case": "Glacier melt, snowmelt flood and seismic hazard monitoring in the Tien Shan",
+      "recurrent_hazards": ["Earthquakes", "Landslides", "Mudflows (sel)", "GLOFs", "Avalanches", "Floods"],
+      "consumed_services": ["Sentinel-1/2", "Landsat-8/9", "MODIS", "ALOS-2 PALSAR-2"],
+      "note": "Kyrgyzstan has no national EO satellite. The Ministry of Emergency Situations and the Central Asian Institute for Applied Geosciences use Copernicus and Sentinel Asia for hazard monitoring; it is part of the UN-SPIDER Central Asia network.",
+      "confidence": "moderate"
+    },
+    "TJK": {
+      "primary_use_case": "Glacier, GLOF and seismic hazard monitoring in the Pamir",
+      "recurrent_hazards": ["Earthquakes", "GLOFs", "Avalanches", "Landslides", "Mudflows", "Floods"],
+      "consumed_services": ["Sentinel-1/2", "Landsat-8/9", "ALOS-2 PALSAR-2", "MODIS"],
+      "note": "Tajikistan has no national EO satellite. The Committee of Emergency Situations and the Agency on Hydrometeorology use Copernicus and Sentinel Asia. It is included in UN-SPIDER's Central Asian regional activities.",
+      "confidence": "moderate"
+    },
+    "TKM": {
+      "primary_use_case": "Limited published EO use; mostly agriculture and gas infrastructure monitoring",
+      "recurrent_hazards": ["Earthquakes", "Drought", "Sand and dust storms", "Desertification (Karakum)", "Floods (snowmelt)"],
+      "consumed_services": ["Sentinel-1/2", "Landsat-8/9", "MODIS"],
+      "note": "Turkmenistan operates TurkmenAlem 52E (a communications satellite, not EO). No national civil EO programme is published; remote sensing is used inside ministries with limited public reporting.",
+      "confidence": "limited"
+    },
+    "GEO": {
+      "primary_use_case": "Landslide, flood and forest fire monitoring across the Caucasus",
+      "recurrent_hazards": ["Landslides", "Floods", "Earthquakes", "Forest fires", "Hailstorms", "Avalanches"],
+      "consumed_services": ["Sentinel-1/2", "Landsat-8/9", "MODIS", "Copernicus Emergency Management Service"],
+      "note": "Georgia has no national EO satellite. The National Environmental Agency and Emergency Management Service rely on Copernicus and the Copernicus EMS, to which Georgia has had activations (e.g. 2023 Shovi landslide).",
+      "confidence": "moderate"
+    },
+    "ARM": {
+      "primary_use_case": "Earthquake, landslide and agriculture monitoring",
+      "recurrent_hazards": ["Earthquakes", "Landslides", "Hailstorms", "Drought", "Forest fires", "Floods"],
+      "consumed_services": ["ArmSat-1 (small EO demonstrator)", "Sentinel-1/2", "Landsat-8/9", "MODIS"],
+      "note": "Armenia launched ArmSat-1 in 2022 in cooperation with Spain (Satlantis) as a national EO demonstrator. Operational hazard monitoring is run by the Ministry of Emergency Situations using Copernicus and Sentinel Asia products.",
+      "confidence": "moderate"
+    },
+    "AZE": {
+      "primary_use_case": "Oil and gas infrastructure, agriculture and Caspian coast monitoring",
+      "recurrent_hazards": ["Earthquakes", "Floods", "Landslides", "Mud volcanoes", "Drought", "Caspian sea level change"],
+      "consumed_services": ["Sentinel-1/2", "Landsat-8/9", "MODIS", "Commercial VHR (via Azercosmos resellership)"],
+      "note": "Azerbaijan operates Azersky (an Airbus SPOT 7 derivative under Azercosmos) for national high-resolution optical imagery, alongside the Azerspace communications satellites. Azercosmos resells imagery and uses Copernicus for environmental monitoring.",
+      "confidence": "high"
+    },
+    "IDN": {
+      "primary_use_case": "Volcano, earthquake, tsunami and forest fire (haze) monitoring across the archipelago",
+      "recurrent_hazards": ["Volcanic eruptions", "Earthquakes", "Tsunami", "Floods", "Landslides", "Forest and peat fires", "Tropical cyclones (south)"],
+      "consumed_services": ["LAPAN-A2/A3 (small EO)", "Sentinel-1/2", "Landsat-8/9", "Himawari-8/9", "ALOS-2 PALSAR-2", "MODIS"],
+      "note": "BRIN (formerly LAPAN) operates national EO and runs Sentinel Asia node activations for the archipelago. Indonesia is an ASEAN GeoNet anchor and a long-running Sentinel Asia user, particularly for Merapi, Sinabung, Anak Krakatau and forest fire monitoring.",
+      "confidence": "high"
+    },
+    "MYS": {
+      "primary_use_case": "Forest, oil palm, flood and haze monitoring across peninsular Malaysia and Borneo",
+      "recurrent_hazards": ["Floods (monsoon)", "Landslides", "Forest and peat fires (haze)", "Coastal erosion", "Drought"],
+      "consumed_services": ["RazakSAT (legacy)", "Sentinel-1/2", "Landsat-8/9", "ALOS-2 PALSAR-2", "Himawari-8/9", "PlanetScope"],
+      "note": "Malaysia (MYSA) operated RazakSAT and continues national EO via the Malaysian Remote Sensing Agency. It is a Sentinel Asia member and ASEAN GeoNet contributor and used Copernicus for the 2021 and 2024 floods.",
+      "confidence": "high"
+    },
+    "PHL": {
+      "primary_use_case": "Typhoon damage assessment and flood mapping",
+      "recurrent_hazards": ["Typhoons", "Floods", "Landslides", "Earthquakes", "Volcanic eruptions", "Storm surge"],
+      "consumed_services": ["Diwata-1/2 (PHL-Microsat)", "Maya CubeSats", "Sentinel-1/2", "ALOS-2 PALSAR-2", "Himawari-8/9"],
+      "note": "PHL-Microsat programme (PhilSA and DOST-ASTI) produces national Earth-observation data. The Philippines is a leader in Sentinel Asia, the Asian disaster-response initiative led by JAXA, and a regular Copernicus EMS user.",
+      "confidence": "high"
+    },
+    "SGP": {
+      "primary_use_case": "Maritime, urban environment and regional haze monitoring",
+      "recurrent_hazards": ["Floods (flash, urban)", "Haze (transboundary)", "Coastal erosion", "Urban heat"],
+      "consumed_services": ["TeLEOS-1/2 (commercial SAR/optical)", "Sentinel-1/2", "Landsat-8/9", "Himawari-8/9", "PlanetScope"],
+      "note": "Singapore hosts ST Engineering Geo-Insights and the Centre for Remote Imaging, Sensing and Processing (CRISP, NUS). TeLEOS-1 is a commercial near-equatorial optical satellite and TeLEOS-2 is an X-band SAR. Singapore is an ASEAN GeoNet partner.",
+      "confidence": "high"
+    },
+    "THA": {
+      "primary_use_case": "Flood, drought, agriculture and forest fire monitoring across the Chao Phraya basin",
+      "recurrent_hazards": ["Floods (monsoon)", "Drought", "Forest fires and haze (north)", "Tropical storms", "Landslides", "Coastal erosion"],
+      "consumed_services": ["THEOS-1 (legacy)", "THEOS-2 (high-res optical)", "Sentinel-1/2", "ALOS-2 PALSAR-2", "Himawari-8/9", "Landsat-8/9"],
+      "note": "GISTDA operates THEOS-1 and THEOS-2 (launched 2023, Airbus-built) and is an APSCO member, Sentinel Asia node and ASEAN GeoNet contributor.",
+      "confidence": "high"
+    },
+    "VNM": {
+      "primary_use_case": "Mekong delta flood, typhoon and rice agriculture monitoring",
+      "recurrent_hazards": ["Typhoons", "Floods (Mekong, Red River)", "Landslides", "Saltwater intrusion", "Drought", "Coastal erosion"],
+      "consumed_services": ["VNREDSat-1 (optical)", "LOTUSat-1 (planned SAR)", "Sentinel-1/2", "ALOS-2 PALSAR-2", "Himawari-8/9"],
+      "note": "VNSC (Vietnam National Space Center, VAST) operates VNREDSat-1 and is preparing LOTUSat-1 (X-band SAR, JAXA cooperation). Vietnam is a Sentinel Asia node and ASEAN GeoNet partner.",
+      "confidence": "high"
+    },
+    "BRN": {
+      "primary_use_case": "Forest, mangrove and coastal monitoring",
+      "recurrent_hazards": ["Floods", "Landslides", "Forest fires", "Coastal erosion", "Haze (transboundary)"],
+      "consumed_services": ["Sentinel-1/2", "Landsat-8/9", "Himawari-8/9", "MODIS"],
+      "note": "Brunei has no national EO satellite. The Survey Department and the Brunei Climate Change Secretariat use Copernicus, Landsat and ASEAN GeoNet data. Brunei is an ASEAN GeoNet member.",
+      "confidence": "limited"
+    },
+    "KHM": {
+      "primary_use_case": "Mekong and Tonle Sap flood, fisheries and rice monitoring",
+      "recurrent_hazards": ["Floods (Mekong, Tonle Sap)", "Drought", "Storms", "Coastal erosion", "Forest loss"],
+      "consumed_services": ["Sentinel-1/2", "Landsat-8/9", "Himawari-8/9", "ALOS-2 PALSAR-2", "MODIS"],
+      "note": "Cambodia has no national EO satellite. The National Committee for Disaster Management and the Mekong River Commission lead operational EO using Copernicus, Sentinel Asia and the SERVIR-Mekong hub.",
+      "confidence": "moderate"
+    },
+    "LAO": {
+      "primary_use_case": "Mekong basin flood, hydropower reservoir and forest monitoring",
+      "recurrent_hazards": ["Floods (Mekong)", "Landslides", "Drought", "Forest fires", "Dam-related flood risk"],
+      "consumed_services": ["Sentinel-1/2", "Landsat-8/9", "Himawari-8/9", "ALOS-2 PALSAR-2"],
+      "note": "Laos operates LaoSat-1 as a communications satellite (with China) but no national EO. Operational EO is provided through SERVIR-Mekong, the Mekong River Commission, ASEAN GeoNet and Sentinel Asia.",
+      "confidence": "limited"
+    },
+    "MMR": {
+      "primary_use_case": "Cyclone, monsoon flood and humanitarian monitoring",
+      "recurrent_hazards": ["Cyclones (Bay of Bengal)", "Floods", "Earthquakes", "Landslides", "Drought", "Storm surge"],
+      "consumed_services": ["Sentinel-1/2", "Landsat-8/9", "ALOS-2 PALSAR-2", "Himawari-8/9", "Commercial VHR (via UNOSAT)"],
+      "note": "Myanmar has no operational civil EO programme reported since 2021. EO is provided externally through UNOSAT, Sentinel Asia (activated for Cyclone Mocha in 2023 and the 2025 Sagaing earthquake) and the Copernicus EMS.",
+      "confidence": "limited"
+    },
+    "TLS": {
+      "primary_use_case": "Flood, landslide and food-security monitoring",
+      "recurrent_hazards": ["Floods", "Landslides", "Drought", "Coastal erosion", "Earthquakes"],
+      "consumed_services": ["Sentinel-1/2", "Landsat-8/9", "Himawari-8/9", "MODIS"],
+      "note": "Timor-Leste has no national EO programme. The Secretariat of State for Civil Protection uses Copernicus, Sentinel Asia and UNOSAT support; it is an ASEAN GeoNet observer.",
+      "confidence": "limited"
+    },
+    "JPN": {
+      "primary_use_case": "National disaster, climate and agriculture monitoring, and operator of region-wide weather and SAR services",
+      "recurrent_hazards": ["Earthquakes", "Tsunami", "Typhoons", "Volcanic eruptions", "Floods", "Landslides", "Heavy snow"],
+      "consumed_services": ["ALOS-2 PALSAR-2", "ALOS-4 (PALSAR-3)", "GOSAT-2 (greenhouse gases)", "Himawari-8/9 (geostationary meteo)", "GCOM-W (AMSR2)", "GCOM-C (SGLI)", "EarthCARE (with ESA)", "GPM-Core (with NASA)"],
+      "note": "JAXA, JMA and NIED run one of the world's most comprehensive civil EO portfolios. Japan leads Sentinel Asia (JAXA-led disaster response across Asia-Pacific) and is a CEOS, GEO and Copernicus partner. Himawari-8/9 provides operational geostationary meteo data for most of Asia and the western Pacific.",
+      "confidence": "high"
+    },
+    "IND": {
+      "primary_use_case": "National resource, agriculture, water, ocean and disaster monitoring through one of the world's largest civil EO constellations",
+      "recurrent_hazards": ["Cyclones (Bay of Bengal, Arabian Sea)", "Monsoon floods", "Drought", "Earthquakes", "Landslides", "Heatwaves", "Forest fires"],
+      "consumed_services": ["Resourcesat-2/2A (LISS)", "Cartosat-2/3 (high-res optical)", "RISAT-1A/2B (SAR)", "Oceansat-2/3 (OCM, scatterometer)", "INSAT-3D/3DR/3DS (meteo)", "SCATSAT-1", "EOS series", "Bhuvan geoportal", "NavIC for geolocation"],
+      "note": "ISRO operates the Resourcesat, Cartosat, RISAT, Oceansat, INSAT-3D and EOS series, delivered to users via NRSC and the Bhuvan portal. India hosts the UN-SPIDER regional support office at CSSTEAP and is a CEOS, GEO and Sentinel Asia partner.",
+      "confidence": "high"
+    }
+  }
+}
